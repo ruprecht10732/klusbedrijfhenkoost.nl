@@ -1,0 +1,153 @@
+<div class="w-full bg-black text-white relative shadow-lg">
+  <div class="container mx-auto">
+    <div class="navbar">
+      <div class="navbar-start">
+        <div class="lg:hidden">
+          <button id="mobileMenuBtn" aria-label="Menu" class="btn btn-ghost p-4" onclick="document.getElementById('mobileMenu').classList.toggle('translate-y-0')">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+        <a href="/" class="btn btn-ghost normal-case text-2xl lg:text-3xl font-bold text-yellow-400 hover:scale-105 transition-transform duration-300">Henk Oost Timmerwerken</a>
+      </div>
+
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 gap-6 text-lg font-medium">
+          <li><a href="/" class="hover:text-yellow-400 transition-colors duration-300">Home</a></li>
+          <li class="relative group">
+            <button class="hover:text-yellow-400 transition-colors duration-300 flex items-center gap-2">
+              Diensten
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform group-hover:rotate-180 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="mega-menu fixed left-0 right-0 top-[68px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 bg-black shadow-2xl z-50 border-t-2 border-yellow-400">
+              <div class="container mx-auto py-10 px-6">
+                <div class="grid grid-cols-4 gap-12">
+                  <div class="space-y-6">
+                    <h3 class="text-yellow-400 font-bold text-2xl mb-4 flex items-center gap-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                      </svg>
+                      Houten Kozijnen
+                    </h3>
+                    <ul class="space-y-3">
+                      <li><a href="/diensten/kozijnen/nieuw" class="hover:text-yellow-400 transition-colors duration-300 text-lg block hover:translate-x-2 transform">Nieuwe Kozijnen</a></li>
+                      <li><a href="/diensten/kozijnen/renovatie" class="hover:text-yellow-400 transition-colors duration-300 text-lg block hover:translate-x-2 transform">Kozijn Renovatie</a></li>
+                    </ul>
+                  </div>
+                  <div class="space-y-6">
+                    <h3 class="text-yellow-400 font-bold text-2xl mb-4 flex items-center gap-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
+                      </svg>
+                      Ramen & Deuren
+                    </h3>
+                    <ul class="space-y-3">
+                      <li><a href="/diensten/ramen" class="hover:text-yellow-400 transition-colors duration-300 text-lg block hover:translate-x-2 transform">Raamwerk</a></li>
+                      <li><a href="/diensten/deuren" class="hover:text-yellow-400 transition-colors duration-300 text-lg block hover:translate-x-2 transform">Deurwerk</a></li>
+                    </ul>
+                  </div>
+                  <div class="space-y-6">
+                    <h3 class="text-yellow-400 font-bold text-2xl mb-4 flex items-center gap-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                      </svg>
+                      Ander Timmerwerk
+                    </h3>
+                    <ul class="space-y-3">
+                      <li><a href="/diensten/timmerwerk/dakkapel" class="hover:text-yellow-400 transition-colors duration-300 text-lg block hover:translate-x-2 transform">Dakkapellen</a></li>
+                      <li><a href="/diensten/timmerwerk/maatwerk" class="hover:text-yellow-400 transition-colors duration-300 text-lg block hover:translate-x-2 transform">Maatwerk</a></li>
+                    </ul>
+                  </div>
+                  <div class="space-y-6">
+                    <h3 class="text-yellow-400 font-bold text-2xl mb-4 flex items-center gap-2">
+                      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                      </svg>
+                      Advies & Onderhoud
+                    </h3>
+                    <ul class="space-y-3">
+                      <li><a href="/diensten/advies/inspectie" class="hover:text-yellow-400 transition-colors duration-300 text-lg block hover:translate-x-2 transform">Inspectie</a></li>
+                      <li><a href="/diensten/onderhoud" class="hover:text-yellow-400 transition-colors duration-300 text-lg block hover:translate-x-2 transform">Onderhoudsplan</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li><a href="/projecten" class="hover:text-yellow-400 transition-colors duration-300">Projecten</a></li>
+          <li><a href="/over-ons" class="hover:text-yellow-400 transition-colors duration-300">Over Ons</a></li>
+          <li><a href="/contact" class="hover:text-yellow-400 transition-colors duration-300">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="navbar-end">
+        <a href="/offerte" class="btn btn-warning text-black normal-case text-lg font-semibold px-8 hover:scale-105 active:scale-95 transition-all">
+          <span class="flex items-center gap-2">
+            Vraag Offerte Aan
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="fixed inset-0 bg-black transform -translate-y-full transition-transform duration-500 ease-in-out z-50 overflow-y-auto lg:hidden">
+    <div class="container mx-auto px-6 py-8">
+      <div class="flex justify-end mb-8">
+        <button onclick="closeMobileMenu()" class="btn btn-circle btn-ghost hover:bg-gray-800">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-col items-center text-center space-y-12">
+        <a href="/" class="text-yellow-400 text-3xl font-bold tracking-wide hover:scale-105 transition-transform">Henk Oost Timmerwerken</a>
+        <nav class="w-full max-w-md">
+          <ul class="space-y-8">
+            <li><a href="/" class="text-3xl tracking-wide hover:text-yellow-400 transition-all duration-300 block">Home</a></li>
+            <li class="space-y-6">
+              <span class="text-yellow-400 text-3xl tracking-wide block">Diensten</span>
+              <ul class="space-y-4">
+                <li><a href="/diensten/kozijnen" class="text-2xl tracking-wide hover:text-yellow-400 transition-all duration-300 block">Houten Kozijnen</a></li>
+                <li><a href="/diensten/ramen-deuren" class="text-2xl tracking-wide hover:text-yellow-400 transition-all duration-300 block">Ramen & Deuren</a></li>
+                <li><a href="/diensten/timmerwerk" class="text-2xl tracking-wide hover:text-yellow-400 transition-all duration-300 block">Ander Timmerwerk</a></li>
+                <li><a href="/diensten/advies" class="text-2xl tracking-wide hover:text-yellow-400 transition-all duration-300 block">Advies & Onderhoud</a></li>
+              </ul>
+            </li>
+            <li><a href="/projecten" class="text-3xl tracking-wide hover:text-yellow-400 transition-all duration-300 block">Projecten</a></li>
+            <li><a href="/over-ons" class="text-3xl tracking-wide hover:text-yellow-400 transition-all duration-300 block">Over Ons</a></li>
+            <li><a href="/contact" class="text-3xl tracking-wide hover:text-yellow-400 transition-all duration-300 block">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="/offerte" class="btn btn-warning btn-lg text-black normal-case text-2xl px-8 hover:scale-105 active:scale-95 transition-all font-semibold">
+          Vraag Offerte Aan
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function closeMobileMenu() {
+  document.getElementById('mobileMenu').classList.remove('translate-y-0');
+  document.body.style.overflow = 'auto';
+}
+
+document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+  document.body.style.overflow = 'hidden';
+});
+
+document.getElementById('mobileMenu').addEventListener('click', function(e) {
+  if (e.target.tagName === 'A') {
+    closeMobileMenu();
+  }
+});
+</script>
