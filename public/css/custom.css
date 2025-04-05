@@ -198,3 +198,210 @@
 
 /* --- Mobile Menu (Not part of navbar partial, but needed if converting whole site) --- */
 /* Add styles for #mobileMenu and its contents if needed */
+
+/* --- Modern Hero Section Styles --- */
+.hero {
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.bg-grid-pattern {
+  background-image: linear-gradient(to right, rgba(0,0,0,0.1) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(0,0,0,0.1) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Feature Pills */
+.feature-pill {
+  @apply flex items-center gap-2.5 bg-white/90 backdrop-blur-sm rounded-full py-2.5 px-4 shadow-lg;
+  transform: translateY(0);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-pill:hover {
+  transform: translateY(-2px);
+  @apply shadow-xl bg-yellow-50/90;
+}
+
+.feature-icon {
+  @apply h-4 w-4 text-yellow-500 flex-shrink-0 stroke-[1.5];
+}
+
+.feature-pill span {
+  @apply text-sm font-semibold text-gray-700 tracking-wide;
+}
+
+/* Image Cards */
+.image-card {
+  position: relative;
+  height: 300px;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.image-card img {
+  width: 100%;
+  height: 100%;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.image-card:hover {
+  transform: translateY(-8px);
+}
+
+.image-card:hover img {
+  transform: scale(1.02);
+}
+
+/* Hero CTA Button */
+.hero-cta-button {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  text-decoration: none;
+  border-radius: 12px;
+  isolation: isolate;
+}
+
+.button-background {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #f59e0b, #fbbf24, #f59e0b);
+  background-size: 200% 100%;
+  transition: background-position 0.5s ease;
+}
+
+.hero-cta-button:hover .button-background {
+  background-position: 100% 0;
+}
+
+.button-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: #000;
+  letter-spacing: -0.01em;
+}
+
+.button-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  transition: transform 0.3s ease;
+}
+
+.hero-cta-button:hover .button-icon {
+  transform: translateX(4px);
+}
+
+.hero-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(251, 191, 36, 0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+.animate-fade-in-delay {
+  animation: fadeIn 0.6s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-delay-2 {
+  animation: fadeIn 0.6s ease-out 0.4s forwards;
+  opacity: 0;
+}
+
+/* --- Hero Section Styles --- */
+.hero {
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* Feature Cards */
+.feature-card {
+  @apply bg-gray-50 p-8 rounded-xl border transition-all duration-300;
+  transform: translateY(0);
+}
+
+.feature-card:hover {
+  @apply bg-gray-100;
+  transform: translateY(-4px);
+}
+
+.feature-icon {
+  @apply h-14 w-14 mx-auto mb-5 text-yellow-400;
+}
+
+/* Decorative Images */
+.decorative-image {
+  @apply w-44 h-44 rounded-xl object-cover object-center border-2 border-yellow-400;
+  transform: translateY(0);
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.decorative-image:hover {
+  transform: translateY(-8px);
+}
+
+/* CTA Button Specific to Hero */
+.hero .cta-button {
+  @apply inline-flex items-center bg-yellow-400 text-black px-14 mt-10 text-lg font-bold;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero .cta-button:hover {
+  @apply bg-yellow-500;
+  transform: translateY(-2px) scale(1.02);
+}
+
+.hero .cta-arrow {
+  @apply h-6 w-6 ml-2;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero .cta-button:hover .cta-arrow {
+  transform: translateX(8px);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+.animate-fade-in-delay {
+  animation: fadeIn 0.6s ease-out 0.2s forwards;
+  opacity: 0;
+}
+
+.animate-fade-in-delay-2 {
+  animation: fadeIn 0.6s ease-out 0.4s forwards;
+  opacity: 0;
+}
