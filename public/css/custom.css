@@ -199,6 +199,67 @@
 /* --- Mobile Menu (Not part of navbar partial, but needed if converting whole site) --- */
 /* Add styles for #mobileMenu and its contents if needed */
 
+/* Navbar CTA Buttons */
+.nav-cta-button {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  text-decoration: none;
+  border-radius: 12px;
+  isolation: isolate;
+}
+
+.nav-cta-button .button-background {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #f59e0b, #fbbf24, #f59e0b);
+  background-size: 200% 100%;
+  transition: background-position 0.5s ease;
+}
+
+.nav-cta-button:hover .button-background {
+  background-position: 100% 0;
+}
+
+.nav-cta-button.whatsapp .button-background {
+  background: #25D366;
+  transition: all 0.3s ease;
+}
+
+.nav-cta-button.whatsapp:hover .button-background {
+  background: #128C7E;
+}
+
+.nav-cta-button .button-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  color: white;
+  font-family: 'Inter', system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.nav-cta-button .button-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  transition: transform 0.3s ease;
+}
+
+.nav-cta-button:hover .button-icon {
+  transform: translateX(4px);
+}
+
+.nav-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(251, 191, 36, 0.2);
+}
+
+.nav-cta-button.whatsapp:hover {
+  box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+}
+
 /* --- Modern Hero Section Styles --- */
 .hero {
   isolation: isolate;
