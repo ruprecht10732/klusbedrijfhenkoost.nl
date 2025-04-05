@@ -1,131 +1,89 @@
-<!-- Trust Elements Section -->
-<section class="py-20 bg-gradient-to-b from-base-300/80 to-base-200 relative overflow-hidden">
-  <!-- Decorative elements -->
-  <div class="absolute top-0 left-1/4 w-64 h-64 bg-warning/5 rounded-full -translate-y-1/2 blur-3xl"></div>
-  <div class="absolute bottom-0 right-1/4 w-64 h-64 bg-warning/10 rounded-full translate-y-1/2 blur-3xl"></div>
-  
-  <div class="container mx-auto px-4 relative z-10">
-    <!-- Section header with animated underline -->
-    <div class="text-center mb-14">
-      <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-neutral-focus mb-4">
-        Waarom Klanten Voor Ons Kiezen
-        <div class="h-1 bg-gradient-to-r from-warning via-warning to-transparent rounded-full mt-2 w-48 mx-auto"></div>
-      </h2>
-      <p class="text-lg text-base-content/70 max-w-2xl mx-auto">
-        Bij Klusbedrijf Henk Oost staat kwaliteit en betrouwbaarheid voorop
-      </p>
-    </div>
-    
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
-      <!-- Trust Element 1: Guarantee -->
-      <div class="bg-base-100 rounded-xl shadow-md hover:shadow-lg transition-all p-8 text-center relative overflow-hidden group">
-        <div class="absolute inset-0 bg-gradient-to-br from-warning/5 to-warning/0 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-        <div class="relative z-10">
-          <span class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-warning/10 text-warning mb-6 mx-auto group-hover:scale-110 transition-transform">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            </svg>
-          </span>
-          <h3 class="text-xl font-bold mb-3">10 Jaar Garantie</h3>
-          <p class="text-base text-base-content/80 mb-4">
-            Wij staan achter ons werk en bieden daarom 10 jaar garantie op alle montage werkzaamheden.
-          </p>
-          <div class="w-12 h-1 bg-warning rounded-full mx-auto"></div>
+<!-- ============================================ -->
+<!--             Why Choose Us Section            -->
+<!-- ============================================ -->
+
+<section id="why-choose-us" class="py-16 md:py-24 bg-base-200 overflow-hidden">
+    <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+        
+        <!-- Image Group -->
+        <div class="w-full lg:w-1/2 relative order-last lg:order-first">
+            <div class="relative aspect-square lg:aspect-[1/1.1] max-w-lg mx-auto lg:mx-0">
+                 <!-- Image 1 -->
+                 <picture class="absolute top-[5%] left-0 w-[45%] h-[50%] block rounded-lg shadow-lg overflow-hidden border-4 border-base-100">
+                    <img loading="lazy" decoding="async" src="https://via.placeholder.com/300x360.png/FFA500/000000?text=Vakwerk+1" alt="Voorbeeld vakwerk 1" class="w-full h-full object-cover">
+                 </picture>
+                 <!-- Image 2 -->
+                 <picture class="absolute top-0 right-0 w-[50%] h-[45%] block rounded-lg shadow-lg overflow-hidden border-4 border-base-100">
+                    <img loading="lazy" decoding="async" src="https://via.placeholder.com/300x360.png/333333/FFFFFF?text=Vakwerk+2" alt="Voorbeeld vakwerk 2" class="w-full h-full object-cover">
+                 </picture>
+                 <!-- Image 3 -->
+                 <picture class="absolute bottom-0 left-0 w-[50%] h-[45%] block rounded-lg shadow-lg overflow-hidden border-4 border-base-100">
+                    <img loading="lazy" decoding="async" src="https://via.placeholder.com/300x360.png/666666/FFFFFF?text=Vakwerk+3" alt="Voorbeeld vakwerk 3" class="w-full h-full object-cover">
+                 </picture>
+                 <!-- Image 4 -->
+                 <picture class="absolute bottom-[5%] right-0 w-[45%] h-[50%] block rounded-lg shadow-lg overflow-hidden border-4 border-base-100">
+                    <img loading="lazy" decoding="async" src="https://via.placeholder.com/300x360.png/999999/000000?text=Vakwerk+4" alt="Voorbeeld vakwerk 4" class="w-full h-full object-cover">
+                 </picture>
+                 <!-- Optional: Zig Zag Graphic (Needs SVG path or removal) -->
+                 <!-- <img class="absolute bottom-[10%] right-[-5%] w-[80%] h-auto z-[-1] opacity-20" aria-hidden="true" src="path/to/your/zigzag.svg" loading="lazy" decoding="async" alt="zigzag"> -->
+            </div>
         </div>
-      </div>
-      
-      <!-- Trust Element 2: Experience -->
-      <div class="bg-base-100 rounded-xl shadow-md hover:shadow-lg transition-all p-8 text-center relative overflow-hidden group">
-        <div class="absolute inset-0 bg-gradient-to-br from-warning/5 to-warning/0 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-        <div class="relative z-10">
-          <span class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-warning/10 text-warning mb-6 mx-auto group-hover:scale-110 transition-transform">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
-            </svg>
-          </span>
-          <h3 class="text-xl font-bold mb-3">25+ Jaar Vakmanschap</h3>
-          <p class="text-base text-base-content/80 mb-4">
-            Met meer dan 25 jaar ervaring in timmerwerk en vakmanschap leveren wij werk van hoogstaande kwaliteit.
-          </p>
-          <div class="w-12 h-1 bg-warning rounded-full mx-auto"></div>
+
+        <!-- Content -->
+        <div class="w-full lg:w-1/2 text-neutral-focus">
+            <span class="inline-block bg-warning text-black text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">Waarom Ons?</span>
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Kwaliteit & Betrouwbaarheid Voorop</h2>
+            <p class="text-base-content/80 mb-8 leading-relaxed">
+                Bij Klusbedrijf Henk Oost combineren we jarenlange ervaring met een passie voor perfectie. Wij zorgen ervoor dat uw project vakkundig en naar volle tevredenheid wordt uitgevoerd.
+            </p>
+            <ul class="space-y-6 mb-10">
+                <li class="flex items-start gap-4">
+                    <span class="flex-shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-warning/10 text-warning mt-1">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                         </svg>
+                    </span>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-1">10 Jaar Garantie</h3>
+                        <p class="text-sm text-base-content/70 leading-relaxed">
+                            Wij staan achter ons werk en bieden daarom 10 jaar garantie op alle montage werkzaamheden.
+                        </p>
+                    </div>
+                </li>
+                <li class="flex items-start gap-4">
+                     <span class="flex-shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-warning/10 text-warning mt-1">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                           <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                         </svg>
+                     </span>
+                     <div>
+                        <h3 class="text-lg font-semibold mb-1">25+ Jaar Vakmanschap</h3>
+                        <p class="text-sm text-base-content/70 leading-relaxed">
+                            Met meer dan 25 jaar ervaring in timmerwerk leveren wij werk van hoogstaande kwaliteit.
+                        </p>
+                    </div>
+                </li>
+                <li class="flex items-start gap-4">
+                     <span class="flex-shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-warning/10 text-warning mt-1">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                           <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                           <polyline points="14 2 14 8 20 8"></polyline>
+                           <line x1="16" y1="13" x2="8" y2="13"></line>
+                           <line x1="16" y1="17" x2="8" y2="17"></line>
+                           <line x1="10" y1="9" x2="8" y2="9"></line>
+                         </svg>
+                     </span>
+                     <div>
+                        <h3 class="text-lg font-semibold mb-1">Volledig Verzekerd</h3>
+                        <p class="text-sm text-base-content/70 leading-relaxed">
+                            Al onze werkzaamheden zijn volledig verzekerd voor uw gemoedsrust en een zorgeloze ervaring.
+                        </p>
+                    </div>
+                </li>
+            </ul>
+            <a href="/contact" class="inline-block px-6 py-3 bg-warning hover:bg-orange-500 text-black font-semibold rounded-lg transition-colors duration-300">
+                Neem Contact Op
+            </a>
         </div>
-      </div>
-      
-      <!-- Trust Element 3: Insurance -->
-      <div class="bg-base-100 rounded-xl shadow-md hover:shadow-lg transition-all p-8 text-center relative overflow-hidden group">
-        <div class="absolute inset-0 bg-gradient-to-br from-warning/5 to-warning/0 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-        <div class="relative z-10">
-          <span class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-warning/10 text-warning mb-6 mx-auto group-hover:scale-110 transition-transform">
-            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-              <polyline points="14 2 14 8 20 8"></polyline>
-              <line x1="16" y1="13" x2="8" y2="13"></line>
-              <line x1="16" y1="17" x2="8" y2="17"></line>
-              <line x1="10" y1="9" x2="8" y2="9"></line>
-            </svg>
-          </span>
-          <h3 class="text-xl font-bold mb-3">Volledig Verzekerd</h3>
-          <p class="text-base text-base-content/80 mb-4">
-            Al onze werkzaamheden zijn volledig verzekerd voor uw gemoedsrust en een zorgeloze ervaring.
-          </p>
-          <div class="w-12 h-1 bg-warning rounded-full mx-auto"></div>
-        </div>
-      </div>
     </div>
-    
-    <!-- Additional Trust Badges Row -->
-    <div class="mt-16 flex flex-wrap justify-center gap-6 md:gap-12">
-      <div class="flex flex-col items-center">
-        <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-base-100 shadow-md text-warning mb-3">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
-          </svg>
-        </span>
-        <p class="font-medium text-center">Klanttevredenheid<br>gegarandeerd</p>
-      </div>
-      
-      <div class="flex flex-col items-center">
-        <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-base-100 shadow-md text-warning mb-3">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="12" y1="1" x2="12" y2="23"></line>
-            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
-          </svg>
-        </span>
-        <p class="font-medium text-center">Eerlijke<br>prijzen</p>
-      </div>
-      
-      <div class="flex flex-col items-center">
-        <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-base-100 shadow-md text-warning mb-3">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <polyline points="12 6 12 12 16 14"></polyline>
-          </svg>
-        </span>
-        <p class="font-medium text-center">Stipt op<br>tijd</p>
-      </div>
-      
-      <div class="flex flex-col items-center">
-        <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-base-100 shadow-md text-warning mb-3">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-            <circle cx="12" cy="10" r="3"></circle>
-          </svg>
-        </span>
-        <p class="font-medium text-center">Lokaal<br>bedrijf</p>
-      </div>
-      
-      <div class="flex flex-col items-center">
-        <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-base-100 shadow-md text-warning mb-3">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="16 3 21 3 21 8"></polyline>
-            <line x1="4" y1="20" x2="21" y2="3"></line>
-            <polyline points="21 16 21 21 16 21"></polyline>
-            <line x1="15" y1="15" x2="21" y2="21"></line>
-            <line x1="4" y1="4" x2="9" y2="9"></line>
-          </svg>
-        </span>
-        <p class="font-medium text-center">Duurzame<br>materialen</p>
-      </div>
-    </div>
-  </div>
 </section>
