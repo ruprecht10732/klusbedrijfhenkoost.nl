@@ -1,7 +1,24 @@
 const express = require('express');
 const exphbs = require('express-handlebars');
+const helmet = require('helmet');
+const winston = require('winston');
 
 const app = express();
+
+// Configure Winston logger
+const logger = winston.createLogger({
+    level: 'info',
+    format: winston.format.combine(
+        winston.format.timestamp(),
+        winston.format.printf(({ timestamp, level, message }) => {
+            return `${timestamp} [${level}]: ${message}`;
+        })
+    ),
+    transports: [
+        new winston.transports.Console(),
+    ],
+});
+
 const PORT = process.env.PORT || 3000;
 
 const handlebars = exphbs.create({
@@ -11,11 +28,14 @@ const handlebars = exphbs.create({
 
 app.engine('handlebars', handlebars.engine);
 app.set('view engine', 'handlebars');
+app.use(helmet());
+
 app.set('views', './views');
 
 app.use(express.static('public'));
 
 app.use((req, res, next) => {
+
     res.locals.year = new Date().getFullYear();
     next();
 });
@@ -25,5 +45,5 @@ app.get('/', (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`Server listening on port ${PORT}`);
+    logger.info(`Server listening on port ${PORT}`);
 });
