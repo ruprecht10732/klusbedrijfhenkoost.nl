@@ -1,36 +1,380 @@
-<footer class="footer p-8 md:p-12 bg-black text-warning">
-  <div class="container mx-auto footer grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
-    <aside class="space-y-6">
-      <h2 class="text-3xl md:text-4xl font-black tracking-tight text-warning">Klusbedrijf Henk Oost</h2>
-      <div class="space-y-3 text-warning/80">
-        <p class="text-base md:text-lg">Soembastraat 46, 1782SP Den Helder</p>
-        <p class="text-base md:text-lg">KVK nummer: 37129852</p>
+<footer class="relative bg-black text-white overflow-hidden">
+  <!-- Decorative elements - removing gradient -->
+  <div class="absolute top-0 left-0 w-full h-1 bg-yellow-500/70"></div>
+  
+  <!-- Back to top button -->
+  <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="absolute right-4 bottom-4 md:right-8 md:bottom-8 bg-gray-800 hover:bg-gray-700 border border-yellow-500/40 hover:border-yellow-500/60 rounded-full p-3 transition-all duration-300 group">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-yellow-400 group-hover:-translate-y-1 transition-all duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+    </svg>
+  </button>
+
+  <div class="container mx-auto p-8 md:p-12 relative z-10">
+    <!-- Main footer grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 md:gap-12">
+      <!-- Company info section -->
+      <div class="space-y-6">
+        <h2 class="text-3xl md:text-4xl font-black tracking-tight text-white relative">
+          Klusbedrijf Henk Oost
+          <span class="absolute -bottom-2 left-0 w-16 h-1 bg-yellow-500/70 rounded-full"></span>
+        </h2>
+        <div class="space-y-3 text-white">
+          <div class="flex items-start">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 mt-1 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <p class="text-base md:text-lg">Soembastraat 46, 1782SP Den Helder</p>
+          </div>
+          <div class="flex items-start">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 mt-1 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+            </svg>
+            <p class="text-base md:text-lg">KVK nummer: 37129852</p>
+          </div>
+          <div class="flex items-start">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 mt-1 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            <p class="text-base md:text-lg">+31 629397687</p>
+          </div>
+        </div>
+        
+        <!-- CTA button -->
+        <a href="/contact" class="inline-flex items-center px-5 py-2.5 mt-2 bg-gray-800 hover:bg-gray-700 border border-yellow-500/40 hover:border-yellow-500/60 text-white rounded-lg transition-all duration-300 group">
+          <span>Neem contact op</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2 text-yellow-400 group-hover:translate-x-1 transition-all duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+        
+        <!-- Moving WhatsApp button here -->
+        <div class="mt-4">
+          <a href="https://wa.me/31629397687" class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#25D366]/20 hover:bg-[#25D366]/30 text-[#25D366] border border-[#25D366]/50 hover:border-[#25D366] rounded-lg transition-all duration-300">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"> <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/> </svg>
+            <span>WhatsApp direct</span>
+          </a>
+        </div>
       </div>
-      <p class="text-sm md:text-base text-warning/60 pt-4">Copyright © {{year}} - Alle rechten voorbehouden</p>
-    </aside>
+      
+      <!-- Legal section -->
+      <div class="space-y-6">
+        <h3 class="text-xl md:text-2xl font-bold tracking-tight text-white relative">
+          Juridisch
+          <span class="absolute -bottom-2 left-0 w-12 h-1 bg-yellow-500/70 rounded-full"></span>
+        </h3>
+        <div class="grid gap-4">
+          <a href="/cookie-beleid" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Cookiebeleid</span>
+          </a>
+          <a href="/algemene-voorwaarden" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Algemene Voorwaarden</span>
+          </a>
+          <a href="/privacybeleid" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Privacybeleid</span>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Werkgebied section -->
+      <div class="space-y-6">
+        <h3 class="text-xl md:text-2xl font-bold tracking-tight text-white relative">
+          Werkgebied
+          <span class="absolute -bottom-2 left-0 w-12 h-1 bg-yellow-500/70 rounded-full"></span>
+        </h3>
+        <div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-white">
+          <!-- Den Helder regio -->
+          <a href="/diensten#den-helder" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Den Helder</span>
+          </a>
+          <a href="/diensten#julianadorp" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Julianadorp</span>
+          </a>
+          <a href="/diensten#huisduinen" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Huisduinen</span>
+          </a>
+          <a href="/diensten#de-kooy" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>De Kooy</span>
+          </a>
+          
+          <!-- Schagen regio -->
+          <a href="/diensten#schagen" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Schagen</span>
+          </a>
+          <a href="/diensten#callantsoog" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Callantsoog</span>
+          </a>
+          <a href="/diensten#warmenhuizen" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Warmenhuizen</span>
+          </a>
+          <a href="/diensten#tuitjenhorn" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Tuitjenhorn</span>
+          </a>
+          
+          <!-- Anna Paulowna regio -->
+          <a href="/diensten#anna-paulowna" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Anna Paulowna</span>
+          </a>
+          <a href="/diensten#breezand" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Breezand</span>
+          </a>
+          <a href="/diensten#wieringerwaard" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Wieringerwaard</span>
+          </a>
+          <a href="/diensten#winkel" class="text-white hover:text-gray-300 transition-all duration-300 flex items-center group">
+            <span class="w-0 group-hover:w-2 h-px bg-yellow-400 transition-all duration-300 mr-0 group-hover:mr-2"></span>
+            <span>Winkel</span>
+          </a>
+        </div>
+        <a href="/werkgebied" class="flex items-center text-white font-medium hover:underline mt-2 text-sm group">
+          <span>Bekijk alle locaties</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1 text-yellow-400 group-hover:translate-x-1 transition-all duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+      
+      <!-- Social section -->
+      <div class="space-y-6">
+        <h3 class="text-xl md:text-2xl font-bold tracking-tight text-white relative">
+          Social Media
+          <span class="absolute -bottom-2 left-0 w-12 h-1 bg-yellow-500/70 rounded-full"></span>
+        </h3>
+        <div class="flex flex-wrap gap-4">
+          <a href="#" aria-label="Facebook" class="flex items-center justify-center w-12 h-12 bg-gray-800 hover:bg-gray-700 border border-yellow-500/40 hover:border-yellow-500/60 rounded-lg transition-all duration-300 group">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="fill-yellow-400 group-hover:scale-110 transition-all duration-300"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="flex items-center justify-center w-12 h-12 bg-gray-800 hover:bg-gray-700 border border-yellow-500/40 hover:border-yellow-500/60 rounded-lg transition-all duration-300 group">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="fill-yellow-400 group-hover:scale-110 transition-all duration-300"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-.422.724-.665 1.565-.665 2.455 0 1.613.824 3.043 2.074 3.873-.766-.024-1.484-.234-2.11-.583v.06c0 2.256 1.605 4.14 3.737 4.568-.392.106-.803.162-1.227.162-.3 0-.593-.028-.877-.08 1.028 2.583 3.2 3.043 4.93 3.58-1.6 1.254-3.6 1.994-5.8 1.994-.376 0-.747-.022-1.112-.065 2.062 1.323 4.51 2.093 7.14 2.093 8.57 0 13.255-7.098 13.255-13.254 0-.2-.005-.403-.014-.602.91-.658 1.7-1.47 2.323-2.41z"></path></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="flex items-center justify-center w-12 h-12 bg-gray-800 hover:bg-gray-700 border border-yellow-500/40 hover:border-yellow-500/60 rounded-lg transition-all duration-300 group">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="fill-yellow-400 group-hover:scale-110 transition-all duration-300"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="flex items-center justify-center w-12 h-12 bg-gray-800 hover:bg-gray-700 border border-yellow-500/40 hover:border-yellow-500/60 rounded-lg transition-all duration-300 group">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="fill-yellow-400 group-hover:scale-110 transition-all duration-300"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+
+        <!-- Newsletter form -->
+        <div class="mt-6 space-y-4">
+          <p class="text-sm text-white">Ontvang onze nieuwsbrief</p>
+          <form class="flex flex-col sm:flex-row gap-2 max-w-md">
+            <input type="email" placeholder="Uw e-mailadres" class="px-4 py-2 bg-gray-800 border border-yellow-500/40 focus:border-yellow-500/60 rounded-lg text-white placeholder:text-gray-400 outline-none transition-all duration-300 flex-grow" required />
+            <button type="submit" class="px-4 py-2 bg-gray-800 hover:bg-gray-700 border border-yellow-500/40 hover:border-yellow-500/60 text-white rounded-lg transition-all duration-300">
+              Aanmelden
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
     
-    <nav class="space-y-6">
-      <header class="text-xl md:text-2xl font-black tracking-tight text-warning">Juridisch</header>
-      <div class="grid gap-4">
-        <a class="text-warning/80 hover:text-warning transition-all duration-300">Cookiebeleid</a>
-        <a class="text-warning/80 hover:text-warning transition-all duration-300">Algemene Voorwaarden</a>
-        <a class="text-warning/80 hover:text-warning transition-all duration-300">Privacybeleid</a>
+    <!-- Compleet Werkgebied section with accordion -->
+    <div class="mt-12 pt-8 border-t border-yellow-500/30">
+      <div class="text-center mb-6">
+        <h3 class="text-2xl font-bold text-white">Compleet Werkgebied</h3>
+        <p class="text-white mt-2">Klusbedrijf Henk Oost is actief in de hele kop van Noord-Holland</p>
       </div>
-    </nav>
+      
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 text-sm text-white">
+        <!-- Den Helder gebied -->
+        <div class="bg-gray-800 p-4 rounded-lg border border-yellow-500/40 hover:border-yellow-500/60 transition-all duration-300">
+          <p class="font-bold text-white mb-2">Den Helder</p>
+          <ul class="space-y-1">
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Den Helder (stad)
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Julianadorp
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Huisduinen
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              De Kooy
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Schagen gebied -->
+        <div class="bg-gray-800 p-4 rounded-lg border border-yellow-500/40 hover:border-yellow-500/60 transition-all duration-300">
+          <p class="font-bold text-white mb-2">Schagen</p>
+          <ul class="space-y-1">
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Schagen (stad)
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Callantsoog
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Groote Keeten
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Sint Maartenszee
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Sint Maartensvlotbrug
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Schagerbrug
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Omgeving Schagen -->
+        <div class="bg-gray-800 p-4 rounded-lg border border-yellow-500/40 hover:border-yellow-500/60 transition-all duration-300">
+          <p class="font-bold text-white mb-2">Omg. Schagen</p>
+          <ul class="space-y-1">
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Warmenhuizen
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Tuitjenhorn
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Dirkshorn
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Burgerbrug
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Petten
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Oudesluis
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Niedorp gebied -->
+        <div class="bg-gray-800 p-4 rounded-lg border border-yellow-500/40 hover:border-yellow-500/60 transition-all duration-300">
+          <p class="font-bold text-white mb-2">Niedorp</p>
+          <ul class="space-y-1">
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Zijdewind
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Nieuwe Niedorp
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              't Veld
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Winkel
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Lutjewinkel
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Kolhorn
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Hollands Kroon -->
+        <div class="bg-gray-800 p-4 rounded-lg border border-yellow-500/40 hover:border-yellow-500/60 transition-all duration-300">
+          <p class="font-bold text-white mb-2">Hollands Kroon</p>
+          <ul class="space-y-1">
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Anna Paulowna
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Breezand
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Van Ewijcksluis
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Wieringerwaard
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Wieringerwerf
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Middenmeer
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Wieringen gebied -->
+        <div class="bg-gray-800 p-4 rounded-lg border border-yellow-500/40 hover:border-yellow-500/60 transition-all duration-300">
+          <p class="font-bold text-white mb-2">Wieringen</p>
+          <ul class="space-y-1">
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Hippolytushoef
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Den Oever
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Kreileroord
+            </li>
+            <li class="flex items-center">
+              <span class="w-1 h-1 bg-yellow-400 rounded-full mr-2"></span>
+              Slootdorp
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="flex justify-center mt-8">
+        <a href="/werkgebied" class="inline-flex items-center px-6 py-2.5 bg-gray-800 hover:bg-gray-700 border border-yellow-500/40 hover:border-yellow-500/60 text-white rounded-lg transition-all duration-300 group">
+          <span>Bekijk volledige werkgebied</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-2 text-yellow-400 group-hover:translate-x-1 transition-all duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+    </div>
     
-    <nav class="space-y-6">
-      <header class="text-xl md:text-2xl font-black tracking-tight text-warning">Social</header>
-      <div class="flex gap-6">
-        <a class="btn btn-circle bg-black hover:bg-warning/20 border-warning/20 hover:border-warning transition-all duration-300">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="fill-warning"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
-        </a>
-        <a class="btn btn-circle bg-black hover:bg-warning/20 border-warning/20 hover:border-warning transition-all duration-300">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="fill-warning"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-.422.724-.665 1.565-.665 2.455 0 1.613.824 3.043 2.074 3.873-.766-.024-1.484-.234-2.11-.583v.06c0 2.256 1.605 4.14 3.737 4.568-.392.106-.803.162-1.227.162-.3 0-.593-.028-.877-.08 1.028 2.583 3.2 3.043 4.93 3.58-1.6 1.254-3.6 1.994-5.8 1.994-.376 0-.747-.022-1.112-.065 2.062 1.323 4.51 2.093 7.14 2.093 8.57 0 13.255-7.098 13.255-13.254 0-.2-.005-.403-.014-.602.91-.658 1.7-1.47 2.323-2.41z"></path></svg>
-        </a>
-        <a class="btn btn-circle bg-black hover:bg-warning/20 border-warning/20 hover:border-warning transition-all duration-300">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="fill-warning"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path></svg>
-        </a>
-      </div>
-    </nav>
+    <!-- Copyright bar -->
+    <div class="mt-12 pt-6 border-t border-yellow-500/30 flex flex-col sm:flex-row items-center justify-between text-sm text-white">
+      <p>Copyright © {{year}} Klusbedrijf Henk Oost - Alle rechten voorbehouden</p>
+      <p class="mt-2 sm:mt-0">Website door <a href="#" class="text-yellow-400 hover:underline">Oostrum Development</a></p>
+    </div>
   </div>
 </footer>
