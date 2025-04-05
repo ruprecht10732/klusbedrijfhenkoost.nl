@@ -76,21 +76,26 @@
       </div>
 
       <!-- Image Grid Section -->
-      <div class="flex-1 relative grid grid-cols-2 gap-4 max-w-xl lg:max-w-2xl">
-        <div class="space-y-4">
-          <div class="image-card transform translate-y-12">
-            <img src="/images/top-left.png" alt="Detail houten kozijn" class="rounded-2xl object-cover object-center shadow-xl">
+      <div class="flex-1 relative max-w-xl lg:max-w-2xl">
+        <div class="relative h-[600px]">
+          <!-- Left Column -->
+          <div class="absolute left-0 top-0 w-[45%] space-y-4">
+            <div class="image-card transform -rotate-2">
+              <img src="/images/top-left.png" alt="Detail houten kozijn" class="rounded-2xl object-cover w-full h-72 shadow-xl">
+            </div>
+            <div class="image-card transform translate-y-[-20px] rotate-2">
+              <img src="/images/bottom-left.png" alt="Timmerman in gesprek met klant" class="rounded-2xl object-cover w-full h-72 shadow-xl">
+            </div>
           </div>
-          <div class="image-card">
-            <img src="/images/bottom-left.png" alt="Timmerman in gesprek met klant" class="rounded-2xl object-cover object-center shadow-xl">
-          </div>
-        </div>
-        <div class="space-y-4 transform translate-y-24">
-          <div class="image-card">
-            <img src="/images/top-right-2.png" alt="Tevreden klanten bij nieuw kozijn" class="rounded-2xl object-cover object-center shadow-xl">
-          </div>
-          <div class="image-card">
-            <img src="/images/bottom-right.png" alt="Detail van houten kozijn" class="rounded-2xl object-cover object-center shadow-xl">
+
+          <!-- Right Column -->
+          <div class="absolute right-0 top-12 w-[45%] space-y-4">
+            <div class="image-card transform rotate-2">
+              <img src="/images/top-right-2.png" alt="Tevreden klanten bij nieuw kozijn" class="rounded-2xl object-cover w-full h-72 shadow-xl">
+            </div>
+            <div class="image-card transform translate-y-[-20px] -rotate-2">
+              <img src="/images/bottom-right.png" alt="Detail van houten kozijn" class="rounded-2xl object-cover w-full h-72 shadow-xl">
+            </div>
           </div>
         </div>
       </div>
