@@ -34,9 +34,11 @@ app.use(
     helmet.contentSecurityPolicy({
         directives: {
             defaultSrc: ["'self'"],
-            scriptSrc: ["'self'", "'unsafe-inline'", "https://cdn.jsdelivr.net"],
+            scriptSrc: ["'self'", "'unsafe-inline'", "https://cdn.jsdelivr.net", "https://kit.fontawesome.com"],
             scriptSrcAttr: ["'unsafe-inline'"],
             styleSrc: ["'self'", "'unsafe-inline'", "https://cdn.jsdelivr.net"],
+            connectSrc: ["'self'", "https://ka-f.fontawesome.com"], // Allow Font Awesome kit connection
+            imgSrc: ["'self'", "data:", "https://via.placeholder.com"], // Allow self, data URIs, and placeholder images
             // Add other directives as needed, or rely on defaultSrc
         },
     })

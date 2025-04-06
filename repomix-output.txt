@@ -455,7 +455,7 @@ File: views/partials/index/hero.handlebars
 
         <!-- CTA Section -->
         <div class="flex items-center gap-4 mt-10">
-          <a href="#contact" class="btn btn-lg btn-warning gap-2">
+          <a href="#contact" class="btn btn-lg bg-warning gap-2">
             Ontvang Gratis Advies
             <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -544,7 +544,7 @@ File: views/partials/index/houten-kozijnen.handlebars
                     <span class="text-gray-300"><strong>Afwerking:</strong> Nette afwerking en advies over onderhoud voor een lange levensduur.</span>
                 </li>
             </ul>
-            <a href="/contact" class="btn btn-warning">
+            <a href="/contact" class="btn bg-warning">
                 Vraag een offerte aan
             </a>
         </div>
@@ -633,11 +633,11 @@ File: views/partials/index/meet-henk.handlebars
         
         <!-- CTA Button -->
         <div class="flex flex-wrap gap-4">
-          <a href="/over-ons" class="btn btn-warning btn-lg gap-2">
+          <a href="/over-ons" class="btn bg-warning btn-lg gap-2">
             Meer over Henk
             <i class="fas fa-arrow-right"></i>
           </a>
-          <a href="/contact" class="btn btn-outline btn-warning btn-lg gap-2">
+          <a href="/contact" class="btn btn-outline bg-warning btn-lg gap-2">
             <i class="fas fa-phone-alt"></i>
             Neem contact op
           </a>
@@ -664,7 +664,7 @@ File: views/partials/index/process-steps.handlebars
             <p class="text-gray-300 mb-8 leading-relaxed">
                 Wij geloven in een duidelijke en transparante aanpak. Van het eerste contact tot de oplevering zorgen we voor heldere communicatie en vakmanschap.
             </p>
-            <a href="/contact" class="btn btn-warning">
+            <a href="/contact" class="btn bg-warning">
                 Neem Contact Op
             </a>
         </div>
@@ -780,7 +780,7 @@ File: views/partials/shared/cta.handlebars
 
           <div class="pt-6">
             <a href="/contact"
-              class="btn btn-lg btn-warning px-12 transform hover:scale-105 transition-transform duration-300 group gap-2">
+              class="btn btn-lg bg-warning px-12 transform hover:scale-105 transition-transform duration-300 group gap-2">
               Vraag Gratis Offerte Aan
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"
                    class="w-6 h-6 group-hover:translate-x-1 transition-transform duration-300">
@@ -844,7 +844,7 @@ File: views/partials/shared/navbar.handlebars
           </svg>
           WhatsApp
         </a>
-        <a href="/offerte" class="btn btn-warning gap-2">
+        <a href="/offerte" class="btn bg-warning gap-2">
           Vraag Offerte Aan
           <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -896,7 +896,7 @@ File: views/partials/shared/navbar.handlebars
             </svg>
             WhatsApp
           </a>
-          <a href="/offerte" class="btn btn-warning gap-2">
+          <a href="/offerte" class="btn bg-warning gap-2">
             Vraag Offerte Aan
             <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
@@ -1079,7 +1079,7 @@ File: views/partials/index/services-overview.handlebars
         </ul>
          <!-- Optional: View All Services Button -->
          <div class="text-center mt-12 md:mt-16">
-             <a href="/diensten" class="btn btn-warning">
+             <a href="/diensten" class="btn bg-warning">
                  Bekijk Alle Diensten
              </a>
          </div>
@@ -1172,7 +1172,7 @@ File: views/partials/index/trust-elements.handlebars
                     </div>
                 </li>
             </ul>
-            <a href="/contact" class="btn btn-warning">
+            <a href="/contact" class="btn bg-warning">
                 Neem Contact Op
             </a>
         </div>
