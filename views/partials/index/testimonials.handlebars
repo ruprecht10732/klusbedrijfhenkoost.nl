@@ -1,47 +1,37 @@
-<section id="reviews-1088">
-    <div class="cs-container">
-        <div class="cs-content">
-            <span class="cs-topper">Testimonials</span>
-            <h2 class="cs-title">Wat Onze Klanten Over Ons Zeggen</h2>
+<!-- ============================================ -->
+<!--             Testimonials Section             -->
+<!-- ============================================ -->
+
+<section class="relative overflow-hidden py-12 bg-gray-50"> <!-- Rule 1, 3, 6: Replaced ID with classes, added standard padding, background -->
+    <!-- Optional: Background texture if needed, kept separate for clarity -->
+    <!-- <picture class="absolute inset-0 w-full h-full object-cover z-0 opacity-20">
+        <source media="(max-width: 1023px)" srcset="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Graphics/dotted-texture-m.png">
+        <source media="(min-width: 1024px)" srcset="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Graphics/dotted-texture.png">
+        <img loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Graphics/dotted-texture.png" alt="dotted texture" width="1920" height="600">
+    </picture> -->
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col items-center gap-8 lg:gap-12"> <!-- Rule 3: Standard container padding -->
+        <div class="text-center w-full flex flex-col items-center gap-2"> <!-- Rule 1, 3 -->
+            <h2 class="text-3xl md:text-4xl font-bold leading-tight text-gray-900 max-w-lg mx-auto mb-4"> <!-- Rule 2, 4: Standard heading style -->
+                Wat Onze Klanten Over Ons Zeggen
+            </h2>
         </div>
-        <ul class="cs-card-group">
-            <li class="cs-item">
-                <svg class="cs-icon" xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 24 24" fill="var(--secondary)" aria-hidden="true">
-                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                </svg>
-                <p class="cs-item-text">
-                    Henk heeft uitstekend werk geleverd bij het repareren van ons lekkende dak. Snel, vakkundig en zeer redelijk geprijsd. Een echte aanrader!
+        <div class="w-full max-w-3xl mx-auto flex flex-col items-center gap-8 md:flex-row md:items-start md:gap-12 lg:gap-16"> <!-- Rule 1, 3, 6: Responsive layout -->
+            <div class="flex-shrink-0 relative w-36 h-36 md:w-48 md:h-48 md:mt-4"> <!-- Rule 1, 3, 6 -->
+                <img loading="lazy" decoding="async" src="/images/hero_image_1.png" alt="Jan de Vries"
+                     class="block w-full h-full object-cover rounded-full border-4 border-white shadow-lg"> <!-- Rule 1, 2, 6 -->
+                <!-- Removed SVG masks as they were part of the old CSS structure and likely decorative -->
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-xl relative z-10 w-full md:flex-grow md:text-left"> <!-- Rule 1, 3, 6 -->
+                 <!-- Removed ::before paint stroke effect -->
+                <p class="text-base md:text-lg leading-relaxed text-gray-600 mb-6 italic text-center md:text-left"> <!-- Rule 1, 2, 3 -->
+                    "Henk heeft uitstekend werk geleverd bij het repareren van ons lekkende dak. Snel, vakkundig en zeer redelijk geprijsd. Een echte aanrader!"
                 </p>
-                <div class="cs-flex">
-                    <span class="cs-name">Jan de Vries</span>
-                    <span class="cs-desc">Utrecht</span>
-                </div>
-            </li>
-            <!-- Add more testimonials as needed following the same structure -->
-            <li class="cs-item">
-                 <svg class="cs-icon" xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 24 24" fill="var(--secondary)" aria-hidden="true">
-                     <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                 </svg>
-                 <p class="cs-item-text">
-                     Voor de renovatie van onze badkamer hebben we Henk ingeschakeld. Het resultaat is prachtig geworden, precies zoals we wilden. Bedankt voor het meedenken en de nette afwerking!
-                 </p>
-                 <div class="cs-flex">
-                     <span class="cs-name">Annelies Bakker</span>
-                     <span class="cs-desc">Amsterdam</span>
-                 </div>
-             </li>
-             <li class="cs-item">
-                 <svg class="cs-icon" xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 24 24" fill="var(--secondary)" aria-hidden="true">
-                     <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                 </svg>
-                 <p class="cs-item-text">
-                     Eindelijk iemand gevonden die allerlei kleine klusjes in en om het huis perfect uitvoert. Van schilderwerk tot het ophangen van lampen, Henk doet het allemaal. Zeer tevreden!
-                 </p>
-                 <div class="cs-flex">
-                     <span class="cs-name">Pieter Jansen</span>
-                     <span class="cs-desc">Rotterdam</span>
-                 </div>
-             </li>
-        </ul>
+                <span class="block text-lg font-bold text-gray-900 text-center mb-1 md:text-left"> <!-- Rule 1, 2, 3 -->
+                    Jan de Vries
+                    <span class="block text-sm text-primary text-center md:text-left">Utrecht</span> <!-- Rule 1, 2 -->
+                </span>
+            </div>
+        </div>
     </div>
 </section>

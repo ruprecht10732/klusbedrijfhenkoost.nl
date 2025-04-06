@@ -36,7 +36,7 @@ Notes:
 ------
 - Some files may have been excluded based on .gitignore rules and Repomix's configuration
 - Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
-- Only files matching these patterns are included: public, public/css, public/images, public/images/bottom-left.png, public/images/bottom-right.jpg, public/images/bottom-right.png, public/images/hero_image_1.png, public/images/logo.png, public/images/top-left.png, public/images/top-right-2.png, public/images/top-right.jpg, public/images/what-is-the-best-site-structure-for-local-seo-v0-cggojhvakisd1.webp, public/js, routes, services, views
+- Only files matching these patterns are included: public, public/css, public/images, public/js, routes, services, src, views, views/layouts, views/layouts/main.handlebars, views/partials, views/partials/index, views/partials/index/hero.handlebars, views/partials/index/houten-kozijnen.handlebars, views/partials/index/meet-henk.handlebars, views/partials/index/process-steps.handlebars, views/partials/index/services-overview.handlebars, views/partials/index/testimonials.handlebars, views/partials/index/trust-elements.handlebars, views/partials/shared, views/partials/shared/cta.handlebars, views/partials/shared/footer.handlebars, views/partials/shared/navbar.handlebars, views/index.handlebars, .env, .env.example, .gitignore, LCP_OPTIMIZATION_PLAN.md, package-lock.json, package.json, postcss.config.js, server.js, styling.md, tailwind.config.js
 - Files matching patterns in .gitignore are excluded
 - Files matching default ignore patterns are excluded
 - Files are sorted by Git change count (files with more changes are at the bottom)
@@ -47,13 +47,25 @@ Additional Info:
 ================================================================
 Directory Structure
 ================================================================
+.env.example
+.gitignore
+LCP_OPTIMIZATION_PLAN.md
+package.json
+postcss.config.js
 public/css/custom.css
+server.js
 services/emailService.js
+src/input.css
+styling.md
+tailwind.config.js
 views/index.handlebars
 views/layouts/main.handlebars
 views/partials/index/hero.handlebars
+views/partials/index/houten-kozijnen.handlebars
 views/partials/index/meet-henk.handlebars
+views/partials/index/process-steps.handlebars
 views/partials/index/services-overview.handlebars
+views/partials/index/testimonials.handlebars
 views/partials/index/trust-elements.handlebars
 views/partials/shared/cta.handlebars
 views/partials/shared/footer.handlebars
@@ -64,408 +76,152 @@ Files
 ================================================================
 
 ================
-File: views/partials/index/hero.handlebars
+File: LCP_OPTIMIZATION_PLAN.md
 ================
-<section class="hero relative min-h-screen bg-gradient-to-br from-white via-gray-50 to-yellow-50" aria-label="Introduction">
-  <div class="absolute inset-0 bg-grid-pattern opacity-5"></div>
-  
-  <!-- Background Decorative Elements -->
-  <div class="absolute top-0 right-0 w-1/3 h-1/3 bg-yellow-100 rounded-bl-[100px] opacity-20 transform rotate-12"></div>
-  <div class="absolute bottom-0 left-0 w-1/4 h-1/4 bg-yellow-200 rounded-tr-[80px] opacity-20 -rotate-12"></div>
+# LCP Optimization Plan: Replacing Tailwind JIT CDN
 
-  <div class="container mx-auto px-6 relative">
-    <div class="flex flex-col lg:flex-row items-center justify-between min-h-screen py-12 md:py-20 gap-16">
-      <!-- Content Section -->
-      <div class="flex-1 text-left space-y-6 relative z-10 max-w-2xl">
-        <!-- Social Proof Kicker -->
-        <div class="flex items-center gap-3 bg-white/80 backdrop-blur-sm rounded-full py-2 px-4 w-fit animate-fade-in">
-          <div class="flex items-center">
-            <div class="flex gap-0.5">
-              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-              </svg>
-              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-              </svg>
-              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-              </svg>
-              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-              </svg>
-              <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-              </svg>
-            </div>
-          </div>
-          <p class="text-sm font-medium text-gray-700">
-            <span class="text-yellow-500 font-bold">4.9/5</span> van 200+ tevreden klanten
-          </p>
-        </div>
+## Problem Analysis
 
-        <div class="space-y-4">
-          <h1 class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-[1.1] animate-fade-in">
-            <span class="bg-gradient-to-r from-black via-gray-800 to-yellow-800 bg-clip-text text-transparent">
-              Verhoog de Waarde van Uw Woning met Professionele Kozijnen
-            </span>
-          </h1>
+Lighthouse reported a significant **Render Delay (8.3s)** for the Largest Contentful Paint (LCP) element:
 
-          <p class="text-xl md:text-2xl font-medium text-gray-600 animate-fade-in-delay max-w-3xl">
-            Vakkundige timmerlieden met 20+ jaar ervaring in het plaatsen en renoveren van houten kozijnen. Energiezuiniger wonen met behoud van authentieke uitstraling.
-          </p>
-        </div>
-        
-        <!-- Feature Pills -->
-        <div class="flex flex-wrap gap-3 mt-8 animate-fade-in-delay-2">
-          <div class="feature-tag">
-            10 Jaar Garantie
-          </div>
-          <div class="feature-tag">
-            Gratis Inspectie
-          </div>
-          <div class="feature-tag">
-            Tot 30% Energiezuiniger
-          </div>
-        </div>
+-   **LCP Element:** `h1.text-4xl.md:text-6xl.xl:text-7xl.font-black.tracking-tight.leading-[1.1].animate-fade-in`
+-   **Location:** `views/partials/index/hero.handlebars` (line 36)
 
-        <!-- CTA Section -->
-        <div class="flex items-center gap-4 mt-10">
-          <a href="#contact" class="hero-cta-button group">
-            <div class="button-background"></div>
-            <div class="button-content">
-              <span class="button-text">Ontvang Gratis Advies</span>
-              <svg class="button-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-          </a>
-          <span class="text-sm text-gray-500 max-w-[140px]">Reactie binnen 24 uur</span>
-        </div>
-      </div>
+Investigation revealed the site uses the **Tailwind JIT CDN** (`@tailwindcss/browser`) loaded via `<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>` in `views/layouts/main.handlebars`.
 
-      <!-- Window Frame Image Section -->
-      <div class="flex-1 relative max-w-xl lg:max-w-2xl">
-        <div class="window-frame">
-          <div class="window-pane">
-            <img src="/images/top-left.png" alt="Detail houten kozijn" class="window-image">
-          </div>
-          <div class="window-pane">
-            <img src="/images/top-right-2.png" alt="Tevreden klanten bij nieuw kozijn" class="window-image">
-          </div>
-          <div class="window-pane">
-            <img src="/images/bottom-left.png" alt="Timmerman in gesprek met klant" class="window-image">
-          </div>
-          <div class="window-pane">
-            <img src="/images/bottom-right.png" alt="Detail van houten kozijn" class="window-image">
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+This CDN compiles Tailwind CSS classes *in the user's browser* using JavaScript. This client-side compilation process is the likely cause of the LCP render delay, as the browser must wait for the CSS to be generated before it can fully render the page, including the `<h1>` element.
+
+## Proposed Solution: Implement Tailwind Build Process
+
+To eliminate the client-side rendering delay, we will replace the JIT CDN with a standard **ahead-of-time build process**. This involves compiling Tailwind CSS into a static `.css` file during development.
+
+### High-Level Steps
+
+1.  **Setup Build Tools:** Install `tailwindcss`, `postcss`, `autoprefixer`, and `daisyui` as `devDependencies`.
+2.  **Configure Tailwind:** Create and configure `tailwind.config.js` and `postcss.config.js`. Ensure DaisyUI is included as a plugin and the `content` array in `tailwind.config.js` correctly points to all `.handlebars` files using Tailwind classes.
+3.  **Create Input CSS:** Create a source CSS file (e.g., `src/input.css`) with the following content:
+    ```css
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+    ```
+4.  **Define Build Script:** Add a script to `package.json` (e.g., `"build:css"`):
+    ```json
+    "scripts": {
+      "build:css": "tailwindcss -i ./src/input.css -o ./public/css/style.css --watch"
+      // Add other scripts as needed
+    }
+    ```
+    *(Note: `--watch` is optional for development)*
+5.  **Update Layout:** Modify `views/layouts/main.handlebars`:
+    *   Remove the `<script src="...@tailwindcss/browser..."></script>` line (line 7).
+    *   Add a `<link>` tag in the `<head>` to load the compiled CSS:
+        `<link rel="stylesheet" href="/css/style.css">`
+6.  **Run Build:** Execute the build script (e.g., `npm run build:css`) to generate the initial `public/css/style.css`.
+
+### Visual Plan (Mermaid)
+
+```mermaid
+graph TD
+    A[Current: JIT CDN] --> B{Browser Loads Page};
+    B --> C{Downloads tailwindcss/browser.js};
+    C --> D{Executes JS};
+    D --> E{Scans HTML for Classes};
+    E --> F{Generates CSS in Memory};
+    F --> G{Applies Styles (incl. H1)};
+    G --> H[LCP Rendered (Delayed)];
+
+    I[Proposed: Build Step] --> J{Developer Runs `build:css`};
+    J --> K{Tailwind Scans Templates};
+    K --> L{Generates static `style.css`};
+    M[User Request] --> N{Browser Loads Page};
+    N --> O{Downloads static `style.css`};
+    O --> P{Applies Styles (incl. H1)};
+    P --> Q[LCP Rendered (Faster)];
+```
+
+## Next Steps
+
+Implement the plan by switching to a mode capable of modifying project files and executing commands (e.g., "Code" mode).
 
 ================
-File: views/partials/index/meet-henk.handlebars
+File: postcss.config.js
 ================
-<!-- Meet Henk Oost Section -->
-<section class="py-16 bg-base-100">
-  <div class="container mx-auto px-4 text-center">
-     <h2 class="text-3xl font-bold mb-4">Maak kennis met Henk Oost</h2>
-     <p class="mb-6 max-w-2xl mx-auto text-base-content/80">Uw vakkundige timmerman voor al uw houtwerk op maat. Met passie voor het vak en oog voor detail lever ik kwaliteit en duurzaamheid.</p>
-     <!-- Optional: Image placeholder -->
-     <!-- <div class="mb-6"> -->
-     <!--   <img src="/path/to/henk-oost-image.jpg" alt="Henk Oost" class="mx-auto rounded-lg shadow-md w-64 h-64 object-cover"> -->
-     <!-- </div> -->
-     <a href="/over-ons" class="btn btn-primary">Meer over Henk</a>
-  </div>
-</section>
-
-================
-File: views/partials/index/services-overview.handlebars
-================
-<!-- Services Overview Section -->
-<section class="py-16 bg-base-200">
-  <div class="container mx-auto px-4">
-    <h2 class="text-3xl font-bold text-center mb-8">Onze Diensten</h2>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      <div>
-        <h3 class="text-xl font-semibold mb-4">Kozijnen & Ramen</h3>
-        <ul class="list-disc list-inside space-y-2 text-base-content/90">
-          <li>Houten deurkozijnen</li>
-          <li>Houten losse ramen</li>
-          <li>Houten binnendeurkozijnen</li>
-          <li>Houten uitzetramen</li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="text-xl font-semibold mb-4">Deuren & Puien</h3>
-        <ul class="list-disc list-inside space-y-2 text-base-content/90">
-          <li>Houten draaikiepdeuren</li>
-          <li>Houten tuindeuren</li>
-          <li>Houten Garagedeuren</li>
-          <li>Houten voordeuren</li>
-          <li>Houten schuifpuien</li>
-          <li>Houten bergingsdeuren</li>
-          <li>Houten balkondeuren</li>
-          <li>Houten buitendeuren</li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="text-xl font-semibold mb-4">Overig Timmerwerk & Montage</h3>
-        <ul class="list-disc list-inside space-y-2 text-base-content/90">
-          <li>Schutting plaatsen</li>
-          <li>Hang en sluitwerk</li>
-          <li>Dakramen plaatsen/vervangen</li>
-          <li>Gaten boren</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-================
-File: views/partials/index/trust-elements.handlebars
-================
-<!-- Trust Elements Section -->
-<section class="py-12 bg-base-200">
-  <div class="container mx-auto px-4">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
-      <div class="p-4">
-        <div class="inline-block p-3 mb-2 rounded-full bg-primary text-primary-content">
-          <!-- Placeholder for an icon if desired -->
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-        </div>
-        <h3 class="text-lg font-semibold">10 Jaar Garantie</h3>
-        <p class="text-sm text-base-content/70">Op montage</p>
-      </div>
-      <div class="p-4">
-         <div class="inline-block p-3 mb-2 rounded-full bg-primary text-primary-content">
-           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-         </div>
-        <h3 class="text-lg font-semibold">25+ Jaar Vakmanschap</h3>
-         <p class="text-sm text-base-content/70">Ervaring in timmerwerk</p>
-      </div>
-      <div class="p-4">
-         <div class="inline-block p-3 mb-2 rounded-full bg-primary text-primary-content">
-           <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" /></svg>
-         </div>
-        <h3 class="text-lg font-semibold">Volledig Verzekerd</h3>
-         <p class="text-sm text-base-content/70">Voor uw gemoedsrust</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-================
-File: views/partials/shared/cta.handlebars
-================
-<div class="bg-warning">
-  <div class="hero min-h-[600px]">
-    <div class="hero-content text-center">
-      <div class="w-full max-w-5xl p-2">
-        <div class="space-y-8 p-8 text-black">
-          <h2 class="text-5xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight">
-            Ontvang Snel een Gratis Offerte voor uw Bouw- of Kluswerk
-          </h2>
-          
-          <p class="text-xl md:text-2xl font-medium max-w-3xl mx-auto">
-            Benieuwd naar de kosten voor uw project? Laat uw gegevens achter en wij bezorgen u spoedig een heldere, vrijblijvende offerte op maat.
-          </p>
-
-          <div class="pt-6">
-            <a href="/contact" 
-               class="btn bg-black hover:bg-black/90 text-warning btn-lg text-lg px-12 transform hover:scale-105 transition-transform duration-300 group">
-              <span>Vraag Gratis Offerte Aan</span>
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" 
-                   class="w-6 h-6 ml-2 group-hover:translate-x-2 transition-transform duration-300">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-              </svg>
-            </a>
-          </div>
-
-          <div class="grid grid-cols-3 gap-4 mt-12 stats stats-vertical lg:stats-horizontal shadow-xl bg-black text-warning">
-            <div class="stat">
-              <div class="stat-title text-warning/80">Projecten Voltooid</div>
-              <div class="stat-value">500+</div>
-            </div>
-            <div class="stat">
-              <div class="stat-title text-warning/80">Tevreden Klanten</div>
-              <div class="stat-value">100%</div>
-            </div>
-            <div class="stat">
-              <div class="stat-title text-warning/80">Jaren Ervaring</div>
-              <div class="stat-value">25+</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-================
-File: views/partials/shared/footer.handlebars
-================
-<footer class="footer p-8 md:p-12 bg-black text-warning">
-  <div class="container mx-auto footer grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
-    <aside class="space-y-6">
-      <h2 class="text-3xl md:text-4xl font-black tracking-tight text-warning">Klusbedrijf Henk Oost</h2>
-      <div class="space-y-3 text-warning/80">
-        <p class="text-base md:text-lg">Soembastraat 46, 1782SP Den Helder</p>
-        <p class="text-base md:text-lg">KVK nummer: 37129852</p>
-      </div>
-      <p class="text-sm md:text-base text-warning/60 pt-4">Copyright © {{year}} - Alle rechten voorbehouden</p>
-    </aside>
-    
-    <nav class="space-y-6">
-      <header class="text-xl md:text-2xl font-black tracking-tight text-warning">Juridisch</header>
-      <div class="grid gap-4">
-        <a class="text-warning/80 hover:text-warning transition-all duration-300">Cookiebeleid</a>
-        <a class="text-warning/80 hover:text-warning transition-all duration-300">Algemene Voorwaarden</a>
-        <a class="text-warning/80 hover:text-warning transition-all duration-300">Privacybeleid</a>
-      </div>
-    </nav>
-    
-    <nav class="space-y-6">
-      <header class="text-xl md:text-2xl font-black tracking-tight text-warning">Social</header>
-      <div class="flex gap-6">
-        <a class="btn btn-circle bg-black hover:bg-warning/20 border-warning/20 hover:border-warning transition-all duration-300">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="fill-warning"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
-        </a>
-        <a class="btn btn-circle bg-black hover:bg-warning/20 border-warning/20 hover:border-warning transition-all duration-300">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="fill-warning"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-.422.724-.665 1.565-.665 2.455 0 1.613.824 3.043 2.074 3.873-.766-.024-1.484-.234-2.11-.583v.06c0 2.256 1.605 4.14 3.737 4.568-.392.106-.803.162-1.227.162-.3 0-.593-.028-.877-.08 1.028 2.583 3.2 3.043 4.93 3.58-1.6 1.254-3.6 1.994-5.8 1.994-.376 0-.747-.022-1.112-.065 2.062 1.323 4.51 2.093 7.14 2.093 8.57 0 13.255-7.098 13.255-13.254 0-.2-.005-.403-.014-.602.91-.658 1.7-1.47 2.323-2.41z"></path></svg>
-        </a>
-        <a class="btn btn-circle bg-black hover:bg-warning/20 border-warning/20 hover:border-warning transition-all duration-300">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" class="fill-warning"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path></svg>
-        </a>
-      </div>
-    </nav>
-  </div>
-</footer>
-
-================
-File: views/partials/shared/navbar.handlebars
-================
-<header class="sticky top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
-  <div class="container mx-auto px-4">
-    <div class="flex items-center justify-between h-20">
-      <div class="flex items-center gap-4">
-        <button id="mobileMenuBtn" class="lg:hidden p-2 hover:bg-gray-100 rounded-xl transition-colors" onclick="document.getElementById('mobileMenu').classList.toggle('translate-y-0')">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-        <a href="/" class="flex items-center hover:opacity-80 transition-opacity duration-300">
-          <img src="/images/logo.png" alt="Klusbedrijf Henk Oost Logo" class="h-12 w-auto">
-          <span class="ml-3 font-semibold text-xl text-gray-800">Klusbedrijf Henk Oost</span>
-        </a>
-      </div>
-
-      <nav class="hidden lg:block">
-        <ul class="flex items-center space-x-8">
-          <li><a href="/" class="text-lg font-medium hover:text-yellow-400 transition-colors">Home</a></li>
-          <li><a href="/diensten" class="text-lg font-medium hover:text-yellow-400 transition-colors">Diensten</a></li>
-          <li><a href="/projecten" class="text-lg font-medium hover:text-yellow-400 transition-colors">Projecten</a></li>
-          <li><a href="/over-ons" class="text-lg font-medium hover:text-yellow-400 transition-colors">Over Ons</a></li>
-          <li><a href="/contact" class="text-lg font-medium hover:text-yellow-400 transition-colors">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="flex items-center gap-2">
-        <a href="https://wa.me/31629397687" class="cta-button cta-button-whatsapp">
-          <span>
-            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
-            </svg>
-            WhatsApp
-          </span>
-        </a>
-        <a href="/offerte" class="cta-button cta-button-offerte">
-          <span>
-            Vraag Offerte Aan
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-            </svg>
-          </span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <div id="mobileMenu" class="fixed inset-0 transform -translate-y-full transition-all duration-500 ease-in-out z-50 lg:hidden">
-    <div class="absolute inset-0 bg-white/95 backdrop-blur-sm"></div>
-    <div class="relative h-full overflow-y-auto">
-      <div class="container mx-auto px-6 py-12">
-        <div class="flex justify-end">
-          <button onclick="closeMobileMenu()" class="p-2 hover:bg-gray-100 rounded-xl transition-all duration-300 hover:rotate-90">
-            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-            </svg>
-          </button>
-        </div>
-        
-        <div class="mt-8 flex flex-col items-center text-center">
-          <a href="/" class="inline-block hover:opacity-80 transition-opacity duration-300">
-            <img src="/images/logo.png" alt="Klusbedrijf Henk Oost Logo" class="h-12 w-auto mx-auto">
-            <span class="block mt-2 font-semibold text-xl text-gray-800">Klusbedrijf Henk Oost</span>
-          </a>
-          
-          <nav class="w-full max-w-md mt-12">
-            <ul class="space-y-6">
-              <li><a href="/" class="block text-2xl font-semibold hover:text-yellow-400 transition-colors">Home</a></li>
-              <li class="py-6">
-                <span class="block text-2xl font-semibold text-yellow-400 mb-4">Diensten</span>
-                <ul class="space-y-4">
-                  <li><a href="/diensten/kozijnen" class="block text-xl text-gray-600 hover:text-yellow-400 hover:translate-x-2 transition-all">Houten Kozijnen</a></li>
-                  <li><a href="/diensten/ramen-deuren" class="block text-xl text-gray-600 hover:text-yellow-400 hover:translate-x-2 transition-all">Ramen & Deuren</a></li>
-                  <li><a href="/diensten/timmerwerk" class="block text-xl text-gray-600 hover:text-yellow-400 hover:translate-x-2 transition-all">Ander Timmerwerk</a></li>
-                  <li><a href="/diensten/advies" class="block text-xl text-gray-600 hover:text-yellow-400 hover:translate-x-2 transition-all">Advies & Onderhoud</a></li>
-                </ul>
-              </li>
-              <li><a href="/projecten" class="block text-2xl font-semibold hover:text-yellow-400 transition-colors">Projecten</a></li>
-              <li><a href="/over-ons" class="block text-2xl font-semibold hover:text-yellow-400 transition-colors">Over Ons</a></li>
-              <li><a href="/contact" class="block text-2xl font-semibold hover:text-yellow-400 transition-colors">Contact</a></li>
-          </ul>
-        </nav>
-        <div class="flex flex-col gap-4">
-          <a href="https://wa.me/31629397687" class="cta-button cta-button-whatsapp">
-            <span>
-              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
-              </svg>
-              <span>WhatsApp</span>
-            </span>
-          </a>
-          <a href="/offerte" class="cta-button cta-button-offerte">
-            <span>
-              Vraag Offerte Aan
-              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-              </svg>
-            </span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<script>
-function closeMobileMenu() {
-  document.getElementById('mobileMenu').classList.remove('translate-y-0');
-  document.body.style.overflow = 'auto';
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
 }
 
-document.getElementById('mobileMenuBtn').addEventListener('click', function() {
-  document.body.style.overflow = 'hidden';
-});
+================
+File: src/input.css
+================
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-document.getElementById('mobileMenu').addEventListener('click', function(e) {
-  if (e.target.tagName === 'A') {
-    closeMobileMenu();
-  }
-});
-</script>
+================
+File: tailwind.config.js
+================
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./views/**/*.handlebars",
+    "./views/*.handlebars",
+    "./views/**/**/*.handlebars",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [require("daisyui")],
+}
+
+================
+File: .env.example
+================
+# Brevo API Key for sending emails. Copy this to .env and replace the value.
+BREVO_API_KEY=YOUR_BREVO_API_KEY_GOES_HERE
+
+================
+File: .gitignore
+================
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# Build output
+dist/
+build/
+coverage/
+
+# Temporary files
+*.tmp
+.cache/
 
 ================
 File: services/emailService.js
@@ -526,12 +282,1105 @@ module.exports = {
 };
 
 ================
+File: styling.md
+================
+# CTA Design Implementation Guide
+
+## 1. Design Overview
+
+The CTA (Call-to-Action) section follows a modern, impactful design approach:
+
+- **Flat Design**: Clean, minimal design without shadows or gradients (except for stats container)
+- **High Contrast**: Strong yellow/black contrast for maximum visual impact
+- **Visual Hierarchy**: Clear progression from headline to description to action button
+
+## 2. Color Palette
+
+Primary colors used in the CTA:
+
+- **Background**: Yellow (bg-warning)
+  - Used as the main background color
+  - Creates high visibility and draws attention
+  - Paired with black text for maximum readability
+
+- **Text and Elements**: Black
+  - Main text color for high contrast
+  - Used for interactive elements like buttons
+  - Creates strong visual impact against yellow background
+
+Usage Guidelines:
+- Use yellow background (bg-warning) for the main CTA container
+- Apply black for text and interactive elements
+- Use transparency (warning/80) for secondary text elements
+- Maintain contrast ratios for accessibility compliance
+
+## 3. Typography
+
+Font sizing system:
+
+- **Headline (H2)**
+  - Size: 5xl (mobile) → 6xl (md) → 7xl (xl)
+  - Weight: Black (font-black)
+  - Properties: tracking-tight, leading-tight
+
+- **Body Text**
+  - Size: xl → 2xl (md)
+  - Weight: Medium (font-medium)
+  - Max width: 3xl with auto margins
+
+- **Button Text**
+  - Size: lg
+  - Weight: Inherited from button style
+
+Text Hierarchy:
+1. Large headline for primary message
+2. Medium-sized paragraph for supporting text
+3. Large button text for call-to-action
+4. Smaller text for statistics
+
+## 4. Layout
+
+Container Structure:
+```html
+hero (min-h-[600px])
+└── hero-content
+    └── max-w-5xl container
+        └── content area (space-y-8)
+```
+
+Spacing System:
+- Vertical spacing between elements: space-y-8
+- Padding: p-8 for content areas
+- Button padding: px-12
+- Stats grid gap: gap-4
+
+Responsive Behavior:
+- Fluid typography scaling (mobile → tablet → desktop)
+- Responsive grid for statistics (vertical → horizontal)
+- Maintains readability across device sizes
+
+## 5. Interactive Elements
+
+Button Styling:
+```html
+btn bg-black hover:bg-black/90 text-warning btn-lg
+```
+- Black background with yellow text
+- Large size variant
+- Subtle hover opacity change
+
+Hover States:
+- Button scale: transform hover:scale-105
+- Background opacity: hover:bg-black/90
+- Smooth transitions: duration-300
+
+Animations:
+- Button scale on hover
+- Arrow icon translation on hover (group-hover:translate-x-2)
+- All transitions: duration-300 for smooth effect
+
+Icon Usage:
+- Arrow icon for buttons
+- SVG stroke width: 2.5
+- Group hover animations
+- Maintains color through currentColor
+
+Statistics Display:
+- Grid layout: 3 columns
+- Black background with yellow text
+- Shadow effect (shadow-xl)
+- Responsive layout changes
+
+================
+File: views/partials/index/hero.handlebars
+================
+<section class="hero relative min-h-screen bg-gradient-to-br from-white via-gray-50 to-warning/10" aria-label="Introduction">
+  <div class="absolute inset-0 bg-grid-pattern opacity-5"></div>
+  
+
+  <div class="container mx-auto px-6 relative">
+    <div class="flex flex-col lg:flex-row items-center justify-between min-h-screen py-12 md:py-20 gap-16">
+      <!-- Content Section -->
+      <div class="flex-1 text-left space-y-6 relative z-10 max-w-2xl">
+        <!-- Social Proof Kicker -->
+        <div class="flex items-center gap-3 bg-white/80 backdrop-blur-sm rounded-full py-2 px-4 w-fit animate-fade-in">
+          <div class="flex items-center">
+            <div class="flex gap-0.5">
+              <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+              <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+              <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+              <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+              <svg class="w-5 h-5 text-warning" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+            </div>
+          </div>
+          <p class="text-sm font-medium text-gray-700">
+            <span class="text-warning font-bold">4.9/5</span> van 200+ tevreden klanten
+          </p>
+        </div>
+
+        <div class="space-y-4">
+          <h1 class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-[1.1] animate-fade-in">
+            <span class="text-warning">
+              Verhoog de Waarde van Uw Woning met Professionele Kozijnen
+            </span>
+          </h1>
+
+          <p class="text-xl md:text-2xl font-medium text-base-content/80 animate-fade-in-delay max-w-3xl">
+            Vakkundige timmerlieden met 20+ jaar ervaring in het plaatsen en renoveren van houten kozijnen. Energiezuiniger wonen met behoud van authentieke uitstraling.
+          </p>
+        </div>
+        
+        <!-- Feature Pills -->
+        <div class="flex flex-wrap gap-3 mt-8 animate-fade-in-delay-2">
+          <div class="feature-tag">
+            10 Jaar Garantie
+          </div>
+          <div class="feature-tag">
+            Gratis Inspectie
+          </div>
+          <div class="feature-tag">
+            Tot 30% Energiezuiniger
+          </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="flex items-center gap-4 mt-10">
+          <a href="#contact" class="btn btn-lg btn-warning gap-2">
+            Ontvang Gratis Advies
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <span class="text-sm text-gray-500 max-w-[140px]">Reactie binnen 24 uur</span>
+        </div>
+      </div>
+
+      <!-- Window Frame Image Section -->
+      <div class="flex-1 relative max-w-xl lg:max-w-2xl">
+        <div class="grid grid-cols-2 gap-4 p-4 bg-gradient-to-br from-slate-100 to-slate-200 border-4 border-slate-400 rounded-lg shadow-xl">
+          <div class="group relative overflow-hidden rounded border-2 border-slate-300 shadow-inner aspect-square">
+            <img src="/images/top-left.png" alt="Detail houten kozijn" class="w-full h-full object-cover transition duration-300 ease-in-out group-hover:scale-105">
+          </div>
+          <div class="group relative overflow-hidden rounded border-2 border-slate-300 shadow-inner aspect-square">
+            <img src="/images/top-right-2.png" alt="Tevreden klanten bij nieuw kozijn" class="w-full h-full object-cover transition duration-300 ease-in-out group-hover:scale-105">
+          </div>
+          <div class="group relative overflow-hidden rounded border-2 border-slate-300 shadow-inner aspect-square">
+            <img src="/images/bottom-left.png" alt="Timmerman in gesprek met klant" class="w-full h-full object-cover transition duration-300 ease-in-out group-hover:scale-105">
+          </div>
+          <div class="group relative overflow-hidden rounded border-2 border-slate-300 shadow-inner aspect-square">
+            <img src="/images/bottom-right.png" alt="Detail van houten kozijn" class="w-full h-full object-cover transition duration-300 ease-in-out group-hover:scale-105">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+================
+File: views/partials/index/houten-kozijnen.handlebars
+================
+<!-- ============================================ -->
+<!--         Houten Kozijnen Section             -->
+<!-- ============================================ -->
+
+<section id="houten-kozijnen" class="py-16 md:py-24 bg-gray-900 text-white">
+    <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+        
+        <!-- Image Group -->
+        <div class="w-full lg:w-1/2 relative flex-shrink-0">
+             <div class="relative aspect-[4/3] lg:aspect-auto lg:h-[500px]">
+                <!-- Main Image -->
+                <div class="absolute top-0 left-0 w-3/4 h-3/4 shadow-lg rounded-lg overflow-hidden z-10 border-4 border-gray-800">
+                    <picture>
+                        <!-- Placeholder Image -->
+                        <img loading="lazy" decoding="async" src="https://via.placeholder.com/400x300.png/FFA500/000000?text=Voorbeeld+Kozijn+1" alt="Voorbeeld houten kozijn" class="w-full h-full object-cover">
+                    </picture>
+                    <span class="absolute bottom-2 right-2 bg-warning text-black text-xs font-semibold px-2 py-1 rounded">Vakmanschap</span>
+                </div>
+                <!-- Small Image -->
+                <div class="absolute bottom-0 right-0 w-1/2 h-1/2 shadow-xl rounded-lg overflow-hidden border-4 border-gray-800">
+                     <picture>
+                        <!-- Placeholder Image -->
+                        <img loading="lazy" decoding="async" src="https://via.placeholder.com/300x400.png/333333/FFFFFF?text=Voorbeeld+Kozijn+2" alt="Detail houten kozijn" class="w-full h-full object-cover">
+                    </picture>
+                     <span class="absolute top-2 left-2 bg-black bg-opacity-50 text-white text-xs font-semibold px-2 py-1 rounded">Detail</span>
+                </div>
+             </div>
+        </div>
+
+        <!-- Content -->
+        <div class="w-full lg:w-1/2">
+            <span class="inline-block bg-warning text-black text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">Onze Diensten</span>
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Houten Kozijnen: Plaatsing & Reparatie</h2>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+                Houten kozijnen geven uw woning een warme, authentieke uitstraling en bieden uitstekende isolatie. Bij Klusbedrijf Henk Oost zijn we gespecialiseerd in het vakkundig plaatsen, repareren en onderhouden van houten kozijnen, met oog voor detail en duurzaamheid.
+            </p>
+            <h3 class="text-xl font-semibold mb-4 text-warning">Onze Werkwijze</h3>
+            <ul class="space-y-3 mb-8">
+                <li class="flex items-start">
+                    <span class="flex-shrink-0 w-5 h-5 bg-warning rounded-full mr-3 mt-1 flex items-center justify-center text-black text-xs font-bold">1</span>
+                    <span class="text-gray-300"><strong>Advies & Opmeting:</strong> We bespreken uw wensen en meten alles nauwkeurig in.</span>
+                </li>
+                <li class="flex items-start">
+                     <span class="flex-shrink-0 w-5 h-5 bg-warning rounded-full mr-3 mt-1 flex items-center justify-center text-black text-xs font-bold">2</span>
+                    <span class="text-gray-300"><strong>Materiaal & Ontwerp:</strong> Keuze uit diverse houtsoorten en stijlen, passend bij uw woning.</span>
+                </li>
+                <li class="flex items-start">
+                     <span class="flex-shrink-0 w-5 h-5 bg-warning rounded-full mr-3 mt-1 flex items-center justify-center text-black text-xs font-bold">3</span>
+                    <span class="text-gray-300"><strong>Plaatsing/Reparatie:</strong> Vakkundige montage of reparatie met minimale overlast.</span>
+                </li>
+                <li class="flex items-start">
+                     <span class="flex-shrink-0 w-5 h-5 bg-warning rounded-full mr-3 mt-1 flex items-center justify-center text-black text-xs font-bold">4</span>
+                    <span class="text-gray-300"><strong>Afwerking:</strong> Nette afwerking en advies over onderhoud voor een lange levensduur.</span>
+                </li>
+            </ul>
+            <a href="/contact" class="btn btn-warning">
+                Vraag een offerte aan
+            </a>
+        </div>
+    </div>
+</section>
+
+================
+File: views/partials/index/meet-henk.handlebars
+================
+<!-- Meet Henk Oost Section -->
+<section class="py-24 bg-gradient-to-b from-white to-base-200/50 relative overflow-hidden">
+  <!-- Decorative elements -->
+  <div class="absolute top-1/4 right-0 w-72 h-72 bg-warning/5 rounded-full translate-x-1/2 blur-3xl"></div>
+  <div class="absolute bottom-0 left-0 w-80 h-80 bg-warning/10 rounded-full -translate-x-1/3 translate-y-1/3 blur-3xl"></div>
+  
+  <div class="container mx-auto px-4 relative z-10">
+    <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+      <!-- Image Column -->
+      <div class="lg:w-2/5">
+        <div class="relative">
+          <!-- Main image with decorative frame -->
+          <div class="rounded-2xl overflow-hidden shadow-xl bg-base-100 p-3 rotate-1 relative z-10">
+            <img src="/images/top-right.jpg" alt="Henk Oost" class="w-full h-auto rounded-xl">
+          </div>
+          
+          <!-- Decorative elements -->
+          <div class="absolute -bottom-6 -right-6 w-24 h-24 bg-warning rounded-xl -rotate-6 shadow-lg z-0"></div>
+          <div class="absolute -top-4 -left-4 w-32 h-32 border-8 border-base-200 rounded-xl rotate-12 z-0"></div>
+        </div>
+      </div>
+      
+      <!-- Content Column -->
+      <div class="lg:w-3/5">
+        <!-- Section header with animated underline -->
+        <h2 class="text-4xl md:text-5xl font-black tracking-tight text-neutral-focus mb-6 inline-block">
+          Maak kennis met Henk Oost
+          <div class="h-1.5 bg-gradient-to-r from-warning via-warning to-transparent rounded-full mt-2 transform origin-left animate-expand"></div>
+        </h2>
+        
+        <p class="text-xl text-base-content/80 mb-8">
+          Uw vakkundige timmerman voor al uw houtwerk op maat. Met meer dan 15 jaar ervaring breng ik passie voor het vak en oog voor detail in elk project.
+        </p>
+        
+        <!-- About Henk highlights -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+          <div class="flex items-start">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-warning text-black mr-4 flex-shrink-0">
+              <i class="fas fa-tools text-xl"></i>
+            </span>
+            <div>
+              <h3 class="font-bold text-lg mb-2">Vakmanschap</h3>
+              <p class="text-base-content/70">Gedegen opleiding en jarenlange ervaring in timmerwerk en houtbewerking.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-warning text-black mr-4 flex-shrink-0">
+              <i class="fas fa-star text-xl"></i>
+            </span>
+            <div>
+              <h3 class="font-bold text-lg mb-2">Kwaliteit</h3>
+              <p class="text-base-content/70">Gebruik van hoogwaardige materialen en precisie voor duurzame resultaten.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-warning text-black mr-4 flex-shrink-0">
+              <i class="fas fa-clock text-xl"></i>
+            </span>
+            <div>
+              <h3 class="font-bold text-lg mb-2">Punctualiteit</h3>
+              <p class="text-base-content/70">Afspraken nakomen en projecten binnen de afgesproken tijd opleveren.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-warning text-black mr-4 flex-shrink-0">
+              <i class="fas fa-handshake text-xl"></i>
+            </span>
+            <div>
+              <h3 class="font-bold text-lg mb-2">Persoonlijke aanpak</h3>
+              <p class="text-base-content/70">Meedenken met de klant en duidelijke communicatie van begin tot eind.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- CTA Button -->
+        <div class="flex flex-wrap gap-4">
+          <a href="/over-ons" class="btn btn-warning btn-lg gap-2">
+            Meer over Henk
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="/contact" class="btn btn-outline btn-warning btn-lg gap-2">
+            <i class="fas fa-phone-alt"></i>
+            Neem contact op
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+================
+File: views/partials/index/process-steps.handlebars
+================
+<!-- ============================================ -->
+<!--                Process Steps                 -->
+<!-- ============================================ -->
+
+<section id="process-steps" class="py-16 md:py-24 bg-black text-white">
+    <div class="container mx-auto px-4 flex flex-col lg:flex-row items-start gap-12 lg:gap-16">
+        
+        <!-- Left Content -->
+        <div class="w-full lg:w-1/3 lg:sticky lg:top-24">
+             <span class="inline-block bg-warning text-black text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">Werkwijze</span>
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ons Proces van Begin tot Eind</h2>
+            <p class="text-gray-300 mb-8 leading-relaxed">
+                Wij geloven in een duidelijke en transparante aanpak. Van het eerste contact tot de oplevering zorgen we voor heldere communicatie en vakmanschap.
+            </p>
+            <a href="/contact" class="btn btn-warning">
+                Neem Contact Op
+            </a>
+        </div>
+
+        <!-- Right Steps List -->
+        <div class="w-full lg:w-2/3">
+            <ul class="space-y-8 relative pl-10">
+                 {{!-- Removed border-l-2 border-yellow-500/30 from ul --}}
+                 {{!-- Removed dashed line pseudo-element li --}}
+
+                <li class="relative pl-4 pb-8">
+                    <div class="absolute -left-[48px] top-1 w-8 h-8 bg-gray-800 border-2 border-warning rounded-full flex items-center justify-center">
+                        <span class="text-warning font-bold text-sm">01</span>
+                    </div>
+                     {{!-- Removed dot element --}}
+                    <h3 class="text-xl font-semibold mb-2 text-warning">Kennismaking & Advies</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        We bespreken uw wensen, bekijken de situatie ter plaatse en geven eerlijk advies over de mogelijkheden en materialen. U ontvangt een duidelijke offerte.
+                    </p>
+                </li>
+                 <li class="relative pl-4 pb-8">
+                    <div class="absolute -left-[48px] top-1 w-8 h-8 bg-gray-800 border-2 border-warning rounded-full flex items-center justify-center">
+                        <span class="text-warning font-bold text-sm">02</span>
+                    </div>
+                     {{!-- Removed dot element --}}
+                    <h3 class="text-xl font-semibold mb-2 text-warning">Planning & Voorbereiding</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Na akkoord plannen we de werkzaamheden in. We zorgen voor de benodigde materialen en treffen eventuele voorbereidingen.
+                    </p>
+                </li>
+                 <li class="relative pl-4 pb-8">
+                    <div class="absolute -left-[48px] top-1 w-8 h-8 bg-gray-800 border-2 border-warning rounded-full flex items-center justify-center">
+                        <span class="text-warning font-bold text-sm">03</span>
+                    </div>
+                     {{!-- Removed dot element --}}
+                    <h3 class="text-xl font-semibold mb-2 text-warning">Uitvoering</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Ons team gaat vakkundig aan de slag. We werken netjes, efficiënt en houden u op de hoogte van de voortgang.
+                    </p>
+                </li>
+                 <li class="relative pl-4">
+                    <div class="absolute -left-[48px] top-1 w-8 h-8 bg-gray-800 border-2 border-warning rounded-full flex items-center justify-center">
+                        <span class="text-warning font-bold text-sm">04</span>
+                    </div>
+                     {{!-- Removed dot element --}}
+                    <h3 class="text-xl font-semibold mb-2 text-warning">Oplevering & Nazorg</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        We lopen het werk samen met u na. Pas als u tevreden bent, is de klus geklaard. U kunt altijd bij ons terecht voor vragen of nazorg.
+                    </p>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</section>
+
+================
+File: views/partials/index/testimonials.handlebars
+================
+<!-- ============================================ -->
+<!--             Testimonials Section             -->
+<!-- ============================================ -->
+
+<section class="relative overflow-hidden py-12 bg-gray-50"> <!-- Rule 1, 3, 6: Replaced ID with classes, added standard padding, background -->
+    <!-- Optional: Background texture if needed, kept separate for clarity -->
+    <!-- <picture class="absolute inset-0 w-full h-full object-cover z-0 opacity-20">
+        <source media="(max-width: 1023px)" srcset="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Graphics/dotted-texture-m.png">
+        <source media="(min-width: 1024px)" srcset="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Graphics/dotted-texture.png">
+        <img loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Graphics/dotted-texture.png" alt="dotted texture" width="1920" height="600">
+    </picture> -->
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col items-center gap-8 lg:gap-12"> <!-- Rule 3: Standard container padding -->
+        <div class="text-center w-full flex flex-col items-center gap-2"> <!-- Rule 1, 3 -->
+            <h2 class="text-3xl md:text-4xl font-bold leading-tight text-gray-900 max-w-lg mx-auto mb-4"> <!-- Rule 2, 4: Standard heading style -->
+                Wat Onze Klanten Over Ons Zeggen
+            </h2>
+        </div>
+        <div class="w-full max-w-3xl mx-auto flex flex-col items-center gap-8 md:flex-row md:items-start md:gap-12 lg:gap-16"> <!-- Rule 1, 3, 6: Responsive layout -->
+            <div class="flex-shrink-0 relative w-36 h-36 md:w-48 md:h-48 md:mt-4"> <!-- Rule 1, 3, 6 -->
+                <img loading="lazy" decoding="async" src="/images/hero_image_1.png" alt="Jan de Vries"
+                     class="block w-full h-full object-cover rounded-full border-4 border-white shadow-lg"> <!-- Rule 1, 2, 6 -->
+                <!-- Removed SVG masks as they were part of the old CSS structure and likely decorative -->
+            </div>
+            <div class="bg-white p-8 rounded-lg shadow-xl relative z-10 w-full md:flex-grow md:text-left"> <!-- Rule 1, 3, 6 -->
+                 <!-- Removed ::before paint stroke effect -->
+                <p class="text-base md:text-lg leading-relaxed text-gray-600 mb-6 italic text-center md:text-left"> <!-- Rule 1, 2, 3 -->
+                    "Henk heeft uitstekend werk geleverd bij het repareren van ons lekkende dak. Snel, vakkundig en zeer redelijk geprijsd. Een echte aanrader!"
+                </p>
+                <span class="block text-lg font-bold text-gray-900 text-center mb-1 md:text-left"> <!-- Rule 1, 2, 3 -->
+                    Jan de Vries
+                    <span class="block text-sm text-primary text-center md:text-left">Utrecht</span> <!-- Rule 1, 2 -->
+                </span>
+            </div>
+        </div>
+    </div>
+</section>
+
+================
+File: views/partials/shared/cta.handlebars
+================
+<div class="bg-warning">
+  <div class="hero min-h-[600px]">
+    <div class="hero-content text-center">
+      <div class="w-full max-w-5xl p-2">
+        <div class="space-y-8 p-8 text-black">
+          <h2 class="text-5xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight">
+            Ontvang Snel een Gratis Offerte voor uw Bouw- of Kluswerk
+          </h2>
+          
+          <p class="text-xl md:text-2xl font-medium max-w-3xl mx-auto">
+            Benieuwd naar de kosten voor uw project? Laat uw gegevens achter en wij bezorgen u spoedig een heldere, vrijblijvende offerte op maat.
+          </p>
+
+          <div class="pt-6">
+            <a href="/contact"
+              class="btn btn-lg btn-warning px-12 transform hover:scale-105 transition-transform duration-300 group gap-2">
+              Vraag Gratis Offerte Aan
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"
+                   class="w-6 h-6 group-hover:translate-x-1 transition-transform duration-300">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 mt-12 stats stats-vertical lg:stats-horizontal shadow-xl bg-black text-warning">
+            <div class="stat">
+              <div class="stat-title text-warning/80">Projecten Voltooid</div>
+              <div class="stat-value">500+</div>
+            </div>
+            <div class="stat">
+              <div class="stat-title text-warning/80">Tevreden Klanten</div>
+              <div class="stat-value">100%</div>
+            </div>
+            <div class="stat">
+              <div class="stat-title text-warning/80">Jaren Ervaring</div>
+              <div class="stat-value">25+</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+================
+File: views/partials/shared/navbar.handlebars
+================
+<header class="sticky top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between h-20">
+      <div class="flex items-center gap-4">
+        <button id="mobileMenuBtn" class="lg:hidden p-2 hover:bg-gray-100 rounded-xl transition-colors" onclick="document.getElementById('mobileMenu').classList.toggle('translate-y-0')">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+        <a href="/" class="flex items-center hover:opacity-80 transition-opacity duration-300">
+          <img src="/images/logo.png" alt="Klusbedrijf Henk Oost Logo" class="h-12 w-auto">
+          <span class="ml-3 font-semibold text-xl text-gray-800">Klusbedrijf Henk Oost</span>
+        </a>
+      </div>
+
+      <nav class="hidden lg:block">
+        <ul class="flex items-center space-x-8">
+          <li><a href="/" class="text-lg font-medium hover:text-warning transition-colors">Home</a></li>
+          <li><a href="/diensten" class="text-lg font-medium hover:text-warning transition-colors">Diensten</a></li>
+          <li><a href="/projecten" class="text-lg font-medium hover:text-warning transition-colors">Projecten</a></li>
+          <li><a href="/over-ons" class="text-lg font-medium hover:text-warning transition-colors">Over Ons</a></li>
+          <li><a href="/contact" class="text-lg font-medium hover:text-warning transition-colors">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="https://wa.me/31629397687" class="btn btn-success gap-2">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          WhatsApp
+        </a>
+        <a href="/offerte" class="btn btn-warning gap-2">
+          Vraag Offerte Aan
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="fixed inset-0 transform -translate-y-full transition-all duration-500 ease-in-out z-50 lg:hidden">
+    <div class="absolute inset-0 bg-white/95 backdrop-blur-sm"></div>
+    <div class="relative h-full overflow-y-auto">
+      <div class="container mx-auto px-6 py-12">
+        <div class="flex justify-end">
+          <button onclick="closeMobileMenu()" class="p-2 hover:bg-gray-100 rounded-xl transition-all duration-300 hover:rotate-90">
+            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        
+        <div class="mt-8 flex flex-col items-center text-center">
+          <a href="/" class="inline-block hover:opacity-80 transition-opacity duration-300">
+            <img src="/images/logo.png" alt="Klusbedrijf Henk Oost Logo" class="h-12 w-auto mx-auto">
+            <span class="block mt-2 font-semibold text-xl text-gray-800">Klusbedrijf Henk Oost</span>
+          </a>
+          
+          <nav class="w-full max-w-md mt-12">
+            <ul class="space-y-6">
+              <li><a href="/" class="block text-2xl font-semibold hover:text-warning transition-colors">Home</a></li>
+              <li class="py-6">
+                <span class="block text-2xl font-semibold text-warning mb-4">Diensten</span>
+                <ul class="space-y-4">
+                  <li><a href="/diensten/kozijnen" class="block text-xl text-base-content/80 hover:text-warning hover:translate-x-2 transition-all">Houten Kozijnen</a></li>
+                  <li><a href="/diensten/ramen-deuren" class="block text-xl text-base-content/80 hover:text-warning hover:translate-x-2 transition-all">Ramen & Deuren</a></li>
+                  <li><a href="/diensten/timmerwerk" class="block text-xl text-base-content/80 hover:text-warning hover:translate-x-2 transition-all">Ander Timmerwerk</a></li>
+                  <li><a href="/diensten/advies" class="block text-xl text-base-content/80 hover:text-warning hover:translate-x-2 transition-all">Advies & Onderhoud</a></li>
+                </ul>
+              </li>
+              <li><a href="/projecten" class="block text-2xl font-semibold hover:text-warning transition-colors">Projecten</a></li>
+              <li><a href="/over-ons" class="block text-2xl font-semibold hover:text-warning transition-colors">Over Ons</a></li>
+              <li><a href="/contact" class="block text-2xl font-semibold hover:text-warning transition-colors">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="flex flex-col gap-4">
+          <a href="https://wa.me/31629397687" class="btn btn-success gap-2">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            WhatsApp
+          </a>
+          <a href="/offerte" class="btn btn-warning gap-2">
+            Vraag Offerte Aan
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function closeMobileMenu() {
+  document.getElementById('mobileMenu').classList.remove('translate-y-0');
+  document.body.style.overflow = 'auto';
+}
+
+document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+  document.body.style.overflow = 'hidden';
+});
+
+document.getElementById('mobileMenu').addEventListener('click', function(e) {
+  if (e.target.tagName === 'A') {
+    closeMobileMenu();
+  }
+});
+</script>
+
+================
+File: package.json
+================
+{
+  "name": "klusbedrijfhenkoost.nl",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js",
+    "build:css": "npx tailwindcss -i ./src/input.css -o ./public/css/style.css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@getbrevo/brevo": "^2.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.1",
+    "helmet": "^8.1.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "daisyui": "^5.0.12",
+    "nodemon": "^3.1.9",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.3"
+  }
+}
+
+================
+File: views/partials/index/services-overview.handlebars
+================
+<!-- ============================================ -->
+<!--             Services Section (v2)            -->
+<!-- ============================================ -->
+
+<section id="services-overview" class="py-16 md:py-24 bg-base-100">
+    <div class="container mx-auto px-4">
+        <!-- Section Header -->
+        <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
+            <span class="inline-block bg-warning text-black text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">Onze Diensten</span>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-neutral-focus mb-4">Vakkundig Timmerwerk op Maat</h2>
+            <p class="text-lg text-base-content/70 leading-relaxed">
+                Van kozijnen en deuren tot complete renovaties, wij leveren maatwerk met oog voor detail en duurzaamheid. Ontdek hoe wij uw wooncomfort kunnen verbeteren.
+            </p>
+        </div>
+
+        <!-- Services Card Group -->
+        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Service 1: Kozijnen & Ramen -->
+            <li class="cs-item group text-center bg-white border border-gray-200 rounded-[clamp(2.5rem,_5vw,_3.75rem)] p-6 transition duration-300 hover:border-warning flex flex-col">
+                <div class="cs-image-group w-[16em] h-[12.5em] mx-auto mb-6 relative">
+                    <picture class="cs-picture block w-full h-full relative overflow-hidden">
+                        <img loading="lazy" decoding="async" src="https://via.placeholder.com/413x240.png/FFA500/000000?text=Kozijnen" alt="Houten kozijnen" class="absolute top-0 left-0 w-full h-full object-cover z-[-1] transition-transform duration-500 group-hover:scale-110" aria-hidden="true" />
+                    </picture>
+                    <!-- SVG Mask -->
+                    <svg class="cs-mask absolute top-[-1px] left-[-1px] bottom-[-1px] right-[-1px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 209">
+                        <defs><style>.cls-1-mask1{fill:none;stroke:currentColor;stroke-width:8px;}.cls-2-mask1,.cls-3-mask1{fill:white;stroke-width:0px;}.cls-3-mask1{fill-rule:evenodd;}</style></defs>
+                        <g>
+                            <polygon class="cls-2-mask1 text-white" points="0 0 267 0 267 97.57 261.9 96.44 254.23 31.4 246.08 17.19 239.14 11.22 222 5.16 196.11 5.16 26.01 8.58 15.9 14.37 8.36 53.13 4.98 74.89 3.92 107.77 3.35 113.06 0 113.06 0 0"/>
+                            <polygon class="cls-2-mask1 text-white" points="0 209 267 209 267 96.06 261.9 96.44 260.17 112.12 259.45 130.79 255.36 164.41 248.83 184.12 245.63 192.64 236.74 196.78 211.04 193.94 180.05 193.57 142.62 192.82 56.27 199.8 38.87 202.95 27.54 204.09 23.82 197.54 14.13 186.76 9.59 164.54 4.98 108.52 0 107.96 0 209"/>
+                            <path class="cls-3-mask1 text-white" d="m7.98,55.76c1.17-11.05,2.57-21.17,4-29.72C14.68,9.8,19.1,7.55,30.98,7.04H7.98v48.72Zm0,99.31v45.97h15.85c-.31-.29-.6-.62-.85-1-7.58-11.22-12.3-27.06-15-44.97Zm45.14,45.97h205.86v-66.15c-.48,4.57-.99,9.12-1.5,13.68-.17,1.49-.33,2.98-.5,4.47-1.41,12.9-4.14,24.28-8,34-2.17,5.43-5.36,8.48-10,8-62.85-6.44-123.94-2.01-185.86,6ZM258.98,49.82V7.04h-25.8c10.43,4.14,18.6,12.97,22.8,29,1.2,4.59,2.19,9.19,3,13.78Z"/>
+                            <path class="cls-1-mask1 text-gray-200 group-hover:text-warning transition-colors duration-300" d="m11.98,27.07c-7.61,45.4-14.6,135.31,11,172.99,1,1.49,2.58,2.27,4,2.98,1.42.72,2.48,1.22,4,.99,69.54-9.75,137.68-16.11,208-8.95,4.64.48,7.83-2.56,10-7.95,3.86-9.66,6.59-20.97,8-33.8,4.29-38.45,9.25-77.33-1-116.32-6.31-23.95-21.59-31.73-40-31.81-76.24-.28-138.07.98-185,2.98-11.87.51-16.3,2.74-19,18.89Z"/>
+                        </g>
+                    </svg>
+                </div>
+                <div class="cs-info flex flex-col flex-grow">
+                    <h3 class="cs-h3 text-[clamp(1.25rem,_2.5vw,_1.5625rem)] font-bold leading-tight mb-2 text-neutral-focus group-hover:text-warning transition-colors duration-300">Kozijnen & Ramen</h3>
+                    {{!-- <span class="cs-ages text-base font-bold text-warning mb-4">Plaatsing & Renovatie</span> --}}
+                    <p class="cs-item-text text-[clamp(0.875rem,_1.5vw,_1rem)] leading-relaxed text-base-content/80 mb-5 flex-grow">
+                        Specialist in plaatsing en renovatie van houten kozijnen en ramen voor een betere uitstraling en isolatie.
+                    </p>
+                    <a href="/diensten#kozijnen" class="cs-link inline-flex items-center justify-center text-base font-bold text-warning group-hover:text-warning-focus transition-colors duration-300 mt-auto group/link">
+                        Meer informatie
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+                </div>
+            </li>
+
+             <!-- Service 2: Deuren & Puien -->
+             <li class="cs-item group text-center bg-white border border-gray-200 rounded-[clamp(2.5rem,_5vw,_3.75rem)] p-6 transition duration-300 hover:border-warning flex flex-col">
+                <div class="cs-image-group w-[16em] h-[12.5em] mx-auto mb-6 relative">
+                    <picture class="cs-picture block w-full h-full relative overflow-hidden">
+                        <img loading="lazy" decoding="async" src="https://via.placeholder.com/413x240.png/333333/FFFFFF?text=Deuren" alt="Houten deuren" class="absolute top-0 left-0 w-full h-full object-cover z-[-1] transition-transform duration-500 group-hover:scale-110" aria-hidden="true" />
+                    </picture>
+                    <!-- SVG Mask -->
+                     <svg class="cs-mask absolute top-[-1px] left-[-1px] bottom-[-1px] right-[-1px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 209">
+                        <defs><style>.cls-1-mask2{fill:none;stroke:currentColor;stroke-width:8px;}.cls-2-mask2,.cls-3-mask2{fill:white;stroke-width:0px;}.cls-3-mask2{fill-rule:evenodd;}</style></defs>
+                        <g>
+                            <polygon class="cls-2-mask2 text-white" points="0 0 267 0 267 97.57 261.9 96.44 254.23 31.4 246.08 17.19 239.14 11.22 222 5.16 196.11 5.16 26.01 8.58 15.9 14.37 8.36 53.13 4.98 74.89 3.92 107.77 3.35 113.06 0 113.06 0 0"/>
+                            <polygon class="cls-2-mask2 text-white" points="0 209 267 209 267 96.06 261.9 96.44 260.17 112.12 259.45 130.79 255.36 164.41 248.83 184.12 245.63 192.64 236.74 196.78 211.04 193.94 180.05 193.57 142.62 192.82 56.27 199.8 38.87 202.95 27.54 204.09 23.82 197.54 14.13 186.76 9.59 164.54 4.98 108.52 0 107.96 0 209"/>
+                            <path class="cls-3-mask2 text-white" d="m7.98,55.76c1.17-11.05,2.57-21.17,4-29.72C14.68,9.8,19.1,7.55,30.98,7.04H7.98v48.72Zm0,99.31v45.97h15.85c-.31-.29-.6-.62-.85-1-7.58-11.22-12.3-27.06-15-44.97Zm45.14,45.97h205.86v-66.15c-.48,4.57-.99,9.12-1.5,13.68-.17,1.49-.33,2.98-.5,4.47-1.41,12.9-4.14,24.28-8,34-2.17,5.43-5.36,8.48-10,8-62.85-6.44-123.94-2.01-185.86,6ZM258.98,49.82V7.04h-25.8c10.43,4.14,18.6,12.97,22.8,29,1.2,4.59,2.19,9.19,3,13.78Z"/>
+                            <path class="cls-1-mask2 text-gray-200 group-hover:text-warning transition-colors duration-300" d="m11.98,27.07c-7.61,45.4-14.6,135.31,11,172.99,1,1.49,2.58,2.27,4,2.98,1.42.72,2.48,1.22,4,.99,69.54-9.75,137.68-16.11,208-8.95,4.64.48,7.83-2.56,10-7.95,3.86-9.66,6.59-20.97,8-33.8,4.29-38.45,9.25-77.33-1-116.32-6.31-23.95-21.59-31.73-40-31.81-76.24-.28-138.07.98-185,2.98-11.87.51-16.3,2.74-19,18.89Z"/>
+                        </g>
+                    </svg>
+                </div>
+                <div class="cs-info flex flex-col flex-grow">
+                    <h3 class="cs-h3 text-[clamp(1.25rem,_2.5vw,_1.5625rem)] font-bold leading-tight mb-2 text-neutral-focus group-hover:text-warning transition-colors duration-300">Deuren & Puien</h3>
+                    {{!-- <span class="cs-ages text-base font-bold text-warning mb-4">Installatie & Reparatie</span> --}}
+                    <p class="cs-item-text text-[clamp(0.875rem,_1.5vw,_1rem)] leading-relaxed text-base-content/80 mb-5 flex-grow">
+                         Vakkundige installatie en reparatie van houten deuren en puien voor uw woning of bedrijfspand.
+                    </p>
+                    <a href="/diensten#deuren" class="cs-link inline-flex items-center justify-center text-base font-bold text-warning group-hover:text-warning-focus transition-colors duration-300 mt-auto group/link">
+                       Meer informatie
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                         <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                       </svg>
+                   </a>
+                </div>
+            </li>
+
+             <!-- Service 3: Overig Timmerwerk -->
+             <li class="cs-item group text-center bg-white border border-gray-200 rounded-[clamp(2.5rem,_5vw,_3.75rem)] p-6 transition duration-300 hover:border-warning flex flex-col">
+                <div class="cs-image-group w-[16em] h-[12.5em] mx-auto mb-6 relative">
+                    <picture class="cs-picture block w-full h-full relative overflow-hidden">
+                        <img loading="lazy" decoding="async" src="https://via.placeholder.com/413x240.png/666666/FFFFFF?text=Timmerwerk" alt="Timmerwerk" class="absolute top-0 left-0 w-full h-full object-cover z-[-1] transition-transform duration-500 group-hover:scale-110" aria-hidden="true" />
+                    </picture>
+                    <!-- SVG Mask -->
+                     <svg class="cs-mask absolute top-[-1px] left-[-1px] bottom-[-1px] right-[-1px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 209">
+                        <defs><style>.cls-1-mask3{fill:none;stroke:currentColor;stroke-width:8px;}.cls-2-mask3,.cls-3-mask3{fill:white;stroke-width:0px;}.cls-3-mask3{fill-rule:evenodd;}</style></defs>
+                        <g>
+                            <polygon class="cls-2-mask3 text-white" points="0 0 267 0 267 97.57 261.9 96.44 254.23 31.4 246.08 17.19 239.14 11.22 222 5.16 196.11 5.16 26.01 8.58 15.9 14.37 8.36 53.13 4.98 74.89 3.92 107.77 3.35 113.06 0 113.06 0 0"/>
+                            <polygon class="cls-2-mask3 text-white" points="0 209 267 209 267 96.06 261.9 96.44 260.17 112.12 259.45 130.79 255.36 164.41 248.83 184.12 245.63 192.64 236.74 196.78 211.04 193.94 180.05 193.57 142.62 192.82 56.27 199.8 38.87 202.95 27.54 204.09 23.82 197.54 14.13 186.76 9.59 164.54 4.98 108.52 0 107.96 0 209"/>
+                            <path class="cls-3-mask3 text-white" d="m7.98,55.76c1.17-11.05,2.57-21.17,4-29.72C14.68,9.8,19.1,7.55,30.98,7.04H7.98v48.72Zm0,99.31v45.97h15.85c-.31-.29-.6-.62-.85-1-7.58-11.22-12.3-27.06-15-44.97Zm45.14,45.97h205.86v-66.15c-.48,4.57-.99,9.12-1.5,13.68-.17,1.49-.33,2.98-.5,4.47-1.41,12.9-4.14,24.28-8,34-2.17,5.43-5.36,8.48-10,8-62.85-6.44-123.94-2.01-185.86,6ZM258.98,49.82V7.04h-25.8c10.43,4.14,18.6,12.97,22.8,29,1.2,4.59,2.19,9.19,3,13.78Z"/>
+                            <path class="cls-1-mask3 text-gray-200 group-hover:text-warning transition-colors duration-300" d="m11.98,27.07c-7.61,45.4-14.6,135.31,11,172.99,1,1.49,2.58,2.27,4,2.98,1.42.72,2.48,1.22,4,.99,69.54-9.75,137.68-16.11,208-8.95,4.64.48,7.83-2.56,10-7.95,3.86-9.66,6.59-20.97,8-33.8,4.29-38.45,9.25-77.33-1-116.32-6.31-23.95-21.59-31.73-40-31.81-76.24-.28-138.07.98-185,2.98-11.87.51-16.3,2.74-19,18.89Z"/>
+                        </g>
+                    </svg>
+                </div>
+                <div class="cs-info flex flex-col flex-grow">
+                    <h3 class="cs-h3 text-[clamp(1.25rem,_2.5vw,_1.5625rem)] font-bold leading-tight mb-2 text-neutral-focus group-hover:text-warning transition-colors duration-300">Overig Timmerwerk</h3>
+                    {{!-- <span class="cs-ages text-base font-bold text-warning mb-4">Maatwerk & Montage</span> --}}
+                    <p class="cs-item-text text-[clamp(0.875rem,_1.5vw,_1rem)] leading-relaxed text-base-content/80 mb-5 flex-grow">
+                         Professioneel timmerwerk en montage op maat, van dakramen tot schuttingen en hang- en sluitwerk.
+                    </p>
+                    <a href="/diensten#overig" class="cs-link inline-flex items-center justify-center text-base font-bold text-warning group-hover:text-warning-focus transition-colors duration-300 mt-auto group/link">
+                        Meer informatie
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+                </div>
+            </li>
+
+        </ul>
+         <!-- Optional: View All Services Button -->
+         <div class="text-center mt-12 md:mt-16">
+             <a href="/diensten" class="btn btn-warning">
+                 Bekijk Alle Diensten
+             </a>
+         </div>
+    </div>
+</section>
+
+================
+File: views/partials/index/trust-elements.handlebars
+================
+<!-- ============================================ -->
+<!--             Why Choose Us Section            -->
+<!-- ============================================ -->
+
+<section id="why-choose-us" class="py-16 md:py-24 bg-base-200 overflow-hidden">
+    <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+        
+        <!-- Image Group -->
+        <div class="w-full lg:w-1/2 relative order-last lg:order-first">
+            <div class="relative aspect-square lg:aspect-[1/1.1] max-w-lg mx-auto lg:mx-0">
+                 <!-- Image 1 -->
+                 <picture class="absolute top-[5%] left-0 w-[45%] h-[50%] block rounded-lg shadow-lg overflow-hidden border-4 border-base-100">
+                    <img loading="lazy" decoding="async" src="https://via.placeholder.com/300x360.png/FFA500/000000?text=Vakwerk+1" alt="Voorbeeld vakwerk 1" class="w-full h-full object-cover">
+                 </picture>
+                 <!-- Image 2 -->
+                 <picture class="absolute top-0 right-0 w-[50%] h-[45%] block rounded-lg shadow-lg overflow-hidden border-4 border-base-100">
+                    <img loading="lazy" decoding="async" src="https://via.placeholder.com/300x360.png/333333/FFFFFF?text=Vakwerk+2" alt="Voorbeeld vakwerk 2" class="w-full h-full object-cover">
+                 </picture>
+                 <!-- Image 3 -->
+                 <picture class="absolute bottom-0 left-0 w-[50%] h-[45%] block rounded-lg shadow-lg overflow-hidden border-4 border-base-100">
+                    <img loading="lazy" decoding="async" src="https://via.placeholder.com/300x360.png/666666/FFFFFF?text=Vakwerk+3" alt="Voorbeeld vakwerk 3" class="w-full h-full object-cover">
+                 </picture>
+                 <!-- Image 4 -->
+                 <picture class="absolute bottom-[5%] right-0 w-[45%] h-[50%] block rounded-lg shadow-lg overflow-hidden border-4 border-base-100">
+                    <img loading="lazy" decoding="async" src="https://via.placeholder.com/300x360.png/999999/000000?text=Vakwerk+4" alt="Voorbeeld vakwerk 4" class="w-full h-full object-cover">
+                 </picture>
+                 <!-- Optional: Zig Zag Graphic (Needs SVG path or removal) -->
+                 <!-- <img class="absolute bottom-[10%] right-[-5%] w-[80%] h-auto z-[-1] opacity-20" aria-hidden="true" src="path/to/your/zigzag.svg" loading="lazy" decoding="async" alt="zigzag"> -->
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="w-full lg:w-1/2 text-neutral-focus">
+            <span class="inline-block bg-warning text-black text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">Waarom Ons?</span>
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Kwaliteit & Betrouwbaarheid Voorop</h2>
+            <p class="text-base-content/80 mb-8 leading-relaxed">
+                Bij Klusbedrijf Henk Oost combineren we jarenlange ervaring met een passie voor perfectie. Wij zorgen ervoor dat uw project vakkundig en naar volle tevredenheid wordt uitgevoerd.
+            </p>
+            <ul class="space-y-6 mb-10">
+                <li class="flex items-start gap-4">
+                    <span class="flex-shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-warning/10 text-warning mt-1">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                         </svg>
+                    </span>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-1">10 Jaar Garantie</h3>
+                        <p class="text-sm text-base-content/70 leading-relaxed">
+                            Wij staan achter ons werk en bieden daarom 10 jaar garantie op alle montage werkzaamheden.
+                        </p>
+                    </div>
+                </li>
+                <li class="flex items-start gap-4">
+                     <span class="flex-shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-warning/10 text-warning mt-1">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                           <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                         </svg>
+                     </span>
+                     <div>
+                        <h3 class="text-lg font-semibold mb-1">25+ Jaar Vakmanschap</h3>
+                        <p class="text-sm text-base-content/70 leading-relaxed">
+                            Met meer dan 25 jaar ervaring in timmerwerk leveren wij werk van hoogstaande kwaliteit.
+                        </p>
+                    </div>
+                </li>
+                <li class="flex items-start gap-4">
+                     <span class="flex-shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-warning/10 text-warning mt-1">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                           <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                           <polyline points="14 2 14 8 20 8"></polyline>
+                           <line x1="16" y1="13" x2="8" y2="13"></line>
+                           <line x1="16" y1="17" x2="8" y2="17"></line>
+                           <line x1="10" y1="9" x2="8" y2="9"></line>
+                         </svg>
+                     </span>
+                     <div>
+                        <h3 class="text-lg font-semibold mb-1">Volledig Verzekerd</h3>
+                        <p class="text-sm text-base-content/70 leading-relaxed">
+                            Al onze werkzaamheden zijn volledig verzekerd voor uw gemoedsrust en een zorgeloze ervaring.
+                        </p>
+                    </div>
+                </li>
+            </ul>
+            <a href="/contact" class="btn btn-warning">
+                Neem Contact Op
+            </a>
+        </div>
+    </div>
+</section>
+
+================
+File: views/partials/shared/footer.handlebars
+================
+<footer class="relative bg-black text-white overflow-hidden pt-16 pb-8">
+  <!-- Decorative top border -->
+  <div class="absolute top-0 left-0 w-full h-1 bg-warning/70"></div>
+  <!-- Back to top button -->
+  <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="absolute right-4 bottom-4 md:right-8 md:bottom-8 bg-gray-800 hover:bg-gray-700 border border-gray-500/40 hover:border-gray-500/60 rounded-full p-3 transition-all duration-300 group z-20">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-warning group-hover:-translate-y-1 transition-all duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+    </svg>
+  </button>
+
+  <div class="container mx-auto px-4">
+
+    <!-- Top Row: Company Info + Links + Newsletter -->
+    <div class="flex flex-wrap -mx-4 mb-12">
+      <!-- Company Info -->
+      <div class="w-full md:w-1/2 lg:w-1/3 px-4 mb-8 lg:mb-0">
+         <h2 class="text-2xl font-bold mb-4">Klusbedrijf Henk Oost</h2>
+         <div class="space-y-2 text-sm text-gray-300">
+            <div class="flex items-start">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 mt-1 text-warning flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <p>Soembastraat 46, 1782SP Den Helder</p>
+            </div>
+            <div class="flex items-start">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 mt-1 text-warning flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              </svg>
+              <p>KVK: 37129852</p>
+            </div>
+            <div class="flex items-start">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 mt-1 text-warning flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              <p>+31 629397687</p>
+            </div>
+         </div>
+         <div class="mt-4 flex flex-col sm:flex-row gap-3">
+             <a href="/contact" class="bg-gray-200 text-gray-800 py-1 px-3 border border-gray-400 rounded font-semibold hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2 active:bg-gray-400 disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-150 ease-in-out text-sm">
+               Neem contact op
+             </a>
+             <a href="https://wa.me/31629397687" class="bg-gray-200 text-gray-800 py-1 px-3 border border-gray-400 rounded font-semibold hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2 active:bg-gray-400 disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-150 ease-in-out text-sm gap-2">
+               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"> <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/> </svg>
+               WhatsApp direct
+             </a>
+         </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="w-full md:w-1/4 lg:w-1/6 px-4 mb-8 md:mb-0">
+        <h3 class="text-lg font-semibold mb-4">Snelle Links</h3>
+        <ul class="space-y-2">
+          <li><a href="/" class="text-gray-300 hover:text-warning transition-colors duration-200 text-sm">Home</a></li>
+          <li><a href="/diensten" class="text-gray-300 hover:text-warning transition-colors duration-200 text-sm">Diensten</a></li>
+          <li><a href="/over-ons" class="text-gray-300 hover:text-warning transition-colors duration-200 text-sm">Over Ons</a></li> {{!-- Assuming /over-ons exists --}}
+          <li><a href="/contact" class="text-gray-300 hover:text-warning transition-colors duration-200 text-sm">Contact</a></li>
+          <li><a href="/werkgebied" class="text-gray-300 hover:text-warning transition-colors duration-200 text-sm">Werkgebied</a></li>
+        </ul>
+      </div>
+
+      <!-- Werkgebied Links (Simplified) -->
+      <div class="w-full md:w-1/4 lg:w-1/6 px-4 mb-8 md:mb-0">
+         <h3 class="text-lg font-semibold mb-4">Werkgebied</h3>
+         <ul class="space-y-2">
+           <li><a href="/diensten#den-helder" class="text-gray-300 hover:text-warning transition-colors duration-200 text-sm">Den Helder & Regio</a></li>
+           <li><a href="/diensten#schagen" class="text-gray-300 hover:text-warning transition-colors duration-200 text-sm">Schagen & Regio</a></li>
+           <li><a href="/diensten#anna-paulowna" class="text-gray-300 hover:text-warning transition-colors duration-200 text-sm">Hollands Kroon</a></li>
+           <li><a href="/werkgebied" class="text-gray-300 hover:text-warning transition-colors duration-200 text-sm font-medium mt-2">Alle locaties...</a></li>
+         </ul>
+      </div>
+
+       <!-- Newsletter -->
+       <div class="w-full lg:w-1/3 px-4">
+          <h3 class="text-lg font-semibold mb-4">Nieuwsbrief</h3>
+          <p class="text-sm text-gray-400 mb-3">Ontvang updates en aanbiedingen.</p>
+          <form class="flex flex-col sm:flex-row gap-2">
+             <input type="email" placeholder="Uw e-mailadres" class="px-4 py-2 bg-gray-800 border border-gray-700 focus:border-warning/60 rounded-lg text-white placeholder:text-gray-500 outline-none transition-all duration-300 flex-grow text-sm" required />
+             <button type="submit" class="bg-gray-200 text-gray-800 py-1 px-3 border border-gray-400 rounded font-semibold hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2 active:bg-gray-400 disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-150 ease-in-out text-sm">
+               Aanmelden
+             </button>
+           </form>
+       </div>
+    </div>
+
+    <!-- Middle Row: Legal + Social -->
+    <div class="flex flex-wrap -mx-4 mb-10 pt-10 border-t border-warning/30 items-center">
+      <!-- Legal Links -->
+      <div class="w-full md:w-1/2 px-4 mb-4 md:mb-0 text-center md:text-left">
+        <ul class="flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-2">
+          <li><a href="/privacybeleid" class="text-xs text-gray-400 hover:text-white hover:underline">Privacybeleid</a></li>
+          <li><a href="/algemene-voorwaarden" class="text-xs text-gray-400 hover:text-white hover:underline">Algemene Voorwaarden</a></li>
+          <li><a href="/cookie-beleid" class="text-xs text-gray-400 hover:text-white hover:underline">Cookiebeleid</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Links -->
+      <div class="w-full md:w-1/2 px-4 text-center md:text-right">
+        <ul class="flex justify-center md:justify-end gap-4">
+          <li><a href="#" aria-label="Facebook" class="text-gray-400 hover:text-warning transition-colors duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="fill-current"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
+          </a></li>
+          <li><a href="#" aria-label="Twitter" class="text-gray-400 hover:text-warning transition-colors duration-200">
+             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="fill-current"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-.422.724-.665 1.565-.665 2.455 0 1.613.824 3.043 2.074 3.873-.766-.024-1.484-.234-2.11-.583v.06c0 2.256 1.605 4.14 3.737 4.568-.392.106-.803.162-1.227.162-.3 0-.593-.028-.877-.08 1.028 2.583 3.2 3.043 4.93 3.58-1.6 1.254-3.6 1.994-5.8 1.994-.376 0-.747-.022-1.112-.065 2.062 1.323 4.51 2.093 7.14 2.093 8.57 0 13.255-7.098 13.255-13.254 0-.2-.005-.403-.014-.602.91-.658 1.7-1.47 2.323-2.41z"></path></svg>
+          </a></li>
+          <li><a href="#" aria-label="YouTube" class="text-gray-400 hover:text-warning transition-colors duration-200">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="fill-current"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path></svg>
+          </a></li>
+          <li><a href="#" aria-label="Instagram" class="text-gray-400 hover:text-warning transition-colors duration-200">
+             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="fill-current"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Row: Copyright -->
+    <div class="text-center text-xs text-gray-500">
+       <p>Copyright © {{year}} Klusbedrijf Henk Oost - Alle rechten voorbehouden.</p>
+       <p class="mt-1">Website door <a href="#" class="text-gray-400 hover:text-warning hover:underline">Oostrum Development</a></p>
+    </div>
+
+  </div>
+</footer>
+
+================
+File: server.js
+================
+require('dotenv').config();
+
+const express = require('express');
+const exphbs = require('express-handlebars');
+const helmet = require('helmet');
+const winston = require('winston');
+
+const app = express();
+
+// Configure Winston logger
+const logger = winston.createLogger({
+    level: 'info',
+    format: winston.format.combine(
+        winston.format.timestamp(),
+        winston.format.printf(({ timestamp, level, message }) => {
+            return `${timestamp} [${level}]: ${message}`;
+        })
+    ),
+    transports: [
+        new winston.transports.Console(),
+    ],
+});
+
+const PORT = process.env.PORT || 3000;
+
+const handlebars = exphbs.create({
+    defaultLayout: 'main',
+    layoutsDir: 'views/layouts'
+});
+
+app.engine('handlebars', handlebars.engine);
+app.set('view engine', 'handlebars');
+app.use(
+    helmet.contentSecurityPolicy({
+        directives: {
+            defaultSrc: ["'self'"],
+            scriptSrc: ["'self'", "'unsafe-inline'", "https://cdn.jsdelivr.net"],
+            scriptSrcAttr: ["'unsafe-inline'"],
+            styleSrc: ["'self'", "'unsafe-inline'", "https://cdn.jsdelivr.net"],
+            // Add other directives as needed, or rely on defaultSrc
+        },
+    })
+);
+
+app.set('views', './views');
+
+app.use(express.static('public'));
+
+app.use((req, res, next) => {
+
+    res.locals.year = new Date().getFullYear();
+    next();
+});
+
+app.get('/', (req, res) => {
+    res.render('index');
+});
+
+app.listen(PORT, () => {
+    logger.info(`Server listening on port ${PORT}`);
+});
+
+================
 File: views/index.handlebars
 ================
 {{> index/hero}}
-{{> index/trust-elements}}
 {{> index/meet-henk}}
 {{> index/services-overview}}
+{{> index/trust-elements}}
+{{> index/houten-kozijnen}}
+{{> index/process-steps}}
+{{> index/testimonials}}
 
 ================
 File: views/layouts/main.handlebars
@@ -542,9 +1391,10 @@ File: views/layouts/main.handlebars
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Small Business Website</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" href="/css/custom.css">
+    <!-- Removed link to custom.css as styles are migrated -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
     {{> shared/navbar}}
@@ -558,161 +1408,12 @@ File: views/layouts/main.handlebars
 ================
 File: public/css/custom.css
 ================
-/* CTA Buttons */
-.cta-section {
-  display: flex;
-  gap: 0.5rem;
-}
+/* All custom styles have been migrated to Tailwind/DaisyUI classes */
+/* in the relevant .handlebars files or were deemed obsolete. */
+/* This file can be removed or kept empty. */
 
-.cta-button {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  padding: 0.5rem 1rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: white;
-  border-radius: 8px;
-  transition: all 0.2s ease;
-  text-decoration: none;
-  overflow: hidden;
-}
-
-.cta-button span {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  z-index: 1;
-}
-
-.cta-button svg {
-  width: 1rem;
-  height: 1rem;
-  transition: transform 0.2s ease;
-}
-
-.cta-button:hover svg {
-  transform: translateX(2px);
-}
-
-.cta-button-whatsapp {
-  background-color: #25D366;
-}
-
-.cta-button-whatsapp:hover {
-  background-color: #1FAF54;
-}
-
-.cta-button-offerte {
-  background-color: #f59e0b;
-  padding-left: 1.25rem;
-  padding-right: 1.25rem;
-}
-
-.cta-button-offerte:hover {
-  background-color: #E0900A;
-}
-
-.cta-button:hover {
-  transform: translateY(-1px);
-}
-
-
-/* Hero Window Frame Styles */
-.window-frame {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem; /* Adjust gap to simulate window dividers */
-  padding: 1rem; /* Padding acts as the outer frame */
-  background-image: linear-gradient(to bottom right, #f1f5f9, #e2e8f0); /* Subtle gradient for frame */
-  border: 5px outset #a0aec0; /* Thicker, bevelled border for frame */
-  border-radius: 8px;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-  max-width: 600px; /* Constrain width */
-  margin: auto; /* Center the frame if needed */
-}
-
-.window-pane {
-  position: relative;
-  overflow: hidden;
-  border-radius: 4px; /* Slightly rounded corners for panes */
-  border: 2px solid #cbd5e0; /* Inner border for panes */
-  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2); /* Inner shadow for depth */
-  aspect-ratio: 1 / 1; /* Make panes square, adjust as needed */
-}
-
-.window-image {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover; /* Ensure images cover the pane */
-  transition: transform 0.3s ease;
-}
-
-.window-pane:hover .window-image {
-  transform: scale(1.05); /* Subtle zoom effect on hover */
-}
-
-/* Hero CTA Button Styles */
-.hero-cta-button {
-  position: relative; /* Needed for absolute positioning of background */
-  display: inline-flex; /* Use flexbox for content alignment */
-  padding: 1rem 2rem; /* Larger padding for prominence */
-  font-size: 1.125rem; /* Larger font size */
-  font-weight: 700; /* Bolder text */
-  color: white;
-  border-radius: 8px;
-  overflow: hidden; /* Hide overflowing background */
-  text-decoration: none;
-  transition: all 0.3s ease;
-  z-index: 1; /* Ensure button is above other elements if needed */
-}
-
-.button-background {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-color: #f59e0b; /* Use the 'offerte' color as a base */
-  background-image: linear-gradient(to bottom right, #f59e0b, #d97706); /* Add a subtle gradient */
-  border-radius: inherit; /* Match parent's border-radius */
-  transition: transform 0.3s ease, background-color 0.3s ease;
-  z-index: -1; /* Place behind the content */
-}
-
-.button-content {
-  position: relative; /* Ensure content is above background */
-  display: flex;
-  align-items: center;
-  gap: 0.75rem; /* Slightly larger gap */
-  z-index: 1;
-}
-
-.button-text {
-  /* No specific styles needed unless different from parent */
-}
-
-.button-icon {
-  width: 1.25rem; /* Slightly larger icon */
-  height: 1.25rem;
-  transition: transform 0.3s ease;
-}
-
-/* Hover Effects */
-.hero-cta-button:hover {
-  transform: translateY(-2px); /* Slight lift effect */
-  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Add shadow on hover */
-}
-
-.hero-cta-button:hover .button-background {
-  transform: scale(1.05); /* Slightly grow background */
-  background-color: #E0900A; /* Darken background slightly */
-}
-
-.hero-cta-button:hover .button-icon {
-  transform: translateX(4px); /* Move icon slightly right */
-}
+/* Styles for #reviews-1832 have been migrated to Tailwind classes */
+/* in views/partials/index/testimonials.handlebars */
 
 
 
