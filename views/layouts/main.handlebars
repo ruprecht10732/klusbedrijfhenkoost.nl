@@ -3,7 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Small Business Website</title>
+    <title>{{ pageTitle }}</title>
+    <meta name="description" content="{{ metaDescription }}">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ ogUrl }}">
+    <meta property="og:title" content="{{ ogTitle }}">
+    <meta property="og:description" content="{{ ogDescription }}">
+    <meta property="og:image" content="{{ ogImage }}">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="{{ twitterCard }}">
+    <meta property="twitter:url" content="{{ twitterUrl }}">
+    <meta property="twitter:title" content="{{ twitterTitle }}">
+    <meta property="twitter:description" content="{{ twitterDescription }}">
+    <meta property="twitter:image" content="{{ twitterImage }}">
+
+    <!-- JSON-LD Schema Markup -->
+    {{{ jsonLdSchema }}}
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <link rel="stylesheet" href="/css/custom.css">
