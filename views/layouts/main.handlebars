@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="color-scheme: light;">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,10 +22,11 @@
 
     <!-- JSON-LD Schema Markup -->
     {{{ jsonLdSchema }}}
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" href="/css/custom.css">
-    <script src="https://kit.fontawesome.com/95f156f15b.js" crossorigin="anonymous"></script></head>
+    <!-- Bundled and optimized CSS -->
+    <link rel="stylesheet" href="{{asset 'main.css'}}">
+    <!-- Font Awesome CDN -->
+    <script src="https://kit.fontawesome.com/95f156f15b.js" crossorigin="anonymous"></script>
+</head>
 <body>
     {{> shared/navbar}}
     {{{body}}} <!-- This is where view content will be injected -->

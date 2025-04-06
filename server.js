@@ -4,8 +4,28 @@ const express = require('express');
 const exphbs = require('express-handlebars');
 const helmet = require('helmet');
 const winston = require('winston');
+const fs = require('fs');
+const path = require('path');
+const Handlebars = require('handlebars'); // Import Handlebars itself
 
 const app = express();
+const isProduction = process.env.NODE_ENV === 'production';
+
+// Load manifest in production
+let manifest = {};
+if (isProduction) {
+  try {
+    const manifestPath = path.resolve(__dirname, 'dist', 'manifest.json');
+    if (fs.existsSync(manifestPath)) {
+      manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    } else {
+      logger.warn('manifest.json not found in dist/. Build might be incomplete.');
+    }
+  } catch (err) {
+    logger.error('Failed to read or parse manifest.json:', err);
+  }
+}
+app.locals.manifest = manifest; // Make manifest available in templates via app.locals
 
 // Configure Winston logger
 const logger = winston.createLogger({
@@ -25,7 +45,84 @@ const PORT = process.env.PORT || 3000;
 
 const handlebars = exphbs.create({
     defaultLayout: 'main',
-    layoutsDir: 'views/layouts'
+    layoutsDir: 'views/layouts',
+    helpers: {
+        // Helper to resolve hashed asset paths from manifest.json
+        asset: function (originalPath) {
+            const manifest = app.locals.manifest; // Access manifest from app.locals
+            if (isProduction && manifest && manifest[originalPath]) {
+                // In production, return the hashed path from the manifest
+                return manifest[originalPath];
+            } else {
+                // In development or if not found, return a standard path
+                // Assuming assets are directly under /css, /js, /images in dev or as fallback
+                // Adjust this logic if your non-hashed paths are different
+                if (originalPath.endsWith('.css')) {
+                    return `/css/${originalPath}`;
+                } else if (originalPath.endsWith('.js')) {
+                    return `/js/${originalPath}`;
+                } else {
+                    // Assuming images might be nested, return relative to /images
+                    // This might need refinement based on actual image paths
+                    return `/images/${originalPath}`;
+                }
+            }
+        },
+        // Helper to generate <picture> elements using the manifest
+        picture: function (originalImagePath, altText, options) {
+            const manifest = app.locals.manifest || {}; // Access manifest, default to empty object
+            const manifestKey = originalImagePath.startsWith('/') ? originalImagePath.substring(1) : originalImagePath; // Remove leading slash for manifest lookup
+            const webpPath = manifest[manifestKey]; // Get the WebP path from manifest
+
+            // Determine original image type
+            const ext = path.extname(originalImagePath).toLowerCase();
+            let originalType = 'image/jpeg'; // Default
+            if (ext === '.png') originalType = 'image/png';
+            else if (ext === '.gif') originalType = 'image/gif';
+            else if (ext === '.svg') originalType = 'image/svg+xml';
+            // Add other types if needed
+
+            const classAttr = options.hash.class ? ` class="${options.hash.class}"` : '';
+            const widthAttr = options.hash.width ? ` width="${options.hash.width}"` : '';
+            const heightAttr = options.hash.height ? ` height="${options.hash.height}"` : '';
+            const loadingAttr = options.hash.loading ? ` loading="${options.hash.loading}"` : ' loading="lazy"'; // Default to lazy loading
+
+            let pictureHtml = '';
+
+            if (isProduction && webpPath) {
+                // Production: Output <picture> with WebP source and original fallback
+                pictureHtml = `<picture>\n` +
+                              `  <source srcset="${webpPath}" type="image/webp">\n` +
+                              `  <img src="${originalImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}>\n` + // Removed invalid type attribute
+                              `</picture>`;
+            } else {
+                // Development or image not in manifest: Output standard <img> tag
+                pictureHtml = `<img src="${originalImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}>`;
+            }
+
+            return new Handlebars.SafeString(pictureHtml);
+        },
+        // Remove the old asset helper if no longer needed, or keep if used for CSS/JS
+        asset: function (originalPath) {
+             const manifest = app.locals.manifest; // Access manifest from app.locals
+             // *** IMPORTANT: This existing asset helper is now potentially incorrect for images ***
+             // *** as it returns the webp path. It should only be used for CSS/JS. ***
+             // *** We might need a separate helper or adjust logic if images are also passed here. ***
+             if (isProduction && manifest && manifest[originalPath]) {
+                 return manifest[originalPath];
+             } else {
+                 // Fallback logic (adjust if necessary)
+                  if (originalPath.endsWith('.css')) {
+                     return `/css/${path.basename(originalPath)}`; // Use basename
+                 } else if (originalPath.endsWith('.js')) {
+                      return `/js/${path.basename(originalPath)}`; // Use basename
+                 } else {
+                     // Fallback for images or other assets - return original path relative to root
+                     return `/${originalPath}`; // Assuming input is like 'images/logo.png'
+                 }
+             }
+         }
+    }
 });
 
 app.engine('handlebars', handlebars.engine);
@@ -33,20 +130,50 @@ app.set('view engine', 'handlebars');
 app.use(
     helmet.contentSecurityPolicy({
         directives: {
-            defaultSrc: ["'self'"],
-            scriptSrc: ["'self'", "'unsafe-inline'", "https://cdn.jsdelivr.net", "https://kit.fontawesome.com"],
-            scriptSrcAttr: ["'unsafe-inline'"],
-            styleSrc: ["'self'", "'unsafe-inline'", "https://cdn.jsdelivr.net"],
-            connectSrc: ["'self'", "https://ka-f.fontawesome.com"], // Allow Font Awesome kit connection
-            imgSrc: ["'self'", "data:", "https://via.placeholder.com"], // Allow self, data URIs, and placeholder images
-            // Add other directives as needed, or rely on defaultSrc
+            defaultSrc: ["'self'"], // Default to only allowing resources from the same origin
+            scriptSrc: [
+                "'self'",
+                "'unsafe-inline'", // Allow inline scripts (needed for navbar toggle, review later if possible)
+                "https://kit.fontawesome.com", // Allow Font Awesome script
+            ],
+            styleSrc: [
+                "'self'",
+                "'unsafe-inline'", // Allow inline styles (review later if possible)
+                "https://kit.fontawesome.com", // Allow Font Awesome styles
+            ],
+            connectSrc: [
+                "'self'",
+                "https://ka-f.fontawesome.com", // Allow Font Awesome kit connection
+            ],
+            imgSrc: [
+                "'self'", // Allow images from self (includes our /dist/images)
+                "data:", // Allow data URIs (if used)
+                "https://via.placeholder.com", // Allow placeholder images
+            ],
+            fontSrc: [
+                "'self'", // Allow self-hosted fonts (if any)
+                "https://ka-f.fontawesome.com", // Allow Font Awesome fonts
+            ],
+            scriptSrcAttr: ["'unsafe-inline'"], // Allow inline event handlers like onclick="..."
+            // Add other directives like frame-src, object-src if needed
         },
     })
 );
 
 app.set('views', './views');
 
-app.use(express.static('public'));
+// Serve static files based on environment
+if (isProduction) {
+  // Serve built assets from dist in production
+  app.use(express.static(path.join(__dirname, 'dist')));
+  logger.info('Serving static assets from ./dist');
+} else {
+  // Serve built assets from dist in development (since webpack --watch is running)
+  app.use(express.static(path.join(__dirname, 'dist')));
+  logger.info('Serving static assets from ./dist');
+  // Also serve original images from public if needed directly (e.g., for non-webpack processed images)
+  app.use('/images', express.static(path.join(__dirname, 'public/images')));
+}
 
 app.use((req, res, next) => {
 
@@ -108,6 +235,19 @@ app.get('/', (req, res) => {
     };
 
     res.render('index', seoData); // Pass all data to the template
+});
+
+
+// Generic Error Handler (Must be the LAST middleware)
+app.use((err, req, res, next) => {
+  logger.error(`Unhandled error: ${err.message}`, { stack: err.stack });
+
+  // Avoid sending stack trace in production
+  if (isProduction) {
+    res.status(500).send('Something went wrong!');
+  } else {
+    res.status(500).send(err.stack);
+  }
 });
 
 app.listen(PORT, () => {

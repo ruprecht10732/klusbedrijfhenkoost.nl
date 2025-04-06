@@ -28,6 +28,7 @@ Thumbs.db
 
 # Build output
 dist/
+manifest.json
 build/
 coverage/
 
