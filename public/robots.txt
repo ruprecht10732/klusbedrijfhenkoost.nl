@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# If a sitemap exists or will be created, add its URL below
+# Sitemap: [Full URL to sitemap.xml]

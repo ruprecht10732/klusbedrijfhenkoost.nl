@@ -7,7 +7,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
     "build": "webpack --mode production",
-    "start": "cross-env NODE_ENV=production node server.js"
+    "start": "npm run build && cross-env NODE_ENV=production node server.js"
   },
   "keywords": [],
   "author": "",

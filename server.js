@@ -219,7 +219,7 @@ app.get('/', (req, res) => {
 
     // Define SEO data including the JSON-LD schema
     const seoData = {
-        pageTitle: 'Klusbedrijf Henk Oost - Uw Betrouwbare Partner in Renovatie en Onderhoud',
+        pageTitle: 'Klusbedrijf Henk Oost | Renovatie &amp; Onderhoud Partner',
         metaDescription: 'Klusbedrijf Henk Oost biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in kop van noord-holland. Vraag vandaag nog een offerte aan!',
         ogUrl: process.env.BASE_URL || 'http://localhost:3000/',
         ogTitle: 'Klusbedrijf Henk Oost - Renovatie & Onderhoud',
