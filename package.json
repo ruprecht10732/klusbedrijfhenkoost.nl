@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
+    "dev": "npm run preprocess:images && concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
     "preprocess:images": "node scripts/preprocess-images.js",
 
     "build": "npm run preprocess:images && webpack --mode production",
