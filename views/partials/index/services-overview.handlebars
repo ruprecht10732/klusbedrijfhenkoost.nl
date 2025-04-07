@@ -20,8 +20,8 @@
             <li class="cs-item group text-center bg-white border border-gray-200 rounded-[clamp(2.5rem,_5vw,_3.75rem)] p-6 transition duration-300 hover:border-warning flex flex-col">
                 <div class="cs-image-group w-[16em] h-[12.5em] mx-auto mb-6 relative">
                     <picture class="cs-picture block w-full h-full relative overflow-hidden">
-                        {{!-- Replace placeholder URL with actual image path later --}}
-                        {{picture "https://via.placeholder.com/413x240.png/FFA500/000000?text=Kozijnen" "Houten kozijnen" class="absolute top-0 left-0 w-full h-full object-cover z-[-1] transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
+                        {{!-- Use specified image --}}
+                        {{picture "/images/frames_windows.png" "Houten kozijnen en ramen" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
                     </picture>
                     <!-- SVG Mask -->
                     <svg class="cs-mask absolute top-[-1px] left-[-1px] bottom-[-1px] right-[-1px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 209">
@@ -53,12 +53,12 @@
              <li class="cs-item group text-center bg-white border border-gray-200 rounded-[clamp(2.5rem,_5vw,_3.75rem)] p-6 transition duration-300 hover:border-warning flex flex-col">
                 <div class="cs-image-group w-[16em] h-[12.5em] mx-auto mb-6 relative">
                     <picture class="cs-picture block w-full h-full relative overflow-hidden">
-                        {{!-- Replace placeholder URL with actual image path later --}}
-                        {{picture "https://via.placeholder.com/413x240.png/333333/FFFFFF?text=Deuren" "Houten deuren" class="absolute top-0 left-0 w-full h-full object-cover z-[-1] transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
+                        {{!-- Use specified image and remove z-index --}}
+                        {{picture "/images/doors.png" "Houten deuren en puien" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
                     </picture>
                     <!-- SVG Mask -->
                      <svg class="cs-mask absolute top-[-1px] left-[-1px] bottom-[-1px] right-[-1px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 209">
-                        <defs><style>.cls-1-mask2{fill:none;stroke:currentColor;stroke-width:8px;}.cls-2-mask2,.cls-3-mask2{fill:white;stroke-width:0px;}.cls-3-mask2{fill-rule:evenodd;}</style></fs>
+                        <defs><style>.cls-1-mask2{fill:none;stroke:currentColor;stroke-width:8px;}.cls-2-mask2,.cls-3-mask2{fill:white;stroke-width:0px;}.cls-3-mask2{fill-rule:evenodd;}</style></defs>
                         <g>
                             <polygon class="cls-2-mask2 text-white" points="0 0 267 0 267 97.57 261.9 96.44 254.23 31.4 246.08 17.19 239.14 11.22 222 5.16 196.11 5.16 26.01 8.58 15.9 14.37 8.36 53.13 4.98 74.89 3.92 107.77 3.35 113.06 0 113.06 0 0"/>
                             <polygon class="cls-2-mask2 text-white" points="0 209 267 209 267 96.06 261.9 96.44 260.17 112.12 259.45 130.79 255.36 164.41 248.83 184.12 245.63 192.64 236.74 196.78 211.04 193.94 180.05 193.57 142.62 192.82 56.27 199.8 38.87 202.95 27.54 204.09 23.82 197.54 14.13 186.76 9.59 164.54 4.98 108.52 0 107.96 0 209"/>
@@ -86,8 +86,8 @@
              <li class="cs-item group text-center bg-white border border-gray-200 rounded-[clamp(2.5rem,_5vw,_3.75rem)] p-6 transition duration-300 hover:border-warning flex flex-col">
                 <div class="cs-image-group w-[16em] h-[12.5em] mx-auto mb-6 relative">
                     <picture class="cs-picture block w-full h-full relative overflow-hidden">
-                        {{!-- Replace placeholder URL with actual image path later --}}
-                        {{picture "https://via.placeholder.com/413x240.png/666666/FFFFFF?text=Timmerwerk" "Timmerwerk" class="absolute top-0 left-0 w-full h-full object-cover z-[-1] transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
+                        {{!-- Use specified image and remove z-index --}}
+                        {{picture "/images/other.png" "Overig timmerwerk" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
                     </picture>
                     <!-- SVG Mask -->
                      <svg class="cs-mask absolute top-[-1px] left-[-1px] bottom-[-1px] right-[-1px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 209">
