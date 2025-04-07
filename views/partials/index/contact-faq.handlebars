@@ -8,24 +8,30 @@
             {{!-- Background: bg-base-200 (~#f7f7f7). Padding: p-8 lg:p-12 (~clamp(2rem, 5.18vw, 3rem) clamp(1rem, 5vw, 3.75rem)) --}}
             <div class="w-full md:w-1/2 bg-base-200 p-8 lg:p-12 rounded-lg">
                 <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-neutral-focus">Neem Contact Op</h2>
-                <form action="/contact" method="POST" class="space-y-4">
+                {{!-- Placeholder for success/error alert messages --}}
+                <div id="form-status-alert" class="mb-4"></div>
+                <form id="contact-form" action="/contact" method="POST" class="space-y-4">
                     {{!-- CSRF Token Placeholder --}}
                     {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
 
-                    <div class="form-control">
+                    <div class="form-control relative"> {{!-- Added relative for icon positioning --}}
                         <label class="label pb-1" for="name">
                             <span class="label-text text-base">Naam*</span>
                         </label>
                         {{!-- Input: bg-white, pl-6 (1.5rem), h-14, no border (input-ghost), placeholder style --}}
-                        <input type="text" id="name" name="name" placeholder="Uw naam" class="input input-ghost w-full bg-white pl-6 h-14 border-none placeholder:text-base-content/60 focus:outline-offset-0 focus:border-warning focus:ring-warning focus:ring-1" required />
+                        <input type="text" id="name" name="name" placeholder="Uw naam" class="input input-ghost w-full bg-white pl-6 h-14 border-none placeholder:text-base-content/60 focus:outline-offset-0 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required /> {{!-- Added pr-10 for icon space --}}
+                        <span id="name-success-icon" class="absolute right-3 top-[calc(50%+0.25rem)] transform -translate-y-1/2"></span> {{!-- Icon Placeholder --}}
+                        <div id="name-error" class="text-error text-xs mt-1 h-4"></div>
                     </div>
 
-                    <div class="form-control">
+                    <div class="form-control relative"> {{!-- Added relative for icon positioning --}}
                         <label class="label pb-1" for="email">
                             <span class="label-text text-base">Email*</span>
                         </label>
                         {{!-- Input: bg-white, pl-6 (1.5rem), h-14, no border (input-ghost), placeholder style --}}
-                        <input type="email" id="email" name="email" placeholder="Uw emailadres" class="input input-ghost w-full bg-white pl-6 h-14 border-none placeholder:text-base-content/60 focus:outline-offset-0 focus:border-warning focus:ring-warning focus:ring-1" required />
+                        <input type="email" id="email" name="email" placeholder="Uw emailadres" class="input input-ghost w-full bg-white pl-6 h-14 border-none placeholder:text-base-content/60 focus:outline-offset-0 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required /> {{!-- Added pr-10 for icon space --}}
+                        <span id="email-success-icon" class="absolute right-3 top-[calc(50%+0.25rem)] transform -translate-y-1/2"></span> {{!-- Icon Placeholder --}}
+                        <div id="email-error" class="text-error text-xs mt-1 h-4"></div>
                     </div>
 
                     <div class="form-control">
@@ -36,12 +42,14 @@
                         <input type="tel" id="phone" name="phone" placeholder="Uw telefoonnummer" class="input input-ghost w-full bg-white pl-6 h-14 border-none placeholder:text-base-content/60 focus:outline-offset-0 focus:border-warning focus:ring-warning focus:ring-1" />
                     </div>
 
-                    <div class="form-control">
+                    <div class="form-control relative"> {{!-- Added relative for icon positioning --}}
                         <label class="label pb-1" for="message">
                             <span class="label-text text-base">Bericht*</span>
                         </label>
                         {{!-- Textarea: bg-white, pl-6 (1.5rem), min-h-[7.5rem], no border (textarea-ghost), placeholder style --}}
-                        <textarea id="message" name="message" class="textarea textarea-ghost w-full bg-white pl-6 min-h-[7.5rem] border-none placeholder:text-base-content/60 focus:outline-offset-0 focus:border-warning focus:ring-warning focus:ring-1" placeholder="Uw bericht" required></textarea>
+                        <textarea id="message" name="message" class="textarea textarea-ghost w-full bg-white pl-6 min-h-[7.5rem] border-none placeholder:text-base-content/60 focus:outline-offset-0 focus:border-warning focus:ring-warning focus:ring-1 pr-10" placeholder="Uw bericht" required></textarea> {{!-- Added pr-10 for icon space --}}
+                        <span id="message-success-icon" class="absolute right-3 top-6"></span> {{!-- Icon Placeholder (adjust top offset as needed) --}}
+                        <div id="message-error" class="text-error text-xs mt-1 h-4"></div>
                     </div>
 
                     {{!-- Button: bg-warning, text-black, font-bold, h-14 (~line-height), w-full on mobile --}}

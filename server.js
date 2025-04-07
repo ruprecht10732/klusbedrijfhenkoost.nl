@@ -7,6 +7,7 @@ const winston = require('winston');
 const fs = require('fs');
 const path = require('path');
 const Handlebars = require('handlebars'); // Import Handlebars itself
+const { sendTransactionalEmail } = require('./services/emailService');
 
 const app = express();
 const isProduction = process.env.NODE_ENV === 'production';
@@ -127,15 +128,23 @@ const handlebars = exphbs.create({
 
 app.engine('handlebars', handlebars.engine);
 app.set('view engine', 'handlebars');
+// Define base script sources
+const scriptSrcDirectives = [
+    "'self'",
+    "'unsafe-inline'", // Allow inline scripts (needed for navbar toggle, review later if possible)
+    "https://kit.fontawesome.com", // Allow Font Awesome script
+];
+
+// Add 'unsafe-eval' only in development for Webpack devtool compatibility
+if (!isProduction) {
+    scriptSrcDirectives.push("'unsafe-eval'");
+}
+
 app.use(
     helmet.contentSecurityPolicy({
         directives: {
             defaultSrc: ["'self'"], // Default to only allowing resources from the same origin
-            scriptSrc: [
-                "'self'",
-                "'unsafe-inline'", // Allow inline scripts (needed for navbar toggle, review later if possible)
-                "https://kit.fontawesome.com", // Allow Font Awesome script
-            ],
+            scriptSrc: scriptSrcDirectives, // Use the dynamically built array
             styleSrc: [
                 "'self'",
                 "'unsafe-inline'", // Allow inline styles (review later if possible)
@@ -161,6 +170,9 @@ app.use(
 );
 
 app.set('views', './views');
+
+// Middleware to parse URL-encoded bodies (needed for form submissions)
+app.use(express.urlencoded({ extended: true }));
 
 // Serve static files based on environment
 if (isProduction) {
@@ -235,6 +247,49 @@ app.get('/', (req, res) => {
     };
 
     res.render('index', seoData); // Pass all data to the template
+});
+
+
+// Contact Form Submission Route
+app.post('/contact', async (req, res) => {
+  const { name, email, phone, message } = req.body;
+
+  // Basic validation (can be expanded)
+  if (!name || !email || !message) {
+    logger.warn('Contact form submission missing required fields.');
+    // Optionally, redirect back with a specific error message about missing fields
+    return res.redirect('/?message=error#contact-faq');
+  }
+
+  const recipientEmail = process.env.CONTACT_FORM_RECIPIENT || 'oostrobin@protonmail.com'; // Default recipient if not set in .env
+  const senderEmail = process.env.EMAIL_SENDER_ADDRESS || 'info@klusbedrijfhenkoost.nl'; // Default sender if not set in .env
+  const senderName = process.env.EMAIL_SENDER_NAME || 'Klusbedrijf Contact Form';
+
+  const emailOptions = {
+    to: [{ email: recipientEmail }],
+    subject: `Nieuw contactformulier bericht van ${name}`,
+    htmlContent: `
+      <h1>Nieuw Bericht via Contactformulier</h1>
+      <p><strong>Naam:</strong> ${name}</p>
+      <p><strong>Email:</strong> ${email}</p>
+      <p><strong>Telefoon:</strong> ${phone || 'Niet opgegeven'}</p>
+      <hr>
+      <p><strong>Bericht:</strong></p>
+      <p>${message.replace(/\n/g, '<br>')}</p> 
+    `,
+    sender: { name: senderName, email: senderEmail },
+    replyTo: { name: name, email: email }, // Set reply-to to the submitter's email
+  };
+
+  try {
+    await sendTransactionalEmail(emailOptions);
+    // Log using the actual sender email from emailOptions
+    logger.info(`Contact form email sent successfully using sender ${emailOptions.sender.email} to ${recipientEmail}`);
+    res.redirect('/?message=success#contact-faq'); // Redirect on success
+  } catch (error) {
+    logger.error(`Failed to send contact form email: ${error.message}`);
+    res.redirect('/?message=error#contact-faq'); // Redirect on error
+  }
 });
 
 

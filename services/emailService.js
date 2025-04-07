@@ -1,11 +1,11 @@
-const Brevo = require('@getbrevo/brevo');
-
+const Brevo = require('@getbrevo/brevo'); // Reverted to standard import
 // Configure API key authorization: api-key
-const defaultClient = Brevo.ApiClient.instance;
-const apiKey = defaultClient.authentications['api-key'];
-apiKey.apiKey = process.env.BREVO_API_KEY;
-
+// Instantiate the correct API instance first
 const apiInstance = new Brevo.TransactionalEmailsApi();
+
+// Configure API key authorization directly on the instance
+const apiKey = apiInstance.authentications['apiKey']; // Use 'apiKey' as per npm example
+apiKey.apiKey = process.env.BREVO_API_KEY;
 
 /**
  * Sends a transactional email using the Brevo API.
@@ -43,7 +43,8 @@ async function sendTransactionalEmail(options) {
     console.log('Email sent successfully. API called successfully. Returned data: ' + JSON.stringify(data));
     return data;
   } catch (error) {
-    console.error('Error sending email via Brevo:', error.response ? error.response.text : error.message);
+    // Log the full error object for better diagnostics
+    console.error('Error sending email via Brevo:', error);
     // Rethrow or handle the error as needed for the application flow
     throw error;
   }

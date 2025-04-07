@@ -13,8 +13,8 @@ module.exports = {
   // Entry point for CSS processing
   entry: {
     main: './src/input.css', // We will create this file next
-    // Add JS entry points here if needed later, e.g.:
-    // app: './public/js/main.js',
+    // Add JS entry points here
+    contactForm: './src/js/contact-form.js',
   },
   output: {
     path: path.resolve(__dirname, 'dist'),
