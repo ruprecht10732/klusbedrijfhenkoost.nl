@@ -9,6 +9,7 @@
             nameInput: '#name',
             emailInput: '#email',
             messageTextarea: '#message',
+            phoneInput: '#phone', // Added for consistency
             nameError: '#name-error',
             emailError: '#email-error',
             messageError: '#message-error',
@@ -20,14 +21,12 @@
             sendAnotherButton: '#send-another-message' // Added
         },
         classes: {
-            alertSuccess: 'alert-success',
             alertError: 'alert-error',
             inputError: 'input-error',
             textareaError: 'textarea-error',
             buttonDisabled: 'btn-disabled'
         },
         messages: {
-            success: 'Uw bericht is succesvol verzonden! Wij nemen zo spoedig mogelijk contact met u op.',
             errorServer: 'Er is een fout opgetreden bij het verzenden van uw bericht (server error). Probeer het later opnieuw of neem direct contact op.',
             errorNetwork: 'Netwerkfout bij het verzenden. Controleer uw verbinding en probeer het opnieuw.',
             errorValidation: 'Vul alstublieft alle verplichte velden correct in.',
@@ -38,7 +37,6 @@
             email: /^[^\s@]+@[^\s@]+\.[^\s@]+$/
         },
         icons: {
-            success: `<svg xmlns="http://www.w3.org/2000/svg" class="stroke-current shrink-0 h-6 w-6" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>`,
             error: `<svg xmlns="http://www.w3.org/2000/svg" class="stroke-current shrink-0 h-6 w-6" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>`,
             validationSuccess: `<i class="fas fa-check text-success"></i>` // Font Awesome checkmark
         }
@@ -182,12 +180,6 @@
 
     // Setup field validation listeners
     fieldsToValidate.forEach(field => {
-        field.input.addEventListener('blur', () => {
-            const result = validateField(field);
-            updateFieldUI(field, result);
-            checkFormValidity();
-        });
-
         field.input.addEventListener('input', () => {
             // Validate and update UI immediately on input
             const result = validateField(field);
@@ -278,7 +270,7 @@
         // Prefill fields (find inputs again or use existing references)
         const nameInput = fieldsToValidate.find(f => f.id === 'name')?.input;
         const emailInput = fieldsToValidate.find(f => f.id === 'email')?.input;
-        const phoneInput = document.getElementById(config.selectors.phone?.substring(1) || 'phone'); // Get phone input directly if not in validation array
+        const phoneInput = document.getElementById(config.selectors.phoneInput?.substring(1)); // Use config selector
         const messageTextarea = fieldsToValidate.find(f => f.id === 'message')?.input;
 
 
