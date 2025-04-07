@@ -1,12 +1,12 @@
 {{!-- views/partials/index/contact-faq.handlebars --}}
-<section class="py-12 md:py-20 bg-base-100">
+<section class="py-12 md:py-20 bg-[#F5F5DC]">
     <div class="container mx-auto px-4">
         {{!-- Using lg:gap-20 to approximate clamp(3rem, 6vw, 5rem) --}}
         <div class="flex flex-col md:flex-row gap-12 lg:gap-20">
 
             {{!-- Contact Form Column --}}
-            {{!-- Background: bg-base-200 (~#f7f7f7). Padding: p-8 lg:p-12 (~clamp(2rem, 5.18vw, 3rem) clamp(1rem, 5vw, 3.75rem)) --}}
-            <div class="w-full md:w-1/2 bg-base-200 p-8 lg:p-12 rounded-lg">
+            {{!-- Background: bg-[#EAE0C8] (~#f7f7f7). Padding: p-8 lg:p-12 (~clamp(2rem, 5.18vw, 3rem) clamp(1rem, 5vw, 3.75rem)) --}}
+            <div class="w-full md:w-1/2 bg-[#EAE0C8] p-8 lg:p-12 rounded-lg">
                 <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-neutral-focus">Neem Contact Op</h2>
                 {{!-- Placeholder for success/error alert messages --}}
                 <div id="form-status-alert" class="mb-4"></div>
@@ -57,12 +57,12 @@
                 </form>
 
                 <!-- Success Card - Initially Hidden -->
-                <div id="success-card" class="hidden space-y-4 text-center p-6 bg-base-100 rounded-lg border border-success">
+                <div id="success-card" class="hidden space-y-4 text-center p-6 bg-[#F5F5DC] rounded-lg border border-success">
                     {{!-- Optional: Success Icon --}}
                     <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
                     <h3 class="text-xl font-semibold text-success-content">Bericht succesvol verzonden!</h3>
                     <p class="text-base-content/80">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact met u op.</p>
-                    <button id="send-another-message" type="button" class="btn btn-outline btn-primary btn-sm mt-4">Nog een bericht versturen</button>
+                    <button id="send-another-message" type="button" class="btn btn-outline bg-[#A0522D] hover:bg-[#8B4513] btn-sm mt-4">Nog een bericht versturen</button>
                 </div>
             </div>
 
@@ -70,55 +70,24 @@
             <div class="w-full md:w-1/2">
                 <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-neutral-focus">Veelgestelde Vragen</h2>
                 <div class="space-y-0"> {{!-- Spacing controlled by borders --}}
-                    {{!-- FAQ Item 1 --}}
+                    {{#each faqs}}
                     {{!-- Use checkbox for independent toggle. Border: Only bottom border-base-300. Active: border-warning, text-warning, arrow color warning. --}}
                     <div class="collapse collapse-arrow border-b border-base-300 rounded-none focus-within:border-warning group">
                         <input type="checkbox" class="peer absolute opacity-0 inset-0" /> {{!-- Peer for sibling selection --}}
                         {{!-- Title: py-4 (approx clamp(1rem, 2vw, 1.5rem)), px-0, font-bold. Active: text-warning. Arrow active: text-warning (via group/peer) --}}
                         <div class="collapse-title text-lg font-bold py-4 px-0 cursor-pointer group-focus-within:text-warning peer-checked:text-warning group-focus-within:[&amp;::after]:!text-warning peer-checked:[&amp;::after]:!text-warning">
-                            Wat voor soort klussen voeren jullie uit?
+                            {{this.question}}
                         </div>
                         {{!-- Content: pb-4 (approx clamp(1.25rem, 2vw, 1.5rem)), px-0, text-base-content/80 --}}
                         <div class="collapse-content pb-4 px-0 text-base-content/80">
-                            <p>Wij zijn gespecialiseerd in een breed scala aan klussen, van kleine reparaties en onderhoud tot complete renovaties van badkamers, keukens en zolders. Denk hierbij aan timmerwerk, tegelzetten, loodgieterswerk, elektra, schilderwerk en meer.</p>
+                            <p>{{this.answer}}</p>
                         </div>
                     </div>
-
-                    {{!-- FAQ Item 2 --}}
-                    <div class="collapse collapse-arrow border-b border-base-300 rounded-none focus-within:border-warning group">
-                        <input type="checkbox" class="peer absolute opacity-0 inset-0" />
-                        <div class="collapse-title text-lg font-bold py-4 px-0 cursor-pointer group-focus-within:text-warning peer-checked:text-warning group-focus-within:[&amp;::after]:!text-warning peer-checked:[&amp;::after]:!text-warning">
-                            Zijn jullie verzekerd?
-                        </div>
-                        <div class="collapse-content pb-4 px-0 text-base-content/80">
-                            <p>Ja, wij zijn volledig verzekerd tegen eventuele schade die tijdens de werkzaamheden zou kunnen ontstaan. Uw eigendom en onze werkzaamheden zijn gedekt.</p>
-                        </div>
-                    </div>
-
-                    {{!-- FAQ Item 3 --}}
-                    <div class="collapse collapse-arrow border-b border-base-300 rounded-none focus-within:border-warning group">
-                        <input type="checkbox" class="peer absolute opacity-0 inset-0" />
-                        <div class="collapse-title text-lg font-bold py-4 px-0 cursor-pointer group-focus-within:text-warning peer-checked:text-warning group-focus-within:[&amp;::after]:!text-warning peer-checked:[&amp;::after]:!text-warning">
-                           Hoe vraag ik een offerte aan?
-                        </div>
-                        <div class="collapse-content pb-4 px-0 text-base-content/80">
-                            <p>U kunt eenvoudig een offerte aanvragen via het contactformulier op deze pagina, door ons te bellen of een e-mail te sturen. Beschrijf uw project zo gedetailleerd mogelijk, dan nemen wij contact met u op voor een afspraak of een prijsindicatie.</p>
-                        </div>
-                    </div>
-
-                     {{!-- FAQ Item 4 --}}
-                    <div class="collapse collapse-arrow border-b border-base-300 rounded-none focus-within:border-warning group">
-                        <input type="checkbox" class="peer absolute opacity-0 inset-0" />
-                        <div class="collapse-title text-lg font-bold py-4 px-0 cursor-pointer group-focus-within:text-warning peer-checked:text-warning group-focus-within:[&amp;::after]:!text-warning peer-checked:[&amp;::after]:!text-warning">
-                           Wat is jullie werkgebied?
-                        </div>
-                        <div class="collapse-content pb-4 px-0 text-base-content/80">
-                            <p>Ons primaire werkgebied is regio [Uw Regio/Stad], maar we nemen ook projecten aan in omliggende gemeenten. Neem contact op om te bespreken of uw locatie binnen ons werkgebied valt.</p> {{!-- Added placeholder --}}
-                        </div>
-                    </div>
+                    {{/each}}
                 </div>
             </div>
 
         </div>
     </div>
 </section>
+

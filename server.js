@@ -194,42 +194,73 @@ app.use((req, res, next) => {
 });
 
 app.get('/', (req, res) => {
-    // Define Schema.org data
-    const schemaData = {
-      "@context": "https://schema.org",
-      "@type": "HomeAndConstructionBusiness",
-      "name": "Klusbedrijf Henk Oost",
-      "url": process.env.BASE_URL || 'http://localhost:3000/',
-      "logo": `${process.env.BASE_URL || 'http://localhost:3000'}/images/logo.png`,
-      "description": "Klusbedrijf Henk Oost biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in kop van noord-holland. Vraag vandaag nog een offerte aan!",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Soembastraat 46",
-        "addressLocality": "Den Helder",
-        "postalCode": "1782 SP",
-        "addressRegion": "Noord-Holland",
-        "addressCountry": "NL"
+    // Define FAQ data
+    const faqData = [
+      {
+        question: "Wat voor soort klussen voeren jullie uit?",
+        answer: "Wij zijn gespecialiseerd in een breed scala aan klussen, van kleine reparaties en onderhoud tot complete renovaties van badkamers, keukens en zolders. Denk hierbij aan timmerwerk, tegelzetten, loodgieterswerk, elektra, schilderwerk en meer."
       },
-      "telephone": "+31629397687",
-      "areaServed": {
-        "@type": "Place",
-        "name": "kop van noord-holland"
+      {
+        question: "Zijn jullie verzekerd?",
+        answer: "Ja, wij zijn volledig verzekerd tegen eventuele schade die tijdens de werkzaamheden zou kunnen ontstaan. Uw eigendom en onze werkzaamheden zijn gedekt."
       },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday"
-        ],
-        "opens": "08:00",
-        "closes": "19:00"
+      {
+        question: "Hoe vraag ik een offerte aan?",
+        answer: "U kunt eenvoudig een offerte aanvragen via het contactformulier op deze pagina, door ons te bellen of een e-mail te sturen. Beschrijf uw project zo gedetailleerd mogelijk, dan nemen wij contact met u op voor een afspraak of een prijsindicatie."
+      },
+      {
+        question: "Wat is jullie werkgebied?",
+        answer: "Ons primaire werkgebied is regio [Uw Regio/Stad], maar we nemen ook projecten aan in omliggende gemeenten. Neem contact op om te bespreken of uw locatie binnen ons werkgebied valt." // Placeholder kept
       }
+    ];
+
+    // Define combined Schema.org data using @graph
+    const combinedSchema = {
+      "@context": "https://schema.org",
+      "@graph": [
+        // Existing HomeAndConstructionBusiness Schema
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "name": "Klusbedrijf Henk Oost",
+          "url": process.env.BASE_URL || 'http://localhost:3000/',
+          "logo": `${process.env.BASE_URL || 'http://localhost:3000'}/images/logo.png`,
+          "description": "Klusbedrijf Henk Oost biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in kop van noord-holland. Vraag vandaag nog een offerte aan!",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Soembastraat 46",
+            "addressLocality": "Den Helder",
+            "postalCode": "1782 SP",
+            "addressRegion": "Noord-Holland",
+            "addressCountry": "NL"
+          },
+          "telephone": "+31629397687",
+          "areaServed": {
+            "@type": "Place",
+            "name": "kop van noord-holland"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [ "Monday", "Tuesday", "Wednesday", "Thursday", "Friday" ],
+            "opens": "08:00",
+            "closes": "19:00"
+          }
+        },
+        // New FAQPage Schema
+        {
+          "@type": "FAQPage",
+          "mainEntity": faqData.map(item => ({
+            "@type": "Question",
+            "name": item.question,
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": item.answer
+            }
+          }))
+        }
+      ]
     };
 
-    // Define SEO data including the JSON-LD schema
+    // Define SEO data including the combined JSON-LD schema and FAQ data
     const seoData = {
         pageTitle: 'Klusbedrijf Henk Oost | Renovatie &amp; Onderhoud Partner',
         metaDescription: 'Klusbedrijf Henk Oost biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in kop van noord-holland. Vraag vandaag nog een offerte aan!',
@@ -242,8 +273,9 @@ app.get('/', (req, res) => {
         twitterTitle: 'Klusbedrijf Henk Oost - Renovatie & Onderhoud',
         twitterDescription: 'Professionele en betrouwbare klusdiensten in kop van noord-holland.',
         twitterImage: `${process.env.BASE_URL || 'http://localhost:3000'}/images/logo.png`,
-        // Add the stringified JSON-LD schema wrapped in script tags
-        jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(schemaData, null, 2)}</script>` // Pretty print with 2 spaces
+        // Add the stringified combined JSON-LD schema wrapped in script tags
+        jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(combinedSchema, null, 2)}</script>`, // Pretty print with 2 spaces
+        faqs: faqData // Pass the raw FAQ data for Handlebars rendering
     };
 
     res.render('index', seoData); // Pass all data to the template
