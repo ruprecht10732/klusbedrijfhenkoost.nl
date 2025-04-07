@@ -80,6 +80,8 @@ module.exports = {
       minimizer: {
         implementation: ImageMinimizerPlugin.sharpMinify,
         options: {
+          rotate: true, // Automatically rotate based on EXIF
+
           encodeOptions: {
             jpeg: { quality: 75 },
             png: { quality: 75 },
@@ -95,6 +97,8 @@ module.exports = {
           filename: "[path][name].webp",
           options: {
             encodeOptions: { webp: { quality: 75 } },
+            rotate: true, // Automatically rotate based on EXIF
+
           },
         },
       ],
