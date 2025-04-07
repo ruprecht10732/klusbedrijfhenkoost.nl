@@ -66,7 +66,7 @@ module.exports = {
     new CopyPlugin({
       patterns: [
         {
-          from: 'public/images', // Source directory
+          from: 'temp/images', // Source directory (preprocessed images)
           to: 'images/[name][ext]', // Destination directory within dist/, keeping original name
           noErrorOnMissing: true, // Don't throw error if public/images doesn't exist
           globOptions: {
@@ -80,7 +80,7 @@ module.exports = {
       minimizer: {
         implementation: ImageMinimizerPlugin.sharpMinify,
         options: {
-          rotate: true, // Automatically rotate based on EXIF
+
 
           encodeOptions: {
             jpeg: { quality: 75 },
@@ -93,12 +93,11 @@ module.exports = {
         {
           preset: "webp",
           type: "asset",
-          implementation: ImageMinimizerPlugin.sharpGenerate,
+          implementation: ImageMinimizerPlugin.imageminGenerate, // Use imagemin
           filename: "[path][name].webp",
           options: {
-            encodeOptions: { webp: { quality: 75 } },
-            rotate: true, // Automatically rotate based on EXIF
-
+            // Options for imagemin-webp: https://github.com/imagemin/imagemin-webp#api
+            plugins: [['imagemin-webp', { quality: 75 }]], // Pass imagemin-webp plugin
           },
         },
       ],

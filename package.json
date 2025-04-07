@@ -6,7 +6,9 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
-    "build": "webpack --mode production",
+    "preprocess:images": "node scripts/preprocess-images.js",
+
+    "build": "npm run preprocess:images && webpack --mode production",
     "start": "npm run build && cross-env NODE_ENV=production node server.js"
   },
   "keywords": [],
@@ -31,6 +33,8 @@
     "css-minimizer-webpack-plugin": "^7.0.2",
     "daisyui": "^5.0.12",
     "image-minimizer-webpack-plugin": "^4.1.3",
+    "imagemin": "^9.0.1",
+    "imagemin-webp": "^8.0.0",
     "mini-css-extract-plugin": "^2.9.2",
     "nodemon": "^3.1.9",
     "postcss": "^8.5.3",

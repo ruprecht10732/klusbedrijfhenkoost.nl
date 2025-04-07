@@ -35,3 +35,6 @@ coverage/
 # Temporary files
 *.tmp
 .cache/
+
+# Temporary directory for preprocessed images
+temp/
