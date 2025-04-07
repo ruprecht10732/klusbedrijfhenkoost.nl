@@ -261,7 +261,7 @@ app.post('/contact', async (req, res) => {
     return res.redirect('/?message=error#contact-faq');
   }
 
-  const recipientEmail = process.env.CONTACT_FORM_RECIPIENT || 'oostrobin@protonmail.com'; // Default recipient if not set in .env
+  const recipientEmail = process.env.CONTACT_FORM_RECIPIENT || 'info@klusbedrijfhenkoost.nl'; // Default recipient if not set in .env
   const senderEmail = process.env.EMAIL_SENDER_ADDRESS || 'info@klusbedrijfhenkoost.nl'; // Default sender if not set in .env
   const senderName = process.env.EMAIL_SENDER_NAME || 'Klusbedrijf Contact Form';
 
