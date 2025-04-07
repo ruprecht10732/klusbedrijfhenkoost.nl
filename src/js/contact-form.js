@@ -15,7 +15,9 @@
             nameSuccessIcon: '#name-success-icon',
             emailSuccessIcon: '#email-success-icon',
             messageSuccessIcon: '#message-success-icon',
-            submitButton: 'button[type="submit"]'
+            submitButton: 'button[type="submit"]',
+            successCard: '#success-card', // Added
+            sendAnotherButton: '#send-another-message' // Added
         },
         classes: {
             alertSuccess: 'alert-success',
@@ -46,10 +48,19 @@
     const form = document.querySelector(config.selectors.form);
     const statusAlertDiv = document.getElementById(config.selectors.statusAlert.substring(1)); // getElementById doesn't need #
     const submitButton = form ? form.querySelector(config.selectors.submitButton) : null;
+    const successCard = document.querySelector(config.selectors.successCard); // Added
+    const sendAnotherButton = successCard ? successCard.querySelector(config.selectors.sendAnotherButton) : null; // Added
     let originalButtonText = ''; // Variable to store original button text
+    let submittedData = { name: '', email: '', phone: '' }; // Added: Store submitted data
 
-    if (!form || !submitButton || !statusAlertDiv) {
-        console.error("Required contact form elements not found. Form ID:", config.selectors.form, "Submit Button Selector:", config.selectors.submitButton, "Status Alert ID:", config.selectors.statusAlert);
+    if (!form || !submitButton || !statusAlertDiv || !successCard || !sendAnotherButton) {
+        console.error("Required contact form elements not found. Check IDs/Selectors:", {
+            form: !!form,
+            submitButton: !!submitButton,
+            statusAlertDiv: !!statusAlertDiv,
+            successCard: !!successCard,
+            sendAnotherButton: !!sendAnotherButton
+        });
         return; // Stop execution if essential elements are missing
     } else {
         originalButtonText = submitButton.textContent || 'Verstuur Bericht'; // Store original text or default
@@ -71,16 +82,23 @@
         }
     };
 
-    const displayAlert = (type, message) => {
-        const alertClass = type === 'success' ? config.classes.alertSuccess : config.classes.alertError;
-        const svg = type === 'success' ? config.icons.success : config.icons.error;
-        statusAlertDiv.innerHTML = `
-            <div role="alert" class="alert ${alertClass}">
-                ${svg}
-                <span>${message}</span>
-            </div>
-        `;
-        statusAlertDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    const displayAlert = (type, message) => { // Only used for errors now
+        if (type === 'error') {
+            const alertClass = config.classes.alertError;
+            const svg = config.icons.error;
+            statusAlertDiv.innerHTML = `
+                <div role="alert" class="alert ${alertClass}">
+                    ${svg}
+                    <span>${message}</span>
+                </div>
+            `;
+            // Ensure form is visible and success card is hidden on error
+            form.classList.remove('hidden');
+            successCard.classList.add('hidden');
+            statusAlertDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+             statusAlertDiv.innerHTML = ''; // Clear alert div if not an error
+        }
     };
 
     const updateFieldUI = (fieldConfig, validationResult) => {
@@ -156,11 +174,9 @@
     const urlParams = new URLSearchParams(window.location.search);
     const messageStatus = urlParams.get('message');
 
-    if (messageStatus === 'success') {
-        displayAlert('success', config.messages.success);
-        cleanUrlParams();
-    } else if (messageStatus === 'error') {
-        displayAlert('error', config.messages.errorServer);
+    // Remove URL param handling for success, now handled by JS success card
+    if (messageStatus === 'error') {
+        displayAlert('error', config.messages.errorServer); // Keep error handling from URL
         cleanUrlParams();
     }
 
@@ -219,9 +235,20 @@
             });
 
             if (response.ok) {
-                displayAlert('success', config.messages.success);
-                form.reset();
-                clearValidationStates(); // Resets field states and button
+                // Store submitted data before resetting
+                submittedData.name = formData.get('name') || '';
+                submittedData.email = formData.get('email') || '';
+                submittedData.phone = formData.get('phone') || '';
+
+                form.reset(); // Clear the form fields
+                clearValidationStates(); // Clear validation styles and icons
+                statusAlertDiv.innerHTML = ''; // Clear any previous error alerts
+
+                // Hide form, show success card
+                form.classList.add('hidden');
+                successCard.classList.remove('hidden');
+                successCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
             } else {
                 let serverErrorMsg = config.messages.errorServer;
                 try {
@@ -229,12 +256,12 @@
                     if (errorData && errorData.message) serverErrorMsg = errorData.message;
                 } catch (e) { /* Ignore parsing error, use default message */ }
                 console.error('Server responded with error:', response.status, response.statusText);
-                displayAlert('error', serverErrorMsg);
+                displayAlert('error', serverErrorMsg); // Display error in the alert div
             }
 
         } catch (error) {
             console.error('Fetch error:', error);
-            displayAlert('error', config.messages.errorNetwork);
+            displayAlert('error', config.messages.errorNetwork); // Display error in the alert div
         } finally {
              // Always remove loading state as the fetch operation is complete.
              setLoadingState(false);
@@ -242,5 +269,28 @@
             checkFormValidity();
         }
     });
+
+    // Listener for "Send Another Message" button
+    sendAnotherButton.addEventListener('click', () => {
+        successCard.classList.add('hidden');
+        form.classList.remove('hidden');
+
+        // Prefill fields (find inputs again or use existing references)
+        const nameInput = fieldsToValidate.find(f => f.id === 'name')?.input;
+        const emailInput = fieldsToValidate.find(f => f.id === 'email')?.input;
+        const phoneInput = document.getElementById(config.selectors.phone?.substring(1) || 'phone'); // Get phone input directly if not in validation array
+        const messageTextarea = fieldsToValidate.find(f => f.id === 'message')?.input;
+
+
+        if (nameInput) nameInput.value = submittedData.name;
+        if (emailInput) emailInput.value = submittedData.email;
+        if (phoneInput) phoneInput.value = submittedData.phone;
+        if (messageTextarea) messageTextarea.value = ''; // Clear message field
+
+        clearValidationStates(); // Reset UI feedback
+        checkFormValidity(); // Update button state
+        form.scrollIntoView({ behavior: 'smooth', block: 'start' }); // Scroll form into view
+    });
+
 
 })(); // End IIFE
