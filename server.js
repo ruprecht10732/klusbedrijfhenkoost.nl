@@ -4,9 +4,9 @@ const express = require('express');
 const exphbs = require('express-handlebars');
 const helmet = require('helmet');
 const winston = require('winston');
-const fs = require('fs');
-const path = require('path');
-const Handlebars = require('handlebars'); // Import Handlebars itself
+const fs = require('fs'); // Already here, ensure used for template
+const path = require('path'); // Already here, ensure used for template
+const Handlebars = require('handlebars'); // Already here, ensure used for template
 const { sendTransactionalEmail } = require('./services/emailService');
 
 const app = express();
@@ -265,18 +265,38 @@ app.post('/contact', async (req, res) => {
   const senderEmail = process.env.EMAIL_SENDER_ADDRESS || 'info@klusbedrijfhenkoost.nl'; // Default sender if not set in .env
   const senderName = process.env.EMAIL_SENDER_NAME || 'Klusbedrijf Contact Form';
 
+  // --- Prepare and Render Email Template ---
+  let renderedHtmlContent = ''; // Default empty content
+  try {
+    const logoUrl = (process.env.BASE_URL || `http://localhost:${PORT}`) + '/images/logo.png'; // Construct absolute logo URL
+    const templateSource = fs.readFileSync(path.join(__dirname, 'views', 'emails', 'contact-submission.handlebars'), 'utf8');
+    const template = Handlebars.compile(templateSource);
+    const templateData = {
+        name,
+        email,
+        phone: phone || 'Niet opgegeven', // Handle optional phone
+        message: message.replace(/\n/g, '<br>'), // Replace newlines for HTML
+        logoUrl
+    };
+    renderedHtmlContent = template(templateData);
+  } catch (templateError) {
+      logger.error(`Failed to read or render email template: ${templateError.message}`);
+      // Fallback to plain text or basic HTML if template fails
+      renderedHtmlContent = `
+        <h1>Nieuw Bericht via Contactformulier</h1>
+        <p><strong>Naam:</strong> ${name}</p>
+        <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Telefoon:</strong> ${phone || 'Niet opgegeven'}</p>
+        <hr><p><strong>Bericht:</strong></p><p>${message.replace(/\n/g, '<br>')}</p>
+        <p>--- Email template failed to render ---</p>
+      `;
+  }
+  // --- End Template Rendering ---
+
   const emailOptions = {
     to: [{ email: recipientEmail }],
     subject: `Nieuw contactformulier bericht van ${name}`,
-    htmlContent: `
-      <h1>Nieuw Bericht via Contactformulier</h1>
-      <p><strong>Naam:</strong> ${name}</p>
-      <p><strong>Email:</strong> ${email}</p>
-      <p><strong>Telefoon:</strong> ${phone || 'Niet opgegeven'}</p>
-      <hr>
-      <p><strong>Bericht:</strong></p>
-      <p>${message.replace(/\n/g, '<br>')}</p> 
-    `,
+    htmlContent: renderedHtmlContent, // Use rendered HTML
     sender: { name: senderName, email: senderEmail },
     replyTo: { name: name, email: email }, // Set reply-to to the submitter's email
   };

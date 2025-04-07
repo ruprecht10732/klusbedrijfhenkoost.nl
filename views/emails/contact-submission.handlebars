@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nieuw Contactformulier Bericht</title>
+    {{!-- Basic styles for email clients that might support <style> --}}
+    <style>
+        body { margin: 0; padding: 0; background-color: #f4f4f4; }
+        table { border-collapse: collapse; width: 100%; }
+        td, th { padding: 0; }
+        img { border: 0; display: block; max-width: 100%; }
+        p { margin: 0 0 1em 0; }
+    </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f4f4; font-family: sans-serif;">
+    <table role="presentation" style="width: 100%; border-collapse: collapse; background-color: #f4f4f4;" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td align="center" style="padding: 20px 0;">
+                {{!-- Main content table --}}
+                <table role="presentation" style="width: 90%; max-width: 600px; border-collapse: collapse; border: 1px solid #cccccc; background-color: #ffffff;" cellpadding="0" cellspacing="0" border="0">
+                    {{!-- Logo Row --}}
+                    <tr>
+                        <td align="center" style="padding: 20px 0 10px 0;">
+                            {{#if logoUrl}}
+                            <img src="{{logoUrl}}" alt="Klusbedrijf Henk Oost Logo" width="150" style="display: block; width: 150px; max-width: 80%;">
+                            {{/if}}
+                        </td>
+                    </tr>
+                    {{!-- Header Row --}}
+                    <tr>
+                        <td style="background-color: #ffba43; padding: 15px 20px; text-align: center;">
+                            <h1 style="margin: 0; color: #000000; font-size: 20px; font-weight: bold;">Nieuw Contactformulier Bericht</h1>
+                        </td>
+                    </tr>
+                    {{!-- Content Row --}}
+                    <tr>
+                        <td style="padding: 30px 25px 30px 25px; font-size: 14px; line-height: 1.6; color: #333333;">
+                            <p style="margin: 0 0 15px 0;">U heeft een nieuw bericht ontvangen via het contactformulier:</p>
+                            <hr style="border: none; border-top: 1px solid #eeeeee; margin: 15px 0;">
+                            <p style="margin: 0 0 10px 0;"><strong>Naam:</strong> {{name}}</p>
+                            <p style="margin: 0 0 10px 0;"><strong>Email:</strong> <a href="mailto:{{email}}" style="color: #000000; text-decoration: underline;">{{email}}</a></p>
+                            <p style="margin: 0 0 10px 0;"><strong>Telefoon:</strong> {{phone}}</p>
+                            <hr style="border: none; border-top: 1px solid #eeeeee; margin: 15px 0;">
+                            <p style="margin: 0 0 10px 0;"><strong>Bericht:</strong></p>
+                            {{!-- Use triple braces for raw HTML from message --}}
+                            <p style="margin: 0;">{{{message}}}</p> 
+                            <hr style="border: none; border-top: 1px solid #eeeeee; margin: 15px 0;">
+                        </td>
+                    </tr>
+                    {{!-- Footer Row --}}
+                    <tr>
+                        <td style="background-color: #eeeeee; padding: 15px 20px; text-align: center; font-size: 12px; color: #666666;">
+                            <p style="margin: 0;">Klusbedrijf Henk Oost</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
