@@ -1,47 +1,58 @@
-<footer class="relative text-white overflow-hidden pt-16 pb-8 bg-[#0F0F0D]">
-  <!-- Decorative top border -->
-  <!-- Back to top button -->
-  <button aria-label="Scroll to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="absolute right-4 bottom-4 md:right-8 md:bottom-8 bg-gray-200 hover:bg-gray-300 border border-gray-400 hover:border-gray-500 rounded-full p-3 transition-all duration-300 group z-20">
-    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-800 group-hover:-translate-y-1 transition-all duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+<footer class="relative text-white overflow-hidden pt-16 pb-8 bg-black"> <!-- Style Guide: Dark background -->
+  <!-- Decorative top border using primary accent -->
+  <div class="absolute top-0 left-0 right-0 h-1 bg-warning"></div>
+
+  <!-- Back to top button - Styled for dark theme -->
+  <button aria-label="Scroll to top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+          class="absolute right-4 bottom-4 md:right-8 md:bottom-8 bg-gray-800 hover:bg-gray-700 rounded-full p-3 transition-all duration-300 group z-20 border border-gray-700 shadow-md"> <!-- Adjusted style -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white group-hover:-translate-y-0.5 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <!-- Adjusted icon color/animation -->
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" /> <!-- Simplified Up Arrow -->
     </svg>
   </button>
-<div class="container mx-auto px-4 relative z-20">
+
+  <!-- Style Guide: Container -->
+  <div class="container mx-auto px-4 sm:px-6 relative z-10">
 
     <!-- Top Row: Company Info + Links + Newsletter -->
     <div class="flex flex-wrap -mx-4 mb-12">
+
       <!-- Company Info -->
       <div class="w-full md:w-1/2 lg:w-1/3 px-4 mb-8 lg:mb-0">
-         <h2 class="text-2xl font-bold mb-4">Klusbedrijf Henk Oost</h2>
+         <!-- Style Guide: Subheading style -->
+         <h2 class="text-xl md:text-2xl font-semibold mb-4 text-white">Klusbedrijf Henk Oost</h2> <!-- Adjusted size/weight -->
+         <!-- Style Guide: Small text style -->
          <div class="space-y-2 text-sm text-gray-300">
-            <div class="flex items-start">
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 mt-1 text-gray-300 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <div class="flex items-start gap-2"> <!-- Use gap -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mt-1 text-gray-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <!-- Icon color -->
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
               <p>Soembastraat 46, 1782SP Den Helder</p>
             </div>
-            <div class="flex items-start">
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 mt-1 text-gray-300 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <div class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mt-1 text-gray-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
               </svg>
               <p>KVK: 37129852</p>
             </div>
-            <div class="flex items-start">
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 mt-1 text-gray-300 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <div class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mt-1 text-gray-400 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
               <p>+31 629397687</p>
             </div>
          </div>
-         <div class="mt-4 flex flex-col sm:flex-row gap-3">
-             <a href="/contact" class="btn bg-[#A04037] hover:bg-[#8B4513] gap-2 text-white font-semibold">
+         <!-- Footer Buttons -->
+         <div class="mt-6 flex flex-col sm:flex-row gap-3">
+              <!-- Style Guide: Outline Button (Dark Theme) -->
+             <a href="/contact" class="btn btn-outline border-warning text-warning hover:bg-warning hover:text-black hover:border-warning gap-2 font-semibold transition-colors duration-300"> <!-- Adjusted style -->
                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                </svg>
                Neem contact op
              </a>
-             <a href="https://wa.me/31629397687" class="btn bg-[#556B2F] hover:bg-[#4A5C28] gap-2 text-[#FFF8DC]">
+              <!-- Style Guide: WhatsApp Brand Button (Dark Theme) -->
+             <a href="https://wa.me/31629397687" target="_blank" rel="noopener noreferrer" class="btn bg-green-600 hover:bg-green-700 gap-2 text-white font-semibold border-none transition-colors duration-300"> <!-- Kept brand color -->
                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"> <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/> </svg>
                WhatsApp direct
              </a>
@@ -50,34 +61,37 @@
 
       <!-- Quick Links -->
       <div class="w-full md:w-1/4 lg:w-1/6 px-4 mb-8 md:mb-0">
-        <h3 class="text-lg font-semibold mb-4">Snelle Links</h3>
+        <!-- Style Guide: Subheading Style -->
+        <h3 class="text-lg font-semibold mb-4 text-white">Snelle Links</h3>
         <ul class="space-y-2">
+           <!-- Style Guide: Link styling -->
           <li><a href="/" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm">Home</a></li>
           <li><a href="/diensten" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm">Diensten</a></li>
-          <li><a href="/over-ons" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm">Over Ons</a></li> {{!-- Assuming /over-ons exists --}}
+          <li><a href="/over-ons" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm">Over Ons</a></li>
           <li><a href="/contact" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm">Contact</a></li>
           <li><a href="/werkgebied" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm">Werkgebied</a></li>
         </ul>
       </div>
 
-      <!-- Werkgebied Links (Simplified) -->
+      <!-- Werkgebied Links -->
       <div class="w-full md:w-1/4 lg:w-1/6 px-4 mb-8 md:mb-0">
-         <h3 class="text-lg font-semibold mb-4">Werkgebied</h3>
+         <h3 class="text-lg font-semibold mb-4 text-white">Werkgebied</h3>
          <ul class="space-y-2">
            <li><a href="/diensten#den-helder" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm">Den Helder & Regio</a></li>
            <li><a href="/diensten#schagen" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm">Schagen & Regio</a></li>
            <li><a href="/diensten#anna-paulowna" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm">Hollands Kroon</a></li>
-           <li><a href="/werkgebied" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm font-medium mt-2">Alle locaties...</a></li>
+           <li><a href="/werkgebied" class="text-gray-300 hover:text-white transition-colors duration-200 text-sm font-medium mt-2 inline-block">Alle locaties...</a></li> <!-- Use inline-block for mt -->
          </ul>
       </div>
 
        <!-- Newsletter -->
        <div class="w-full lg:w-1/3 px-4">
-          <h3 class="text-lg font-semibold mb-4">Nieuwsbrief</h3>
+          <h3 class="text-lg font-semibold mb-4 text-white">Nieuwsbrief</h3>
           <p class="text-sm text-gray-300 mb-3">Ontvang updates en aanbiedingen.</p>
+          <!-- Style Guide: Dark theme form styles -->
           <form class="flex flex-col sm:flex-row gap-2">
-             <input type="email" placeholder="Uw e-mailadres" class="px-4 py-2 bg-gray-200 border border-gray-700 focus:border-warning/60 rounded-lg text-gray-800 placeholder:text-gray-600 outline-none transition-all duration-300 flex-grow text-sm" required />
-             <button type="submit" class="bg-gray-200 text-gray-800 py-1 px-3 border border-gray-400 rounded font-semibold hover:bg-gray-300 focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2 active:bg-gray-400 disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-150 ease-in-out text-sm">
+             <input type="email" placeholder="Uw e-mailadres" class="input input-bordered input-sm w-full flex-grow bg-gray-800 border-gray-700 text-gray-200 placeholder:text-gray-500 focus:border-warning focus:ring-warning focus:ring-1" required /> <!-- Adjusted style -->
+             <button type="submit" class="btn btn-sm bg-gray-700 hover:bg-gray-600 text-white border-none"> <!-- Adjusted style -->
                Aanmelden
              </button>
            </form>
@@ -85,9 +99,10 @@
     </div>
 
     <!-- Middle Row: Legal + Social -->
-    <div class="flex flex-wrap -mx-4 mb-10 pt-10 items-center">
+    <div class="flex flex-wrap -mx-4 mb-10 pt-10 border-t border-gray-800 items-center"> <!-- Added border -->
       <!-- Legal Links -->
       <div class="w-full md:w-1/2 px-4 mb-4 md:mb-0 text-center md:text-left">
+        <!-- Style Guide: Small Text Style -->
         <ul class="flex flex-wrap justify-center md:justify-start gap-x-4 gap-y-2">
           <li><a href="/privacybeleid" class="text-xs text-gray-400 hover:text-white hover:underline">Privacybeleid</a></li>
           <li><a href="/algemene-voorwaarden" class="text-xs text-gray-400 hover:text-white hover:underline">Algemene Voorwaarden</a></li>
@@ -97,6 +112,7 @@
 
       <!-- Social Links -->
       <div class="w-full md:w-1/2 px-4 text-center md:text-right">
+        <!-- Style Guide: Link styling -->
         <ul class="flex justify-center md:justify-end gap-4">
           <li><a href="#" aria-label="Facebook" class="text-gray-400 hover:text-white transition-colors duration-200">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="fill-current"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
@@ -115,19 +131,11 @@
     </div>
 
     <!-- Bottom Row: Copyright -->
-    <div class="text-center text-xs text-[#EAE0C8]">
-       <p class="text-gray-400">Copyright © {{year}} Klusbedrijf Henk Oost - Alle rechten voorbehouden.</p>
-       <p class="mt-1">Website door <a href="#" class="text-gray-100 hover:text-white hover:underline">MadebyRobin.nl</a></p>
+    <!-- Style Guide: Small Text Style -->
+    <div class="text-center text-xs text-gray-400"> <!-- Adjusted text color -->
+       <p>Copyright © {{year}} Klusbedrijf Henk Oost - Alle rechten voorbehouden.</p>
+       <p class="mt-1">Website door <a href="#" class="text-gray-300 hover:text-white hover:underline">MadebyRobin.nl</a></p> <!-- Adjusted text color -->
     </div>
 
   </div>
 </footer>
-
-
-
-
-
-
-
-
-

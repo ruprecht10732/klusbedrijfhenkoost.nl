@@ -1,19 +1,32 @@
-<div class="bg-[#EDECE4]" style="background-image: url('/images/dhskyline.png'); background-repeat: repeat-x; background-position: bottom;">
-  <div class="hero min-h-[600px] pb-90">
-    <div class="hero-content text-center">
-      <div class="w-full max-w-5xl p-2">
-        <div class="space-y-8 p-8 text-[#FFF8DC]">
-          <h2 class="text-5xl md:text-6xl xl:text-7xl text-black tracking-tight leading-tight">
+<!-- CTA Section with Stats (Aligned) -->
+<!-- Style Guide: Using dark background (bg-gray-900) for contrast, adjust if a different theme is intended -->
+<div class="bg-gray-900 relative"> <!-- Adjusted position/size -->
+
+  <!-- Style Guide: Hero structure okay, adjust padding. Add overlay for text readability over image -->
+  <div class="hero min-h-[600px] pt-16 md:pt-24 pb-48 md:pb-56 relative"> <!-- Added top padding, increased bottom padding for skyline -->
+    <!-- Dark Overlay for contrast -->
+    <div class="absolute inset-0 bg-gradient-to-t from-gray-900/30 via-gray-900/80 to-gray-900/90 z-0"></div>
+
+    <!-- Style Guide: Container, Relative for Z-index -->
+    <div class="hero-content text-center relative z-10">
+      <div class="w-full max-w-4xl mx-auto px-4 sm:px-6"> <!-- Adjusted max-width and padding -->
+        <div class="space-y-8">
+
+          <!-- Style Guide: Main Heading Style -->
+          <h2 class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight text-white"> <!-- Adjusted text color -->
             Ontvang Snel een Gratis Offerte voor uw Bouw- of Kluswerk
           </h2>
-          
-          <p class="text-xl md:text-2xl font-medium max-w-3xl mx-auto text-black">
+
+           <!-- Style Guide: Body Text Style -->
+          <p class="text-lg md:text-xl font-medium max-w-3xl mx-auto text-gray-300"> <!-- Adjusted text color -->
             Benieuwd naar de kosten voor uw project? Laat uw gegevens achter en wij bezorgen u spoedig een heldere, vrijblijvende offerte op maat.
           </p>
 
+          <!-- CTA Button -->
           <div class="pt-6">
+             <!-- Style Guide: Primary CTA Button Style -->
             <a href="/contact"
-              class="btn btn-lg bg-[#A04037] text-white hover:bg-[#A04037] hover:text-white px-12 transform hover:scale-105 transition-transform duration-300 group gap-2 font-semibold">
+              class="btn btn-lg bg-warning text-black hover:bg-black/90 hover:text-warning hover:scale-105 transition-all duration-300 group gap-2 font-semibold text-lg border-none px-8"> <!-- Applied primary style, removed custom px -->
               Vraag Gratis Offerte Aan
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"
                    class="w-6 h-6 group-hover:translate-x-1 transition-transform duration-300">
@@ -22,20 +35,31 @@
             </a>
           </div>
 
-          <div class="grid grid-cols-3 gap-4 mt-12 stats stats-vertical lg:stats-horizontal   text-[#000000]">
-            <div class="stat bg-[#ffffff]">
-              <div class="stat-title text-[#000000]/80">Projecten Voltooid</div>
-              <div class="stat-value">500+</div>
-            </div>
-            <div class="stat bg-[#ffffff]">
-              <div class="stat-title text-[#000000]/80">Tevreden Klanten</div>
-              <div class="stat-value">100%</div>
-            </div>
-            <div class="stat bg-[#ffffff]">
-              <div class="stat-title text-[#000000]/80">Jaren Ervaring</div>
-              <div class="stat-value">25+</div>
+          <!-- Stats Section - Restyled to match guide -->
+          <div class="pt-12">
+             <!-- Style Guide: Grid Layout, Gap -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
+                <!-- Stat Item 1 -->
+                 <!-- Style Guide: Card-like styling, background, rounded, shadow -->
+                <div class="p-6 bg-white/10 backdrop-blur-sm rounded-lg shadow-md text-center">
+                     <!-- Style Guide: Small Text Style -->
+                    <div class="text-sm font-semibold uppercase tracking-wider text-white/80 mb-1">Projecten Voltooid</div>
+                     <!-- Style Guide: Large, Bold Text (custom size or reuse heading scale) -->
+                    <div class="text-4xl font-bold text-warning">500+</div>
+                </div>
+                 <!-- Stat Item 2 -->
+                <div class="p-6 bg-white/10 backdrop-blur-sm rounded-lg shadow-md text-center">
+                    <div class="text-sm font-semibold uppercase tracking-wider text-white/80 mb-1">Tevreden Klanten</div>
+                    <div class="text-4xl font-bold text-warning">100%</div>
+                </div>
+                <!-- Stat Item 3 -->
+                <div class="p-6 bg-white/10 backdrop-blur-sm rounded-lg shadow-md text-center">
+                    <div class="text-sm font-semibold uppercase tracking-wider text-white/80 mb-1">Jaren Ervaring</div>
+                    <div class="text-4xl font-bold text-warning">25+</div>
+                </div>
             </div>
           </div>
+
         </div>
       </div>
     </div>
