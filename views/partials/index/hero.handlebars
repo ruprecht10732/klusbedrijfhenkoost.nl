@@ -1,15 +1,17 @@
-<section class="hero relative min-h-screen bg-white" aria-label="Introduction">
-  
+<section class="hero relative min-h-screen bg-gradient-to-br from-white via-gray-50 to-warning/10" aria-label="Introduction">
+  <!-- Optional Subtle Grid Pattern Overlay -->
+  <!-- <div class="absolute inset-0 bg-grid-pattern opacity-5 z-0"></div> -->
 
-  <div class="container mx-auto px-6 relative">
-    <div class="flex flex-col lg:flex-row items-center justify-between min-h-screen py-12 md:py-20 gap-16">
+  <div class="container mx-auto px-6 relative z-10"> <!-- Added z-10 to ensure content is above potential background pattern -->
+    <div class="flex flex-col lg:flex-row items-center justify-between min-h-screen py-12 md:py-20 gap-12 lg:gap-16"> <!-- Adjusted gap -->
+
       <!-- Content Section -->
-      <div class="flex-1 text-left space-y-6 relative z-10 max-w-2xl">
+      <div class="flex-1 text-left space-y-6 max-w-2xl">
         <!-- Social Proof Kicker -->
         <div class="flex items-center gap-3 py-2 w-fit">
-          <!-- DaisyUI Rating Component -->
-          <div class="rating rating-sm rating-half mr-2"> <!-- Added mr-2 for spacing -->
-            <input type="radio" name="rating-9" class="rating-hidden" /> <!-- Hidden dummy input -->
+          <!-- DaisyUI Rating Component (Already aligned with yellow) -->
+          <div class="rating rating-sm rating-half mr-2">
+            <input type="radio" name="rating-9" class="rating-hidden" />
             <input type="radio" name="rating-9" class="mask mask-star-2 mask-half-1 bg-warning" />
             <input type="radio" name="rating-9" class="mask mask-star-2 mask-half-2 bg-warning" />
             <input type="radio" name="rating-9" class="mask mask-star-2 mask-half-1 bg-warning" />
@@ -18,68 +20,77 @@
             <input type="radio" name="rating-9" class="mask mask-star-2 mask-half-2 bg-warning" />
             <input type="radio" name="rating-9" class="mask mask-star-2 mask-half-1 bg-warning" />
             <input type="radio" name="rating-9" class="mask mask-star-2 mask-half-2 bg-warning" />
-            <input type="radio" name="rating-9" class="mask mask-star-2 mask-half-1 bg-warning" checked /> <!-- 4.5 stars -->
+            <input type="radio" name="rating-9" class="mask mask-star-2 mask-half-1 bg-warning" checked />
             <input type="radio" name="rating-9" class="mask mask-star-2 mask-half-2 bg-warning" />
           </div>
-          <p class="text-sm font-medium text-[#555555]">
+          <!-- Small Text Style -->
+          <p class="text-sm font-medium text-gray-600"> <!-- Changed text color -->
             <span class="text-black font-bold">4.9/5</span> van 200+ tevreden klanten
           </p>
         </div>
 
+        <!-- Headlines & Paragraph -->
         <div class="space-y-4">
-          <h1 class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-[1.1] animate-fade-in">
-            <span class="text-black">
-              Verhoog de Waarde van Uw Woning met Professionele Kozijnen
-            </span>
+          <!-- Main Heading Style -->
+          <h1 class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight text-black animate-fade-in">
+            Verhoog de Waarde van Uw Woning met Professionele Kozijnen
+            <!-- Example of yellow highlight if needed on a specific word: -->
+            <!-- met <span class="text-warning">Professionele</span> Kozijnen -->
           </h1>
 
-          <p class="text-xl md:text-2xl font-medium text-[#555555] animate-fade-in-delay max-w-3xl">
+          <!-- Body Text Style (adjusted size and color) -->
+          <p class="text-lg md:text-xl font-medium text-gray-700 animate-fade-in-delay max-w-3xl"> <!-- Changed text size/color -->
             Vakkundige timmerlieden met 20+ jaar ervaring in het plaatsen en renoveren van houten kozijnen. Energiezuiniger wonen met behoud van authentieke uitstraling.
           </p>
         </div>
-        
-        <!-- Feature Pills -->
+
+        <!-- Feature Tags (Aligned with Style Guide) -->
         <div class="flex flex-wrap gap-3 mt-8 animate-fade-in-delay-2">
-          <div class="feature-tag flex items-center gap-2">
-            <i class="fas fa-award w-4 h-4 text-[#A04037]"></i>
-            <span>10 Jaar Garantie</span>
+           <!-- Custom .feature-tag implementation -->
+          <div class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow">
+            <i class="fas fa-award w-4 h-4 text-warning"></i> <!-- Icon color: warning -->
+            <span class="text-xs font-bold uppercase tracking-wider text-gray-900">10 Jaar Garantie</span> <!-- Typography: small, bold, uppercase -->
           </div>
-          <div class="feature-tag flex items-center gap-2">
-            <i class="fas fa-clipboard-check w-4 h-4 text-[#A04037]"></i>
-            <span>Gratis Inspectie</span>
+          <div class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow">
+            <i class="fas fa-clipboard-check w-4 h-4 text-warning"></i>
+            <span class="text-xs font-bold uppercase tracking-wider text-gray-900">Gratis Inspectie</span>
           </div>
-          <div class="feature-tag flex items-center gap-2">
-            <i class="fas fa-leaf w-4 h-4 text-[#A04037]"></i>
-            <span>Tot 30% Energiezuiniger</span>
+          <div class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow">
+            <i class="fas fa-leaf w-4 h-4 text-warning"></i>
+            <span class="text-xs font-bold uppercase tracking-wider text-gray-900">Tot 30% Energiezuiniger</span>
           </div>
         </div>
 
-        <!-- CTA Section -->
-        <div class="flex items-center gap-4 mt-10">
-          <a href="#contact" class="btn btn-lg bg-[#A04037] hover:bg-[#8B4513] gap-2 font-semibold text-white">
+        <!-- CTA Section (Aligned with Style Guide) -->
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 mt-10"> <!-- Stack on small screens -->
+          <!-- Button Style & Interactive State -->
+          <a href="#contact" class="btn btn-lg bg-warning hover:bg-black/90 hover:text-warning text-black gap-2 font-semibold text-lg hover:scale-105 transition-all duration-300 flex-shrink-0"> <!-- Changed colors, added hover, scale, transition -->
             Ontvang Gratis Advies
             <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </a>
-          <span class="text-sm text-[#555555] max-w-[140px]">Reactie binnen 24 uur</span>
+          <!-- Small Text Style -->
+          <span class="text-sm text-gray-600 max-w-[140px] sm:max-w-none">Reactie binnen 24 uur</span> <!-- Changed color -->
         </div>
       </div>
 
-      <!-- Window Frame Image Section -->
+      <!-- Image Collage Section -->
       <div class="flex-1 relative max-w-xl lg:max-w-2xl">
-        <div class="grid grid-cols-2 gap-4 p-4 ">
-          <div class="group relative overflow-hidden rounded aspect-square">
-            {{picture "/images/top-left.png" "Detail houten kozijn" class="w-full h-full object-cover transition duration-300 ease-in-out group-hover:scale-105"}}
+        <!-- Image Grid (Aligned with Style Guide) -->
+        <div class="grid grid-cols-2 gap-4 p-4">
+          <!-- Added shadow-lg, rounded-xl (can adjust roundness) -->
+          <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-square">
+            {{picture "/images/top-left.png" "Detail houten kozijn" class="w-full h-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"}} <!-- Adjusted transition -->
           </div>
-          <div class="group relative overflow-hidden rounded aspect-square">
-            {{picture "/images/top-right-2.png" "Tevreden klanten bij nieuw kozijn" class="w-full h-full object-cover transition duration-300 ease-in-out group-hover:scale-105"}}
+          <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-square">
+            {{picture "/images/top-right-2.png" "Tevreden klanten bij nieuw kozijn" class="w-full h-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"}}
           </div>
-          <div class="group relative overflow-hidden rounded aspect-square">
-            {{picture "/images/bottom-left.png" "Timmerman in gesprek met klant" class="w-full h-full object-cover transition duration-300 ease-in-out group-hover:scale-105"}}
+          <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-square">
+            {{picture "/images/bottom-left.png" "Timmerman in gesprek met klant" class="w-full h-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"}}
           </div>
-          <div class="group relative overflow-hidden rounded aspect-square">
-            {{picture "/images/bottom-right.png" "Detail van houten kozijn" class="w-full h-full object-cover transition duration-300 ease-in-out group-hover:scale-105"}}
+          <div class="group relative overflow-hidden rounded-xl shadow-lg aspect-square">
+            {{picture "/images/bottom-right.png" "Detail van houten kozijn" class="w-full h-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"}}
           </div>
         </div>
       </div>

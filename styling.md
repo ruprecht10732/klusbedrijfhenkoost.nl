@@ -1,106 +1,169 @@
-# CTA Design Implementation Guide
+# Project Style Guide
 
-## 1. Design Overview
+---
 
-The CTA (Call-to-Action) section follows a modern, impactful design approach:
+## 1. Introduction
 
-- **Flat Design**: Clean, minimal design without shadows or gradients (except for stats container)
-- **High Contrast**: Strong yellow/black contrast for maximum visual impact
-- **Visual Hierarchy**: Clear progression from headline to description to action button
+This style guide documents the design system for the project, covering colors, typography, layout, components, interactive states, and utility classes. It is based on Tailwind CSS, DaisyUI, and custom styles, ensuring a consistent, responsive, and modern UI.
+
+---
 
 ## 2. Color Palette
 
-Primary colors used in the CTA:
+| Purpose                | Class/Color                     | Notes                                         |
+|------------------------|--------------------------------|-----------------------------------------------|
+| **Primary Accent**     | `bg-warning`, `text-warning`   | Bright yellow, used for highlights, buttons, badges |
+| **Backgrounds**        | `bg-white`, `bg-black`, `bg-gray-50`, `bg-gray-900`, `bg-base-100`, `bg-base-200` | Alternating light/dark sections              |
+| **Text**               | `text-black`, `text-white`, `text-gray-300`, `text-gray-500`, `text-gray-600`, `text-gray-700`, `text-gray-900`, `text-base-content`, `text-neutral-focus`, `text-neutral-content` | For contrast and hierarchy                   |
+| **Transparency**       | `bg-warning/10`, `bg-warning/80`, `bg-black/90`, `bg-white/80`, `bg-warning/5` | Overlays, hover states, decorative elements  |
+| **Borders & Accents**  | `border-gray-200`, `border-gray-800`, `border-slate-300`, `border-slate-400`, `border-base-100` | For cards, images, separators                |
+| **Gradients**          | `bg-gradient-to-br from-white via-gray-50 to-warning/10`, `bg-gradient-to-b from-white to-base-200/50` | Hero and section backgrounds                 |
 
-- **Background**: Yellow (bg-warning)
-  - Used as the main background color
-  - Creates high visibility and draws attention
-  - Paired with black text for maximum readability
-
-- **Text and Elements**: Black
-  - Main text color for high contrast
-  - Used for interactive elements like buttons
-  - Creates strong visual impact against yellow background
-
-Usage Guidelines:
-- Use yellow background (bg-warning) for the main CTA container
-- Apply black for text and interactive elements
-- Use transparency (warning/80) for secondary text elements
-- Maintain contrast ratios for accessibility compliance
+---
 
 ## 3. Typography
 
-Font sizing system:
+| Element             | Classes & Sizes                                         | Notes                                         |
+|---------------------|---------------------------------------------------------|-----------------------------------------------|
+| **Main Headings**   | `text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight` | Hero, CTA, impactful titles                  |
+| **Section Titles**  | `text-3xl md:text-4xl lg:text-5xl font-bold`            | Section headers                              |
+| **Subheadings**     | `text-xl md:text-2xl font-semibold`                     | Smaller titles, feature titles               |
+| **Body Text**       | `text-lg md:text-xl font-medium`, `text-base-content/80` | Paragraphs, descriptions                     |
+| **Small Text**      | `text-sm`, `text-xs font-semibold uppercase tracking-wider` | Labels, captions, badges                     |
+| **Quotes**          | `italic text-base md:text-lg text-gray-600`             | Testimonials                                 |
+| **Buttons**         | `font-semibold text-lg`                                 | Clear, legible call-to-action                |
 
-- **Headline (H2)**
-  - Size: 5xl (mobile) → 6xl (md) → 7xl (xl)
-  - Weight: Black (font-black)
-  - Properties: tracking-tight, leading-tight
+---
 
-- **Body Text**
-  - Size: xl → 2xl (md)
-  - Weight: Medium (font-medium)
-  - Max width: 3xl with auto margins
+## 4. Spacing & Layout
 
-- **Button Text**
-  - Size: lg
-  - Weight: Inherited from button style
+- **Containers:** `container mx-auto px-4` or `px-6`
+- **Section Padding:** `py-12`, `py-16`, `py-24`, `md:py-20`, `md:py-24`
+- **Flex/Grid:**
+  - Responsive flex: `flex flex-col md:flex-row lg:flex-row`
+  - Grid layouts: `grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8`
+- **Gaps:** `gap-4`, `gap-6`, `gap-8`, `gap-12`, `gap-16`
+- **Rounded Corners:** `rounded`, `rounded-lg`, `rounded-xl`, `rounded-2xl`, `rounded-full`
+- **Shadows:** `shadow`, `shadow-lg`, `shadow-xl`, `shadow-inner`
+- **Borders:** `border`, `border-2`, `border-4`, with color classes
+- **Max Widths:** `max-w-2xl`, `max-w-3xl`, `max-w-5xl`, `max-w-xl`
+- **Responsive Behavior:** Fluid typography, stacking on mobile, horizontal on desktop
 
-Text Hierarchy:
-1. Large headline for primary message
-2. Medium-sized paragraph for supporting text
-3. Large button text for call-to-action
-4. Smaller text for statistics
+---
 
-## 4. Layout
+## 5. Components
 
-Container Structure:
-```html
-hero (min-h-[600px])
-└── hero-content
-    └── max-w-5xl container
-        └── content area (space-y-8)
-```
+### Navbar
+- Sticky top navigation with logo and links
+- Uses DaisyUI classes for dropdowns and responsiveness
+- Colors: light or dark background, yellow accents on hover
 
-Spacing System:
-- Vertical spacing between elements: space-y-8
-- Padding: p-8 for content areas
-- Button padding: px-12
-- Stats grid gap: gap-4
+### Hero Section
+- Gradient background with subtle grid overlay
+- Large bold headline with yellow highlight
+- Subheadline with muted text
+- Feature tags (`.feature-tag`) for guarantees and benefits
+- CTA button: `btn btn-lg bg-warning text-black`
+- Image collage with hover scale, rounded borders, shadows
+- DaisyUI rating stars with yellow fill
 
-Responsive Behavior:
-- Fluid typography scaling (mobile → tablet → desktop)
-- Responsive grid for statistics (vertical → horizontal)
-- Maintains readability across device sizes
+### Feature Tags
+- `.feature-tag` custom class:
+  - Rounded-full, background white/80 with blur
+  - Padding `py-2 px-4`
+  - Bold, small uppercase text
+  - Used for badges like "10 Jaar Garantie"
 
-## 5. Interactive Elements
+### Service Cards
+- White background, rounded with clamp radius
+- Border with hover color change (`hover:border-warning`)
+- SVG masks for decorative borders
+- Responsive typography with clamp
+- Hover scale on images
+- CTA buttons inside cards
 
-Button Styling:
-```html
-btn bg-black hover:bg-black/90 text-warning btn-lg
-```
-- Black background with yellow text
-- Large size variant
-- Subtle hover opacity change
+### Process Steps
+- Black background, white text
+- Numbered badges with yellow background
+- Vertical timeline with connected steps
+- Headings in yellow, descriptions muted gray
 
-Hover States:
-- Button scale: transform hover:scale-105
-- Background opacity: hover:bg-black/90
-- Smooth transitions: duration-300
+### FAQ Accordions
+- DaisyUI `collapse collapse-arrow`
+- Background `bg-base-200`, rounded corners
+- Titles with `text-xl font-medium`
+- Smooth expand/collapse animations
 
-Animations:
-- Button scale on hover
-- Arrow icon translation on hover (group-hover:translate-x-2)
-- All transitions: duration-300 for smooth effect
+### Testimonials
+- Light background
+- Avatar image with rounded-full border
+- Italic quote text
+- Name and location with hierarchy
+- CTA button below
 
-Icon Usage:
-- Arrow icon for buttons
-- SVG stroke width: 2.5
-- Group hover animations
-- Maintains color through currentColor
+### Trust Elements
+- Image collage with rounded borders, shadows
+- List of features with yellow icon backgrounds
+- Section label with yellow badge
+- CTA button
 
-Statistics Display:
-- Grid layout: 3 columns
-- Black background with yellow text
-- Shadow effect (shadow-xl)
-- Responsive layout changes
+### CTA Sections
+- Yellow background with black text
+- Large bold headline
+- Supporting paragraph
+- Black button with hover scale and color change
+- Stats grid: black background, yellow text, shadows
+
+### Footer
+- Black background, white text
+- Yellow accent border on top
+- Back-to-top button with hover animations
+- Multi-column layout for info, links, newsletter
+
+---
+
+## 6. Interactive States & Animations
+
+- **Buttons:**
+  - Hover scale: `hover:scale-105`
+  - Color change: `hover:bg-black/90`, `hover:text-warning`
+  - Smooth transitions: `transition-all duration-300`
+- **Icons:**
+  - Translate on hover: `group-hover:translate-x-1` or `group-hover:translate-x-2`
+  - Stroke color inherits `currentColor`
+- **Images:**
+  - Hover scale: `group-hover:scale-105`, `group-hover:scale-110`
+  - Smooth transform transitions
+- **Accordions:**
+  - Smooth expand/collapse
+- **Decorative Elements:**
+  - Fade-in animations: `animate-fade-in`, `animate-fade-in-delay`
+  - Blurred background circles with transparency
+- **Transitions:**
+  - Consistent `duration-300` for smoothness
+
+---
+
+## 7. Utility & Custom Classes
+
+- **Tailwind Utilities:** Extensive use for spacing, typography, colors, layout, effects
+- **DaisyUI Components:** Buttons (`btn`), inputs (`input`), textarea (`textarea`), rating, collapse
+- **Custom Classes:**
+  - `.feature-tag`: pill badges with blur and transparency
+  - `.bg-grid-pattern`: subtle grid overlay in hero
+- **FontAwesome Icons:** Inline `<i>` tags with icon classes
+
+---
+
+## 8. Best Practices
+
+- Maintain high contrast for accessibility, especially yellow on black or white
+- Use responsive typography and layouts for all devices
+- Keep consistent spacing and sizing across components
+- Use hover and animation effects to enhance interactivity without distraction
+- Leverage DaisyUI components for consistent UI elements
+- Use Tailwind utility classes for rapid, maintainable styling
+- Prefer semantic HTML with utility classes over deeply nested custom CSS
+- Keep badges, buttons, and highlights in the primary yellow for brand consistency
+
+---

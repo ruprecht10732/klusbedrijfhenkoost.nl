@@ -1,93 +1,108 @@
 <!-- Meet Henk Oost Section -->
-<section class="py-24 bg-white relative overflow-hidden">
-  <!-- Decorative elements -->
-  
-  <div class="container mx-auto px-4 relative z-10">
+<section class="py-16 md:py-24 bg-white relative overflow-hidden"> <!-- Adjusted Padding -->
+  <!-- Optional Decorative elements (could be added based on overall design, e.g., blurred circles) -->
+  <!-- <div class="absolute top-1/4 left-[-10%] w-64 h-64 bg-warning/10 rounded-full blur-3xl -z-10"></div> -->
+  <!-- <div class="absolute bottom-1/4 right-[-10%] w-72 h-72 bg-gray-200/20 rounded-full blur-3xl -z-10"></div> -->
+
+  <div class="container mx-auto px-4 sm:px-6 relative z-10">
     <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+
       <!-- Image Column -->
       <div class="lg:w-2/5">
         <div class="relative">
-          <!-- Main image with decorative frame -->
-          <div class="rounded-2xl overflow-hidden shadow-xl bg-[#F5F5DC] p-3 relative z-10">
-            {{picture "/images/top-right.jpg" "Henk Oost" class="w-full h-auto rounded-xl" width="1024" height="768"}}
+          <!-- Main image with style guide compliant styling -->
+          <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-200"> <!-- Adjusted frame -->
+            {{picture "/images/top-right.jpg" "Henk Oost" class="w-full h-auto display-block" width="1024" height="768"}} <!-- Ensure image displays correctly -->
           </div>
-          
-          <!-- Decorative elements -->
+          <!-- Removed custom bg/padding frame -->
         </div>
       </div>
-      
+
       <!-- Content Column -->
       <div class="lg:w-3/5">
-        <!-- Section header with animated underline -->
-        <h2 class="text-4xl md:text-5xl font-black tracking-tight text-black mb-6 inline-block">
+        <!-- Section Title style with warning underline -->
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 inline-block"> <!-- Adjusted font weight/size -->
           Maak kennis met Henk Oost
-          <div class="h-1.5 bg-gradient-to-r from-[#A0522D] via-[#A0522D] to-transparent rounded-full mt-2 transform origin-left animate-expand"></div>
+          <!-- Underline using primary accent color -->
+          <div class="h-1 bg-gradient-to-r from-warning via-warning to-transparent rounded-full mt-2"></div> <!-- Simplified underline, removed animation unless 'animate-expand' is globally defined -->
         </h2>
-        
-        <p class="text-xl text-[#555555] mb-8">
+
+        <!-- Body Text style -->
+        <p class="text-lg md:text-xl font-medium text-gray-700 mb-10"> <!-- Adjusted size/color/margin -->
           Uw vakkundige timmerman voor al uw houtwerk op maat. Met meer dan 15 jaar ervaring breng ik passie voor het vak en oog voor detail in elk project.
         </p>
-        
+
         <!-- About Henk highlights -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-          <div class="flex items-start">
-            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#A0522D] text-[#FFF8DC] mr-4 flex-shrink-0">
-              <i class="fas fa-tools text-xl"></i>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12"> <!-- Increased gap/margin -->
+
+          <!-- Highlight Item 1 -->
+          <div class="flex items-start gap-4"> <!-- Using gap instead of margin -->
+            <!-- Icon background using Primary Accent -->
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-warning text-black flex-shrink-0 shadow"> <!-- Changed colors, added shadow -->
+              <i class="fas fa-tools text-xl"></i> <!-- FontAwesome icon -->
             </span>
             <div>
-              <h3 class="font-bold text-lg mb-2">Vakmanschap</h3>
-              <p class="text-[#555555]">Gedegen opleiding en jarenlange ervaring in timmerwerk en houtbewerking.</p>
+              <!-- Subheading style (slightly adjusted for context) -->
+              <h3 class="font-semibold text-lg text-gray-900 mb-1">Vakmanschap</h3>
+              <!-- Body text (smaller variation) -->
+              <p class="text-base text-gray-600">Gedegen opleiding en jarenlange ervaring in timmerwerk en houtbewerking.</p>
             </div>
           </div>
-          
-          <div class="flex items-start">
-            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#A0522D] text-[#FFF8DC] mr-4 flex-shrink-0">
+
+          <!-- Highlight Item 2 -->
+          <div class="flex items-start gap-4">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-warning text-black flex-shrink-0 shadow">
               <i class="fas fa-star text-xl"></i>
             </span>
             <div>
-              <h3 class="font-bold text-lg mb-2">Kwaliteit</h3>
-              <p class="text-[#555555]">Gebruik van hoogwaardige materialen en precisie voor duurzame resultaten.</p>
+              <h3 class="font-semibold text-lg text-gray-900 mb-1">Kwaliteit</h3>
+              <p class="text-base text-gray-600">Gebruik van hoogwaardige materialen en precisie voor duurzame resultaten.</p>
             </div>
           </div>
-          
-          <div class="flex items-start">
-            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#A0522D] text-[#FFF8DC] mr-4 flex-shrink-0">
+
+          <!-- Highlight Item 3 -->
+          <div class="flex items-start gap-4">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-warning text-black flex-shrink-0 shadow">
               <i class="fas fa-clock text-xl"></i>
             </span>
             <div>
-              <h3 class="font-bold text-lg mb-2">Punctualiteit</h3>
-              <p class="text-[#555555]">Afspraken nakomen en projecten binnen de afgesproken tijd opleveren.</p>
+              <h3 class="font-semibold text-lg text-gray-900 mb-1">Punctualiteit</h3>
+              <p class="text-base text-gray-600">Afspraken nakomen en projecten binnen de afgesproken tijd opleveren.</p>
             </div>
           </div>
-          
-          <div class="flex items-start">
-            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#A0522D] text-[#FFF8DC] mr-4 flex-shrink-0">
+
+          <!-- Highlight Item 4 -->
+          <div class="flex items-start gap-4">
+            <span class="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-warning text-black flex-shrink-0 shadow">
               <i class="fas fa-handshake text-xl"></i>
             </span>
             <div>
-              <h3 class="font-bold text-lg mb-2">Persoonlijke aanpak</h3>
-              <p class="text-[#555555]">Meedenken met de klant en duidelijke communicatie van begin tot eind.</p>
+              <h3 class="font-semibold text-lg text-gray-900 mb-1">Persoonlijke aanpak</h3>
+              <p class="text-base text-gray-600">Meedenken met de klant en duidelijke communicatie van begin tot eind.</p>
             </div>
           </div>
         </div>
-        
-        <!-- CTA Button -->
+
+        <!-- CTA Buttons -->
         <div class="flex flex-wrap gap-4">
-          <a href="/over-ons" class="btn bg-[#A04037] hover:bg-[#8B4513] btn-lg gap-2 font-semibold text-white">
+          <!-- Primary Button Style -->
+          <a href="/over-ons" class="btn btn-lg bg-warning text-black hover:bg-black/90 hover:text-warning hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
             Meer over Henk
             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </a>
-          <a href="/contact" class="btn btn-outline bg-white border-[#A04037] hover:bg-[#EAE0C8] btn-lg gap-2 font-semibold text-black">
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <!-- Outline/Secondary Button Style (using manual classes for clarity) -->
+          <a href="/contact" class="btn btn-lg border-2 border-gray-300 text-gray-700 bg-transparent hover:border-warning hover:bg-warning hover:text-black hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
+             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
             </svg>
             Neem contact op
           </a>
+           <!-- Alternative Outline using btn-outline + btn-warning (requires DaisyUI theme setup) -->
+          <!-- <a href="/contact" class="btn btn-lg btn-outline btn-warning hover:bg-warning hover:text-black hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2"> ... </a> -->
         </div>
       </div>
     </div>
   </div>
 </section>
-

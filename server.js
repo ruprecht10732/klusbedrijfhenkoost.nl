@@ -47,6 +47,12 @@ const PORT = process.env.PORT || 3000;
 const handlebars = exphbs.create({
     defaultLayout: 'main',
     layoutsDir: 'views/layouts',
+    partialsDir: [
+      {
+        dir: path.join(__dirname, 'views', 'partials'),
+        namespace: ''
+      }
+    ],
     helpers: {
         // Helper to resolve hashed asset paths from manifest.json
         asset: function (originalPath) {
@@ -279,6 +285,13 @@ app.get('/', (req, res) => {
     };
 
     res.render('index', seoData); // Pass all data to the template
+});
+
+app.get('/diensten', (req, res) => {
+    res.render('diensten', {
+        pageTitle: 'Onze Diensten - Klusbedrijf Henk Oost',
+        metaDescription: 'Overzicht van alle diensten die wij aanbieden, van kozijnen tot complete renovaties.'
+    });
 });
 
 

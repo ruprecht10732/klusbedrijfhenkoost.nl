@@ -1,92 +1,119 @@
-<div class="navbar sticky top-0 z-50 bg-white/70 backdrop-blur transition-all duration-300 font-sans">
+<div class="navbar sticky top-0 z-50 bg-white/80 backdrop-blur shadow-md transition-all duration-300 font-sans"> <!-- Adjusted transparency, added shadow -->
   <div class="container mx-auto px-4 sm:px-6 flex justify-between items-center h-20">
+
+    <!-- Navbar Start: Logo & Mobile Toggle -->
     <div class="navbar-start flex items-center gap-4">
-      <button id="mobileMenuBtn" class="btn btn-ghost lg:hidden" onclick="document.getElementById('mobileMenu').classList.toggle('translate-y-0')">
+      <!-- Mobile Menu Toggle Button -->
+      <button id="mobileMenuBtn" aria-label="Open main menu" class="btn btn-ghost lg:hidden text-gray-700 hover:bg-gray-100" onclick="document.getElementById('mobileMenu').classList.remove('-translate-y-full'); document.getElementById('mobileMenu').classList.add('translate-y-0');"> <!-- Text color, JS to add class -->
         <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
         </svg>
       </button>
-      <a href="/" class="flex items-center gap-3 hover:opacity-80 transition-opacity duration-300">
-        {{{picture "images/logo.png" "Klusbedrijf Henk Oost Logo" class="h-12 w-auto"}}}
-        <span class="ml-2 font-semibold text-2xl tracking-wide leading-tight text-neutral-800">Klusbedrijf Henk Oost</span>
+      <!-- Logo and Brand Name -->
+      <a href="/" class="flex items-center gap-2 hover:opacity-80 transition-opacity duration-300" aria-label="Homepage"> <!-- Reduced gap -->
+        {{{picture "images/logo.png" "Klusbedrijf Henk Oost Logo" class="h-10 md:h-12 w-auto"}}} <!-- Slightly adjusted height -->
+        <span class="font-semibold text-xl md:text-2xl tracking-wide text-gray-900">Klusbedrijf Henk Oost</span> <!-- Aligned typography -->
       </a>
     </div>
 
+    <!-- Navbar Center: Desktop Navigation -->
     <div class="navbar-center hidden lg:flex">
-      <ul class="menu menu-horizontal px-1">
-        <li><a href="/" class="link link-hover">Home</a></li>
-        <li><a href="/diensten" class="link link-hover">Diensten</a></li>
-        <li><a href="/projecten" class="link link-hover">Projecten</a></li>
-        <li><a href="/over-ons" class="link link-hover">Over Ons</a></li>
-        <li><a href="/contact" class="link link-hover">Contact</a></li>
+      <ul class="flex items-center space-x-6 xl:space-x-8"> <!-- Removed menu classes, using flexbox -->
+        <li><a href="/" class="text-base font-medium text-gray-700 hover:text-warning transition-colors duration-300">Home</a></li>
+        <li><a href="/diensten" class="text-base font-medium text-gray-700 hover:text-warning transition-colors duration-300">Diensten</a></li>
+        <li><a href="/projecten" class="text-base font-medium text-gray-700 hover:text-warning transition-colors duration-300">Projecten</a></li>
+        <li><a href="/over-ons" class="text-base font-medium text-gray-700 hover:text-warning transition-colors duration-300">Over Ons</a></li>
+        <li><a href="/contact" class="text-base font-medium text-gray-700 hover:text-warning transition-colors duration-300">Contact</a></li>
       </ul>
     </div>
 
+    <!-- Navbar End: CTA Buttons -->
     <div class="navbar-end flex items-center gap-3">
-      <a href="https://wa.me/31629397687" class="btn btn-success gap-2">
+      <!-- WhatsApp Button (Keeping brand color, adding style guide interactions) -->
+      <a href="https://wa.me/31629397687" target="_blank" rel="noopener noreferrer" class="btn btn-success text-white hidden sm:inline-flex gap-2 font-semibold text-base hover:scale-105 hover:brightness-95 transition-all duration-300"> <!-- Adjusted text size, added hover effects -->
         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
           <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
         </svg>
-        <span>WhatsApp</span>
+        <span class="hidden md:inline">WhatsApp</span> <!-- Hide text on small screens -->
       </a>
-      <a href="/offerte" class="btn btn-primary gap-2">
-        <span>Vraag Offerte Aan</span>
-        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <!-- Offerte Button (Primary Accent) -->
+      <a href="/offerte" class="btn btn-warning text-black inline-flex gap-2 font-semibold text-base hover:scale-105 hover:bg-black/90 hover:text-warning transition-all duration-300"> <!-- Applied style guide colors/hovers/font/size -->
+        <span class="hidden sm:inline">Vraag Offerte Aan</span> <!-- Hide text on smallest screens -->
+         <span class="sm:hidden">Offerte</span> <!-- Shorter text for smallest screens -->
+        <svg class="w-5 h-5 hidden sm:block" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <!-- Hide arrow on smallest -->
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
         </svg>
       </a>
     </div>
   </div>
 
-  <div id="mobileMenu" class="fixed inset-0 transform -translate-y-full transition-transform duration-500 ease-in-out z-50 lg:hidden">
+  <!-- Mobile Menu Overlay -->
+  <div id="mobileMenu" class="fixed inset-0 transform -translate-y-full transition-transform duration-500 ease-in-out z-40 lg:hidden"> <!-- z-40 to be below navbar -->
     <div class="absolute inset-0 bg-white/90 backdrop-blur"></div>
     <div class="relative h-full overflow-y-auto">
-      <div class="container mx-auto px-6 py-12">
-        <div class="flex justify-end">
-          <button onclick="closeMobileMenu()" class="btn btn-ghost hover:rotate-90 transition-transform duration-300">
+      <div class="container mx-auto px-6 py-8"> <!-- Adjusted padding -->
+        <!-- Mobile Menu Header -->
+        <div class="flex justify-between items-center mb-10">
+           <a href="/" class="flex items-center gap-2" aria-label="Homepage">
+             {{{picture "images/logo.png" "Klusbedrijf Henk Oost Logo" class="h-10 w-auto"}}}
+             <span class="font-semibold text-xl tracking-wide text-gray-900">Klusbedrijf Henk Oost</span>
+           </a>
+           <button aria-label="Close main menu" onclick="document.getElementById('mobileMenu').classList.remove('translate-y-0'); document.getElementById('mobileMenu').classList.add('-translate-y-full');" class="btn btn-ghost text-gray-700 hover:bg-gray-100 hover:rotate-90 transition-transform duration-300"> <!-- JS to remove class -->
             <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
             </svg>
           </button>
         </div>
-        <div class="mt-10 flex flex-col items-center text-center gap-8">
-          <a href="/" class="hover:opacity-80 transition-opacity duration-300">
-            {{{picture "/images/logo.png" "Klusbedrijf Henk Oost Logo" class="h-12 w-auto mx-auto"}}}
-            <span class="block mt-3 font-semibold text-2xl tracking-wide leading-tight text-neutral-800">Klusbedrijf Henk Oost</span>
-          </a>
-          <nav class="w-full max-w-md mt-8">
-            <ul class="space-y-8">
-              <li><a href="/" class="link link-hover block text-xl">Home</a></li>
-              <li class="py-6 border-t border-b border-neutral-200">
-                <span class="block text-xl font-medium tracking-wide leading-tight text-neutral-500 mb-4">Diensten</span>
-                <ul class="space-y-4">
-                  <li><a href="/diensten/kozijnen" class="link link-hover block">Houten Kozijnen</a></li>
-                  <li><a href="/diensten/ramen-deuren" class="link link-hover block">Ramen & Deuren</a></li>
-                  <li><a href="/diensten/timmerwerk" class="link link-hover block">Ander Timmerwerk</a></li>
-                  <li><a href="/diensten/advies" class="link link-hover block">Advies & Onderhoud</a></li>
+
+        <!-- Mobile Navigation -->
+        <nav class="w-full">
+          <ul class="space-y-6 text-center">
+            <li><a href="/" onclick="closeMobileMenu()" class="block text-xl font-medium text-gray-700 hover:text-warning transition-colors duration-300">Home</a></li>
+             <!-- Diensten Dropdown Example (simplified for mobile) -->
+             <li class="border-t border-gray-200 pt-6">
+                <a href="/diensten" onclick="closeMobileMenu()" class="block text-xl font-medium text-gray-700 hover:text-warning transition-colors duration-300 mb-4">Diensten</a>
+                <ul class="space-y-3">
+                  <li><a href="/diensten/kozijnen" onclick="closeMobileMenu()" class="block text-base text-gray-600 hover:text-warning transition-colors duration-300">Houten Kozijnen</a></li>
+                  <li><a href="/diensten/ramen-deuren" onclick="closeMobileMenu()" class="block text-base text-gray-600 hover:text-warning transition-colors duration-300">Ramen & Deuren</a></li>
+                  <li><a href="/diensten/timmerwerk" onclick="closeMobileMenu()" class="block text-base text-gray-600 hover:text-warning transition-colors duration-300">Ander Timmerwerk</a></li>
+                  <li><a href="/diensten/advies" onclick="closeMobileMenu()" class="block text-base text-gray-600 hover:text-warning transition-colors duration-300">Advies & Onderhoud</a></li>
                 </ul>
               </li>
-              <li><a href="/projecten" class="link link-hover block text-xl">Projecten</a></li>
-              <li><a href="/over-ons" class="link link-hover block text-xl">Over Ons</a></li>
-              <li><a href="/contact" class="link link-hover block text-xl">Contact</a></li>
-            </ul>
-          </nav>
-          <div class="flex flex-col gap-4 w-full max-w-xs mt-8">
-            <a href="https://wa.me/31629397687" class="btn btn-success gap-2 justify-center">
-              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
-              </svg>
-              <span>WhatsApp</span>
-            </a>
-            <a href="/offerte" class="btn btn-primary gap-2 justify-center">
-              <span>Vraag Offerte Aan</span>
-              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-              </svg>
-            </a>
-          </div>
+            <li class="border-t border-gray-200 pt-6"><a href="/projecten" onclick="closeMobileMenu()" class="block text-xl font-medium text-gray-700 hover:text-warning transition-colors duration-300">Projecten</a></li>
+            <li class="border-t border-gray-200 pt-6"><a href="/over-ons" onclick="closeMobileMenu()" class="block text-xl font-medium text-gray-700 hover:text-warning transition-colors duration-300">Over Ons</a></li>
+            <li class="border-t border-gray-200 pt-6"><a href="/contact" onclick="closeMobileMenu()" class="block text-xl font-medium text-gray-700 hover:text-warning transition-colors duration-300">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Mobile CTA Buttons -->
+        <div class="flex flex-col gap-4 w-full max-w-xs mx-auto mt-12 border-t border-gray-200 pt-8">
+          <a href="https://wa.me/31629397687" target="_blank" rel="noopener noreferrer" class="btn btn-success text-white w-full inline-flex justify-center gap-2 font-semibold text-base hover:scale-105 hover:brightness-95 transition-all duration-300">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <span>WhatsApp</span>
+          </a>
+          <a href="/offerte" class="btn btn-warning text-black w-full inline-flex justify-center gap-2 font-semibold text-base hover:scale-105 hover:bg-black/90 hover:text-warning transition-all duration-300">
+            <span>Vraag Offerte Aan</span>
+            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
         </div>
       </div>
     </div>
   </div>
+
+  <!-- Small Javascript snippet for mobile menu close links -->
+  <script>
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      if (menu) {
+        menu.classList.remove('translate-y-0');
+        menu.classList.add('-translate-y-full');
+      }
+    }
+    // Optional: Close menu if clicked outside
+    // document.getElementById('mobileMenu').addEventListener('click', function(event) {
+    //   if (event.target === this) { // Check if click is on the overlay itself
+    //      closeMobileMenu();
+    //   }
+    // });
+  </script>
 </div>
