@@ -293,6 +293,13 @@ app.get('/diensten', (req, res) => {
         metaDescription: 'Overzicht van alle diensten die wij aanbieden, van kozijnen tot complete renovaties.'
     });
 });
+app.get('/diensten/houten-kozijnen', (req, res) => {
+    res.render('diensten/houten-kozijnen', {
+        pageTitle: 'Houten Kozijnen - Klusbedrijf Henk Oost',
+        metaDescription: 'Informatie over houten kozijnen, plaatsing, reparatie en onderhoud door Klusbedrijf Henk Oost.'
+    });
+});
+
 
 
 // Contact Form Submission Route
