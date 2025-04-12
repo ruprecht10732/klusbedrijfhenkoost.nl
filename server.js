@@ -1,181 +1,192 @@
-require('dotenv').config();
+require("dotenv").config();
 
-const express = require('express');
-const exphbs = require('express-handlebars');
-const helmet = require('helmet');
-const winston = require('winston');
-const fs = require('fs'); // Already here, ensure used for template
-const path = require('path'); // Already here, ensure used for template
-const Handlebars = require('handlebars'); // Already here, ensure used for template
-const { sendTransactionalEmail } = require('./services/emailService');
+const express = require("express");
+const exphbs = require("express-handlebars");
+const helmet = require("helmet");
+const winston = require("winston");
+const fs = require("fs"); // Already here, ensure used for template
+const path = require("path"); // Already here, ensure used for template
+const Handlebars = require("handlebars"); // Already here, ensure used for template
+const { sendTransactionalEmail } = require("./services/emailService");
 
 const app = express();
-const isProduction = process.env.NODE_ENV === 'production';
+const isProduction = process.env.NODE_ENV === "production";
 
 // Load manifest in production
 let manifest = {};
 if (isProduction) {
   try {
-    const manifestPath = path.resolve(__dirname, 'dist', 'manifest.json');
+    const manifestPath = path.resolve(__dirname, "dist", "manifest.json");
     if (fs.existsSync(manifestPath)) {
-      manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+      manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
     } else {
-      logger.warn('manifest.json not found in dist/. Build might be incomplete.');
+      logger.warn(
+        "manifest.json not found in dist/. Build might be incomplete."
+      );
     }
   } catch (err) {
-    logger.error('Failed to read or parse manifest.json:', err);
+    logger.error("Failed to read or parse manifest.json:", err);
   }
 }
 app.locals.manifest = manifest; // Make manifest available in templates via app.locals
 
 // Configure Winston logger
 const logger = winston.createLogger({
-    level: 'info',
-    format: winston.format.combine(
-        winston.format.timestamp(),
-        winston.format.printf(({ timestamp, level, message }) => {
-            return `${timestamp} [${level}]: ${message}`;
-        })
-    ),
-    transports: [
-        new winston.transports.Console(),
-    ],
+  level: "info",
+  format: winston.format.combine(
+    winston.format.timestamp(),
+    winston.format.printf(({ timestamp, level, message }) => {
+      return `${timestamp} [${level}]: ${message}`;
+    })
+  ),
+  transports: [new winston.transports.Console()],
 });
 
 const PORT = process.env.PORT || 3000;
 
 const handlebars = exphbs.create({
-    defaultLayout: 'main',
-    layoutsDir: 'views/layouts',
-    partialsDir: [
-      {
-        dir: path.join(__dirname, 'views', 'partials'),
-        namespace: ''
+  defaultLayout: "main",
+  layoutsDir: "views/layouts",
+  partialsDir: [
+    {
+      dir: path.join(__dirname, "views", "partials"),
+      namespace: "",
+    },
+  ],
+  helpers: {
+    // Helper to resolve hashed asset paths from manifest.json
+    asset: function (originalPath) {
+      const manifest = app.locals.manifest; // Access manifest from app.locals
+      if (isProduction && manifest && manifest[originalPath]) {
+        // In production, return the hashed path from the manifest
+        return manifest[originalPath];
+      } else {
+        // In development or if not found, return a standard path
+        // Assuming assets are directly under /css, /js, /images in dev or as fallback
+        // Adjust this logic if your non-hashed paths are different
+        if (originalPath.endsWith(".css")) {
+          return `/css/${originalPath}`;
+        } else if (originalPath.endsWith(".js")) {
+          return `/js/${originalPath}`;
+        } else {
+          // Assuming images might be nested, return relative to /images
+          // This might need refinement based on actual image paths
+          return `/images/${originalPath}`;
+        }
       }
-    ],
-    helpers: {
-        // Helper to resolve hashed asset paths from manifest.json
-        asset: function (originalPath) {
-            const manifest = app.locals.manifest; // Access manifest from app.locals
-            if (isProduction && manifest && manifest[originalPath]) {
-                // In production, return the hashed path from the manifest
-                return manifest[originalPath];
-            } else {
-                // In development or if not found, return a standard path
-                // Assuming assets are directly under /css, /js, /images in dev or as fallback
-                // Adjust this logic if your non-hashed paths are different
-                if (originalPath.endsWith('.css')) {
-                    return `/css/${originalPath}`;
-                } else if (originalPath.endsWith('.js')) {
-                    return `/js/${originalPath}`;
-                } else {
-                    // Assuming images might be nested, return relative to /images
-                    // This might need refinement based on actual image paths
-                    return `/images/${originalPath}`;
-                }
-            }
-        },
-        // Helper to generate <picture> elements using the manifest
-        picture: function (originalImagePath, altText, options) {
-            const manifest = app.locals.manifest || {}; // Access manifest, default to empty object
-            const manifestKey = originalImagePath.startsWith('/') ? originalImagePath.substring(1) : originalImagePath; // Remove leading slash for manifest lookup
-            const webpPath = manifest[manifestKey]; // Get the WebP path from manifest
+    },
+    // Helper to generate <picture> elements using the manifest
+    picture: function (originalImagePath, altText, options) {
+      const manifest = app.locals.manifest || {}; // Access manifest, default to empty object
+      const manifestKey = originalImagePath.startsWith("/")
+        ? originalImagePath.substring(1)
+        : originalImagePath; // Remove leading slash for manifest lookup
+      const webpPath = manifest[manifestKey]; // Get the WebP path from manifest
 
-            // Determine original image type
-            const ext = path.extname(originalImagePath).toLowerCase();
-            let originalType = 'image/jpeg'; // Default
-            if (ext === '.png') originalType = 'image/png';
-            else if (ext === '.gif') originalType = 'image/gif';
-            else if (ext === '.svg') originalType = 'image/svg+xml';
-            // Add other types if needed
+      // Determine original image type
+      const ext = path.extname(originalImagePath).toLowerCase();
+      let originalType = "image/jpeg"; // Default
+      if (ext === ".png") originalType = "image/png";
+      else if (ext === ".gif") originalType = "image/gif";
+      else if (ext === ".svg") originalType = "image/svg+xml";
+      // Add other types if needed
 
-            const classAttr = options.hash.class ? ` class="${options.hash.class}"` : '';
-            const widthAttr = options.hash.width ? ` width="${options.hash.width}"` : '';
-            const heightAttr = options.hash.height ? ` height="${options.hash.height}"` : '';
-            const loadingAttr = options.hash.loading ? ` loading="${options.hash.loading}"` : ' loading="lazy"'; // Default to lazy loading
+      const classAttr = options.hash.class
+        ? ` class="${options.hash.class}"`
+        : "";
+      const widthAttr = options.hash.width
+        ? ` width="${options.hash.width}"`
+        : "";
+      const heightAttr = options.hash.height
+        ? ` height="${options.hash.height}"`
+        : "";
+      const loadingAttr = options.hash.loading
+        ? ` loading="${options.hash.loading}"`
+        : ' loading="lazy"'; // Default to lazy loading
 
-            let pictureHtml = '';
+      let pictureHtml = "";
 
-            if (isProduction && webpPath) {
-                // Production: Output <picture> with WebP source and original fallback
-                pictureHtml = `<picture>\n` +
-                              `  <source srcset="${webpPath}" type="image/webp">\n` +
-                              `  <img src="${originalImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}>\n` + // Removed invalid type attribute
-                              `</picture>`;
-            } else {
-                // Development or image not in manifest: Output standard <img> tag
-                pictureHtml = `<img src="${originalImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}>`;
-            }
+      if (isProduction && webpPath) {
+        // Production: Output <picture> with WebP source and original fallback
+        pictureHtml =
+          `<picture>\n` +
+          `  <source srcset="${webpPath}" type="image/webp">\n` +
+          `  <img src="${originalImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}>\n` + // Removed invalid type attribute
+          `</picture>`;
+      } else {
+        // Development or image not in manifest: Output standard <img> tag
+        pictureHtml = `<img src="${originalImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}>`;
+      }
 
-            return new Handlebars.SafeString(pictureHtml);
-        },
-        // Remove the old asset helper if no longer needed, or keep if used for CSS/JS
-        asset: function (originalPath) {
-             const manifest = app.locals.manifest; // Access manifest from app.locals
-             // *** IMPORTANT: This existing asset helper is now potentially incorrect for images ***
-             // *** as it returns the webp path. It should only be used for CSS/JS. ***
-             // *** We might need a separate helper or adjust logic if images are also passed here. ***
-             if (isProduction && manifest && manifest[originalPath]) {
-                 return manifest[originalPath];
-             } else {
-                 // Fallback logic (adjust if necessary)
-                  if (originalPath.endsWith('.css')) {
-                     return `/css/${path.basename(originalPath)}`; // Use basename
-                 } else if (originalPath.endsWith('.js')) {
-                      return `/js/${path.basename(originalPath)}`; // Use basename
-                 } else {
-                     // Fallback for images or other assets - return original path relative to root
-                     return `/${originalPath}`; // Assuming input is like 'images/logo.png'
-                 }
-             }
-         }
-    }
+      return new Handlebars.SafeString(pictureHtml);
+    },
+    // Remove the old asset helper if no longer needed, or keep if used for CSS/JS
+    asset: function (originalPath) {
+      const manifest = app.locals.manifest; // Access manifest from app.locals
+      // *** IMPORTANT: This existing asset helper is now potentially incorrect for images ***
+      // *** as it returns the webp path. It should only be used for CSS/JS. ***
+      // *** We might need a separate helper or adjust logic if images are also passed here. ***
+      if (isProduction && manifest && manifest[originalPath]) {
+        return manifest[originalPath];
+      } else {
+        // Fallback logic (adjust if necessary)
+        if (originalPath.endsWith(".css")) {
+          return `/css/${path.basename(originalPath)}`; // Use basename
+        } else if (originalPath.endsWith(".js")) {
+          return `/js/${path.basename(originalPath)}`; // Use basename
+        } else {
+          // Fallback for images or other assets - return original path relative to root
+          return `/${originalPath}`; // Assuming input is like 'images/logo.png'
+        }
+      }
+    },
+  },
 });
 
-app.engine('handlebars', handlebars.engine);
-app.set('view engine', 'handlebars');
+app.engine("handlebars", handlebars.engine);
+app.set("view engine", "handlebars");
 // Define base script sources
 const scriptSrcDirectives = [
-    "'self'",
-    "'unsafe-inline'", // Allow inline scripts (needed for navbar toggle, review later if possible)
-    "https://kit.fontawesome.com", // Allow Font Awesome script
+  "'self'",
+  "'unsafe-inline'", // Allow inline scripts (needed for navbar toggle, review later if possible)
+  "https://kit.fontawesome.com", // Allow Font Awesome script
 ];
 
 // Add 'unsafe-eval' only in development for Webpack devtool compatibility
 if (!isProduction) {
-    scriptSrcDirectives.push("'unsafe-eval'");
+  scriptSrcDirectives.push("'unsafe-eval'");
 }
 
 app.use(
-    helmet.contentSecurityPolicy({
-        directives: {
-            defaultSrc: ["'self'"], // Default to only allowing resources from the same origin
-            scriptSrc: scriptSrcDirectives, // Use the dynamically built array
-            styleSrc: [
-                "'self'",
-                "'unsafe-inline'", // Allow inline styles (review later if possible)
-                "https://kit.fontawesome.com", // Allow Font Awesome styles
-            ],
-            connectSrc: [
-                "'self'",
-                "https://ka-f.fontawesome.com", // Allow Font Awesome kit connection
-            ],
-            imgSrc: [
-                "'self'", // Allow images from self (includes our /dist/images)
-                "data:", // Allow data URIs (if used)
-                "https://via.placeholder.com", // Allow placeholder images
-            ],
-            fontSrc: [
-                "'self'", // Allow self-hosted fonts (if any)
-                "https://ka-f.fontawesome.com", // Allow Font Awesome fonts
-            ],
-            scriptSrcAttr: ["'unsafe-inline'"], // Allow inline event handlers like onclick="..."
-            // Add other directives like frame-src, object-src if needed
-        },
-    })
+  helmet.contentSecurityPolicy({
+    directives: {
+      defaultSrc: ["'self'"], // Default to only allowing resources from the same origin
+      scriptSrc: scriptSrcDirectives, // Use the dynamically built array
+      styleSrc: [
+        "'self'",
+        "'unsafe-inline'", // Allow inline styles (review later if possible)
+        "https://kit.fontawesome.com", // Allow Font Awesome styles
+      ],
+      connectSrc: [
+        "'self'",
+        "https://ka-f.fontawesome.com", // Allow Font Awesome kit connection
+      ],
+      imgSrc: [
+        "'self'", // Allow images from self (includes our /dist/images)
+        "data:", // Allow data URIs (if used)
+        "https://via.placeholder.com", // Allow placeholder images
+      ],
+      fontSrc: [
+        "'self'", // Allow self-hosted fonts (if any)
+        "https://ka-f.fontawesome.com", // Allow Font Awesome fonts
+      ],
+      scriptSrcAttr: ["'unsafe-inline'"], // Allow inline event handlers like onclick="..."
+      // Add other directives like frame-src, object-src if needed
+    },
+  })
 );
 
-app.set('views', './views');
+app.set("views", "./views");
 
 // Middleware to parse URL-encoded bodies (needed for form submissions)
 app.use(express.urlencoded({ extended: true }));
@@ -183,163 +194,447 @@ app.use(express.urlencoded({ extended: true }));
 // Serve static files based on environment
 if (isProduction) {
   // Serve built assets from dist in production
-  app.use(express.static(path.join(__dirname, 'dist')));
-  logger.info('Serving static assets from ./dist');
+  app.use(express.static(path.join(__dirname, "dist")));
+  logger.info("Serving static assets from ./dist");
+
+  // Serve sitemap.xml and robots.txt from public directory
+  app.use(
+    express.static(path.join(__dirname, "public"), {
+      index: false, // Don't serve index.html from public
+      setHeaders: (res, path) => {
+        if (path.endsWith(".xml")) {
+          res.setHeader("Content-Type", "application/xml");
+        }
+        if (path.endsWith(".txt")) {
+          res.setHeader("Content-Type", "text/plain");
+        }
+      },
+    })
+  );
 } else {
   // Serve built assets from dist in development (since webpack --watch is running)
-  app.use(express.static(path.join(__dirname, 'dist')));
-  logger.info('Serving static assets from ./dist');
+  app.use(express.static(path.join(__dirname, "dist")));
+  logger.info("Serving static assets from ./dist");
+
   // Also serve original images from public if needed directly (e.g., for non-webpack processed images)
-  app.use('/images', express.static(path.join(__dirname, 'public/images')));
+  app.use("/images", express.static(path.join(__dirname, "public/images")));
+
+  // Serve sitemap.xml and robots.txt from public directory
+  app.use(
+    express.static(path.join(__dirname, "public"), {
+      index: false, // Don't serve index.html from public
+      setHeaders: (res, path) => {
+        if (path.endsWith(".xml")) {
+          res.setHeader("Content-Type", "application/xml");
+        }
+        if (path.endsWith(".txt")) {
+          res.setHeader("Content-Type", "text/plain");
+        }
+      },
+    })
+  );
 }
 
 app.use((req, res, next) => {
-
-    res.locals.year = new Date().getFullYear();
-    next();
+  res.locals.year = new Date().getFullYear();
+  next();
 });
 
-app.get('/', (req, res) => {
-    // Define FAQ data
-    const faqData = [
-      {
-        question: "Wat voor soort klussen voeren jullie uit?",
-        answer: "Wij zijn gespecialiseerd in een breed scala aan klussen, van kleine reparaties en onderhoud tot complete renovaties van badkamers, keukens en zolders. Denk hierbij aan timmerwerk, tegelzetten, loodgieterswerk, elektra, schilderwerk en meer."
-      },
-      {
-        question: "Zijn jullie verzekerd?",
-        answer: "Ja, wij zijn volledig verzekerd tegen eventuele schade die tijdens de werkzaamheden zou kunnen ontstaan. Uw eigendom en onze werkzaamheden zijn gedekt."
-      },
-      {
-        question: "Hoe vraag ik een offerte aan?",
-        answer: "U kunt eenvoudig een offerte aanvragen via het contactformulier op deze pagina, door ons te bellen of een e-mail te sturen. Beschrijf uw project zo gedetailleerd mogelijk, dan nemen wij contact met u op voor een afspraak of een prijsindicatie."
-      },
-      {
-        question: "Wat is jullie werkgebied?",
-        answer: "Ons primaire werkgebied is regio [Uw Regio/Stad], maar we nemen ook projecten aan in omliggende gemeenten. Neem contact op om te bespreken of uw locatie binnen ons werkgebied valt." // Placeholder kept
-      }
-    ];
+app.get("/", (req, res) => {
+  // Define FAQ data
+  const faqData = [
+    {
+      question: "Wat voor soort klussen voeren jullie uit?",
+      answer:
+        "Wij zijn gespecialiseerd in een breed scala aan klussen, van kleine reparaties en onderhoud tot complete renovaties van badkamers, keukens en zolders. Denk hierbij aan timmerwerk, tegelzetten, loodgieterswerk, elektra, schilderwerk en meer.",
+    },
+    {
+      question: "Zijn jullie verzekerd?",
+      answer:
+        "Ja, wij zijn volledig verzekerd tegen eventuele schade die tijdens de werkzaamheden zou kunnen ontstaan. Uw eigendom en onze werkzaamheden zijn gedekt.",
+    },
+    {
+      question: "Hoe vraag ik een offerte aan?",
+      answer:
+        "U kunt eenvoudig een offerte aanvragen via het contactformulier op deze pagina, door ons te bellen of een e-mail te sturen. Beschrijf uw project zo gedetailleerd mogelijk, dan nemen wij contact met u op voor een afspraak of een prijsindicatie.",
+    },
+    {
+      question: "Wat is jullie werkgebied?",
+      answer:
+        "Ons primaire werkgebied is regio [Uw Regio/Stad], maar we nemen ook projecten aan in omliggende gemeenten. Neem contact op om te bespreken of uw locatie binnen ons werkgebied valt.", // Placeholder kept
+    },
+  ];
 
-    // Define combined Schema.org data using @graph
-    const combinedSchema = {
-      "@context": "https://schema.org",
-      "@graph": [
-        // Existing HomeAndConstructionBusiness Schema
-        {
-          "@type": "HomeAndConstructionBusiness",
-          "name": "Klusbedrijf Henk Oost",
-          "url": process.env.BASE_URL || 'http://localhost:3000/',
-          "logo": `${process.env.BASE_URL || 'http://localhost:3000'}/images/logo.png`,
-          "description": "Klusbedrijf Henk Oost biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in kop van noord-holland. Vraag vandaag nog een offerte aan!",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Soembastraat 46",
-            "addressLocality": "Den Helder",
-            "postalCode": "1782 SP",
-            "addressRegion": "Noord-Holland",
-            "addressCountry": "NL"
-          },
-          "telephone": "+31629397687",
-          "areaServed": {
-            "@type": "Place",
-            "name": "kop van noord-holland"
-          },
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [ "Monday", "Tuesday", "Wednesday", "Thursday", "Friday" ],
-            "opens": "08:00",
-            "closes": "19:00"
-          }
+  // Define combined Schema.org data using @graph
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      // Existing HomeAndConstructionBusiness Schema
+      {
+        "@type": "HomeAndConstructionBusiness",
+        name: "Klusbedrijf Henk Oost",
+        url: process.env.BASE_URL || "http://localhost:3000/",
+        logo: `${
+          process.env.BASE_URL || "http://localhost:3000"
+        }/images/logo.png`,
+        description:
+          "Klusbedrijf Henk Oost biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in kop van noord-holland. Vraag vandaag nog een offerte aan!",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Soembastraat 46",
+          addressLocality: "Den Helder",
+          postalCode: "1782 SP",
+          addressRegion: "Noord-Holland",
+          addressCountry: "NL",
         },
-        // New FAQPage Schema
-        {
-          "@type": "FAQPage",
-          "mainEntity": faqData.map(item => ({
-            "@type": "Question",
-            "name": item.question,
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": item.answer
-            }
-          }))
-        }
-      ]
-    };
+        telephone: "+31629397687",
+        areaServed: {
+          "@type": "Place",
+          name: "kop van noord-holland",
+        },
+        openingHoursSpecification: {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          opens: "08:00",
+          closes: "19:00",
+        },
+      },
+      // New FAQPage Schema
+      {
+        "@type": "FAQPage",
+        mainEntity: faqData.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
+      },
+    ],
+  };
 
-    // Define SEO data including the combined JSON-LD schema and FAQ data
-    const seoData = {
-        pageTitle: 'Klusbedrijf Henk Oost | Renovatie &amp; Onderhoud Partner',
-        metaDescription: 'Klusbedrijf Henk Oost biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in kop van noord-holland. Vraag vandaag nog een offerte aan!',
-        ogUrl: process.env.BASE_URL || 'http://localhost:3000/',
-        ogTitle: 'Klusbedrijf Henk Oost - Renovatie & Onderhoud',
-        ogDescription: 'Professionele en betrouwbare klusdiensten in kop van noord-holland.',
-        ogImage: `${process.env.BASE_URL || 'http://localhost:3000'}/images/logo.png`,
-        twitterCard: 'summary_large_image',
-        twitterUrl: process.env.BASE_URL || 'http://localhost:3000/',
-        twitterTitle: 'Klusbedrijf Henk Oost - Renovatie & Onderhoud',
-        twitterDescription: 'Professionele en betrouwbare klusdiensten in kop van noord-holland.',
-        twitterImage: `${process.env.BASE_URL || 'http://localhost:3000'}/images/logo.png`,
-        // Add the stringified combined JSON-LD schema wrapped in script tags
-        jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(combinedSchema, null, 2)}</script>`, // Pretty print with 2 spaces
-        faqs: faqData // Pass the raw FAQ data for Handlebars rendering
-    };
+  // Define SEO data including the combined JSON-LD schema and FAQ data
+  const seoData = {
+    pageTitle:
+      "Klusbedrijf Henk Oost | Renovatie & Onderhoud Partner in kop van noord-holland",
+    metaDescription:
+      "Klusbedrijf Henk Oost biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in kop van noord-holland. 20+ jaar ervaring en 10 jaar garantie. Vraag vandaag nog een offerte aan!",
+    canonicalUrl: process.env.BASE_URL || "http://localhost:3000/",
+    ogUrl: process.env.BASE_URL || "http://localhost:3000/",
+    ogTitle: "Klusbedrijf Henk Oost - Renovatie & Onderhoud Partner",
+    ogDescription:
+      "Professionele en betrouwbare klusdiensten in kop van noord-holland. Vakkundige timmerlieden met 20+ jaar ervaring.",
+    ogImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/logo.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: process.env.BASE_URL || "http://localhost:3000/",
+    twitterTitle: "Klusbedrijf Henk Oost - Renovatie & Onderhoud Partner",
+    twitterDescription:
+      "Professionele en betrouwbare klusdiensten in kop van noord-holland. Vakkundige timmerlieden met 20+ jaar ervaring.",
+    twitterImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/logo.png`,
+    // Add the stringified combined JSON-LD schema wrapped in script tags
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      combinedSchema,
+      null,
+      2
+    )}</script>`, // Pretty print with 2 spaces
+    faqs: faqData, // Pass the raw FAQ data for Handlebars rendering
+  };
 
-    res.render('index', seoData); // Pass all data to the template
+  res.render("index", seoData); // Pass all data to the template
 });
 
-app.get('/diensten', (req, res) => {
-    res.render('diensten', {
-        pageTitle: 'Onze Diensten - Klusbedrijf Henk Oost',
-        metaDescription: 'Overzicht van alle diensten die wij aanbieden, van kozijnen tot complete renovaties.'
-    });
+app.get("/diensten", (req, res) => {
+  // Define Schema.org data for Services page
+  const servicesSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Houten Kozijnen",
+        url: `${
+          process.env.BASE_URL || "http://localhost:3000"
+        }/diensten/houten-kozijnen`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Deuren & Puien",
+        url: `${
+          process.env.BASE_URL || "http://localhost:3000"
+        }/diensten#deuren-puien`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Overig Timmerwerk",
+        url: `${
+          process.env.BASE_URL || "http://localhost:3000"
+        }/diensten#overig`,
+      },
+    ],
+  };
+
+  // Define SEO data for Services page
+  const seoData = {
+    pageTitle: "Onze Diensten - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Ontdek ons complete aanbod van professionele diensten: houten kozijnen, deuren, puien en overig timmerwerk. Vakmanschap en kwaliteit in kop van noord-holland.",
+    canonicalUrl: `${process.env.BASE_URL || "http://localhost:3000"}/diensten`,
+    ogUrl: `${process.env.BASE_URL || "http://localhost:3000"}/diensten`,
+    ogTitle: "Professionele Timmerdiensten - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Vakkundig timmerwerk op maat: kozijnen, deuren, puien en meer. Bekijk ons complete aanbod van diensten.",
+    ogImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/logo.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${process.env.BASE_URL || "http://localhost:3000"}/diensten`,
+    twitterTitle: "Professionele Timmerdiensten - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Vakkundig timmerwerk op maat: kozijnen, deuren, puien en meer. Bekijk ons complete aanbod van diensten.",
+    twitterImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/logo.png`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      servicesSchema,
+      null,
+      2
+    )}</script>`,
+  };
+
+  res.render("diensten", seoData);
 });
-app.get('/diensten/houten-kozijnen', (req, res) => {
-    res.render('diensten/houten-kozijnen', {
-        pageTitle: 'Houten Kozijnen - Klusbedrijf Henk Oost',
-        metaDescription: 'Informatie over houten kozijnen, plaatsing, reparatie en onderhoud door Klusbedrijf Henk Oost.'
-    });
+app.get("/diensten/houten-kozijnen", (req, res) => {
+  // Define Schema.org data for Wooden Frames page
+  const kozijnenSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    serviceType: "Houten Kozijnen",
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: "Klusbedrijf Henk Oost",
+      url: process.env.BASE_URL || "http://localhost:3000/",
+    },
+    areaServed: {
+      "@type": "Place",
+      name: "kop van noord-holland",
+    },
+    description:
+      "Professionele plaatsing, renovatie en onderhoud van houten kozijnen. Energiezuinig en met behoud van authentieke uitstraling.",
+    offers: {
+      "@type": "Offer",
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        price: "Op aanvraag",
+        priceCurrency: "EUR",
+      },
+    },
+  };
+
+  // Define SEO data for Wooden Frames page
+  const seoData = {
+    pageTitle: "Houten Kozijnen Specialist - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Specialist in houten kozijnen: plaatsing, renovatie en onderhoud. Energiezuinige oplossingen met behoud van authentieke uitstraling. Vraag een vrijblijvende offerte aan.",
+    canonicalUrl: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/diensten/houten-kozijnen`,
+    ogUrl: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/diensten/houten-kozijnen`,
+    ogTitle: "Houten Kozijnen Specialist - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Vakkundige plaatsing en renovatie van houten kozijnen. Energiezuinig en met behoud van authentieke uitstraling.",
+    ogImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/frames_windows.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/diensten/houten-kozijnen`,
+    twitterTitle: "Houten Kozijnen Specialist - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Vakkundige plaatsing en renovatie van houten kozijnen. Energiezuinig en met behoud van authentieke uitstraling.",
+    twitterImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/frames_windows.png`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      kozijnenSchema,
+      null,
+      2
+    )}</script>`,
+  };
+
+  res.render("diensten/houten-kozijnen", seoData);
 });
 
+// Projecten page route (placeholder for future implementation)
+app.get("/projecten", (req, res) => {
+  // Define Schema.org data for Projects page
+  const projectsSchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Projecten - Klusbedrijf Henk Oost",
+    description:
+      "Bekijk onze recente projecten en realisaties. Van kozijnrenovaties tot complete verbouwingen in kop van noord-holland.",
+    publisher: {
+      "@type": "Organization",
+      name: "Klusbedrijf Henk Oost",
+      logo: {
+        "@type": "ImageObject",
+        url: `${
+          process.env.BASE_URL || "http://localhost:3000"
+        }/images/logo.png`,
+      },
+    },
+  };
 
+  // Define SEO data for Projects page
+  const seoData = {
+    pageTitle: "Onze Projecten - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Bekijk onze recente projecten en realisaties. Van kozijnrenovaties tot complete verbouwingen in kop van noord-holland. Vakmanschap en kwaliteit in elk project.",
+    canonicalUrl: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/projecten`,
+    ogUrl: `${process.env.BASE_URL || "http://localhost:3000"}/projecten`,
+    ogTitle: "Projecten & Realisaties - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Bekijk onze recente projecten en realisaties. Vakmanschap en kwaliteit in elk project.",
+    ogImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/logo.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${process.env.BASE_URL || "http://localhost:3000"}/projecten`,
+    twitterTitle: "Projecten & Realisaties - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Bekijk onze recente projecten en realisaties. Vakmanschap en kwaliteit in elk project.",
+    twitterImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/logo.png`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      projectsSchema,
+      null,
+      2
+    )}</script>`,
+  };
+
+  // For now, redirect to home page since the page is not implemented yet
+  // When the page is implemented, change this to: res.render('projecten', seoData);
+  res.redirect("/");
+});
+
+// Over Ons page route (placeholder for future implementation)
+app.get("/over-ons", (req, res) => {
+  // Define Schema.org data for About Us page
+  const aboutSchema = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name: "Over Ons - Klusbedrijf Henk Oost",
+    description:
+      "Leer meer over Klusbedrijf Henk Oost. Onze geschiedenis, missie, visie en het team achter ons vakmanschap.",
+    publisher: {
+      "@type": "Organization",
+      name: "Klusbedrijf Henk Oost",
+      logo: {
+        "@type": "ImageObject",
+        url: `${
+          process.env.BASE_URL || "http://localhost:3000"
+        }/images/logo.png`,
+      },
+    },
+  };
+
+  // Define SEO data for About Us page
+  const seoData = {
+    pageTitle: "Over Ons - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Leer meer over Klusbedrijf Henk Oost. Onze geschiedenis, missie, visie en het team achter ons vakmanschap. 20+ jaar ervaring in renovatie en timmerwerk.",
+    canonicalUrl: `${process.env.BASE_URL || "http://localhost:3000"}/over-ons`,
+    ogUrl: `${process.env.BASE_URL || "http://localhost:3000"}/over-ons`,
+    ogTitle: "Over Ons - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Leer meer over Klusbedrijf Henk Oost. Onze geschiedenis, missie, visie en het team achter ons vakmanschap.",
+    ogImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/logo.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${process.env.BASE_URL || "http://localhost:3000"}/over-ons`,
+    twitterTitle: "Over Ons - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Leer meer over Klusbedrijf Henk Oost. Onze geschiedenis, missie, visie en het team achter ons vakmanschap.",
+    twitterImage: `${
+      process.env.BASE_URL || "http://localhost:3000"
+    }/images/logo.png`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      aboutSchema,
+      null,
+      2
+    )}</script>`,
+  };
+
+  // For now, redirect to home page since the page is not implemented yet
+  // When the page is implemented, change this to: res.render('over-ons', seoData);
+  res.redirect("/");
+});
 
 // Contact Form Submission Route
-app.post('/contact', async (req, res) => {
+app.post("/contact", async (req, res) => {
   const { name, email, phone, message } = req.body;
 
   // Basic validation (can be expanded)
   if (!name || !email || !message) {
-    logger.warn('Contact form submission missing required fields.');
+    logger.warn("Contact form submission missing required fields.");
     // Optionally, redirect back with a specific error message about missing fields
-    return res.redirect('/?message=error#contact-faq');
+    return res.redirect("/?message=error#contact-faq");
   }
 
-  const recipientEmail = process.env.CONTACT_FORM_RECIPIENT || 'info@klusbedrijfhenkoost.nl'; // Default recipient if not set in .env
-  const senderEmail = process.env.EMAIL_SENDER_ADDRESS || 'info@klusbedrijfhenkoost.nl'; // Default sender if not set in .env
-  const senderName = process.env.EMAIL_SENDER_NAME || 'Klusbedrijf Contact Form';
+  const recipientEmail =
+    process.env.CONTACT_FORM_RECIPIENT || "info@klusbedrijfhenkoost.nl"; // Default recipient if not set in .env
+  const senderEmail =
+    process.env.EMAIL_SENDER_ADDRESS || "info@klusbedrijfhenkoost.nl"; // Default sender if not set in .env
+  const senderName =
+    process.env.EMAIL_SENDER_NAME || "Klusbedrijf Contact Form";
 
   // --- Prepare and Render Email Template ---
-  let renderedHtmlContent = ''; // Default empty content
+  let renderedHtmlContent = ""; // Default empty content
   try {
-    const logoUrl = (process.env.BASE_URL || `http://localhost:${PORT}`) + '/images/logo.png'; // Construct absolute logo URL
-    const templateSource = fs.readFileSync(path.join(__dirname, 'views', 'emails', 'contact-submission.handlebars'), 'utf8');
+    const logoUrl =
+      (process.env.BASE_URL || `http://localhost:${PORT}`) + "/images/logo.png"; // Construct absolute logo URL
+    const templateSource = fs.readFileSync(
+      path.join(__dirname, "views", "emails", "contact-submission.handlebars"),
+      "utf8"
+    );
     const template = Handlebars.compile(templateSource);
     const templateData = {
-        name,
-        email,
-        phone: phone || 'Niet opgegeven', // Handle optional phone
-        message: message.replace(/\n/g, '<br>'), // Replace newlines for HTML
-        logoUrl
+      name,
+      email,
+      phone: phone || "Niet opgegeven", // Handle optional phone
+      message: message.replace(/\n/g, "<br>"), // Replace newlines for HTML
+      logoUrl,
     };
     renderedHtmlContent = template(templateData);
   } catch (templateError) {
-      logger.error(`Failed to read or render email template: ${templateError.message}`);
-      // Fallback to plain text or basic HTML if template fails
-      renderedHtmlContent = `
+    logger.error(
+      `Failed to read or render email template: ${templateError.message}`
+    );
+    // Fallback to plain text or basic HTML if template fails
+    renderedHtmlContent = `
         <h1>Nieuw Bericht via Contactformulier</h1>
         <p><strong>Naam:</strong> ${name}</p>
         <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Telefoon:</strong> ${phone || 'Niet opgegeven'}</p>
-        <hr><p><strong>Bericht:</strong></p><p>${message.replace(/\n/g, '<br>')}</p>
+        <p><strong>Telefoon:</strong> ${phone || "Niet opgegeven"}</p>
+        <hr><p><strong>Bericht:</strong></p><p>${message.replace(
+          /\n/g,
+          "<br>"
+        )}</p>
         <p>--- Email template failed to render ---</p>
       `;
   }
@@ -356,14 +651,15 @@ app.post('/contact', async (req, res) => {
   try {
     await sendTransactionalEmail(emailOptions);
     // Log using the actual sender email from emailOptions
-    logger.info(`Contact form email sent successfully using sender ${emailOptions.sender.email} to ${recipientEmail}`);
-    res.redirect('/?message=success#contact-faq'); // Redirect on success
+    logger.info(
+      `Contact form email sent successfully using sender ${emailOptions.sender.email} to ${recipientEmail}`
+    );
+    res.redirect("/?message=success#contact-faq"); // Redirect on success
   } catch (error) {
     logger.error(`Failed to send contact form email: ${error.message}`);
-    res.redirect('/?message=error#contact-faq'); // Redirect on error
+    res.redirect("/?message=error#contact-faq"); // Redirect on error
   }
 });
-
 
 // Generic Error Handler (Must be the LAST middleware)
 app.use((err, req, res, next) => {
@@ -371,12 +667,12 @@ app.use((err, req, res, next) => {
 
   // Avoid sending stack trace in production
   if (isProduction) {
-    res.status(500).send('Something went wrong!');
+    res.status(500).send("Something went wrong!");
   } else {
     res.status(500).send(err.stack);
   }
 });
 
 app.listen(PORT, () => {
-    logger.info(`Server listening on port ${PORT}`);
+  logger.info(`Server listening on port ${PORT}`);
 });
