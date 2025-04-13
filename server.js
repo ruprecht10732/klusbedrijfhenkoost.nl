@@ -349,6 +349,34 @@ app.get("/", (req, res) => {
 });
 
 app.get("/diensten", (req, res) => {
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Diensten", url: null }, // Current page has no URL (not clickable)
+  ];
+
+  // Define breadcrumb schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl + "/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Diensten",
+        item: baseUrl + "/diensten",
+      },
+    ],
+  };
+
   // Define Schema.org data for Services page
   const servicesSchema = {
     "@context": "https://schema.org",
@@ -358,27 +386,27 @@ app.get("/diensten", (req, res) => {
         "@type": "ListItem",
         position: 1,
         name: "Houten Kozijnen",
-        url: `${
-          process.env.BASE_URL || "http://localhost:3000"
-        }/diensten/houten-kozijnen`,
+        url: `${baseUrl}/diensten/houten-kozijnen`,
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Deuren & Puien",
-        url: `${
-          process.env.BASE_URL || "http://localhost:3000"
-        }/diensten#deuren-puien`,
+        url: `${baseUrl}/diensten#deuren-puien`,
       },
       {
         "@type": "ListItem",
         position: 3,
         name: "Overig Timmerwerk",
-        url: `${
-          process.env.BASE_URL || "http://localhost:3000"
-        }/diensten#overig`,
+        url: `${baseUrl}/diensten#overig`,
       },
     ],
+  };
+
+  // Combine schemas into a single JSON-LD script
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbSchema, servicesSchema],
   };
 
   // Define SEO data for Services page
@@ -386,32 +414,64 @@ app.get("/diensten", (req, res) => {
     pageTitle: "Onze Diensten - Klusbedrijf Henk Oost",
     metaDescription:
       "Ontdek ons complete aanbod van professionele diensten: houten kozijnen, deuren, puien en overig timmerwerk. Vakmanschap en kwaliteit in kop van noord-holland.",
-    canonicalUrl: `${process.env.BASE_URL || "http://localhost:3000"}/diensten`,
-    ogUrl: `${process.env.BASE_URL || "http://localhost:3000"}/diensten`,
+    canonicalUrl: `${baseUrl}/diensten`,
+    ogUrl: `${baseUrl}/diensten`,
     ogTitle: "Professionele Timmerdiensten - Klusbedrijf Henk Oost",
     ogDescription:
       "Vakkundig timmerwerk op maat: kozijnen, deuren, puien en meer. Bekijk ons complete aanbod van diensten.",
-    ogImage: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/images/logo.png`,
+    ogImage: `${baseUrl}/images/logo.png`,
     twitterCard: "summary_large_image",
-    twitterUrl: `${process.env.BASE_URL || "http://localhost:3000"}/diensten`,
+    twitterUrl: `${baseUrl}/diensten`,
     twitterTitle: "Professionele Timmerdiensten - Klusbedrijf Henk Oost",
     twitterDescription:
       "Vakkundig timmerwerk op maat: kozijnen, deuren, puien en meer. Bekijk ons complete aanbod van diensten.",
-    twitterImage: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/images/logo.png`,
+    twitterImage: `${baseUrl}/images/logo.png`,
     jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
-      servicesSchema,
+      combinedSchema,
       null,
       2
     )}</script>`,
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
   };
 
   res.render("diensten", seoData);
 });
 app.get("/diensten/houten-kozijnen", (req, res) => {
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Diensten", url: baseUrl + "/diensten" },
+    { label: "Houten Kozijnen", url: null }, // Current page has no URL (not clickable)
+  ];
+
+  // Define breadcrumb schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl + "/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Diensten",
+        item: baseUrl + "/diensten",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Houten Kozijnen",
+        item: baseUrl + "/diensten/houten-kozijnen",
+      },
+    ],
+  };
+
   // Define Schema.org data for Wooden Frames page
   const kozijnenSchema = {
     "@context": "https://schema.org",
@@ -420,7 +480,7 @@ app.get("/diensten/houten-kozijnen", (req, res) => {
     provider: {
       "@type": "HomeAndConstructionBusiness",
       name: "Klusbedrijf Henk Oost",
-      url: process.env.BASE_URL || "http://localhost:3000/",
+      url: baseUrl + "/",
     },
     areaServed: {
       "@type": "Place",
@@ -438,38 +498,35 @@ app.get("/diensten/houten-kozijnen", (req, res) => {
     },
   };
 
+  // Combine schemas into a single JSON-LD script
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbSchema, kozijnenSchema],
+  };
+
   // Define SEO data for Wooden Frames page
   const seoData = {
     pageTitle: "Houten Kozijnen Specialist - Klusbedrijf Henk Oost",
     metaDescription:
       "Specialist in houten kozijnen: plaatsing, renovatie en onderhoud. Energiezuinige oplossingen met behoud van authentieke uitstraling. Vraag een vrijblijvende offerte aan.",
-    canonicalUrl: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/diensten/houten-kozijnen`,
-    ogUrl: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/diensten/houten-kozijnen`,
+    canonicalUrl: `${baseUrl}/diensten/houten-kozijnen`,
+    ogUrl: `${baseUrl}/diensten/houten-kozijnen`,
     ogTitle: "Houten Kozijnen Specialist - Klusbedrijf Henk Oost",
     ogDescription:
       "Vakkundige plaatsing en renovatie van houten kozijnen. Energiezuinig en met behoud van authentieke uitstraling.",
-    ogImage: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/images/frames_windows.png`,
+    ogImage: `${baseUrl}/images/frames_windows.png`,
     twitterCard: "summary_large_image",
-    twitterUrl: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/diensten/houten-kozijnen`,
+    twitterUrl: `${baseUrl}/diensten/houten-kozijnen`,
     twitterTitle: "Houten Kozijnen Specialist - Klusbedrijf Henk Oost",
     twitterDescription:
       "Vakkundige plaatsing en renovatie van houten kozijnen. Energiezuinig en met behoud van authentieke uitstraling.",
-    twitterImage: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/images/frames_windows.png`,
+    twitterImage: `${baseUrl}/images/frames_windows.png`,
     jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
-      kozijnenSchema,
+      combinedSchema,
       null,
       2
     )}</script>`,
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
   };
 
   res.render("diensten/houten-kozijnen", seoData);
