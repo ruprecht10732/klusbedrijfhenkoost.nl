@@ -532,6 +532,294 @@ app.get("/diensten/houten-kozijnen", (req, res) => {
   res.render("diensten/houten-kozijnen", seoData);
 });
 
+app.get("/diensten/deuren-puien", (req, res) => {
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Diensten", url: baseUrl + "/diensten" },
+    { label: "Deuren & Puien", url: null }, // Current page has no URL (not clickable)
+  ];
+
+  // Define breadcrumb schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl + "/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Diensten",
+        item: baseUrl + "/diensten",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Deuren & Puien",
+        item: baseUrl + "/diensten/deuren-puien",
+      },
+    ],
+  };
+
+  // Define Schema.org data for Doors & Frames page
+  const deurenPuienSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    serviceType: "Deuren & Puien",
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: "Klusbedrijf Henk Oost",
+      url: baseUrl + "/",
+    },
+    areaServed: {
+      "@type": "Place",
+      name: "kop van noord-holland",
+    },
+    description:
+      "Vakkundige installatie van stijlvolle en veilige houten binnen- en buitendeuren, en schuifpuien. Maatwerk voor uw woning.",
+    offers: {
+      "@type": "Offer",
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        price: "Op aanvraag",
+        priceCurrency: "EUR",
+      },
+    },
+  };
+
+  // Combine schemas into a single JSON-LD script
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbSchema, deurenPuienSchema],
+  };
+
+  // Define SEO data for Doors & Frames page
+  const seoData = {
+    pageTitle: "Deuren & Puien Specialist - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Specialist in houten deuren en puien: plaatsing, renovatie en onderhoud. Stijlvolle en veilige oplossingen op maat voor uw woning. Vraag een vrijblijvende offerte aan.",
+    canonicalUrl: `${baseUrl}/diensten/deuren-puien`,
+    ogUrl: `${baseUrl}/diensten/deuren-puien`,
+    ogTitle: "Deuren & Puien Specialist - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Vakkundige installatie van stijlvolle en veilige houten binnen- en buitendeuren, en schuifpuien. Maatwerk voor uw woning.",
+    ogImage: `${baseUrl}/images/doors.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${baseUrl}/diensten/deuren-puien`,
+    twitterTitle: "Deuren & Puien Specialist - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Vakkundige installatie van stijlvolle en veilige houten binnen- en buitendeuren, en schuifpuien. Maatwerk voor uw woning.",
+    twitterImage: `${baseUrl}/images/doors.png`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      combinedSchema,
+      null,
+      2
+    )}</script>`,
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+  };
+
+  res.render("diensten/deuren-puien", seoData);
+});
+
+app.get("/diensten/maatwerk-timmerwerk", (req, res) => {
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Diensten", url: baseUrl + "/diensten" },
+    { label: "Maatwerk Timmerwerk", url: null }, // Current page has no URL (not clickable)
+  ];
+
+  // Define breadcrumb schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl + "/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Diensten",
+        item: baseUrl + "/diensten",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Maatwerk Timmerwerk",
+        item: baseUrl + "/diensten/maatwerk-timmerwerk",
+      },
+    ],
+  };
+
+  // Define Schema.org data for Custom Carpentry page
+  const timmerwerkSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    serviceType: "Maatwerk Timmerwerk",
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: "Klusbedrijf Henk Oost",
+      url: baseUrl + "/",
+    },
+    areaServed: {
+      "@type": "Place",
+      name: "kop van noord-holland",
+    },
+    description:
+      "Vakkundig maatwerk timmerwerk voor uw woning: van inbouwkasten en lambrisering tot dakramen en schuttingen. Precies volgens uw wensen gerealiseerd.",
+    offers: {
+      "@type": "Offer",
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        price: "Op aanvraag",
+        priceCurrency: "EUR",
+      },
+    },
+  };
+
+  // Combine schemas into a single JSON-LD script
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbSchema, timmerwerkSchema],
+  };
+
+  // Define SEO data for Custom Carpentry page
+  const seoData = {
+    pageTitle: "Maatwerk Timmerwerk Specialist - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Specialist in maatwerk timmerwerk: inbouwkasten, lambrisering, dakramen, schuttingen en meer. Vakkundig en precies volgens uw wensen gerealiseerd. Vraag een vrijblijvende offerte aan.",
+    canonicalUrl: `${baseUrl}/diensten/maatwerk-timmerwerk`,
+    ogUrl: `${baseUrl}/diensten/maatwerk-timmerwerk`,
+    ogTitle: "Maatwerk Timmerwerk Specialist - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Vakkundig maatwerk timmerwerk voor uw woning: van inbouwkasten en lambrisering tot dakramen en schuttingen. Precies volgens uw wensen gerealiseerd.",
+    ogImage: `${baseUrl}/images/other.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${baseUrl}/diensten/maatwerk-timmerwerk`,
+    twitterTitle: "Maatwerk Timmerwerk Specialist - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Vakkundig maatwerk timmerwerk voor uw woning: van inbouwkasten en lambrisering tot dakramen en schuttingen. Precies volgens uw wensen gerealiseerd.",
+    twitterImage: `${baseUrl}/images/other.png`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      combinedSchema,
+      null,
+      2
+    )}</script>`,
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+  };
+
+  res.render("diensten/maatwerk-timmerwerk", seoData);
+});
+
+app.get("/diensten/onderhoud-reparatie", (req, res) => {
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Diensten", url: baseUrl + "/diensten" },
+    { label: "Onderhoud & Reparatie", url: null }, // Current page has no URL (not clickable)
+  ];
+
+  // Define breadcrumb schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl + "/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Diensten",
+        item: baseUrl + "/diensten",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Onderhoud & Reparatie",
+        item: baseUrl + "/diensten/onderhoud-reparatie",
+      },
+    ],
+  };
+
+  // Define Schema.org data for Maintenance & Repair page
+  const onderhoudSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    serviceType: "Onderhoud & Reparatie",
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: "Klusbedrijf Henk Oost",
+      url: baseUrl + "/",
+    },
+    areaServed: {
+      "@type": "Place",
+      name: "kop van noord-holland",
+    },
+    description:
+      "Professioneel onderhoud en reparatie van houten kozijnen, deuren, vloeren en ander timmerwerk. Verlengt de levensduur en voorkomt kostbare vervangingen.",
+    offers: {
+      "@type": "Offer",
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        price: "Op aanvraag",
+        priceCurrency: "EUR",
+      },
+    },
+  };
+
+  // Combine schemas into a single JSON-LD script
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbSchema, onderhoudSchema],
+  };
+
+  // Define SEO data for Maintenance & Repair page
+  const seoData = {
+    pageTitle: "Onderhoud & Reparatie Specialist - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Specialist in onderhoud en reparatie van houten kozijnen, deuren, vloeren en ander timmerwerk. Verlengt de levensduur en voorkomt kostbare vervangingen. Vraag een vrijblijvende offerte aan.",
+    canonicalUrl: `${baseUrl}/diensten/onderhoud-reparatie`,
+    ogUrl: `${baseUrl}/diensten/onderhoud-reparatie`,
+    ogTitle: "Onderhoud & Reparatie Specialist - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Professioneel onderhoud en reparatie van houten kozijnen, deuren, vloeren en ander timmerwerk. Verlengt de levensduur en voorkomt kostbare vervangingen.",
+    ogImage: `${baseUrl}/images/onderhoud-reparatie.jpg`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${baseUrl}/diensten/onderhoud-reparatie`,
+    twitterTitle: "Onderhoud & Reparatie Specialist - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Professioneel onderhoud en reparatie van houten kozijnen, deuren, vloeren en ander timmerwerk. Verlengt de levensduur en voorkomt kostbare vervangingen.",
+    twitterImage: `${baseUrl}/images/onderhoud-reparatie.jpg`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      combinedSchema,
+      null,
+      2
+    )}</script>`,
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+  };
+
+  res.render("diensten/onderhoud-reparatie", seoData);
+});
+
 // Projecten page route (placeholder for future implementation)
 app.get("/projecten", (req, res) => {
   // Define Schema.org data for Projects page

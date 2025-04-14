@@ -1,0 +1,36 @@
+<div id="contact-form-section" class="w-full lg:w-1/2 bg-white rounded-xl">
+    <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Plan Uw Onderhoud In</h2>
+    {{!-- Placeholder for success/error messages --}}
+    <div id="form-status-alert-onderhoud" class="mb-4"></div>
+    {{!-- Simplified Form - Assume validation/submission via JS --}}
+    <form id="contact-form-onderhoud" action="/contact" method="POST" class="space-y-5">
+         <input type="hidden" name="service_interest" value="Onderhoud & Reparatie">
+         {{!-- CSRF Token --}}
+         {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
+         <div class="form-control">
+            <label class="label pb-1" for="name-onderhoud"><span class="label-text text-base text-gray-700">Naam*</span></label>
+            <input type="text" id="name-onderhoud" name="name" placeholder="Uw naam" class="input input-bordered w-full bg-gray-50 text-gray-800" required>
+        </div>
+        
+        <div class="form-control">
+            <label class="label pb-1" for="email-onderhoud"><span class="label-text text-base text-gray-700">E-mail*</span></label>
+            <input type="email" id="email-onderhoud" name="email" placeholder="uw.email@voorbeeld.nl" class="input input-bordered w-full bg-gray-50 text-gray-800" required>
+        </div>
+        
+        <div class="form-control">
+            <label class="label pb-1" for="phone-onderhoud"><span class="label-text text-base text-gray-700">Telefoonnummer</span></label>
+            <input type="tel" id="phone-onderhoud" name="phone" placeholder="Uw telefoonnummer" class="input input-bordered w-full bg-gray-50 text-gray-800">
+        </div>
+        
+        <div class="form-control">
+            <label class="label pb-1" for="message-onderhoud"><span class="label-text text-base text-gray-700">Bericht*</span></label>
+            <textarea id="message-onderhoud" name="message" rows="4" placeholder="Beschrijf welk onderhoud of reparatie u nodig heeft..." class="textarea textarea-bordered w-full bg-gray-50 text-gray-800 min-h-[120px]" required></textarea>
+        </div>
+        
+        <div class="form-control mt-6">
+            <button type="submit" class="btn bg-warning text-black hover:bg-black/90 hover:text-warning hover:scale-105 transition-all duration-300 w-full font-semibold text-lg">
+                Verstuur Aanvraag
+            </button>
+        </div>
+    </form>
+</div>
