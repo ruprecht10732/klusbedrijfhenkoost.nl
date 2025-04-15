@@ -436,14 +436,19 @@ app.get("/diensten", (req, res) => {
 
   res.render("diensten", seoData);
 });
+// Keep the old route for backward compatibility
 app.get("/diensten/houten-kozijnen", (req, res) => {
+  res.redirect("/diensten/kozijnen-ramen-deuren");
+});
+
+app.get("/diensten/kozijnen-ramen-deuren", (req, res) => {
   const baseUrl = process.env.BASE_URL || "http://localhost:3000";
 
   // Define breadcrumbs for this page
   const breadcrumbs = [
     { label: "Home", url: baseUrl + "/" },
     { label: "Diensten", url: baseUrl + "/diensten" },
-    { label: "Houten Kozijnen", url: null }, // Current page has no URL (not clickable)
+    { label: "Kozijnen, Ramen & Deuren", url: null }, // Current page has no URL (not clickable)
   ];
 
   // Define breadcrumb schema
@@ -466,17 +471,17 @@ app.get("/diensten/houten-kozijnen", (req, res) => {
       {
         "@type": "ListItem",
         position: 3,
-        name: "Houten Kozijnen",
-        item: baseUrl + "/diensten/houten-kozijnen",
+        name: "Kozijnen, Ramen & Deuren",
+        item: baseUrl + "/diensten/kozijnen-ramen-deuren",
       },
     ],
   };
 
-  // Define Schema.org data for Wooden Frames page
-  const kozijnenSchema = {
+  // Define Schema.org data for Kozijnen, Ramen & Deuren page
+  const kozijnenRamenDeurenSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    serviceType: "Houten Kozijnen",
+    serviceType: "Kozijnen, Ramen & Deuren",
     provider: {
       "@type": "HomeAndConstructionBusiness",
       name: "Klusbedrijf Henk Oost",
@@ -487,7 +492,7 @@ app.get("/diensten/houten-kozijnen", (req, res) => {
       name: "kop van noord-holland",
     },
     description:
-      "Professionele plaatsing, renovatie en onderhoud van houten kozijnen. Energiezuinig en met behoud van authentieke uitstraling.",
+      "Professionele plaatsing, renovatie en onderhoud van houten kozijnen, ramen en deuren. Vakkundige installatie en reparatie voor optimale functionaliteit en uitstraling.",
     offers: {
       "@type": "Offer",
       priceSpecification: {
@@ -501,25 +506,25 @@ app.get("/diensten/houten-kozijnen", (req, res) => {
   // Combine schemas into a single JSON-LD script
   const combinedSchema = {
     "@context": "https://schema.org",
-    "@graph": [breadcrumbSchema, kozijnenSchema],
+    "@graph": [breadcrumbSchema, kozijnenRamenDeurenSchema],
   };
 
-  // Define SEO data for Wooden Frames page
+  // Define SEO data for Kozijnen, Ramen & Deuren page
   const seoData = {
-    pageTitle: "Houten Kozijnen Specialist - Klusbedrijf Henk Oost",
+    pageTitle: "Kozijnen, Ramen & Deuren Specialist - Klusbedrijf Henk Oost",
     metaDescription:
-      "Specialist in houten kozijnen: plaatsing, renovatie en onderhoud. Energiezuinige oplossingen met behoud van authentieke uitstraling. Vraag een vrijblijvende offerte aan.",
-    canonicalUrl: `${baseUrl}/diensten/houten-kozijnen`,
-    ogUrl: `${baseUrl}/diensten/houten-kozijnen`,
-    ogTitle: "Houten Kozijnen Specialist - Klusbedrijf Henk Oost",
+      "Specialist in houten kozijnen, ramen en deuren: plaatsing, renovatie en onderhoud. Van deurkozijnen tot klemmende ramen, wij bieden vakkundige oplossingen. Vraag een vrijblijvende offerte aan.",
+    canonicalUrl: `${baseUrl}/diensten/kozijnen-ramen-deuren`,
+    ogUrl: `${baseUrl}/diensten/kozijnen-ramen-deuren`,
+    ogTitle: "Kozijnen, Ramen & Deuren Specialist - Klusbedrijf Henk Oost",
     ogDescription:
-      "Vakkundige plaatsing en renovatie van houten kozijnen. Energiezuinig en met behoud van authentieke uitstraling.",
+      "Vakkundige plaatsing, renovatie en reparatie van houten kozijnen, ramen en deuren. Voor optimale functionaliteit en uitstraling van uw woning.",
     ogImage: `${baseUrl}/images/frames_windows.png`,
     twitterCard: "summary_large_image",
-    twitterUrl: `${baseUrl}/diensten/houten-kozijnen`,
-    twitterTitle: "Houten Kozijnen Specialist - Klusbedrijf Henk Oost",
+    twitterUrl: `${baseUrl}/diensten/kozijnen-ramen-deuren`,
+    twitterTitle: "Kozijnen, Ramen & Deuren Specialist - Klusbedrijf Henk Oost",
     twitterDescription:
-      "Vakkundige plaatsing en renovatie van houten kozijnen. Energiezuinig en met behoud van authentieke uitstraling.",
+      "Vakkundige plaatsing, renovatie en reparatie van houten kozijnen, ramen en deuren. Voor optimale functionaliteit en uitstraling van uw woning.",
     twitterImage: `${baseUrl}/images/frames_windows.png`,
     jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
       combinedSchema,
@@ -529,7 +534,296 @@ app.get("/diensten/houten-kozijnen", (req, res) => {
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
   };
 
-  res.render("diensten/houten-kozijnen", seoData);
+  res.render("diensten/kozijnen-ramen-deuren", seoData);
+});
+
+app.get("/diensten/houtconstructies-uitbouw", (req, res) => {
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Diensten", url: baseUrl + "/diensten" },
+    { label: "Houtconstructies & Uitbouw", url: null }, // Current page has no URL (not clickable)
+  ];
+
+  // Define breadcrumb schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl + "/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Diensten",
+        item: baseUrl + "/diensten",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Houtconstructies & Uitbouw",
+        item: baseUrl + "/diensten/houtconstructies-uitbouw",
+      },
+    ],
+  };
+
+  // Define Schema.org data for Houtconstructies & Uitbouw page
+  const houtconstructiesSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    serviceType: "Houtconstructies & Uitbouw",
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: "Klusbedrijf Henk Oost",
+      url: baseUrl + "/",
+    },
+    areaServed: {
+      "@type": "Place",
+      name: "kop van noord-holland",
+    },
+    description:
+      "Vakkundige realisatie van grotere houten constructies en uitbouw. Van dakkapellen en serres tot overkappingen en carports. Duurzaam en op maat gemaakt.",
+    offers: {
+      "@type": "Offer",
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        price: "Op aanvraag",
+        priceCurrency: "EUR",
+      },
+    },
+  };
+
+  // Combine schemas into a single JSON-LD script
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbSchema, houtconstructiesSchema],
+  };
+
+  // Define SEO data for Houtconstructies & Uitbouw page
+  const seoData = {
+    pageTitle: "Houtconstructies & Uitbouw Specialist - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Specialist in houten constructies en uitbouw: dakkapellen, serres, overkappingen, veranda's, carports en dakramen. Vakkundig en duurzaam gerealiseerd. Vraag een vrijblijvende offerte aan.",
+    canonicalUrl: `${baseUrl}/diensten/houtconstructies-uitbouw`,
+    ogUrl: `${baseUrl}/diensten/houtconstructies-uitbouw`,
+    ogTitle: "Houtconstructies & Uitbouw Specialist - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Vakkundige realisatie van grotere houten constructies en uitbouw. Van dakkapellen en serres tot overkappingen en carports. Duurzaam en op maat gemaakt.",
+    ogImage: `${baseUrl}/images/other.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${baseUrl}/diensten/houtconstructies-uitbouw`,
+    twitterTitle:
+      "Houtconstructies & Uitbouw Specialist - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Vakkundige realisatie van grotere houten constructies en uitbouw. Van dakkapellen en serres tot overkappingen en carports. Duurzaam en op maat gemaakt.",
+    twitterImage: `${baseUrl}/images/other.png`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      combinedSchema,
+      null,
+      2
+    )}</script>`,
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+  };
+
+  res.render("diensten/houtconstructies-uitbouw", seoData);
+});
+
+app.get("/diensten/tuin-buiten-houtwerk", (req, res) => {
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Diensten", url: baseUrl + "/diensten" },
+    { label: "Tuin & Buiten Houtwerk", url: null }, // Current page has no URL (not clickable)
+  ];
+
+  // Define breadcrumb schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl + "/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Diensten",
+        item: baseUrl + "/diensten",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Tuin & Buiten Houtwerk",
+        item: baseUrl + "/diensten/tuin-buiten-houtwerk",
+      },
+    ],
+  };
+
+  // Define Schema.org data for Tuin & Buiten Houtwerk page
+  const tuinHoutwerkSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    serviceType: "Tuin & Buiten Houtwerk",
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: "Klusbedrijf Henk Oost",
+      url: baseUrl + "/",
+    },
+    areaServed: {
+      "@type": "Place",
+      name: "kop van noord-holland",
+    },
+    description:
+      "Vakkundige realisatie van houten constructies voor uw tuin en buitenruimte. Van schuttingen en tuinhekken tot tuinhuizen en schuren. Duurzaam en op maat gemaakt.",
+    offers: {
+      "@type": "Offer",
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        price: "Op aanvraag",
+        priceCurrency: "EUR",
+      },
+    },
+  };
+
+  // Combine schemas into a single JSON-LD script
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbSchema, tuinHoutwerkSchema],
+  };
+
+  // Define SEO data for Tuin & Buiten Houtwerk page
+  const seoData = {
+    pageTitle: "Tuin & Buiten Houtwerk Specialist - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Specialist in houten constructies voor uw tuin: schuttingen, tuinhekken, balustrades, tuinhuizen en schuren. Vakkundig en duurzaam gerealiseerd. Vraag een vrijblijvende offerte aan.",
+    canonicalUrl: `${baseUrl}/diensten/tuin-buiten-houtwerk`,
+    ogUrl: `${baseUrl}/diensten/tuin-buiten-houtwerk`,
+    ogTitle: "Tuin & Buiten Houtwerk Specialist - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Vakkundige realisatie van houten constructies voor uw tuin en buitenruimte. Van schuttingen en tuinhekken tot tuinhuizen en schuren. Duurzaam en op maat gemaakt.",
+    ogImage: `${baseUrl}/images/other.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${baseUrl}/diensten/tuin-buiten-houtwerk`,
+    twitterTitle: "Tuin & Buiten Houtwerk Specialist - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Vakkundige realisatie van houten constructies voor uw tuin en buitenruimte. Van schuttingen en tuinhekken tot tuinhuizen en schuren. Duurzaam en op maat gemaakt.",
+    twitterImage: `${baseUrl}/images/other.png`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      combinedSchema,
+      null,
+      2
+    )}</script>`,
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+  };
+
+  res.render("diensten/tuin-buiten-houtwerk", seoData);
+});
+
+app.get("/diensten/interieur-montage", (req, res) => {
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Diensten", url: baseUrl + "/diensten" },
+    { label: "Interieur & Montage", url: null }, // Current page has no URL (not clickable)
+  ];
+
+  // Define breadcrumb schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl + "/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Diensten",
+        item: baseUrl + "/diensten",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: "Interieur & Montage",
+        item: baseUrl + "/diensten/interieur-montage",
+      },
+    ],
+  };
+
+  // Define Schema.org data for Interieur & Montage page
+  const interieurMontageSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    serviceType: "Interieur & Montage",
+    provider: {
+      "@type": "HomeAndConstructionBusiness",
+      name: "Klusbedrijf Henk Oost",
+      url: baseUrl + "/",
+    },
+    areaServed: {
+      "@type": "Place",
+      name: "kop van noord-holland",
+    },
+    description:
+      "Vakkundige montage en installatie van interieur elementen. Van wandpanelen en gordijnrails tot zonwering. Precies en netjes uitgevoerd.",
+    offers: {
+      "@type": "Offer",
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        price: "Op aanvraag",
+        priceCurrency: "EUR",
+      },
+    },
+  };
+
+  // Combine schemas into a single JSON-LD script
+  const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbSchema, interieurMontageSchema],
+  };
+
+  // Define SEO data for Interieur & Montage page
+  const seoData = {
+    pageTitle: "Interieur & Montage Specialist - Klusbedrijf Henk Oost",
+    metaDescription:
+      "Specialist in interieur montage: wandpanelen, gordijnrails, rolgordijnen, vouwgordijnen en zonwering. Vakkundig en netjes gemonteerd. Vraag een vrijblijvende offerte aan.",
+    canonicalUrl: `${baseUrl}/diensten/interieur-montage`,
+    ogUrl: `${baseUrl}/diensten/interieur-montage`,
+    ogTitle: "Interieur & Montage Specialist - Klusbedrijf Henk Oost",
+    ogDescription:
+      "Vakkundige montage en installatie van interieur elementen. Van wandpanelen en gordijnrails tot zonwering. Precies en netjes uitgevoerd.",
+    ogImage: `${baseUrl}/images/other.png`,
+    twitterCard: "summary_large_image",
+    twitterUrl: `${baseUrl}/diensten/interieur-montage`,
+    twitterTitle: "Interieur & Montage Specialist - Klusbedrijf Henk Oost",
+    twitterDescription:
+      "Vakkundige montage en installatie van interieur elementen. Van wandpanelen en gordijnrails tot zonwering. Precies en netjes uitgevoerd.",
+    twitterImage: `${baseUrl}/images/other.png`,
+    jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
+      combinedSchema,
+      null,
+      2
+    )}</script>`,
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+  };
+
+  res.render("diensten/interieur-montage", seoData);
 });
 
 app.get("/diensten/deuren-puien", (req, res) => {
