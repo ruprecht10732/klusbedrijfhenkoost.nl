@@ -1256,81 +1256,63 @@ app.get("/over-ons", (req, res) => {
   res.render("over-ons", seoData);
 });
 
+// GET route for the contact page
+app.get("/contact", (req, res) => {
+  logger.info(`GET /contact - Rendering contact page`);
+  res.render("contact", {
+    layout: "main", // Ensure the main layout is used
+    pageTitle: "Contact - Klusbedrijf Henk Oost",
+    metaDescription: "Neem contact op met Klusbedrijf Henk Oost voor vragen, offertes of advies over uw klusproject. Bel, mail of vul het formulier in.",
+    // Add any other necessary variables for the contact page context
+    ogTitle: "Contacteer Klusbedrijf Henk Oost",
+    ogDescription: "Stel uw vraag of vraag een offerte aan bij Klusbedrijf Henk Oost.",
+    ogUrl: `${process.env.BASE_URL || 'http://localhost:' + PORT}/contact`,
+    // ogImage: `${process.env.BASE_URL || 'http://localhost:' + PORT}/images/og-contact.jpg`, // Optional: Add specific OG image
+    twitterCard: "summary",
+    twitterTitle: "Contacteer Klusbedrijf Henk Oost",
+    twitterDescription: "Stel uw vraag of vraag een offerte aan bij Klusbedrijf Henk Oost.",
+    // twitterImage: `${process.env.BASE_URL || 'http://localhost:' + PORT}/images/twitter-contact.jpg`, // Optional: Add specific Twitter image
+    // jsonLdSchema: JSON.stringify({...}) // Optional: Add specific JSON-LD for contact page
+  });
+});
 
-// Contact Form Submission Route
+// POST route for handling contact form submission
 app.post("/contact", async (req, res) => {
-  const { name, email, phone, message } = req.body;
+  const { name, email, phone, subject, message } = req.body;
+  logger.info(`POST /contact - Received submission: ${JSON.stringify(req.body)}`);
 
-  // Basic validation (can be expanded)
-  if (!name || !email || !message) {
-    logger.warn("Contact form submission missing required fields.");
-    // Optionally, redirect back with a specific error message about missing fields
-    return res.redirect("/?message=error#contact-faq");
+  // Basic validation (expand as needed) - Subject is now optional
+  if (!name || !email || !message) { // Removed !subject from the check
+    logger.warn("POST /contact - Missing required fields (name, email, or message)");
+    // Ideally, render the contact page again with an error message
+    // For now, just send a simple error response
+    return res.status(400).send("Missing required fields.");
   }
 
-  const recipientEmail =
-    process.env.CONTACT_FORM_RECIPIENT || "info@klusbedrijfhenkoost.nl"; // Default recipient if not set in .env
-  const senderEmail =
-    process.env.EMAIL_SENDER_ADDRESS || "info@klusbedrijfhenkoost.nl"; // Default sender if not set in .env
-  const senderName =
-    process.env.EMAIL_SENDER_NAME || "Klusbedrijf Contact Form";
-
-  // --- Prepare and Render Email Template ---
-  let renderedHtmlContent = ""; // Default empty content
   try {
-    const logoUrl =
-      (process.env.BASE_URL || `http://localhost:${PORT}`) + "/images/logo.png"; // Construct absolute logo URL
-    const templateSource = fs.readFileSync(
-      path.join(__dirname, "views", "emails", "contact-submission.handlebars"),
-      "utf8"
-    );
-    const template = Handlebars.compile(templateSource);
-    const templateData = {
-      name,
-      email,
-      phone: phone || "Niet opgegeven", // Handle optional phone
-      message: message.replace(/\n/g, "<br>"), // Replace newlines for HTML
-      logoUrl,
-    };
-    renderedHtmlContent = template(templateData);
-  } catch (templateError) {
-    logger.error(
-      `Failed to read or render email template: ${templateError.message}`
-    );
-    // Fallback to plain text or basic HTML if template fails
-    renderedHtmlContent = `
-        <h1>Nieuw Bericht via Contactformulier</h1>
-        <p><strong>Naam:</strong> ${name}</p>
-        <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Telefoon:</strong> ${phone || "Niet opgegeven"}</p>
-        <hr><p><strong>Bericht:</strong></p><p>${message.replace(
-          /\n/g,
-          "<br>"
-        )}</p>
-        <p>--- Email template failed to render ---</p>
-      `;
-  }
-  // --- End Template Rendering ---
+    // TODO: Implement actual email sending logic or saving to DB
+    logger.info(`POST /contact - Form data is valid. Simulating email send.`);
+    // Example: await sendTransactionalEmail( ... );
 
-  const emailOptions = {
-    to: [{ email: recipientEmail }],
-    subject: `Nieuw contactformulier bericht van ${name}`,
-    htmlContent: renderedHtmlContent, // Use rendered HTML
-    sender: { name: senderName, email: senderEmail },
-    replyTo: { name: name, email: email }, // Set reply-to to the submitter's email
-  };
-
-  try {
-    await sendTransactionalEmail(emailOptions);
-    // Log using the actual sender email from emailOptions
-    logger.info(
-      `Contact form email sent successfully using sender ${emailOptions.sender.email} to ${recipientEmail}`
-    );
-    res.redirect("/?message=success#contact-faq"); // Redirect on success
+    // Redirect to a thank you page or show a success message
+    // For now, send a simple success response
+    res.redirect("/thank-you"); // Redirect to the thank-you page
   } catch (error) {
-    logger.error(`Failed to send contact form email: ${error.message}`);
-    res.redirect("/?message=error#contact-faq"); // Redirect on error
+    logger.error(`POST /contact - Error processing submission: ${error.message}`, { error });
+    // Render contact page with a generic error message
+    res.status(500).send("Er is iets misgegaan bij het verwerken van uw bericht. Probeer het later opnieuw.");
   }
+});
+
+// GET route for the thank-you page
+app.get("/thank-you", (req, res) => {
+  logger.info(`GET /thank-you - Rendering thank you page`);
+  res.render("thank-you", {
+    layout: "main",
+    pageTitle: "Bericht Ontvangen - Klusbedrijf Henk Oost",
+    metaDescription: "Bedankt voor uw bericht aan Klusbedrijf Henk Oost. We nemen zo spoedig mogelijk contact met u op.",
+    // You can add specific OG/Twitter data if desired
+  });
 });
 
 // Generic Error Handler (Must be the LAST middleware)

@@ -1,0 +1,77 @@
+<section class="py-12 md:py-20 bg-base-100">
+    <div class="container mx-auto px-4 max-w-2xl">
+        <h2 class="text-3xl font-bold mb-6 text-center text-neutral-content">Neem Contact Op</h2>
+        <p class="text-center text-base-content/80 mb-8">
+            Heeft u een vraag of wilt u een vrijblijvende offerte aanvragen? Vul het onderstaande formulier in en wij nemen zo spoedig mogelijk contact met u op.
+        </p>
+
+        {{!-- Placeholder for general form status alert --}}
+        <div id="form-status-alert-contact" class="mb-4"></div>
+
+        {{!-- Form Section --}}
+        <form id="contact-page-form" action="/contact" method="POST" class="space-y-5 bg-base-200 p-6 md:p-8 rounded-box shadow-lg">
+            {{!-- CSRF Token Placeholder - Add if needed by backend framework --}}
+            {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
+
+            <!-- Name Input -->
+            <div class="form-control relative">
+                <label class="label pb-1" for="contact-name">
+                    <span class="label-text text-base text-gray-700 font-medium">Naam*</span>
+                </label>
+                <input type="text" id="contact-name" name="name" placeholder="Uw volledige naam" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required />
+                <span id="contact-name-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2 pt-3"></span> {{!-- Icon Placeholder --}}
+                <div id="contact-name-error" class="text-error text-xs mt-1 h-4"></div>
+            </div>
+
+            <!-- Email Input -->
+            <div class="form-control relative">
+                <label class="label pb-1" for="contact-email">
+                    <span class="label-text text-base text-gray-700 font-medium">Email*</span>
+                </label>
+                <input type="email" id="contact-email" name="email" placeholder="voorbeeld@email.com" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required />
+                <span id="contact-email-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2 pt-3"></span>
+                <div id="contact-email-error" class="text-error text-xs mt-1 h-4"></div>
+            </div>
+
+            <!-- Phone Input -->
+            <div class="form-control">
+                <label class="label pb-1" for="contact-phone">
+                    <span class="label-text text-base text-gray-700 font-medium">Telefoon (Optioneel)</span>
+                </label>
+                <input type="tel" id="contact-phone" name="phone" placeholder="Uw telefoonnummer" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1" />
+                 {{!-- No error/success indicators for optional field usually --}}
+            </div>
+
+            <!-- Message Textarea -->
+            <div class="form-control relative">
+                <label class="label pb-1" for="contact-message">
+                    <span class="label-text text-base text-gray-700 font-medium">Bericht*</span>
+                </label>
+                <textarea id="contact-message" name="message" class="textarea textarea-bordered textarea-lg w-full bg-white placeholder:text-gray-400 min-h-[10rem] focus:border-warning focus:ring-warning focus:ring-1 pr-10" placeholder="Beschrijf hier uw vraag of project..." required></textarea>
+                <span id="contact-message-success-icon" class="absolute right-4 top-5"></span> {{!-- Adjusted positioning --}}
+                <div id="contact-message-error" class="text-error text-xs mt-1 h-4"></div>
+            </div>
+
+             <!-- Submit Button -->
+             <div class="form-control pt-4">
+                 <button type="submit" class="btn btn-primary text-white btn-block text-lg">
+                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                       <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                     </svg>
+                    Verstuur Bericht
+                </button>
+            </div>
+        </form>
+
+        <!-- Success Card - Initially Hidden -->
+        <div id="contact-success-card" class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
+            <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            <h3 class="text-xl font-semibold text-green-800">Bericht succesvol verzonden!</h3>
+            <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact met u op.</p>
+            <button id="contact-send-another-message" type="button" class="btn btn-outline btn-success btn-sm mt-4">
+                Nog een bericht versturen
+            </button>
+        </div>
+
+    </div>
+</section> 
