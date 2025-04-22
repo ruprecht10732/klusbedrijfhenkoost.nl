@@ -1269,6 +1269,14 @@ app.get("/over-ons", (req, res) => {
 // GET route for the contact page
 app.get("/contact", (req, res) => {
   logger.info(`GET /contact - Rendering contact page`);
+  
+  // Define breadcrumbs for this page
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Contact", url: null } // Current page has no URL (not clickable)
+  ];
+  
   res.render("contact", {
     layout: "main", // Ensure the main layout is used
     pageTitle: "Contact - Klusbedrijf Henk Oost",
@@ -1283,6 +1291,7 @@ app.get("/contact", (req, res) => {
     twitterDescription: "Stel uw vraag of vraag een offerte aan bij Klusbedrijf Henk Oost.",
     // twitterImage: `${process.env.BASE_URL || 'http://localhost:' + PORT}/images/twitter-contact.jpg`, // Optional: Add specific Twitter image
     // jsonLdSchema: JSON.stringify({...}) // Optional: Add specific JSON-LD for contact page
+    breadcrumbs: breadcrumbs
   });
 });
 
@@ -1425,6 +1434,31 @@ app.get("/thank-you", (req, res) => {
     pageTitle: "Bericht Ontvangen - Klusbedrijf Henk Oost",
     metaDescription: "Bedankt voor uw bericht aan Klusbedrijf Henk Oost. We nemen zo spoedig mogelijk contact met u op.",
     // You can add specific OG/Twitter data if desired
+  });
+});
+
+// GET route for the quote request page
+app.get("/offerte-aanvragen", (req, res) => {
+  logger.info(`GET /offerte-aanvragen - Rendering quote request page`);
+  
+  // Define breadcrumbs for this page
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Offerte Aanvragen", url: null } // Current page has no URL (not clickable)
+  ];
+  
+  res.render("offerte-aanvragen", {
+    layout: "main",
+    pageTitle: "Offerte Aanvragen - Klusbedrijf Henk Oost",
+    metaDescription: "Vraag eenvoudig en vrijblijvend een offerte aan bij Klusbedrijf Henk Oost voor uw renovatie-, verbouw- of onderhoudsproject.",
+    ogTitle: "Offerte Aanvragen - Klusbedrijf Henk Oost",
+    ogDescription: "Vraag eenvoudig en vrijblijvend een offerte aan voor uw project. Wij reageren binnen 48 uur met een passend voorstel.",
+    ogUrl: `${baseUrl}/offerte-aanvragen`,
+    twitterCard: "summary",
+    twitterTitle: "Offerte Aanvragen - Klusbedrijf Henk Oost",
+    twitterDescription: "Vraag eenvoudig en vrijblijvend een offerte aan voor uw project. Wij reageren binnen 48 uur met een passend voorstel.",
+    breadcrumbs: breadcrumbs
   });
 });
 
