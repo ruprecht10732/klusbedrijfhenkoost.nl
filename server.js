@@ -1170,59 +1170,92 @@ app.get("/projecten", (req, res) => {
   res.redirect("/");
 });
 
-// Over Ons page route (placeholder for future implementation)
+// Route for Over Ons page
 app.get("/over-ons", (req, res) => {
-  // Define Schema.org data for About Us page
-  const aboutSchema = {
+  const baseUrl = process.env.BASE_URL || "http://localhost:3000";
+
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: baseUrl + "/" },
+    { label: "Over Ons", url: null }, // Current page
+  ];
+
+  // Define breadcrumb schema
+  const breadcrumbSchema = {
     "@context": "https://schema.org",
-    "@type": "AboutPage",
-    name: "Over Ons - Klusbedrijf Henk Oost",
-    description:
-      "Leer meer over Klusbedrijf Henk Oost. Onze geschiedenis, missie, visie en het team achter ons vakmanschap.",
-    publisher: {
-      "@type": "Organization",
-      name: "Klusbedrijf Henk Oost",
-      logo: {
-        "@type": "ImageObject",
-        url: `${
-          process.env.BASE_URL || "http://localhost:3000"
-        }/images/logo.png`,
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: baseUrl + "/",
       },
-    },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Over Ons",
+        item: baseUrl + "/over-ons",
+      },
+    ],
   };
 
-  // Define SEO data for About Us page
+  // Define Organization Schema (can reuse parts from homepage schema if desired)
+  const organizationSchema = {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness", // Or Organization/LocalBusiness
+      name: "Klusbedrijf Henk Oost",
+      url: baseUrl,
+      logo: `${baseUrl}/images/logo.png`,
+      description: "Leer meer over Klusbedrijf Henk Oost, uw betrouwbare partner voor renovatie en timmerwerk in de kop van Noord-Holland. Ontdek onze ervaring, waarden en werkwijze.",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Soembastraat 46",
+        addressLocality: "Den Helder",
+        postalCode: "1782 SP",
+        addressRegion: "Noord-Holland",
+        addressCountry: "NL",
+      },
+      telephone: "+31629397687",
+      areaServed: {
+        "@type": "Place",
+        name: "kop van noord-holland",
+      },
+      // Add more details like founder, foundingDate, etc. if available
+  };
+
+  // Combine schemas
+   const combinedSchema = {
+    "@context": "https://schema.org",
+    "@graph": [breadcrumbSchema, organizationSchema], // Combine breadcrumbs and organization info
+  };
+
+
+  // Define SEO data for Over Ons page
   const seoData = {
-    pageTitle: "Over Ons - Klusbedrijf Henk Oost",
-    metaDescription:
-      "Leer meer over Klusbedrijf Henk Oost. Onze geschiedenis, missie, visie en het team achter ons vakmanschap. 20+ jaar ervaring in renovatie en timmerwerk.",
-    canonicalUrl: `${process.env.BASE_URL || "http://localhost:3000"}/over-ons`,
-    ogUrl: `${process.env.BASE_URL || "http://localhost:3000"}/over-ons`,
-    ogTitle: "Over Ons - Klusbedrijf Henk Oost",
-    ogDescription:
-      "Leer meer over Klusbedrijf Henk Oost. Onze geschiedenis, missie, visie en het team achter ons vakmanschap.",
-    ogImage: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/images/logo.png`,
-    twitterCard: "summary_large_image",
-    twitterUrl: `${process.env.BASE_URL || "http://localhost:3000"}/over-ons`,
-    twitterTitle: "Over Ons - Klusbedrijf Henk Oost",
-    twitterDescription:
-      "Leer meer over Klusbedrijf Henk Oost. Onze geschiedenis, missie, visie en het team achter ons vakmanschap.",
-    twitterImage: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/images/logo.png`,
+    pageTitle: "Over Ons - Klusbedrijf Henk Oost | Ervaring & Vakmanschap",
+    metaDescription: "Leer meer over Klusbedrijf Henk Oost, uw betrouwbare partner voor renovatie en timmerwerk in de kop van Noord-Holland. Ontdek onze ervaring, waarden en werkwijze.",
+    canonicalUrl: `${baseUrl}/over-ons`,
+    ogUrl: `${baseUrl}/over-ons`,
+    ogTitle: "Over Klusbedrijf Henk Oost - Uw Partner in Vakmanschap",
+    ogDescription: "Ontdek het verhaal achter Klusbedrijf Henk Oost, onze expertise en toewijding aan kwaliteit in timmerwerk en renovaties.",
+    ogImage: `${baseUrl}/images/logo.png`, // Use a relevant image if available, else logo
+    twitterCard: "summary",
+    twitterUrl: `${baseUrl}/over-ons`,
+    twitterTitle: "Over Klusbedrijf Henk Oost - Uw Partner in Vakmanschap",
+    twitterDescription: "Ontdek het verhaal achter Klusbedrijf Henk Oost, onze expertise en toewijding aan kwaliteit.",
+    twitterImage: `${baseUrl}/images/logo.png`,
     jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
-      aboutSchema,
+      combinedSchema,
       null,
       2
     )}</script>`,
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
   };
 
-  // For now, redirect to home page since the page is not implemented yet
-  // When the page is implemented, change this to: res.render('over-ons', seoData);
-  res.redirect("/");
+  res.render("over-ons", seoData);
 });
+
 
 // Contact Form Submission Route
 app.post("/contact", async (req, res) => {
