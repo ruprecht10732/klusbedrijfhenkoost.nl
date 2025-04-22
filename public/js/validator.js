@@ -213,12 +213,28 @@ class FormValidator {
      * Submit the form via AJAX
      */
     submitForm() {
+        const formData = new FormData(this.form);
+        
         fetch(this.submitEndpoint, {
             method: 'POST',
-            body: new FormData(this.form)
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded',
+                'Accept': 'application/json'
+            },
+            body: new URLSearchParams(formData).toString()
         })
         .then(response => {
-            return response.json();
+            // Check if the response is JSON before trying to parse it
+            const contentType = response.headers.get('content-type');
+            if (contentType && contentType.includes('application/json')) {
+                return response.json();
+            } else {
+                // For non-JSON responses (like HTML), create a simple result object
+                return {
+                    success: response.ok,
+                    message: response.ok ? 'Bericht succesvol verzonden!' : 'Er is een fout opgetreden.'
+                };
+            }
         })
         .then(data => {
             this.showLoadingState(false);

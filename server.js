@@ -42,6 +42,15 @@ const logger = winston.createLogger({
   transports: [new winston.transports.Console()],
 });
 
+// Check if essential environment variables are set
+if (!process.env.BREVO_API_KEY) {
+  logger.warn("BREVO_API_KEY environment variable is not set! Email sending will fail.");
+}
+
+if (!process.env.CONTACT_EMAIL) {
+  logger.warn("CONTACT_EMAIL environment variable is not set. Using default: info@klusbedrijfhenkoost.nl");
+}
+
 const PORT = process.env.PORT || 3000;
 
 const handlebars = exphbs.create({
@@ -189,6 +198,7 @@ app.use(
 app.set("views", "./views");
 
 // Middleware to parse URL-encoded bodies (needed for form submissions)
+app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 // Serve static files based on environment
@@ -1278,29 +1288,132 @@ app.get("/contact", (req, res) => {
 
 // POST route for handling contact form submission
 app.post("/contact", async (req, res) => {
-  const { name, email, phone, subject, message } = req.body;
-  logger.info(`POST /contact - Received submission: ${JSON.stringify(req.body)}`);
-
-  // Basic validation (expand as needed) - Subject is now optional
-  if (!name || !email || !message) { // Removed !subject from the check
-    logger.warn("POST /contact - Missing required fields (name, email, or message)");
-    // Ideally, render the contact page again with an error message
-    // For now, just send a simple error response
-    return res.status(400).send("Missing required fields.");
+  // Check if this is an AJAX request (expecting JSON)
+  const wantsJson = req.headers.accept && req.headers.accept.includes('application/json');
+  
+  logger.info(`POST /contact - Headers: ${JSON.stringify(req.headers)}`);
+  logger.info(`POST /contact - Body type: ${typeof req.body}`);
+  logger.info(`POST /contact - Body content: ${JSON.stringify(req.body || {})}`);
+  logger.info(`POST /contact - Wants JSON response: ${wantsJson}`);
+  
+  // If body is empty, return more detailed error
+  if (!req.body || Object.keys(req.body).length === 0) {
+    logger.error("POST /contact - Empty request body. Form data not parsed correctly.");
+    
+    if (wantsJson) {
+      return res.status(400).json({
+        success: false,
+        message: "Form data not received. Please ensure your form is configured correctly."
+      });
+    } else {
+      return res.redirect("/contact?message=error");
+    }
   }
-
+  
   try {
-    // TODO: Implement actual email sending logic or saving to DB
-    logger.info(`POST /contact - Form data is valid. Simulating email send.`);
-    // Example: await sendTransactionalEmail( ... );
-
-    // Redirect to a thank you page or show a success message
-    // For now, send a simple success response
-    res.redirect("/thank-you"); // Redirect to the thank-you page
+    const { name, email, phone, message } = req.body;
+    
+    // Basic validation
+    if (!name || !email || !message) {
+      logger.warn(`POST /contact - Missing required fields: ${!name ? 'name ' : ''}${!email ? 'email ' : ''}${!message ? 'message' : ''}`);
+      
+      if (wantsJson) {
+        return res.status(400).json({
+          success: false,
+          message: "Vul alstublieft alle verplichte velden in (naam, e-mail en bericht)."
+        });
+      } else {
+        return res.redirect("/contact?message=error&reason=missing_fields");
+      }
+    }
+    
+    // Log successful submission details (but mask email for privacy)
+    const maskedEmail = email.replace(/(.{2})(.*)(@.*)/, "$1***$3");
+    logger.info(`POST /contact - Valid submission from: ${name}, ${maskedEmail}, phone: ${phone || 'Not provided'}`);
+    
+    // Format the message by replacing newlines with <br> tags for HTML email
+    const formattedMessage = message.replace(/\n/g, '<br>');
+    
+    // Load the email template
+    const templatePath = path.join(__dirname, 'views', 'emails', 'contact-submission.handlebars');
+    let emailTemplate;
+    
+    try {
+      emailTemplate = fs.readFileSync(templatePath, 'utf8');
+    } catch (templateError) {
+      logger.error(`POST /contact - Error loading email template: ${templateError.message}`);
+      throw new Error('Failed to load email template');
+    }
+    
+    // Compile the template with Handlebars
+    const compiledTemplate = Handlebars.compile(emailTemplate);
+    
+    // Render the template with data
+    const htmlContent = compiledTemplate({
+      name,
+      email,
+      phone: phone || 'Niet opgegeven',
+      message: formattedMessage,
+      logoUrl: `${process.env.BASE_URL || 'http://localhost:' + PORT}/images/logo.png`
+    });
+    
+    // Prepare email options
+    const emailOptions = {
+      to: [
+        { email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }
+      ],
+      subject: `Nieuwe aanvraag via website: ${name}`,
+      htmlContent: htmlContent,
+      sender: {
+        name: 'Website Contactformulier',
+        email: 'info@klusbedrijfhenkoost.nl'
+      },
+      replyTo: {
+        name: name,
+        email: email
+      }
+    };
+    
+    // Send the email
+    try {
+      await sendTransactionalEmail(emailOptions);
+      logger.info(`POST /contact - Email sent successfully to ${process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl'}`);
+      
+      if (wantsJson) {
+        // Return JSON response for AJAX requests
+        return res.json({
+          success: true,
+          message: "Bericht succesvol verzonden! We nemen spoedig contact met u op."
+        });
+      } else {
+        // Redirect for traditional form submits
+        return res.redirect("/thank-you");
+      }
+    } catch (emailError) {
+      logger.error(`POST /contact - Error sending email: ${emailError.message}`, { error: emailError });
+      
+      if (wantsJson) {
+        return res.status(500).json({
+          success: false,
+          message: "Er was een probleem bij het verzenden van uw bericht. Probeer het later opnieuw of neem direct contact op via telefoon."
+        });
+      } else {
+        // Use query param to indicate error on redirect
+        return res.redirect("/contact?message=error&reason=email_sending_failed");
+      }
+    }
   } catch (error) {
     logger.error(`POST /contact - Error processing submission: ${error.message}`, { error });
-    // Render contact page with a generic error message
-    res.status(500).send("Er is iets misgegaan bij het verwerken van uw bericht. Probeer het later opnieuw.");
+    
+    if (wantsJson) {
+      return res.status(500).json({
+        success: false,
+        message: "Er is iets misgegaan bij het verwerken van uw bericht. Probeer het later opnieuw."
+      });
+    } else {
+      // Use query param to indicate error on redirect
+      return res.redirect("/contact?message=error&reason=processing_failed");
+    }
   }
 });
 

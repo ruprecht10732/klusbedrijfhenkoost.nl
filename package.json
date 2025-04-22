@@ -7,7 +7,6 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "npm run preprocess:images && concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
     "preprocess:images": "node scripts/preprocess-images.js",
-
     "build": "npm run preprocess:images && webpack --mode production",
     "start": "npm run build && cross-env NODE_ENV=production node server.js"
   },
@@ -21,6 +20,7 @@
     "express": "^5.1.0",
     "express-handlebars": "^8.0.1",
     "helmet": "^8.1.0",
+    "multer": "^1.4.5-lts.2",
     "winston": "^3.17.0"
   },
   "devDependencies": {
