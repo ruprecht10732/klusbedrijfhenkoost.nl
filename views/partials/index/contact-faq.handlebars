@@ -24,10 +24,14 @@
                         <label class="label pb-1" for="name">
                             <span class="label-text text-base text-gray-700">Naam*</span> <!-- Adjusted color -->
                         </label>
-                         <!-- Style Guide: DaisyUI Input (bordered for clarity) -->
-                        <input type="text" id="name" name="name" placeholder="Uw naam" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required /> <!-- Using input-lg for height, adjusted styles -->
-                        <span id="name-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2 pt-3"></span> {{!-- Icon Placeholder - Adjusted positioning --}}
-                        <div id="name-error" class="text-error text-xs mt-1 h-4"></div>
+                        <div class="relative">
+                            <!-- Style Guide: DaisyUI Input (bordered for clarity) -->
+                            <input type="text" id="name" name="name" placeholder="Uw naam" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required /> <!-- Using input-lg for height, adjusted styles -->
+                            <span id="name-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+                        </div>
+                        <div class="min-h-6 mt-1">
+                            <span id="name-error" class="text-error text-xs"></span>
+                        </div>
                     </div>
 
                     <!-- Email Input -->
@@ -35,9 +39,13 @@
                         <label class="label pb-1" for="email">
                             <span class="label-text text-base text-gray-700">Email*</span>
                         </label>
-                        <input type="email" id="email" name="email" placeholder="Uw emailadres" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required />
-                        <span id="email-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2 pt-3"></span>
-                        <div id="email-error" class="text-error text-xs mt-1 h-4"></div>
+                        <div class="relative">
+                            <input type="email" id="email" name="email" placeholder="Uw emailadres" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required />
+                            <span id="email-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+                        </div>
+                        <div class="min-h-6 mt-1">
+                            <span id="email-error" class="text-error text-xs"></span>
+                        </div>
                     </div>
 
                     <!-- Phone Input -->
@@ -45,7 +53,13 @@
                         <label class="label pb-1" for="phone">
                             <span class="label-text text-base text-gray-700">Telefoon</span>
                         </label>
-                        <input type="tel" id="phone" name="phone" placeholder="Uw telefoonnummer" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1" />
+                        <div class="relative">
+                            <input type="tel" id="phone" name="phone" placeholder="Uw telefoonnummer" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" />
+                            <span id="phone-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+                        </div>
+                        <div class="min-h-6 mt-1">
+                            {{!-- No error message for optional field --}}
+                        </div>
                     </div>
 
                      <!-- Message Textarea -->
@@ -53,10 +67,14 @@
                         <label class="label pb-1" for="message">
                             <span class="label-text text-base text-gray-700">Bericht*</span>
                         </label>
-                         <!-- Style Guide: DaisyUI Textarea -->
-                        <textarea id="message" name="message" class="textarea textarea-bordered textarea-lg w-full bg-white placeholder:text-gray-400 min-h-[10rem] focus:border-warning focus:ring-warning focus:ring-1 pr-10" placeholder="Uw bericht" required></textarea> <!-- Using textarea-lg, adjusted min-h -->
-                        <span id="message-success-icon" class="absolute right-4 top-5"></span> {{!-- Adjusted positioning --}}
-                        <div id="message-error" class="text-error text-xs mt-1 h-4"></div>
+                        <div class="relative">
+                            <!-- Style Guide: DaisyUI Textarea -->
+                            <textarea id="message" name="message" class="textarea textarea-bordered textarea-lg w-full bg-white placeholder:text-gray-400 min-h-[10rem] focus:border-warning focus:ring-warning focus:ring-1 pr-10" placeholder="Uw bericht" required></textarea> <!-- Using textarea-lg, adjusted min-h -->
+                            <span id="message-success-icon" class="absolute right-4 top-6"></span>
+                        </div>
+                        <div class="min-h-6 mt-1">
+                            <span id="message-error" class="text-error text-xs"></span>
+                        </div>
                     </div>
 
                      <!-- Submit Button -->
