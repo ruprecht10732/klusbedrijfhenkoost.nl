@@ -1,7 +1,21 @@
 <section
-  class="hero relative min-h-screen bg-gradient-to-br from-white via-gray-50 to-warning/10"
+  class="hero relative min-h-screen overflow-hidden"
   aria-label="Introduction"
 >
+  <!-- Video Background -->
+  <video
+    autoplay
+    loop
+    muted
+    playsinline
+    class="absolute inset-0 w-full h-full object-cover -z-10"
+    src="/images/hero_bg.mp4"
+  >
+    Your browser does not support the video tag.
+  </video>
+  <!-- Overlay for text readability -->
+  <div class="absolute inset-0 bg-black/40 z-0"></div>
+
   <!-- Optional Subtle Grid Pattern Overlay -->
   <!-- <div class="absolute inset-0 bg-grid-pattern opacity-5 z-0"></div> -->
 
@@ -72,9 +86,9 @@
             />
           </div>
           <!-- Small Text Style -->
-          <p class="text-sm font-medium text-gray-600">
+          <p class="text-sm font-medium text-gray-200">
             <!-- Changed text color -->
-            <span class="text-black font-bold">4.9/5</span>
+            <span class="text-white font-bold">4.9/5</span>
             van 200+ tevreden klanten
           </p>
         </div>
@@ -83,7 +97,7 @@
         <div class="space-y-4">
           <!-- Main Heading Style -->
           <h1
-            class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight text-black animate-fade-in"
+            class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight text-white animate-fade-in"
           >
             Verhoog de Waarde van Uw Woning met Professionele Kozijnen
             <!-- Example of yellow highlight if needed on a specific word: -->
@@ -92,7 +106,7 @@
 
           <!-- Body Text Style (adjusted size and color) -->
           <p
-            class="text-lg md:text-xl font-medium text-gray-700 animate-fade-in-delay max-w-3xl"
+            class="text-lg md:text-xl font-medium text-gray-100 animate-fade-in-delay max-w-3xl"
           >
             <!-- Changed text size/color -->
             Vakkundige timmerlieden met 20+ jaar ervaring in het plaatsen en
@@ -161,17 +175,16 @@
           </a>
           <!-- Small Text Style -->
           <span
-            class="text-sm text-gray-600 max-w-[140px] sm:max-w-none"
+            class="text-sm text-gray-300 max-w-[140px] sm:max-w-none"
           >Reactie binnen 24 uur</span>
           <!-- Changed color -->
         </div>
       </div>
 
-      <!-- Image Collage Section -->
+      <!-- Image Collage Section REMOVED -->
+      <!-- 
       <div class="flex-1 relative max-w-xl lg:max-w-2xl">
-        <!-- Image Grid (Aligned with Style Guide) -->
         <div class="grid grid-cols-2 gap-4 p-4">
-          <!-- Added shadow-lg, rounded-xl (can adjust roundness) -->
           <div
             class="group relative overflow-hidden rounded-xl shadow-lg aspect-square"
           >
@@ -180,7 +193,6 @@
               "Detail houten kozijn"
               class="w-full h-full object-cover transition-transform duration-300 ease-in-out group-hover:scale-105"
             }}
-            <!-- Adjusted transition -->
           </div>
           <div
             class="group relative overflow-hidden rounded-xl shadow-lg aspect-square"
@@ -211,6 +223,7 @@
           </div>
         </div>
       </div>
+      -->
     </div>
   </div>
 </section>
