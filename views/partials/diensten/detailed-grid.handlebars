@@ -1,123 +1,148 @@
 <!-- ============================================ -->
 <!--          Detailed Services Section           -->
 <!-- ============================================ -->
-<section id="onze-diensten-detail" class="py-16 md:py-24 bg-base-100">
+<section id="onze-diensten-detail" class="py-16 md:py-24 bg-gradient-to-b from-base-100 to-base-200">
     <div class="container mx-auto px-4 sm:px-6">
-        <!-- Section Header (Optional, if needed above grid) -->
-        <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+        <!-- Section Header with enhanced typography and animations -->
+        <div class="text-center mb-12 md:mb-20 max-w-3xl mx-auto" data-aos="fade-up" data-aos-duration="1000">
+            <span class="text-warning font-semibold text-sm md:text-base uppercase tracking-wider mb-3 block">Onze Expertise</span>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
                 Onze Kernactiviteiten
             </h2>
-            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed">
-                Voor elk project, groot of klein, bieden wij een passende, hoogwaardige oplossing.
+            <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-2xl mx-auto">
+                Voor elk project, groot of klein, bieden wij een passende, hoogwaardige oplossing met vakmanschap en oog voor detail.
             </p>
         </div>
 
-        <!-- Services Card Grid - Improved layout for 5 items -->
-        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-
+        <!-- Services Card Grid - Enhanced layout with improved accessibility and animations -->
+        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 xl:gap-10 max-w-7xl mx-auto" role="list">
             <!-- Service 1: Houten Kozijnen -->
-            <li class="cs-item group text-center bg-white border border-gray-200 rounded-2xl shadow-lg p-6 transition-all duration-300 hover:border-warning hover:shadow-xl flex flex-col">
-                <div class="cs-image-group w-full max-w-[16em] h-[12.5em] mx-auto mb-6 relative">
-                    <picture class="cs-picture block w-full h-full relative overflow-hidden rounded-lg">
-                        {{picture "/images/frames_windows.png" "Houten kozijnen en ramen" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
-                    </picture>
-                </div>
-                <div class="cs-info flex flex-col flex-grow">
-                    <h3 class="cs-h3 text-xl md:text-2xl font-semibold leading-tight mb-2 text-gray-900 group-hover:text-warning transition-colors duration-300">
-                        Houten Kozijnen
-                    </h3>
-                    <p class="cs-item-text text-base text-gray-600 leading-relaxed mb-5 flex-grow">
-                        Plaatsing, reparatie en renovatie van duurzame houten kozijnen voor optimale isolatie en uitstraling.
-                    </p>
-                    <a href="/diensten/houten-kozijnen" class="cs-link btn btn-ghost btn-sm text-warning hover:bg-warning/10 font-semibold mt-auto group/link hover:scale-105 transition-all duration-300">
-                        Details & Opties
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-                    </a>
+            <li class="group" data-aos="fade-up" data-aos-delay="100">
+                <div class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
+                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                        <picture class="cs-picture block w-full h-full">
+                            {{picture "/images/frames_windows.png" "Houten kozijnen en ramen" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                        </picture>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <div class="cs-info flex flex-col flex-grow z-10">
+                        <h3 class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-warning transition-colors duration-300">
+                            Houten Kozijnen
+                        </h3>
+                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                            Plaatsing, reparatie en renovatie van duurzame houten kozijnen voor optimale isolatie en uitstraling.
+                        </p>
+                        <a href="/diensten/houten-kozijnen" class="inline-flex items-center justify-center px-6 py-3 bg-warning/10 text-warning font-semibold rounded-lg transition-all duration-300 hover:bg-warning hover:text-white group/link" aria-label="Meer informatie over houten kozijnen">
+                            <span>Details & Opties</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </li>
 
             <!-- Service 2: Deuren & Puien -->
-            <li class="cs-item group text-center bg-white border border-gray-200 rounded-2xl shadow-lg p-6 transition-all duration-300 hover:border-warning hover:shadow-xl flex flex-col">
-                <div class="cs-image-group w-full max-w-[16em] h-[12.5em] mx-auto mb-6 relative">
-                    <picture class="cs-picture block w-full h-full relative overflow-hidden rounded-lg">
-                        {{picture "/images/doors.png" "Houten deuren en puien" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
-                    </picture>
-                </div>
-                <div class="cs-info flex flex-col flex-grow">
-                    <h3 class="cs-h3 text-xl md:text-2xl font-semibold leading-tight mb-2 text-gray-900 group-hover:text-warning transition-colors duration-300">
-                        Deuren & Puien
-                    </h3>
-                    <p class="cs-item-text text-base text-gray-600 leading-relaxed mb-5 flex-grow">
-                        Vakkundige installatie van stijlvolle en veilige houten binnen- en buitendeuren, en schuifpuien.
-                    </p>
-                     <a href="/diensten/deuren-puien" class="cs-link btn btn-ghost btn-sm text-warning hover:bg-warning/10 font-semibold mt-auto group/link hover:scale-105 transition-all duration-300">
-                        Details & Opties
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-                    </a>
-                </div>
-            </li>
-
-            <!-- Service 3: Aanbouw & Uitbouw (formerly Service 4) -->
-            <li class="cs-item group text-center bg-white border border-gray-200 rounded-2xl shadow-lg p-6 transition-all duration-300 hover:border-warning hover:shadow-xl flex flex-col">
-                <div class="cs-image-group w-full max-w-[16em] h-[12.5em] mx-auto mb-6 relative">
-                    <picture class="cs-picture block w-full h-full relative overflow-hidden rounded-lg">
-                         {{picture "/images/image_aanbouw_uitbouw.png" "Aanbouw en uitbouw" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
-                    </picture>
-                </div>
-                <div class="cs-info flex flex-col flex-grow">
-                    <h3 class="cs-h3 text-xl md:text-2xl font-semibold leading-tight mb-2 text-gray-900 group-hover:text-warning transition-colors duration-300">
-                        Aanbouw & Uitbouw
-                    </h3>
-                    <p class="cs-item-text text-base text-gray-600 leading-relaxed mb-5 flex-grow">
-                       Creëer meer leefruimte met een stijlvolle en functionele aan- of uitbouw, volledig afgestemd op uw wensen.
-                    </p>
-                    <a href="/diensten/houtconstructies-uitbouw" class="cs-link btn btn-ghost btn-sm text-warning hover:bg-warning/10 font-semibold mt-auto group/link hover:scale-105 transition-all duration-300">
-                        Details & Opties
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-                    </a>
+            <li class="group" data-aos="fade-up" data-aos="fade-up" data-aos-delay="200">
+                <div class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
+                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                        <picture class="cs-picture block w-full h-full">
+                            {{picture "/images/doors.png" "Houten deuren en puien" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                        </picture>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <div class="cs-info flex flex-col flex-grow z-10">
+                        <h3 class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-warning transition-colors duration-300">
+                            Deuren & Puien
+                        </h3>
+                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                            Vakkundige installatie van stijlvolle en veilige houten binnen- en buitendeuren, en schuifpuien.
+                        </p>
+                        <a href="/diensten/deuren-puien" class="inline-flex items-center justify-center px-6 py-3 bg-warning/10 text-warning font-semibold rounded-lg transition-all duration-300 hover:bg-warning hover:text-white group/link" aria-label="Meer informatie over deuren en puien">
+                            <span>Details & Opties</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </li>
 
-            <!-- Service 4: Maatwerk Timmerwerk (formerly Service 5) -->
-            <li class="cs-item group text-center bg-white border border-gray-200 rounded-2xl shadow-lg p-6 transition-all duration-300 hover:border-warning hover:shadow-xl flex flex-col">
-                <div class="cs-image-group w-full max-w-[16em] h-[12.5em] mx-auto mb-6 relative">
-                    <picture class="cs-picture block w-full h-full relative overflow-hidden rounded-lg">
-                        {{picture "/images/other.png" "Maatwerk timmerwerk" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
-                    </picture>
-                </div>
-                <div class="cs-info flex flex-col flex-grow">
-                    <h3 class="cs-h3 text-xl md:text-2xl font-semibold leading-tight mb-2 text-gray-900 group-hover:text-warning transition-colors duration-300">
-                        Maatwerk Timmerwerk
-                    </h3>
-                    <p class="cs-item-text text-base text-gray-600 leading-relaxed mb-5 flex-grow">
-                        Van inbouwkasten en lambrisering tot dakramen en schuttingen – wij realiseren uw specifieke timmerwensen.
-                    </p>
-                     <a href="/diensten/maatwerk-timmerwerk" class="cs-link btn btn-ghost btn-sm text-warning hover:bg-warning/10 font-semibold mt-auto group/link hover:scale-105 transition-all duration-300">
-                        Vraag naar de Opties
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-                    </a>
+            <!-- Service 3: Aanbouw & Uitbouw -->
+            <li class="group" data-aos="fade-up" data-aos-delay="300">
+                <div class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
+                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                        <picture class="cs-picture block w-full h-full">
+                            {{picture "/images/image_aanbouw_uitbouw.png" "Aanbouw en uitbouw" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                        </picture>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <div class="cs-info flex flex-col flex-grow z-10">
+                        <h3 class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-warning transition-colors duration-300">
+                            Aanbouw & Uitbouw
+                        </h3>
+                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                           Creëer meer leefruimte met een stijlvolle en functionele aan- of uitbouw, volledig afgestemd op uw wensen.
+                        </p>
+                        <a href="/diensten/houtconstructies-uitbouw" class="inline-flex items-center justify-center px-6 py-3 bg-warning/10 text-warning font-semibold rounded-lg transition-all duration-300 hover:bg-warning hover:text-white group/link" aria-label="Meer informatie over aanbouw en uitbouw">
+                            <span>Details & Opties</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </li>
 
-            <!-- Service 5: Onderhoud & Reparatie (formerly Service 6) -->
-            <li class="cs-item group text-center bg-white border border-gray-200 rounded-2xl shadow-lg p-6 transition-all duration-300 hover:border-warning hover:shadow-xl flex flex-col">
-                <div class="cs-image-group w-full max-w-[16em] h-[12.5em] mx-auto mb-6 relative">
-                    <picture class="cs-picture block w-full h-full relative overflow-hidden rounded-lg">
-                         {{picture "/images/onderhoud_image.png" "Onderhoud en reparatie" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
-                    </picture>
+            <!-- Service 4: Maatwerk Timmerwerk -->
+            <li class="group" data-aos="fade-up" data-aos-delay="400">
+                <div class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
+                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                        <picture class="cs-picture block w-full h-full">
+                            {{picture "/images/other.png" "Maatwerk timmerwerk" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                        </picture>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <div class="cs-info flex flex-col flex-grow z-10">
+                        <h3 class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-warning transition-colors duration-300">
+                            Maatwerk Timmerwerk
+                        </h3>
+                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                            Van inbouwkasten en lambrisering tot dakramen en schuttingen – wij realiseren uw specifieke timmerwensen.
+                        </p>
+                        <a href="/diensten/maatwerk-timmerwerk" class="inline-flex items-center justify-center px-6 py-3 bg-warning/10 text-warning font-semibold rounded-lg transition-all duration-300 hover:bg-warning hover:text-white group/link" aria-label="Meer informatie over maatwerk timmerwerk">
+                            <span>Vraag naar de Opties</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
-                <div class="cs-info flex flex-col flex-grow">
-                    <h3 class="cs-h3 text-xl md:text-2xl font-semibold leading-tight mb-2 text-gray-900 group-hover:text-warning transition-colors duration-300">
-                        Onderhoud & Reparatie
-                    </h3>
-                    <p class="cs-item-text text-base text-gray-600 leading-relaxed mb-5 flex-grow">
-                       Periodiek onderhoud en snelle reparaties om de levensduur en kwaliteit van uw houtwerk te garanderen.
-                    </p>
-                     <a href="/diensten/onderhoud-reparatie" class="cs-link btn btn-ghost btn-sm text-warning hover:bg-warning/10 font-semibold mt-auto group/link hover:scale-105 transition-all duration-300">
-                       Plan Onderhoud In
-                       <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-                    </a>
+            </li>
+
+            <!-- Service 5: Onderhoud & Reparatie -->
+            <li class="group" data-aos="fade-up" data-aos-delay="500">
+                <div class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
+                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                        <picture class="cs-picture block w-full h-full">
+                            {{picture "/images/onderhoud_image.png" "Onderhoud en reparatie" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                        </picture>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <div class="cs-info flex flex-col flex-grow z-10">
+                        <h3 class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-warning transition-colors duration-300">
+                            Onderhoud & Reparatie
+                        </h3>
+                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                           Periodiek onderhoud en snelle reparaties om de levensduur en kwaliteit van uw houtwerk te garanderen.
+                        </p>
+                        <a href="/diensten/onderhoud-reparatie" class="inline-flex items-center justify-center px-6 py-3 bg-warning/10 text-warning font-semibold rounded-lg transition-all duration-300 hover:bg-warning hover:text-white group/link" aria-label="Plan onderhoud in">
+                            <span>Plan Onderhoud In</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </li>
         </ul>
