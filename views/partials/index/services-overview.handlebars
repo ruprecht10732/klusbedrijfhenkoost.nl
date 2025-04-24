@@ -2,143 +2,108 @@
 <!--             Services Section (Aligned)       -->
 <!-- ============================================ -->
 
-<section id="services-overview" class="py-16 md:py-24 bg-base-100"> <!-- Use base background -->
-    <div class="container mx-auto px-4 sm:px-6"> <!-- Added sm:px-6 -->
-
+<section id="services-overview" class="py-16 md:py-24 bg-gradient-to-b from-base-100 to-base-200">
+    <div class="container mx-auto px-4 sm:px-6">
         <!-- Section Header -->
-        <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
-            <!-- Badge Style -->
-            <span class="inline-block bg-warning text-black text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
-                Onze Diensten
-            </span>
-            <!-- Section Title Style -->
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+        <div class="text-center mb-12 md:mb-20 max-w-3xl mx-auto" data-aos="fade-up" data-aos-duration="1000">
+            <span class="text-warning font-semibold text-sm md:text-base uppercase tracking-wider mb-3 block">Onze Diensten</span>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
                 Vakkundig Timmerwerk op Maat
             </h2>
-            <!-- Body Text Style -->
-            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed"> <!-- Adjusted size/weight/color -->
+            <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-2xl mx-auto">
                 Van kozijnen en deuren tot complete renovaties, wij leveren maatwerk met oog voor detail en duurzaamheid. Ontdek hoe wij uw wooncomfort kunnen verbeteren.
             </p>
         </div>
 
         <!-- Services Card Group -->
-        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
+        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 xl:gap-10 max-w-7xl mx-auto" role="list">
             <!-- Service 1: Kozijnen & Ramen -->
-            <li class="cs-item group text-center bg-white border border-gray-200 rounded-2xl shadow-lg p-6 transition-all duration-300 hover:border-warning hover:shadow-xl flex flex-col"> <!-- Style Guide: rounded-2xl, shadow-lg, hover:shadow-xl, hover:border-warning -->
-                <div class="cs-image-group w-full max-w-[16em] h-[12.5em] mx-auto mb-6 relative"> <!-- Ensure width is responsive if needed -->
-                    <picture class="cs-picture block w-full h-full relative overflow-hidden rounded-lg"> <!-- Added rounded corners to image container -->
-                        {{picture "/images/frames_windows.png" "Houten kozijnen en ramen" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
-                    </picture>
-                    <!-- SVG Mask -->
-                    <svg class="cs-mask absolute top-[-1px] left-[-1px] bottom-[-1px] right-[-1px] w-[calc(100%+2px)] h-[calc(100%+2px)] pointer-events-none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 209" preserveAspectRatio="none"> <!-- Added size, pointer-events, preserveAspectRatio -->
-                        <defs><style>.cls-1-mask1{fill:none;stroke:currentColor;stroke-width:8px;vector-effect: non-scaling-stroke;}.cls-2-mask1,.cls-3-mask1{stroke-width:0px;}.cls-3-mask1{fill-rule:evenodd;}</style></defs>
-                        <g>
-                             <!-- Fill uses bg-white (or card bg) -->
-                            <polygon class="cls-2-mask1 fill-white" points="0 0 267 0 267 97.57 261.9 96.44 254.23 31.4 246.08 17.19 239.14 11.22 222 5.16 196.11 5.16 26.01 8.58 15.9 14.37 8.36 53.13 4.98 74.89 3.92 107.77 3.35 113.06 0 113.06 0 0"/>
-                            <polygon class="cls-2-mask1 fill-white" points="0 209 267 209 267 96.06 261.9 96.44 260.17 112.12 259.45 130.79 255.36 164.41 248.83 184.12 245.63 192.64 236.74 196.78 211.04 193.94 180.05 193.57 142.62 192.82 56.27 199.8 38.87 202.95 27.54 204.09 23.82 197.54 14.13 186.76 9.59 164.54 4.98 108.52 0 107.96 0 209"/>
-                            <path class="cls-3-mask1 fill-white" d="m7.98,55.76c1.17-11.05,2.57-21.17,4-29.72C14.68,9.8,19.1,7.55,30.98,7.04H7.98v48.72Zm0,99.31v45.97h15.85c-.31-.29-.6-.62-.85-1-7.58-11.22-12.3-27.06-15-44.97Zm45.14,45.97h205.86v-66.15c-.48,4.57-.99,9.12-1.5,13.68-.17,1.49-.33,2.98-.5,4.47-1.41,12.9-4.14,24.28-8,34-2.17,5.43-5.36,8.48-10,8-62.85-6.44-123.94-2.01-185.86,6ZM258.98,49.82V7.04h-25.8c10.43,4.14,18.6,12.97,22.8,29,1.2,4.59,2.19,9.19,3,13.78Z"/>
-                             <!-- Stroke uses border colors from guide -->
-                            <path class="cls-1-mask1 text-gray-200 group-hover:text-warning transition-colors duration-300" d="m11.98,27.07c-7.61,45.4-14.6,135.31,11,172.99,1,1.49,2.58,2.27,4,2.98,1.42.72,2.48,1.22,4,.99,69.54-9.75,137.68-16.11,208-8.95,4.64.48,7.83-2.56,10-7.95,3.86-9.66,6.59-20.97,8-33.8,4.29-38.45,9.25-77.33-1-116.32-6.31-23.95-21.59-31.73-40-31.81-76.24-.28-138.07.98-185,2.98-11.87.51-16.3,2.74-19,18.89Z"/>
-                        </g>
-                    </svg>
-                </div>
-                <div class="cs-info flex flex-col flex-grow">
-                    <!-- Subheading Style -->
-                    <h3 class="cs-h3 text-xl md:text-2xl font-semibold leading-tight mb-2 text-gray-900 group-hover:text-warning transition-colors duration-300"> <!-- Adjusted size/weight/color -->
-                        Kozijnen & Ramen
-                    </h3>
-                    <!-- Body Text Style (smaller) -->
-                    <p class="cs-item-text text-base text-gray-600 leading-relaxed mb-5 flex-grow"> <!-- Adjusted size/color -->
-                        Specialist in plaatsing en renovatie van houten kozijnen en ramen voor een betere uitstraling en isolatie.
-                    </p>
-                    <!-- Button Style (Subtle/Ghost) -->
-                    <a href="/diensten#kozijnen" class="cs-link btn btn-ghost btn-sm text-warning hover:bg-warning/10 font-semibold mt-auto group/link hover:scale-105 transition-all duration-300"> <!-- Style Guide Button -->
-                        Meer informatie
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                        </svg>
-                    </a>
+            <li class="group" data-aos="fade-up" data-aos-delay="100">
+                <div class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
+                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                        <picture class="cs-picture block w-full h-full">
+                            {{picture "/images/frames_windows.png" "Houten kozijnen en ramen" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                        </picture>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <div class="cs-info flex flex-col flex-grow z-10">
+                        <h3 class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-warning transition-colors duration-300">
+                            Kozijnen & Ramen
+                        </h3>
+                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                            Specialist in plaatsing en renovatie van houten kozijnen en ramen voor een betere uitstraling en isolatie.
+                        </p>
+                        <a href="/diensten#kozijnen" class="inline-flex items-center justify-center px-6 py-3 bg-warning/10 text-warning font-semibold rounded-lg transition-all duration-300 hover:bg-warning hover:text-white group/link" aria-label="Meer informatie over kozijnen en ramen">
+                            <span>Meer informatie</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </li>
 
-             <!-- Service 2: Deuren & Puien (Apply same style changes) -->
-             <li class="cs-item group text-center bg-white border border-gray-200 rounded-2xl shadow-lg p-6 transition-all duration-300 hover:border-warning hover:shadow-xl flex flex-col">
-                <div class="cs-image-group w-full max-w-[16em] h-[12.5em] mx-auto mb-6 relative">
-                    <picture class="cs-picture block w-full h-full relative overflow-hidden rounded-lg">
-                        {{picture "/images/doors.png" "Houten deuren en puien" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
-                    </picture>
-                    <!-- SVG Mask -->
-                     <svg class="cs-mask absolute top-[-1px] left-[-1px] bottom-[-1px] right-[-1px] w-[calc(100%+2px)] h-[calc(100%+2px)] pointer-events-none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 209" preserveAspectRatio="none">
-                        <defs><style>.cls-1-mask2{fill:none;stroke:currentColor;stroke-width:8px;vector-effect: non-scaling-stroke;}.cls-2-mask2,.cls-3-mask2{stroke-width:0px;}.cls-3-mask2{fill-rule:evenodd;}</style></defs>
-                        <g>
-                            <polygon class="cls-2-mask2 fill-white" points="0 0 267 0 267 97.57 261.9 96.44 254.23 31.4 246.08 17.19 239.14 11.22 222 5.16 196.11 5.16 26.01 8.58 15.9 14.37 8.36 53.13 4.98 74.89 3.92 107.77 3.35 113.06 0 113.06 0 0"/>
-                            <polygon class="cls-2-mask2 fill-white" points="0 209 267 209 267 96.06 261.9 96.44 260.17 112.12 259.45 130.79 255.36 164.41 248.83 184.12 245.63 192.64 236.74 196.78 211.04 193.94 180.05 193.57 142.62 192.82 56.27 199.8 38.87 202.95 27.54 204.09 23.82 197.54 14.13 186.76 9.59 164.54 4.98 108.52 0 107.96 0 209"/>
-                            <path class="cls-3-mask2 fill-white" d="m7.98,55.76c1.17-11.05,2.57-21.17,4-29.72C14.68,9.8,19.1,7.55,30.98,7.04H7.98v48.72Zm0,99.31v45.97h15.85c-.31-.29-.6-.62-.85-1-7.58-11.22-12.3-27.06-15-44.97Zm45.14,45.97h205.86v-66.15c-.48,4.57-.99,9.12-1.5,13.68-.17,1.49-.33,2.98-.5,4.47-1.41,12.9-4.14,24.28-8,34-2.17,5.43-5.36,8.48-10,8-62.85-6.44-123.94-2.01-185.86,6ZM258.98,49.82V7.04h-25.8c10.43,4.14,18.6,12.97,22.8,29,1.2,4.59,2.19,9.19,3,13.78Z"/>
-                            <path class="cls-1-mask2 text-gray-200 group-hover:text-warning transition-colors duration-300" d="m11.98,27.07c-7.61,45.4-14.6,135.31,11,172.99,1,1.49,2.58,2.27,4,2.98,1.42.72,2.48,1.22,4,.99,69.54-9.75,137.68-16.11,208-8.95,4.64.48,7.83-2.56,10-7.95,3.86-9.66,6.59-20.97,8-33.8,4.29-38.45,9.25-77.33-1-116.32-6.31-23.95-21.59-31.73-40-31.81-76.24-.28-138.07.98-185,2.98-11.87.51-16.3,2.74-19,18.89Z"/>
-                        </g>
-                    </svg>
-                </div>
-                <div class="cs-info flex flex-col flex-grow">
-                    <h3 class="cs-h3 text-xl md:text-2xl font-semibold leading-tight mb-2 text-gray-900 group-hover:text-warning transition-colors duration-300">
-                        Deuren & Puien
-                    </h3>
-                    <p class="cs-item-text text-base text-gray-600 leading-relaxed mb-5 flex-grow">
-                         Vakkundige installatie en reparatie van houten deuren en puien voor uw woning of bedrijfspand.
-                    </p>
-                    <a href="/diensten#deuren" class="cs-link btn btn-ghost btn-sm text-warning hover:bg-warning/10 font-semibold mt-auto group/link hover:scale-105 transition-all duration-300">
-                       Meer informatie
-                       <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                         <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                       </svg>
-                   </a>
+            <!-- Service 2: Deuren & Puien -->
+            <li class="group" data-aos="fade-up" data-aos-delay="200">
+                <div class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
+                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                        <picture class="cs-picture block w-full h-full">
+                            {{picture "/images/doors.png" "Houten deuren en puien" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                        </picture>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <div class="cs-info flex flex-col flex-grow z-10">
+                        <h3 class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-warning transition-colors duration-300">
+                            Deuren & Puien
+                        </h3>
+                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                            Vakkundige installatie en reparatie van houten deuren en puien voor uw woning of bedrijfspand.
+                        </p>
+                        <a href="/diensten#deuren" class="inline-flex items-center justify-center px-6 py-3 bg-warning/10 text-warning font-semibold rounded-lg transition-all duration-300 hover:bg-warning hover:text-white group/link" aria-label="Meer informatie over deuren en puien">
+                            <span>Meer informatie</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </li>
 
-             <!-- Service 3: Overig Timmerwerk (Apply same style changes) -->
-             <li class="cs-item group text-center bg-white border border-gray-200 rounded-2xl shadow-lg p-6 transition-all duration-300 hover:border-warning hover:shadow-xl flex flex-col">
-                <div class="cs-image-group w-full max-w-[16em] h-[12.5em] mx-auto mb-6 relative">
-                    <picture class="cs-picture block w-full h-full relative overflow-hidden rounded-lg">
-                        {{picture "/images/other.png" "Overig timmerwerk" class="absolute top-0 left-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" aria-hidden="true"}}
-                    </picture>
-                    <!-- SVG Mask -->
-                     <svg class="cs-mask absolute top-[-1px] left-[-1px] bottom-[-1px] right-[-1px] w-[calc(100%+2px)] h-[calc(100%+2px)] pointer-events-none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 267 209" preserveAspectRatio="none">
-                        <defs><style>.cls-1-mask3{fill:none;stroke:currentColor;stroke-width:8px;vector-effect: non-scaling-stroke;}.cls-2-mask3,.cls-3-mask3{stroke-width:0px;}.cls-3-mask3{fill-rule:evenodd;}</style></defs>
-                         <g>
-                             <polygon class="cls-2-mask3 fill-white" points="0 0 267 0 267 97.57 261.9 96.44 254.23 31.4 246.08 17.19 239.14 11.22 222 5.16 196.11 5.16 26.01 8.58 15.9 14.37 8.36 53.13 4.98 74.89 3.92 107.77 3.35 113.06 0 113.06 0 0"/>
-                             <polygon class="cls-2-mask3 fill-white" points="0 209 267 209 267 96.06 261.9 96.44 260.17 112.12 259.45 130.79 255.36 164.41 248.83 184.12 245.63 192.64 236.74 196.78 211.04 193.94 180.05 193.57 142.62 192.82 56.27 199.8 38.87 202.95 27.54 204.09 23.82 197.54 14.13 186.76 9.59 164.54 4.98 108.52 0 107.96 0 209"/>
-                             <path class="cls-3-mask3 fill-white" d="m7.98,55.76c1.17-11.05,2.57-21.17,4-29.72C14.68,9.8,19.1,7.55,30.98,7.04H7.98v48.72Zm0,99.31v45.97h15.85c-.31-.29-.6-.62-.85-1-7.58-11.22-12.3-27.06-15-44.97Zm45.14,45.97h205.86v-66.15c-.48,4.57-.99,9.12-1.5,13.68-.17,1.49-.33,2.98-.5,4.47-1.41,12.9-4.14,24.28-8,34-2.17,5.43-5.36,8.48-10,8-62.85-6.44-123.94-2.01-185.86,6ZM258.98,49.82V7.04h-25.8c10.43,4.14,18.6,12.97,22.8,29,1.2,4.59,2.19,9.19,3,13.78Z"/>
-                             <path class="cls-1-mask3 text-gray-200 group-hover:text-warning transition-colors duration-300" d="m11.98,27.07c-7.61,45.4-14.6,135.31,11,172.99,1,1.49,2.58,2.27,4,2.98,1.42.72,2.48,1.22,4,.99,69.54-9.75,137.68-16.11,208-8.95,4.64.48,7.83-2.56,10-7.95,3.86-9.66,6.59-20.97,8-33.8,4.29-38.45,9.25-77.33-1-116.32-6.31-23.95-21.59-31.73-40-31.81-76.24-.28-138.07.98-185,2.98-11.87.51-16.3,2.74-19,18.89Z"/>
-                         </g>
-                     </svg>
-                </div>
-                <div class="cs-info flex flex-col flex-grow">
-                    <h3 class="cs-h3 text-xl md:text-2xl font-semibold leading-tight mb-2 text-gray-900 group-hover:text-warning transition-colors duration-300">
-                        Overig Timmerwerk
-                    </h3>
-                    <p class="cs-item-text text-base text-gray-600 leading-relaxed mb-5 flex-grow">
-                         Professioneel timmerwerk en montage op maat, van dakramen tot schuttingen en hang- en sluitwerk.
-                    </p>
-                     <a href="/diensten#overig" class="cs-link btn btn-ghost btn-sm text-warning hover:bg-warning/10 font-semibold mt-auto group/link hover:scale-105 transition-all duration-300">
-                        Meer informatie
-                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-1 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                        </svg>
-                    </a>
+            <!-- Service 3: Overig Timmerwerk -->
+            <li class="group" data-aos="fade-up" data-aos-delay="300">
+                <div class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
+                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                        <picture class="cs-picture block w-full h-full">
+                            {{picture "/images/other.png" "Overig timmerwerk" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                        </picture>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    </div>
+                    <div class="cs-info flex flex-col flex-grow z-10">
+                        <h3 class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-warning transition-colors duration-300">
+                            Overig Timmerwerk
+                        </h3>
+                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                            Professioneel timmerwerk en montage op maat, van dakramen tot schuttingen en hang- en sluitwerk.
+                        </p>
+                        <a href="/diensten#overig" class="inline-flex items-center justify-center px-6 py-3 bg-warning/10 text-warning font-semibold rounded-lg transition-all duration-300 hover:bg-warning hover:text-white group/link" aria-label="Meer informatie over overig timmerwerk">
+                            <span>Meer informatie</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
                 </div>
             </li>
-
         </ul>
 
-         <!-- Optional: View All Services Button -->
-         <div class="text-center mt-12 md:mt-16">
-              <!-- Primary CTA Button Style -->
-             <a href="/diensten" class="btn btn-lg bg-warning text-black hover:bg-black/90 hover:text-warning hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
-                 Bekijk Alle Diensten
-                 <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                 </svg>
-             </a>
-         </div>
+        <!-- View All Services Button -->
+        <div class="text-center mt-12 md:mt-16" data-aos="fade-up" data-aos-delay="400">
+            <a href="/diensten" class="inline-flex items-center justify-center px-8 py-4 bg-warning text-black font-semibold rounded-xl transition-all duration-300 hover:bg-warning/90 hover:scale-105 hover:shadow-lg group/link" aria-label="Bekijk al onze diensten">
+                <span>Bekijk Alle Diensten</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+        </div>
     </div>
 </section>
