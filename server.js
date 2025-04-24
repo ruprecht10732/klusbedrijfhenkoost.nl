@@ -169,28 +169,27 @@ if (!isProduction) {
 app.use(
   helmet.contentSecurityPolicy({
     directives: {
-      defaultSrc: ["'self'"], // Default to only allowing resources from the same origin
-      scriptSrc: scriptSrcDirectives, // Use the dynamically built array
+      defaultSrc: ["'self'"],
+      scriptSrc: scriptSrcDirectives,
       styleSrc: [
         "'self'",
-        "'unsafe-inline'", // Allow inline styles (review later if possible)
-        "https://kit.fontawesome.com", // Allow Font Awesome styles
+        "'unsafe-inline'",
+        "https://kit.fontawesome.com",
       ],
       connectSrc: [
         "'self'",
-        "https://ka-f.fontawesome.com", // Allow Font Awesome kit connection
+        "https://ka-f.fontawesome.com",
       ],
       imgSrc: [
-        "'self'", // Allow images from self (includes our /dist/images)
-        "data:", // Allow data URIs (if used)
-        "https://via.placeholder.com", // Allow placeholder images
+        "'self'",
+        "data:",
+        "https://via.placeholder.com",
+      ],      fontSrc: [
+        "'self'",
+        "https://ka-f.fontawesome.com",
       ],
-      fontSrc: [
-        "'self'", // Allow self-hosted fonts (if any)
-        "https://ka-f.fontawesome.com", // Allow Font Awesome fonts
-      ],
-      scriptSrcAttr: ["'unsafe-inline'"], // Allow inline event handlers like onclick="..."
-      // Add other directives like frame-src, object-src if needed
+      scriptSrcAttr: ["'unsafe-inline'"],
+      frameSrc: ["'self'", "https://snazzymaps.com"], // Added for Snazzy Maps iframe
     },
   })
 );
@@ -1466,6 +1465,34 @@ app.get("/offerte-aanvragen", (req, res) => {
     twitterDescription: "Vraag eenvoudig en vrijblijvend een offerte aan voor uw project. Wij reageren binnen 48 uur met een passend voorstel.",
     breadcrumbs: breadcrumbs,
     metaKeywords: "offerte, prijsopgave, aanvraag, renovatie, onderhoud, timmerwerk, Henk Oost, Noord-Holland, klusbedrijf"
+  });
+});
+
+app.get("/werkgebied", (req, res) => {
+  // Define breadcrumbs for this page
+  const breadcrumbs = [
+    { label: "Home", url: "/" },
+    { label: "Werkgebied" }
+  ];
+
+  // Define breadcrumb schema for SEO
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": breadcrumbs.map((crumb, index) => ({
+      "@type": "ListItem",
+      "position": index + 1,
+      "name": crumb.label,
+      "item": crumb.url ? `${process.env.BASE_URL || "http://localhost:3000"}${crumb.url}` : undefined
+    }))
+  };
+
+  res.render("werkgebied", {
+    title: "Werkgebied | Klusbedrijf Henk Oost",
+    description: "Bekijk ons werkgebied in Den Helder en de Kop van Noord-Holland. Klusbedrijf Henk Oost staat voor u klaar in de regio Den Helder, Anna Paulowna, Callantsoog, Julianadorp, Breezand, en 't Zand.",
+    metaImage: "/images/hero_image_1.png",
+    breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    schema: breadcrumbSchema // Pass schema for SEO
   });
 });
 
