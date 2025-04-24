@@ -335,26 +335,21 @@ app.get("/", (req, res) => {
     ogTitle: "Klusbedrijf Henk Oost - Renovatie & Onderhoud Partner",
     ogDescription:
       "Professionele en betrouwbare klusdiensten in kop van noord-holland. Vakkundige timmerlieden met 20+ jaar ervaring.",
-    ogImage: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/images/logo.png`,
+    ogImage: `${process.env.BASE_URL || "http://localhost:3000"}/images/logo.png`,
     twitterCard: "summary_large_image",
     twitterUrl: process.env.BASE_URL || "http://localhost:3000/",
     twitterTitle: "Klusbedrijf Henk Oost - Renovatie & Onderhoud Partner",
     twitterDescription:
       "Professionele en betrouwbare klusdiensten in kop van noord-holland. Vakkundige timmerlieden met 20+ jaar ervaring.",
-    twitterImage: `${
-      process.env.BASE_URL || "http://localhost:3000"
-    }/images/logo.png`,
-    // Add the stringified combined JSON-LD schema wrapped in script tags
+    twitterImage: `${process.env.BASE_URL || "http://localhost:3000"}/images/logo.png`,
     jsonLdSchema: `<script type="application/ld+json">${JSON.stringify(
       combinedSchema,
       null,
       2
-    )}</script>`, // Pretty print with 2 spaces
+    )}</script>`,
     faqs: faqData, // Pass the raw FAQ data for Handlebars rendering
+    metaKeywords: "klusbedrijf, renovatie, onderhoud, timmerwerk, garantie, Henk Oost, Noord-Holland, offerte, betrouwbaar"
   };
-
   res.render("index", seoData); // Pass all data to the template
 });
 
@@ -442,6 +437,7 @@ app.get("/diensten", (req, res) => {
       2
     )}</script>`,
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    metaKeywords: "diensten, timmerwerk, houten kozijnen, deuren, puien, maatwerk, onderhoud, renovatie, Noord-Holland, Henk Oost"
   };
 
   res.render("diensten", seoData);
@@ -542,6 +538,7 @@ app.get("/diensten/kozijnen-ramen-deuren", (req, res) => {
       2
     )}</script>`,
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    metaKeywords: "kozijnen, ramen, deuren, houten kozijnen, renovatie, onderhoud, plaatsing, reparatie, Noord-Holland, Henk Oost"
   };
 
   res.render("diensten/kozijnen-ramen-deuren", seoData);
@@ -639,6 +636,7 @@ app.get("/diensten/houtconstructies-uitbouw", (req, res) => {
       2
     )}</script>`,
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    metaKeywords: "houtconstructies, uitbouw, dakkapellen, serres, overkappingen, carports, maatwerk, Noord-Holland, Henk Oost"
   };
 
   res.render("diensten/houtconstructies-uitbouw", seoData);
@@ -735,6 +733,7 @@ app.get("/diensten/tuin-buiten-houtwerk", (req, res) => {
       2
     )}</script>`,
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    metaKeywords: "tuin, buiten, houtwerk, schuttingen, tuinhuizen, schuren, balustrades, Noord-Holland, Henk Oost"
   };
 
   res.render("diensten/tuin-buiten-houtwerk", seoData);
@@ -831,6 +830,7 @@ app.get("/diensten/interieur-montage", (req, res) => {
       2
     )}</script>`,
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    metaKeywords: "interieur, montage, wandpanelen, gordijnrails, zonwering, installatie, Noord-Holland, Henk Oost"
   };
 
   res.render("diensten/interieur-montage", seoData);
@@ -927,6 +927,7 @@ app.get("/diensten/deuren-puien", (req, res) => {
       2
     )}</script>`,
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    metaKeywords: "deuren, puien, houten deuren, schuifpuien, renovatie, maatwerk, Noord-Holland, Henk Oost"
   };
 
   res.render("diensten/deuren-puien", seoData);
@@ -1023,6 +1024,7 @@ app.get("/diensten/maatwerk-timmerwerk", (req, res) => {
       2
     )}</script>`,
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    metaKeywords: "maatwerk, timmerwerk, inbouwkasten, lambrisering, dakramen, schuttingen, Noord-Holland, Henk Oost"
   };
 
   res.render("diensten/maatwerk-timmerwerk", seoData);
@@ -1119,6 +1121,7 @@ app.get("/diensten/onderhoud-reparatie", (req, res) => {
       2
     )}</script>`,
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    metaKeywords: "onderhoud, reparatie, kozijnen, deuren, vloeren, timmerwerk, levensduur, Noord-Holland, Henk Oost"
   };
 
   res.render("diensten/onderhoud-reparatie", seoData);
@@ -1261,6 +1264,7 @@ app.get("/over-ons", (req, res) => {
       2
     )}</script>`,
     breadcrumbs: breadcrumbs, // Pass breadcrumbs to the template
+    metaKeywords: "over ons, klusbedrijf, ervaring, vakmanschap, Henk Oost, Noord-Holland, timmerwerk, renovatie"
   };
 
   res.render("over-ons", seoData);
@@ -1291,7 +1295,8 @@ app.get("/contact", (req, res) => {
     twitterDescription: "Stel uw vraag of vraag een offerte aan bij Klusbedrijf Henk Oost.",
     // twitterImage: `${process.env.BASE_URL || 'http://localhost:' + PORT}/images/twitter-contact.jpg`, // Optional: Add specific Twitter image
     // jsonLdSchema: JSON.stringify({...}) // Optional: Add specific JSON-LD for contact page
-    breadcrumbs: breadcrumbs
+    breadcrumbs: breadcrumbs,
+    metaKeywords: "contact, telefoonnummer, e-mail, offerte, vraag, advies, Henk Oost, Noord-Holland, klusbedrijf"
   });
 });
 
@@ -1433,6 +1438,7 @@ app.get("/thank-you", (req, res) => {
     layout: "main",
     pageTitle: "Bericht Ontvangen - Klusbedrijf Henk Oost",
     metaDescription: "Bedankt voor uw bericht aan Klusbedrijf Henk Oost. We nemen zo spoedig mogelijk contact met u op.",
+    metaKeywords: "bedankt, bericht ontvangen, contact, bevestiging, Henk Oost", // Added keywords
     // You can add specific OG/Twitter data if desired
   });
 });
@@ -1458,7 +1464,8 @@ app.get("/offerte-aanvragen", (req, res) => {
     twitterCard: "summary",
     twitterTitle: "Offerte Aanvragen - Klusbedrijf Henk Oost",
     twitterDescription: "Vraag eenvoudig en vrijblijvend een offerte aan voor uw project. Wij reageren binnen 48 uur met een passend voorstel.",
-    breadcrumbs: breadcrumbs
+    breadcrumbs: breadcrumbs,
+    metaKeywords: "offerte, prijsopgave, aanvraag, renovatie, onderhoud, timmerwerk, Henk Oost, Noord-Holland, klusbedrijf"
   });
 });
 
