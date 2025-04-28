@@ -6,60 +6,161 @@
       <!-- Map Section -->
       <div class="bg-white rounded-2xl overflow-hidden mb-12">
         <iframe src="https://snazzymaps.com/embed/703988" width="100%" height="600px" style="border:none;"></iframe>
-      </div>
-
-      <!-- Service Area Description -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-12">
-        <!-- Den Helder en omgeving -->
-        <div class="bg-yellow-50 rounded-xl p-6 border border-warning/20">
+      </div>      <!-- Service Area Description -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <!-- Kop van Noord-Holland -->
+        <div class="bg-amber-50 hover:bg-amber-100/80 transition-colors duration-300 rounded-xl p-6 border border-amber-200 group">
           <div class="flex items-center mb-4">
-            <i class="fas fa-map-marker-alt text-xl text-warning mr-3"></i>
-            <h3 class="text-lg font-bold text-gray-900">Den Helder en omgeving</h3>
+            <div class="flex items-center justify-center w-10 h-10 bg-amber-100 rounded-lg group-hover:bg-amber-200 transition-colors duration-300">
+              <i class="fas fa-home text-lg text-amber-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Kop van Noord-Holland</h3>
           </div>
-          <ul class="text-sm text-gray-600 space-y-1">
-            <li>Den Helder (Thuisbasis)</li>
-            <li>Julianadorp</li>
-            <li>Huisduinen</li>
-            <li>Breezand</li>
-            <li>Van Ewijcksluis</li>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
+              Den Helder (Thuisbasis)
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
+              Julianadorp
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
+              Huisduinen
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
+              Breezand
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
+              Van Ewijcksluis
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
+              't Zand
+            </li>
           </ul>
-        </div>
-
-        <!-- Anna Paulowna en omgeving -->
-        <div class="bg-blue-50 rounded-xl p-6 border border-blue-200">
+        </div>        <!-- Texel -->
+        <div class="bg-rose-50 hover:bg-rose-100/80 transition-colors duration-300 rounded-xl p-6 border border-rose-200 group">
           <div class="flex items-center mb-4">
-            <i class="fas fa-map-marker-alt text-xl text-blue-500 mr-3"></i>
-            <h3 class="text-lg font-bold text-gray-900">Anna Paulowna en omgeving</h3>
+            <div class="flex items-center justify-center w-10 h-10 bg-rose-100 rounded-lg group-hover:bg-rose-200 transition-colors duration-300">
+              <i class="fas fa-ship text-lg text-rose-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Texel</h3>
           </div>
-          <ul class="text-sm text-gray-600 space-y-1">
-            <li>Anna Paulowna</li>
-            <li>Wieringerwaard</li>
-            <li>'t Veld</li>
-            <li>Oudesluis</li>
-            <li>Waardland</li>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
+              <button type="button" class="hover:text-rose-600 transition-colors duration-300" 
+                onclick="showLocationInfo('den-burg', 'Den Burg', 'Specialistische renovatie van winkelgevels, puien en etalages. Herstel van kozijnen in jaren \'30 woningen. Plaatsing van moderne kunststof kozijnen in nieuwbouw. Complete verbouwingen van winkels en woningen in het centrum.')">
+                Den Burg
+              </button>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
+              <button type="button" class="hover:text-rose-600 transition-colors duration-300" 
+                onclick="showLocationInfo('de-koog', 'De Koog', 'Specialist in onderhoud van houten kozijnen en deuren in vakantiewoningen. Renovatie van appartementen en recreatiewoningen. Plaatsing van HR++ beglazing en tochtdichte oplossingen. 24-uurs service voor verhuuraccommodaties.')">
+                De Koog
+              </button>
+            </li>
+            <li>
+              <strong>De Cocksdorp</strong> - Montage van weersbestendige kunststof kozijnen voor kustwoningen. Onderhoud van houten buitendeuren en raamkozijnen. Renovatie van dakkapellen en gevelbetimmering. Isolerende beglazing voor extreme weersomstandigheden.
+              <a href="/contact?locatie=De+Cocksdorp" class="text-warning hover:underline">meer informatie</a>
+            </li>
+            <li>
+              <strong>Oosterend</strong> - Restauratie van monumentale kozijnen en raamluiken. Houtrotreparaties met epoxy aan karakteristieke visserwoningen. Plaatsing van isolerende voorzetramen. Maatwerk schuifpuien met behoud van authentieke uitstraling.
+              <a href="/contact?locatie=Oosterend" class="text-warning hover:underline">meer informatie</a>
+            </li>
+            <li>
+              <strong>Den Hoorn</strong> - Restauratie van kerkramen en glas-in-lood. Reparatie van historische kozijnen met originele houtverbindingen. Plaatsing van isolerende beglazing in monumentale panden. Maatwerk luiken en deuren in oude stijl.
+              <a href="/contact?locatie=Den+Hoorn" class="text-warning hover:underline">meer informatie</a>
+            </li>
+            <li>
+              <strong>Oudeschild</strong> - Zeewaterbestendige kozijnen en deuren voor havenwoningen. Onderhoud van houten gevelbetimmering. Renovatie van dakkapellen en boeidelen. Plaatsing van HR+++ glas met extra UV-bescherming.
+              <a href="/contact?locatie=Oudeschild" class="text-warning hover:underline">meer informatie</a>
+            </li>
+            <li>
+              <strong>'t Horntje</strong> - Snelle reparatieservice voor bedrijfspanden. Onderhoud van industriële kozijnen en deuren. Plaatsing van automatische schuifdeuren. Montage van veiligheidssloten en -beslag voor zakelijke projecten.
+              <a href="/contact?locatie=t+Horntje" class="text-warning hover:underline">meer informatie</a>
+            </li>
+            <li>
+              <strong>De Waal</strong> - Renovatie van boerderijen en landelijke woningen. Restauratie van karakteristieke stolpramen. Plaatsing van energiezuinige kozijnen met landelijke uitstraling. Maatwerk schuurtimmerwerk en bijgebouwen.
+              <a href="/contact?locatie=De+Waal" class="text-warning hover:underline">meer informatie</a>
+            </li>
+          </ul>
+        </div>        <!-- Anna Paulowna en omgeving -->
+        <div class="bg-sky-50 hover:bg-sky-100/80 transition-colors duration-300 rounded-xl p-6 border border-sky-200 group">
+          <div class="flex items-center mb-4">
+            <div class="flex items-center justify-center w-10 h-10 bg-sky-100 rounded-lg group-hover:bg-sky-200 transition-colors duration-300">
+              <i class="fas fa-tree text-lg text-sky-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Anna Paulowna en omgeving</h3>
+          </div>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
+              Anna Paulowna
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
+              Wieringerwaard
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
+              't Veld
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
+              Oudesluis
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
+              Waardland
+            </li>
           </ul>
         </div>
 
         <!-- Kustgebied -->
-        <div class="bg-teal-50 rounded-xl p-6 border border-teal-200">
+        <div class="bg-cyan-50 hover:bg-cyan-100/80 transition-colors duration-300 rounded-xl p-6 border border-cyan-200 group">
           <div class="flex items-center mb-4">
-            <i class="fas fa-map-marker-alt text-xl text-teal-500 mr-3"></i>
-            <h3 class="text-lg font-bold text-gray-900">Kustgebied</h3>
+            <div class="flex items-center justify-center w-10 h-10 bg-cyan-100 rounded-lg group-hover:bg-cyan-200 transition-colors duration-300">
+              <i class="fas fa-water text-lg text-cyan-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Kustgebied</h3>
           </div>
-          <ul class="text-sm text-gray-600 space-y-1">
-            <li>Callantsoog</li>
-            <li>Petten</li>
-            <li>Bergen aan Zee</li>
-            <li>Egmond aan Zee</li>
-            <li>Groote Keeten</li>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
+              Callantsoog
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
+              Petten
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
+              Bergen aan Zee
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
+              Egmond aan Zee
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
+              Groote Keeten
+            </li>
           </ul>
         </div>
 
         <!-- Schagen en omgeving -->
-        <div class="bg-green-50 rounded-xl p-6 border border-green-200">
+        <div class="bg-emerald-50 hover:bg-emerald-100/80 transition-colors duration-300 rounded-xl p-6 border border-emerald-200 group">
           <div class="flex items-center mb-4">
-            <i class="fas fa-map-marker-alt text-xl text-green-500 mr-3"></i>
-            <h3 class="text-lg font-bold text-gray-900">Schagen en omgeving</h3>
+            <div class="flex items-center justify-center w-10 h-10 bg-emerald-100 rounded-lg group-hover:bg-emerald-200 transition-colors duration-300">
+              <i class="fas fa-city text-lg text-emerald-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Schagen en omgeving</h3>
           </div>
           <ul class="text-sm text-gray-600 space-y-1">
             <li>Schagen</li>
@@ -69,49 +170,95 @@
             <li>Kolhorn</li>
             <li>'t Zand</li>
           </ul>
-        </div>
-
-        <!-- Wieringermeer -->
-        <div class="bg-purple-50 rounded-xl p-6 border border-purple-200">
+        </div>        <!-- Wieringermeer -->
+        <div class="bg-violet-50 hover:bg-violet-100/80 transition-colors duration-300 rounded-xl p-6 border border-violet-200 group">
           <div class="flex items-center mb-4">
-            <i class="fas fa-map-marker-alt text-xl text-purple-500 mr-3"></i>
-            <h3 class="text-lg font-bold text-gray-900">Wieringermeer</h3>
+            <div class="flex items-center justify-center w-10 h-10 bg-violet-100 rounded-lg group-hover:bg-violet-200 transition-colors duration-300">
+              <i class="fas fa-wind text-lg text-violet-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Wieringermeer</h3>
           </div>
-          <ul class="text-sm text-gray-600 space-y-1">
-            <li>Middenmeer</li>
-            <li>Wieringerwerf</li>
-            <li>Slootdorp</li>
-            <li>Den Oever</li>
-            <li>Hippolytushoef</li>
-            <li>Westerland</li>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
+              Middenmeer
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
+              Wieringerwerf
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
+              Slootdorp
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
+              Den Oever
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
+              Hippolytushoef
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
+              Westerland
+            </li>
           </ul>
         </div>
 
         <!-- Heerhugowaard en omgeving -->
-        <div class="bg-orange-50 rounded-xl p-6 border border-orange-200">
+        <div class="bg-orange-50 hover:bg-orange-100/80 transition-colors duration-300 rounded-xl p-6 border border-orange-200 group">
           <div class="flex items-center mb-4">
-            <i class="fas fa-map-marker-alt text-xl text-orange-500 mr-3"></i>
-            <h3 class="text-lg font-bold text-gray-900">Heerhugowaard en omgeving</h3>
+            <div class="flex items-center justify-center w-10 h-10 bg-orange-100 rounded-lg group-hover:bg-orange-200 transition-colors duration-300">
+              <i class="fas fa-building text-lg text-orange-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Heerhugowaard en omgeving</h3>
           </div>
-          <ul class="text-sm text-gray-600 space-y-1">
-            <li>Heerhugowaard</li>
-            <li>Broek op Langedijk</li>
-            <li>Oudkarspel</li>
-            <li>Winkel</li>
-            <li>Alkmaar</li>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
+              Heerhugowaard
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
+              Broek op Langedijk
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
+              Oudkarspel
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
+              Winkel
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
+              Alkmaar
+            </li>
           </ul>
         </div>
 
         <!-- Bergen en omgeving -->
-        <div class="bg-indigo-50 rounded-xl p-6 border border-indigo-200">
+        <div class="bg-blue-50 hover:bg-blue-100/80 transition-colors duration-300 rounded-xl p-6 border border-blue-200 group">
           <div class="flex items-center mb-4">
-            <i class="fas fa-map-marker-alt text-xl text-indigo-500 mr-3"></i>
-            <h3 class="text-lg font-bold text-gray-900">Bergen en omgeving</h3>
+            <div class="flex items-center justify-center w-10 h-10 bg-blue-100 rounded-lg group-hover:bg-blue-200 transition-colors duration-300">
+              <i class="fas fa-mountain text-lg text-blue-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Bergen en omgeving</h3>
           </div>
-          <ul class="text-sm text-gray-600 space-y-1">
-            <li>Bergen</li>
-            <li>Schoorl</li>
-            <li>Heiloo</li>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-blue-400 rounded-full mr-2"></span>
+              Bergen
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-blue-400 rounded-full mr-2"></span>
+              Schoorl
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-blue-400 rounded-full mr-2"></span>
+              Heiloo
+            </li>
           </ul>
         </div>
 
