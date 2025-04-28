@@ -1,3 +1,4 @@
+{{! filepath: c:\Users\oostr\Documents\apps\klusbedrijfhenkoost.nl\views\partials\index\contact-faq.handlebars }}
 {{!-- views/partials/index/contact-faq.handlebars --}}
 <section class="py-16 md:py-24 bg-white"> <!-- Style Guide: Padding, Background -->
     <div class="container mx-auto px-4 sm:px-6">
@@ -18,67 +19,45 @@
                     {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
 
                     <!-- Name Input -->
-                    <div class="form-control relative">
-                         <!-- Style Guide: Label Style -->
-                        <label class="label pb-1" for="name">
-                            <span class="label-text text-base text-gray-700">Naam*</span> <!-- Adjusted color -->
+                    <div class="form-control"> {{!-- Removed relative --}}
+                        <label for="name" class="label pb-1 pt-0">
+                            <span class="label-text text-base font-medium text-gray-700">Naam</span>
                         </label>
-                        <div class="relative">
-                            <!-- Style Guide: DaisyUI Input (bordered for clarity) -->
-                            <input type="text" id="name" name="name" placeholder="Uw naam" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required /> <!-- Using input-lg for height, adjusted styles -->
-                            <span id="name-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
-                        </div>
-                        <div class="min-h-6 mt-1">
-                            <span id="name-error" class="text-error text-xs"></span>
-                        </div>
+                        <input type="text" id="name" name="name" placeholder="Uw volledige naam" class="input input-bordered w-full" required> {{!-- Removed pl-10 --}}
+                        {{!-- Removed icon span --}}
                     </div>
 
                     <!-- Email Input -->
-                    <div class="form-control relative">
-                        <label class="label pb-1" for="email">
-                            <span class="label-text text-base text-gray-700">Email*</span>
+                    <div class="form-control"> {{!-- Removed relative --}}
+                        <label for="email" class="label pb-1 pt-0">
+                            <span class="label-text text-base font-medium text-gray-700">E-mailadres</span>
                         </label>
-                        <div class="relative">
-                            <input type="email" id="email" name="email" placeholder="Uw emailadres" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" required />
-                            <span id="email-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
-                        </div>
-                        <div class="min-h-6 mt-1">
-                            <span id="email-error" class="text-error text-xs"></span>
-                        </div>
+                        <input type="email" id="email" name="email" placeholder="voorbeeld@email.com" class="input input-bordered w-full" required> {{!-- Removed pl-10 --}}
+                        {{!-- Removed icon span --}}
                     </div>
 
                     <!-- Phone Input -->
                     <div class="form-control">
-                        <label class="label pb-1" for="phone">
-                            <span class="label-text text-base text-gray-700">Telefoon</span>
+                        <label for="phone" class="label pb-1 pt-0">
+                            <span class="label-text text-base font-medium text-gray-700">Telefoonnummer (optioneel)</span>
                         </label>
-                        <div class="relative">
-                            <input type="tel" id="phone" name="phone" placeholder="Uw telefoonnummer" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1 pr-10" />
-                            <span id="phone-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
-                        </div>
-                        <div class="min-h-6 mt-1">
-                            {{!-- No error message for optional field --}}
-                        </div>
+                        <input type="tel" id="phone" name="phone" placeholder="Uw telefoonnummer" class="input input-bordered w-full"> {{!-- Removed pl-10 --}}
+                        {{!-- Removed icon span --}}
                     </div>
-
                      <!-- Message Textarea -->
-                    <div class="form-control relative">
-                        <label class="label pb-1" for="message">
-                            <span class="label-text text-base text-gray-700">Bericht*</span>
+                    <div class="form-control"> {{!-- Removed relative --}}
+                        <label for="message" class="label pb-1 pt-0">
+                            <span class="label-text text-base font-medium text-gray-700">Bericht</span>
                         </label>
-                        <div class="relative">
-                            <!-- Style Guide: DaisyUI Textarea -->
-                            <textarea id="message" name="message" class="textarea textarea-bordered textarea-lg w-full bg-white placeholder:text-gray-400 min-h-[10rem] focus:border-warning focus:ring-warning focus:ring-1 pr-10" placeholder="Uw bericht" required></textarea> <!-- Using textarea-lg, adjusted min-h -->
-                            <span id="message-success-icon" class="absolute right-4 top-6"></span>
-                        </div>
-                        <div class="min-h-6 mt-1">
-                            <span id="message-error" class="text-error text-xs"></span>
-                        </div>
+                        <textarea id="message" name="message" rows="4" placeholder="Hoe kunnen we u helpen?" class="textarea textarea-bordered w-full pt-2" required></textarea> {{!-- Removed pl-10 --}}
+                        {{!-- Removed icon span --}}
                     </div>
-
                      <!-- Submit Button -->                     <!-- Style Guide: Primary CTA Style -->
                     <button type="submit" class="btn btn-lg bg-warning text-black hover:bg-black/90 hover:text-warning hover:scale-105 transition-all duration-300 font-semibold w-full md:w-auto px-8 border-none"> <!-- Adjusted size, style -->
                         Verstuur bericht
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
                     </button>
                 </form>
 
@@ -110,9 +89,9 @@
                         <div class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-warning peer-checked:bg-base-200"> <!-- Adjusted styles, added peer-checked -->
                             {{this.question}}
                         </div>
-                         <!-- Style Guide: Content styling -->
-                        <div class="collapse-content bg-base-100 peer-checked:bg-base-200">
-                            <p class="text-base text-gray-600 pt-2">{{this.answer}}</p> <!-- Adjusted text style -->
+                        <!-- Style Guide: Content styling -->
+                        <div class="collapse-content text-base text-gray-700 bg-base-100 peer-checked:bg-base-200/50"> <!-- Adjusted styles, added peer-checked background -->
+                            <p class="pt-2">{{this.answer}}</p>
                         </div>
                     </div>
                     {{/each}}

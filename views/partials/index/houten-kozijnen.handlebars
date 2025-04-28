@@ -1,8 +1,5 @@
-<!-- ==========================            </span>
-            <!-- Section Title Style -->
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6"> <!-- Adjusted size/color -->
-                Houten kozijnen: plaatsing & reparatie
-            </h2>============= -->
+{{! filepath: c:\Users\oostr\Documents\apps\klusbedrijfhenkoost.nl\views\partials\index\houten-kozijnen.handlebars }}
+<!-- ============================================ -->
 <!--         Houten Kozijnen Section (Aligned)    -->
 <!-- ============================================ -->
 
@@ -15,16 +12,12 @@
                 <!-- Main Image -->
                  <!-- Style Guide: shadow-lg, rounded-lg, border-gray-200 -->
                 <div class="absolute top-0 left-0 w-3/4 h-3/4 shadow-lg rounded-lg overflow-hidden z-10 border border-gray-200">
-                    <picture>
-                        {{picture "/images/20200715_135546.jpg" "Voorbeeld houten kozijn" class="w-full h-full object-cover" loading="lazy"}}
-                    </picture>
+                    {{picture "/images/frames_windows.png" "Plaatsing van houten kozijnen" class="w-full h-full object-cover" loading="lazy"}}
                 </div>
                 <!-- Small Image -->
                  <!-- Style Guide: shadow-xl, rounded-lg, border-gray-200 -->
                 <div class="absolute bottom-0 right-0 w-1/2 h-1/2 shadow-xl rounded-lg overflow-hidden border border-gray-200">
-                     <picture>
-                        {{picture "/images/20210616_101131.jpg" "Detail houten kozijn" class="w-full h-full object-cover" loading="lazy"}}
-                    </picture>
+                     {{picture "/images/20180419_112331.jpg" "Detail van houten kozijn reparatie" class="w-full h-full object-cover" loading="lazy"}}
                 </div>
              </div>
         </div>
@@ -48,46 +41,23 @@
             <ul class="space-y-4 mb-10"> <!-- Adjusted spacing/margin -->
                 <!-- List Item 1 -->
                 <li class="flex items-start gap-3"> <!-- Adjusted gap -->
-                     <!-- Numbered Circle Style (using Primary Accent) -->
-                    <span class="flex-shrink-0 w-5 h-5 bg-warning text-black rounded-full mt-1 flex items-center justify-center text-xs font-bold"> <!-- Changed BG/Text -->
-                        1
-                    </span>
-                    <!-- List Text Style -->
-                    <span class="text-base text-gray-700"> <!-- Adjusted size/color -->
-                        <span class="font-semibold text-gray-800">Advies & Opmeting:</span> We bespreken uw wensen en meten alles nauwkeurig in.
-                    </span>
+                    <i class="fas fa-check-circle text-warning text-xl mt-1 flex-shrink-0"></i>
+                    <span class="text-gray-700">Inspectie en advies op maat voor uw situatie.</span>
                 </li>
-                 <!-- List Item 2 -->
-                 <li class="flex items-start gap-3">
-                    <span class="flex-shrink-0 w-5 h-5 bg-warning text-black rounded-full mt-1 flex items-center justify-center text-xs font-bold">
-                        2
-                    </span>
-                    <span class="text-base text-gray-700">
-                       <span class="font-semibold text-gray-800">Materiaal & Ontwerp:</span> Keuze uit diverse houtsoorten en stijlen, passend bij uw woning.
-                    </span>
+                <!-- List Item 2 -->
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-warning text-xl mt-1 flex-shrink-0"></i>
+                    <span class="text-gray-700">Vakkundige plaatsing of reparatie met hoogwaardige materialen.</span>
                 </li>
                 <!-- List Item 3 -->
                 <li class="flex items-start gap-3">
-                    <span class="flex-shrink-0 w-5 h-5 bg-warning text-black rounded-full mt-1 flex items-center justify-center text-xs font-bold">
-                        3
-                    </span>
-                    <span class="text-base text-gray-700">
-                        <span class="font-semibold text-gray-800">Plaatsing/Reparatie:</span> Vakkundige montage of reparatie met minimale overlast.
-                    </span>
-                </li>
-                 <!-- List Item 4 -->
-                <li class="flex items-start gap-3">
-                     <span class="flex-shrink-0 w-5 h-5 bg-warning text-black rounded-full mt-1 flex items-center justify-center text-xs font-bold">
-                        4
-                    </span>
-                    <span class="text-base text-gray-700">
-                        <span class="font-semibold text-gray-800">Afwerking:</span> Nette afwerking en advies over onderhoud voor een lange levensduur.
-                    </span>
+                    <i class="fas fa-check-circle text-warning text-xl mt-1 flex-shrink-0"></i>
+                    <span class="text-gray-700">Nette afwerking en duurzaam resultaat gegarandeerd.</span>
                 </li>
             </ul>
              <!-- Primary CTA Button Style -->
             <a href="/offerte-aanvragen" class="btn btn-lg bg-warning text-black hover:bg-black/90 hover:text-warning hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2"> <!-- Applied primary style -->
-                Vraag een offerte aan
+                Vraag offerte aan
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
