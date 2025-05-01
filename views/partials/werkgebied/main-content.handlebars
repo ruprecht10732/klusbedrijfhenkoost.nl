@@ -1,15 +1,23 @@
 {{! filepath: c:\Users\oostr\Documents\apps\klusbedrijfhenkoost.nl\views\partials\werkgebied\main-content.handlebars }}
 <!-- Main Content Section -->
-<section class="py-16 md:py-24">
+<section class="py-16 md:py-24 bg-gray-50">
   <div class="container mx-auto px-4 sm:px-6">
     <div class="max-w-5xl mx-auto">
       <!-- Map Section -->
-      <div class="bg-white rounded-2xl overflow-hidden mb-12">
+      <div class="bg-white rounded-2xl overflow-hidden shadow-sm mb-12">
         <iframe src="https://snazzymaps.com/embed/703988" width="100%" height="600px" style="border:none;"></iframe>
-      </div>      <!-- Service Area Description -->
+      </div>
+      
+      <!-- Service Area Title -->
+      <div class="text-center mb-10">
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Ons werkgebied</h2>
+        <p class="text-lg text-gray-600 max-w-3xl mx-auto">Wij zijn actief in de Kop van Noord-Holland en omstreken. Bekijk hieronder of uw woonplaats binnen ons servicegebied valt.</p>
+      </div>
+      
+      <!-- Service Area Description -->
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
         <!-- Kop van Noord-Holland -->
-        <div class="bg-amber-50 hover:bg-amber-100/80 transition-colors duration-300 rounded-xl p-6 border border-amber-200 group">
+        <div class="bg-amber-50 hover:bg-amber-100/80 transition-colors duration-300 rounded-xl p-6 border border-amber-200 shadow-sm group">
           <div class="flex items-center mb-4">
             <div class="flex items-center justify-center w-10 h-10 bg-amber-100 rounded-lg group-hover:bg-amber-200 transition-colors duration-300">
               <i class="fas fa-home text-lg text-amber-600"></i>
@@ -19,31 +27,33 @@
           <ul class="text-sm text-gray-600 space-y-2">
             <li class="flex items-center">
               <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
-              Den Helder (Thuisbasis)
+              <a href="/werkgebied/den-helder" class="hover:text-amber-600 transition-colors duration-300">Den Helder (Thuisbasis)</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
-              Julianadorp
+              <a href="/werkgebied/julianadorp" class="hover:text-amber-600 transition-colors duration-300">Julianadorp</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
-              Huisduinen
+              <a href="/werkgebied/huisduinen" class="hover:text-amber-600 transition-colors duration-300">Huisduinen</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
-              Breezand
+              <a href="/werkgebied/breezand" class="hover:text-amber-600 transition-colors duration-300">Breezand</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
-              Van Ewijcksluis
+              <a href="/werkgebied/van-ewijcksluis" class="hover:text-amber-600 transition-colors duration-300">Van Ewijcksluis</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
-              't Zand
+              <a href="/werkgebied/t-zand" class="hover:text-amber-600 transition-colors duration-300">'t Zand</a>
             </li>
           </ul>
-        </div>        <!-- Texel -->
-        <div class="bg-rose-50 hover:bg-rose-100/80 transition-colors duration-300 rounded-xl p-6 border border-rose-200 group">
+        </div>
+        
+        <!-- Texel -->
+        <div class="bg-rose-50 hover:bg-rose-100/80 transition-colors duration-300 rounded-xl p-6 border border-rose-200 shadow-sm group">
           <div class="flex items-center mb-4">
             <div class="flex items-center justify-center w-10 h-10 bg-rose-100 rounded-lg group-hover:bg-rose-200 transition-colors duration-300">
               <i class="fas fa-ship text-lg text-rose-600"></i>
@@ -53,45 +63,41 @@
           <ul class="text-sm text-gray-600 space-y-2">
             <li class="flex items-center">
               <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
-              <button type="button" class="hover:text-rose-600 transition-colors duration-300" 
-                onclick="showLocationInfo('den-burg', 'Den Burg', 'Specialistische renovatie van winkelgevels, puien en etalages. Herstel van kozijnen in jaren \'30 woningen. Plaatsing van moderne kunststof kozijnen in nieuwbouw. Complete verbouwingen van winkels en woningen in het centrum.')">
-                Den Burg
-              </button>
+              <a href="/werkgebied/den-burg" class="hover:text-rose-600 transition-colors duration-300">Den Burg</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
-              <button type="button" class="hover:text-rose-600 transition-colors duration-300" 
-                onclick="showLocationInfo('de-koog', 'De Koog', 'Specialist in onderhoud van houten kozijnen en deuren in vakantiewoningen. Renovatie van appartementen en recreatiewoningen. Plaatsing van HR++ beglazing en tochtdichte oplossingen. 24-uurs service voor verhuuraccommodaties.')">
-                De Koog
-              </button>
+              <a href="/werkgebied/de-koog" class="hover:text-rose-600 transition-colors duration-300">De Koog</a>
             </li>
-            <li>
-              <strong>De Cocksdorp</strong> - Montage van weersbestendige kunststof kozijnen voor kustwoningen. Onderhoud van houten buitendeuren en raamkozijnen. Renovatie van dakkapellen en gevelbetimmering. Isolerende beglazing voor extreme weersomstandigheden.
-              <a href="/contact?locatie=De+Cocksdorp" class="text-warning hover:underline">meer informatie</a>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/de-cocksdorp" class="hover:text-rose-600 transition-colors duration-300">De Cocksdorp</a>
             </li>
-            <li>
-              <strong>Oosterend</strong> - Restauratie van monumentale kozijnen en raamluiken. Houtrotreparaties met epoxy aan karakteristieke visserwoningen. Plaatsing van isolerende voorzetramen. Maatwerk schuifpuien met behoud van authentieke uitstraling.
-              <a href="/contact?locatie=Oosterend" class="text-warning hover:underline">meer informatie</a>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/oosterend" class="hover:text-rose-600 transition-colors duration-300">Oosterend</a>
             </li>
-            <li>
-              <strong>Den Hoorn</strong> - Restauratie van kerkramen en glas-in-lood. Reparatie van historische kozijnen met originele houtverbindingen. Plaatsing van isolerende beglazing in monumentale panden. Maatwerk luiken en deuren in oude stijl.
-              <a href="/contact?locatie=Den+Hoorn" class="text-warning hover:underline">meer informatie</a>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/den-hoorn" class="hover:text-rose-600 transition-colors duration-300">Den Hoorn</a>
             </li>
-            <li>
-              <strong>Oudeschild</strong> - Zeewaterbestendige kozijnen en deuren voor havenwoningen. Onderhoud van houten gevelbetimmering. Renovatie van dakkapellen en boeidelen. Plaatsing van HR+++ glas met extra UV-bescherming.
-              <a href="/contact?locatie=Oudeschild" class="text-warning hover:underline">meer informatie</a>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/oudeschild" class="hover:text-rose-600 transition-colors duration-300">Oudeschild</a>
             </li>
-            <li>
-              <strong>'t Horntje</strong> - Snelle reparatieservice voor bedrijfspanden. Onderhoud van industriële kozijnen en deuren. Plaatsing van automatische schuifdeuren. Montage van veiligheidssloten en -beslag voor zakelijke projecten.
-              <a href="/contact?locatie=t+Horntje" class="text-warning hover:underline">meer informatie</a>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/t-horntje" class="hover:text-rose-600 transition-colors duration-300">'t Horntje</a>
             </li>
-            <li>
-              <strong>De Waal</strong> - Renovatie van boerderijen en landelijke woningen. Restauratie van karakteristieke stolpramen. Plaatsing van energiezuinige kozijnen met landelijke uitstraling. Maatwerk schuurtimmerwerk en bijgebouwen.
-              <a href="/contact?locatie=De+Waal" class="text-warning hover:underline">meer informatie</a>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-rose-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/de-waal" class="hover:text-rose-600 transition-colors duration-300">De Waal</a>
             </li>
           </ul>
-        </div>        <!-- Anna Paulowna en omgeving -->
-        <div class="bg-sky-50 hover:bg-sky-100/80 transition-colors duration-300 rounded-xl p-6 border border-sky-200 group">
+        </div>
+        
+        <!-- Anna Paulowna en omgeving -->
+        <div class="bg-sky-50 hover:bg-sky-100/80 transition-colors duration-300 rounded-xl p-6 border border-sky-200 shadow-sm group">
           <div class="flex items-center mb-4">
             <div class="flex items-center justify-center w-10 h-10 bg-sky-100 rounded-lg group-hover:bg-sky-200 transition-colors duration-300">
               <i class="fas fa-tree text-lg text-sky-600"></i>
@@ -101,29 +107,25 @@
           <ul class="text-sm text-gray-600 space-y-2">
             <li class="flex items-center">
               <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
-              Anna Paulowna
+              <a href="/werkgebied/anna-paulowna" class="hover:text-sky-600 transition-colors duration-300">Anna Paulowna</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
-              Wieringerwaard
+              <a href="/werkgebied/wieringerwaard" class="hover:text-sky-600 transition-colors duration-300">Wieringerwaard</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
-              't Veld
+              <a href="/werkgebied/t-veld" class="hover:text-sky-600 transition-colors duration-300">'t Veld</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
-              Oudesluis
-            </li>
-            <li class="flex items-center">
-              <span class="w-2 h-2 bg-sky-400 rounded-full mr-2"></span>
-              Waardland
+              <a href="/werkgebied/oudesluis" class="hover:text-sky-600 transition-colors duration-300">Oudesluis</a>
             </li>
           </ul>
         </div>
 
         <!-- Kustgebied -->
-        <div class="bg-cyan-50 hover:bg-cyan-100/80 transition-colors duration-300 rounded-xl p-6 border border-cyan-200 group">
+        <div class="bg-cyan-50 hover:bg-cyan-100/80 transition-colors duration-300 rounded-xl p-6 border border-cyan-200 shadow-sm group">
           <div class="flex items-center mb-4">
             <div class="flex items-center justify-center w-10 h-10 bg-cyan-100 rounded-lg group-hover:bg-cyan-200 transition-colors duration-300">
               <i class="fas fa-water text-lg text-cyan-600"></i>
@@ -133,45 +135,65 @@
           <ul class="text-sm text-gray-600 space-y-2">
             <li class="flex items-center">
               <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
-              Callantsoog
+              <a href="/werkgebied/callantsoog" class="hover:text-cyan-600 transition-colors duration-300">Callantsoog</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
-              Petten
+              <a href="/werkgebied/petten" class="hover:text-cyan-600 transition-colors duration-300">Petten</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
-              Bergen aan Zee
+              <a href="/werkgebied/bergen-aan-zee" class="hover:text-cyan-600 transition-colors duration-300">Bergen aan Zee</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
-              Egmond aan Zee
+              <a href="/werkgebied/egmond-aan-zee" class="hover:text-cyan-600 transition-colors duration-300">Egmond aan Zee</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-cyan-400 rounded-full mr-2"></span>
-              Groote Keeten
+              <a href="/werkgebied/groote-keeten" class="hover:text-cyan-600 transition-colors duration-300">Groote Keeten</a>
             </li>
           </ul>
         </div>
 
         <!-- Schagen en omgeving -->
-        <div class="bg-emerald-50 hover:bg-emerald-100/80 transition-colors duration-300 rounded-xl p-6 border border-emerald-200 group">
+        <div class="bg-emerald-50 hover:bg-emerald-100/80 transition-colors duration-300 rounded-xl p-6 border border-emerald-200 shadow-sm group">
           <div class="flex items-center mb-4">
             <div class="flex items-center justify-center w-10 h-10 bg-emerald-100 rounded-lg group-hover:bg-emerald-200 transition-colors duration-300">
               <i class="fas fa-city text-lg text-emerald-600"></i>
             </div>
             <h3 class="text-lg font-bold text-gray-900 ml-3">Schagen en omgeving</h3>
           </div>
-          <ul class="text-sm text-gray-600 space-y-1">
-            <li>Schagen</li>
-            <li>Schagerbrug</li>
-            <li>Sint Maarten</li>
-            <li>Warmenhuizen</li>
-            <li>Kolhorn</li>
-            <li>'t Zand</li>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/schagen" class="hover:text-emerald-600 transition-colors duration-300">Schagen</a>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/schagerbrug" class="hover:text-emerald-600 transition-colors duration-300">Schagerbrug</a>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/sint-maarten" class="hover:text-emerald-600 transition-colors duration-300">Sint Maarten</a>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/warmenhuizen" class="hover:text-emerald-600 transition-colors duration-300">Warmenhuizen</a>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/kolhorn" class="hover:text-emerald-600 transition-colors duration-300">Kolhorn</a>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/t-zand" class="hover:text-emerald-600 transition-colors duration-300">'t Zand</a>
+            </li>
           </ul>
-        </div>        <!-- Wieringermeer -->
-        <div class="bg-violet-50 hover:bg-violet-100/80 transition-colors duration-300 rounded-xl p-6 border border-violet-200 group">
+        </div>
+        
+        <!-- Wieringermeer -->
+        <div class="bg-violet-50 hover:bg-violet-100/80 transition-colors duration-300 rounded-xl p-6 border border-violet-200 shadow-sm group">
           <div class="flex items-center mb-4">
             <div class="flex items-center justify-center w-10 h-10 bg-violet-100 rounded-lg group-hover:bg-violet-200 transition-colors duration-300">
               <i class="fas fa-wind text-lg text-violet-600"></i>
@@ -181,33 +203,33 @@
           <ul class="text-sm text-gray-600 space-y-2">
             <li class="flex items-center">
               <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
-              Middenmeer
+              <a href="/werkgebied/middenmeer" class="hover:text-violet-600 transition-colors duration-300">Middenmeer</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
-              Wieringerwerf
+              <a href="/werkgebied/wieringerwerf" class="hover:text-violet-600 transition-colors duration-300">Wieringerwerf</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
-              Slootdorp
+              <a href="/werkgebied/slootdorp" class="hover:text-violet-600 transition-colors duration-300">Slootdorp</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
-              Den Oever
+              <a href="/werkgebied/den-oever" class="hover:text-violet-600 transition-colors duration-300">Den Oever</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
-              Hippolytushoef
+              <a href="/werkgebied/hippolytushoef" class="hover:text-violet-600 transition-colors duration-300">Hippolytushoef</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-violet-400 rounded-full mr-2"></span>
-              Westerland
+              <a href="/werkgebied/westerland" class="hover:text-violet-600 transition-colors duration-300">Westerland</a>
             </li>
           </ul>
         </div>
 
         <!-- Heerhugowaard en omgeving -->
-        <div class="bg-orange-50 hover:bg-orange-100/80 transition-colors duration-300 rounded-xl p-6 border border-orange-200 group">
+        <div class="bg-orange-50 hover:bg-orange-100/80 transition-colors duration-300 rounded-xl p-6 border border-orange-200 shadow-sm group">
           <div class="flex items-center mb-4">
             <div class="flex items-center justify-center w-10 h-10 bg-orange-100 rounded-lg group-hover:bg-orange-200 transition-colors duration-300">
               <i class="fas fa-building text-lg text-orange-600"></i>
@@ -217,29 +239,29 @@
           <ul class="text-sm text-gray-600 space-y-2">
             <li class="flex items-center">
               <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
-              Heerhugowaard
+              <a href="/werkgebied/heerhugowaard" class="hover:text-orange-600 transition-colors duration-300">Heerhugowaard</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
-              Broek op Langedijk
+              <a href="/werkgebied/broek-op-langedijk" class="hover:text-orange-600 transition-colors duration-300">Broek op Langedijk</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
-              Oudkarspel
+              <a href="/werkgebied/oudkarspel" class="hover:text-orange-600 transition-colors duration-300">Oudkarspel</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
-              Winkel
+              <a href="/werkgebied/winkel" class="hover:text-orange-600 transition-colors duration-300">Winkel</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-orange-400 rounded-full mr-2"></span>
-              Alkmaar
+              <a href="/werkgebied/alkmaar" class="hover:text-orange-600 transition-colors duration-300">Alkmaar</a>
             </li>
           </ul>
         </div>
 
         <!-- Bergen en omgeving -->
-        <div class="bg-blue-50 hover:bg-blue-100/80 transition-colors duration-300 rounded-xl p-6 border border-blue-200 group">
+        <div class="bg-blue-50 hover:bg-blue-100/80 transition-colors duration-300 rounded-xl p-6 border border-blue-200 shadow-sm group">
           <div class="flex items-center mb-4">
             <div class="flex items-center justify-center w-10 h-10 bg-blue-100 rounded-lg group-hover:bg-blue-200 transition-colors duration-300">
               <i class="fas fa-mountain text-lg text-blue-600"></i>
@@ -249,59 +271,126 @@
           <ul class="text-sm text-gray-600 space-y-2">
             <li class="flex items-center">
               <span class="w-2 h-2 bg-blue-400 rounded-full mr-2"></span>
-              Bergen
+              <a href="/werkgebied/bergen" class="hover:text-blue-600 transition-colors duration-300">Bergen</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-blue-400 rounded-full mr-2"></span>
-              Schoorl
+              <a href="/werkgebied/schoorl" class="hover:text-blue-600 transition-colors duration-300">Schoorl</a>
             </li>
             <li class="flex items-center">
               <span class="w-2 h-2 bg-blue-400 rounded-full mr-2"></span>
-              Heiloo
+              <a href="/werkgebied/heiloo" class="hover:text-blue-600 transition-colors duration-300">Heiloo</a>
             </li>
           </ul>
         </div>
 
         <!-- Opmeer en omgeving -->
-        <div class="bg-red-50 rounded-xl p-6 border border-red-200">
+        <div class="bg-red-50 hover:bg-red-100/80 transition-colors duration-300 rounded-xl p-6 border border-red-200 shadow-sm group">
           <div class="flex items-center mb-4">
-            <i class="fas fa-map-marker-alt text-xl text-red-500 mr-3"></i>
-            <h3 class="text-lg font-bold text-gray-900">Opmeer en omgeving</h3>
+            <div class="flex items-center justify-center w-10 h-10 bg-red-100 rounded-lg group-hover:bg-red-200 transition-colors duration-300">
+              <i class="fas fa-map-marker-alt text-lg text-red-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Opmeer en omgeving</h3>
           </div>
-          <ul class="text-sm text-gray-600 space-y-1">
-            <li>Opmeer</li>
-            <li>Hoogwoud</li>
-            <li>Hensbroek</li>
-            <li>Obdam</li>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-red-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/opmeer" class="hover:text-red-600 transition-colors duration-300">Opmeer</a>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-red-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/hoogwoud" class="hover:text-red-600 transition-colors duration-300">Hoogwoud</a>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-red-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/hensbroek" class="hover:text-red-600 transition-colors duration-300">Hensbroek</a>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-red-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/obdam" class="hover:text-red-600 transition-colors duration-300">Obdam</a>
+            </li>
           </ul>
         </div>
 
         <!-- Overige plaatsen -->
-        <div class="bg-emerald-50 rounded-xl p-6 border border-emerald-200">
+        <div class="bg-emerald-50 hover:bg-emerald-100/80 transition-colors duration-300 rounded-xl p-6 border border-emerald-200 shadow-sm group">
           <div class="flex items-center mb-4">
-            <i class="fas fa-map-marker-alt text-xl text-emerald-500 mr-3"></i>
-            <h3 class="text-lg font-bold text-gray-900">Overige plaatsen</h3>
+            <div class="flex items-center justify-center w-10 h-10 bg-emerald-100 rounded-lg group-hover:bg-emerald-200 transition-colors duration-300">
+              <i class="fas fa-map-marker-alt text-lg text-emerald-600"></i>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 ml-3">Overige plaatsen</h3>
           </div>
-          <ul class="text-sm text-gray-600 space-y-1">
-            <li>Oterleek</li>
-            <li>Stompetoren</li>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/oterleek" class="hover:text-emerald-600 transition-colors duration-300">Oterleek</a>
+            </li>
+            <li class="flex items-center">
+              <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2"></span>
+              <a href="/werkgebied/stompetoren" class="hover:text-emerald-600 transition-colors duration-300">Stompetoren</a>
+            </li>
           </ul>
         </div>
       </div>
 
       <!-- Contact CTA -->
-      <div class="bg-white rounded-xl p-8 border border-gray-100">
-        <div class="flex items-center justify-center w-16 h-16 bg-warning/10 rounded-xl mb-6">
-          <i class="fas fa-phone-alt text-2xl text-warning"></i>
+      <div class="bg-white rounded-xl p-8 border border-gray-100 shadow-sm text-center md:text-left md:flex md:items-center md:justify-between">
+        <div class="mb-6 md:mb-0 md:mr-8">
+          <div class="flex items-center justify-center md:justify-start">
+            <div class="flex items-center justify-center w-12 h-12 bg-warning/10 rounded-xl mr-4">
+              <i class="fas fa-map-marked-alt text-xl text-warning"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900">Woont u in één van deze regio's?</h3>
+          </div>
+          <p class="text-gray-600 leading-relaxed mt-4 max-w-xl">
+            Neem contact met ons op om de mogelijkheden te bespreken voor uw project. Wij denken graag met u mee!
+          </p>
         </div>
-        <h3 class="text-2xl font-bold text-gray-900 mb-4">Woont u in één van deze regio's?</h3>
-        <p class="text-gray-600 leading-relaxed mb-6">
-          Neem contact met ons op om de mogelijkheden te bespreken voor uw project. Wij denken graag met u mee!
-        </p>
-        <a href="/contact" class="inline-flex items-center justify-center px-6 py-3 bg-warning text-black rounded-xl hover:bg-black hover:text-warning transition-all duration-300 font-semibold">
-          Contact opnemen
-        </a>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-end">
+          <a href="/contact" class="inline-flex items-center justify-center px-6 py-3 bg-warning text-black rounded-xl hover:bg-black hover:text-warning transition-all duration-300 font-semibold">
+            <i class="fas fa-envelope mr-2"></i> Contact opnemen
+          </a>
+          <a href="tel:+31612345678" class="inline-flex items-center justify-center px-6 py-3 bg-gray-100 text-gray-800 rounded-xl hover:bg-gray-200 transition-all duration-300 font-semibold">
+            <i class="fas fa-phone-alt mr-2"></i> Direct bellen
+          </a>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
+<!-- Location Info Modal -->
+<div id="location-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center hidden">
+  <div class="bg-white rounded-xl p-6 max-w-lg mx-4 relative">
+    <button id="close-modal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+      <i class="fas fa-times text-xl"></i>
+    </button>
+    <h3 id="modal-title" class="text-xl font-bold text-gray-900 mb-3"></h3>
+    <div id="modal-content" class="text-gray-600 leading-relaxed"></div>
+    <div class="mt-6 flex justify-end">
+      <a id="modal-contact-link" href="/contact" class="inline-flex items-center justify-center px-5 py-2 bg-warning text-black rounded-lg hover:bg-black hover:text-warning transition-all duration-300 font-medium text-sm">
+        Contact opnemen
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  function showLocationInfo(slug, title, content) {
+    document.getElementById('modal-title').textContent = title;
+    document.getElementById('modal-content').textContent = content;
+    document.getElementById('modal-contact-link').href = `/contact?locatie=${encodeURIComponent(title)}`;
+    document.getElementById('location-modal').classList.remove('hidden');
+  }
+
+  document.getElementById('close-modal').addEventListener('click', function() {
+    document.getElementById('location-modal').classList.add('hidden');
+  });
+
+  // Close modal when clicking outside the modal content
+  document.getElementById('location-modal').addEventListener('click', function(e) {
+    if (e.target === this) {
+      this.classList.add('hidden');
+    }
+  });
+</script>
