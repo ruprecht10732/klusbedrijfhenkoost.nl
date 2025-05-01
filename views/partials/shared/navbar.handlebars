@@ -10,10 +10,10 @@
     <div class="navbar-start flex items-center gap-4">
       <!-- Mobile Menu Toggle Button -->
       <button
-        id="mobileMenuBtn"
+        id="openMobileMenu"
         aria-label="Open main menu"
         class="btn btn-ghost lg:hidden text-gray-700 hover:bg-gray-100"
-        onclick="document.getElementById('mobileMenu').classList.remove('-translate-y-full'); document.getElementById('mobileMenu').classList.add('translate-y-0');"
+        <!-- Removed onclick -->
       >
         <!-- Text color, JS to add class -->
         <svg
@@ -144,8 +144,9 @@
             >Klusbedrijf Henk Oost</span>
           </a>
           <button
+            id="closeMobileMenu" <!-- Added ID -->
             aria-label="Close main menu"
-            onclick="document.getElementById('mobileMenu').classList.remove('translate-y-0'); document.getElementById('mobileMenu').classList.add('-translate-y-full');"
+            <!-- Removed onclick -->
             class="btn btn-ghost text-gray-700 hover:bg-gray-100 hover:rotate-90 transition-transform duration-300"
           >
             <!-- JS to remove class -->
@@ -170,40 +171,40 @@
           <ul class="space-y-6 text-center">
             <li><a
                 href="/"
-                onclick="closeMobileMenu()"
+                <!-- Removed onclick -->
                 class="block text-xl font-medium text-gray-700 hover:text-warning transition-colors duration-300"
               >Home</a></li>
             <!-- Diensten Dropdown Example (simplified for mobile) -->
             <li class="border-t border-gray-200 pt-6">
               <a
                 href="/diensten"
-                onclick="closeMobileMenu()"
+                <!-- Removed onclick -->
                 class="block text-xl font-medium text-gray-700 hover:text-warning transition-colors duration-300 mb-4"
               >Diensten</a>
               <ul class="space-y-3">
                 <li><a
                     href="/diensten/kozijnen-ramen-deuren"
-                    onclick="closeMobileMenu()"
+                    <!-- Removed onclick -->
                     class="block text-base text-gray-600 hover:text-warning transition-colors duration-300"
                   >Kozijnen, ramen & deuren</a></li>
                 <li><a
                     href="/diensten/houtconstructies-uitbouw"
-                    onclick="closeMobileMenu()"
+                    <!-- Removed onclick -->
                     class="block text-base text-gray-600 hover:text-warning transition-colors duration-300"
                   >Houtconstructies & uitbouw</a></li>
                 <li><a
                     href="/diensten/tuin-buiten-houtwerk"
-                    onclick="closeMobileMenu()"
+                    <!-- Removed onclick -->
                     class="block text-base text-gray-600 hover:text-warning transition-colors duration-300"
                   >Tuin & buiten houtwerk</a></li>
                 <li><a
                     href="/diensten/onderhoud-reparatie"
-                    onclick="closeMobileMenu()"
+                    <!-- Removed onclick -->
                     class="block text-base text-gray-600 hover:text-warning transition-colors duration-300"
                   >Houtreparatie & onderhoud</a></li>
                 <li><a
                     href="/diensten/interieur-montage"
-                    onclick="closeMobileMenu()"
+                    <!-- Removed onclick -->
                     class="block text-base text-gray-600 hover:text-warning transition-colors duration-300"
                   >Interieur & montage</a></li>
               </ul>
@@ -211,12 +212,12 @@
            
             <li class="border-t border-gray-200 pt-6"><a
                 href="/over-ons"
-                onclick="closeMobileMenu()"
+                <!-- Removed onclick -->
                 class="block text-xl font-medium text-gray-700 hover:text-warning transition-colors duration-300"
               >Over ons</a></li>
             <li class="border-t border-gray-200 pt-6"><a
                 href="/contact"
-                onclick="closeMobileMenu()"
+                <!-- Removed onclick -->
                 class="block text-xl font-medium text-gray-700 hover:text-warning transition-colors duration-300"
               >Contact</a></li>
             <li class="lg:hidden">
@@ -267,15 +268,5 @@
     </div>
   </div>
 
-  <!-- Small Javascript snippet for mobile menu close links -->
-  <script>
-    function closeMobileMenu() { const menu =
-    document.getElementById('mobileMenu'); if (menu) {
-    menu.classList.remove('translate-y-0');
-    menu.classList.add('-translate-y-full'); } } // Optional: Close menu if
-    clicked outside //
-    document.getElementById('mobileMenu').addEventListener('click',
-    function(event) { // if (event.target === this) { // Check if click is on
-    the overlay itself // closeMobileMenu(); // } // });
-  </script>
+  <!-- Removed inline script block -->
 </div>

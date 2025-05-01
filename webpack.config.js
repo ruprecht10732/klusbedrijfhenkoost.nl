@@ -15,6 +15,8 @@ module.exports = {
     main: './src/input.css', // We will create this file next
     // Add JS entry points here
     contactForm: './src/js/contact-form.js',
+    navbar: './public/js/navbar.js', // Added navbar entry
+    footer: './public/js/footer.js', // Added footer entry
   },
   output: {
     path: path.resolve(__dirname, 'dist'),
