@@ -275,39 +275,33 @@ app.get("/diensten", (req, res) => {
         name: "Kozijnen, Ramen & Deuren", // Updated name
         url: `${BASE_URL}/diensten/kozijnen-ramen-deuren`, // Updated URL
       },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Houtconstructies & Uitbouw", // Added
-        url: `${BASE_URL}/diensten/houtconstructies-uitbouw`,
-      },
        {
         "@type": "ListItem",
-        position: 3,
+        position: 2, // Was 3
         name: "Tuin & Buiten Houtwerk", // Added
         url: `${BASE_URL}/diensten/tuin-buiten-houtwerk`,
       },
        {
         "@type": "ListItem",
-        position: 4,
+        position: 3, // Was 4
         name: "Interieur & Montage", // Added
         url: `${BASE_URL}/diensten/interieur-montage`,
       },
       {
         "@type": "ListItem",
-        position: 5, // Updated position
+        position: 4, // Was 5
         name: "Deuren & Puien",
         url: `${BASE_URL}/diensten/deuren-puien`, // Updated URL
       },
       {
         "@type": "ListItem",
-        position: 6, // Updated position
+        position: 5, // Was 6
         name: "Maatwerk Timmerwerk", // Updated name
         url: `${BASE_URL}/diensten/maatwerk-timmerwerk`, // Updated URL
       },
       {
         "@type": "ListItem",
-        position: 7, // Added
+        position: 6, // Was 7
         name: "Onderhoud & Reparatie",
         url: `${BASE_URL}/diensten/onderhoud-reparatie`,
       },
@@ -374,44 +368,8 @@ app.get("/diensten/kozijnen-ramen-deuren", (req, res) => {
   res.render("diensten/kozijnen-ramen-deuren", seoData);
 });
 
-app.get("/diensten/houtconstructies-uitbouw", (req, res) => {
-  const pageConfig = pageDataConfig.houtconstructiesUitbouw;
-  const pagePath = pageConfig.canonicalPath;
-
-  // Define breadcrumbs for template rendering
-  const breadcrumbsData = [
-    { label: "Home", url: "/" },
-    { label: "Diensten", url: "/diensten" },
-    { label: "Houtconstructies & Uitbouw" }, // Current page
-  ];
-
-  // Generate schemas
-  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  const serviceSchema = generateServiceSchema({
-    serviceType: "Houtconstructies & Uitbouw",
-    description: pageConfig.serviceDescription,
-  });
-
-  // Generate base SEO data using config
-  const seoData = generateBaseSeoData({
-    pageTitle: pageConfig.pageTitle,
-    metaDescription: pageConfig.metaDescription,
-    canonicalPath: pagePath,
-    ogTitle: pageConfig.pageTitle,
-    ogDescription: pageConfig.serviceDescription, // Use service description for OG
-    ogImage: pageConfig.ogImage,
-    metaKeywords: pageConfig.metaKeywords,
-  });
-
-  // Add JSON-LD script and breadcrumbs data to SEO data
-  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema]);
-  seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
-
-  res.render("diensten/houtconstructies-uitbouw", seoData);
-});
-
 app.get("/diensten/tuin-buiten-houtwerk", (req, res) => {
-  const pageConfig = pageDataConfig.tuinBuitenHoutwerk;
+  const pageConfig = pageDataConfig.tuinBuitenHoutWerk;
   const pagePath = pageConfig.canonicalPath;
 
   // Define breadcrumbs for template rendering

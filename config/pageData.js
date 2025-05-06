@@ -12,12 +12,12 @@ const pageData = {
   },
   diensten: {
     pageTitle: "Onze Diensten - Klusbedrijf Henk Oost",
-    metaDescription: "Ontdek ons complete aanbod van professionele diensten: houten kozijnen, deuren, puien, uitbouw, maatwerk timmerwerk, onderhoud en meer. Vakmanschap en kwaliteit in kop van noord-holland.",
+    metaDescription: "Ontdek ons complete aanbod van professionele diensten: houten kozijnen, deuren, puien, maatwerk timmerwerk, onderhoud en meer. Vakmanschap en kwaliteit in kop van noord-holland.",
     canonicalPath: "/diensten",
     ogTitle: "Professionele Timmerdiensten - Klusbedrijf Henk Oost",
-    ogDescription: "Vakkundig timmerwerk op maat: kozijnen, deuren, puien, uitbouw en meer. Bekijk ons complete aanbod van diensten.",
+    ogDescription: "Vakkundig timmerwerk op maat: kozijnen, deuren, puien en meer. Bekijk ons complete aanbod van diensten.",
     // ogImage: '/images/diensten-og.jpg', // Example: Specific OG image
-    metaKeywords: ["diensten", "timmerwerk", "houten kozijnen", "deuren", "puien", "uitbouw", "maatwerk", "onderhoud", "reparatie", "renovatie", "Noord-Holland", "Henk Oost"],
+    metaKeywords: ["diensten", "timmerwerk", "houten kozijnen", "deuren", "puien", "maatwerk", "onderhoud", "reparatie", "renovatie", "Noord-Holland", "Henk Oost"],
   },
   kozijnenRamenDeuren: {
     pageTitle: "Kozijnen, Ramen & Deuren Specialist - Klusbedrijf Henk Oost",
@@ -26,14 +26,6 @@ const pageData = {
     serviceDescription: "Professionele plaatsing, renovatie en onderhoud van houten kozijnen, ramen en deuren. Vakkundige installatie en reparatie voor optimale functionaliteit en uitstraling.",
     ogImage: '/images/frames_windows.png',
     metaKeywords: ["kozijnen", "ramen", "deuren", "houten kozijnen", "renovatie", "onderhoud", "plaatsing", "reparatie", "Noord-Holland", "Henk Oost"],
-  },
-  houtconstructiesUitbouw: {
-    pageTitle: "Houtconstructies & Uitbouw Specialist - Klusbedrijf Henk Oost",
-    metaDescription: "Specialist in houten constructies en uitbouw: dakkapellen, serres, overkappingen, veranda's, carports en dakramen. Vakkundig en duurzaam gerealiseerd. Vraag een vrijblijvende offerte aan.",
-    canonicalPath: "/diensten/houtconstructies-uitbouw",
-    serviceDescription: "Vakkundige realisatie van grotere houten constructies en uitbouw. Van dakkapellen en serres tot overkappingen en carports. Duurzaam en op maat gemaakt.",
-    ogImage: '/images/other.png', // Consider a more specific image if available
-    metaKeywords: ["houtconstructies", "uitbouw", "dakkapellen", "serres", "overkappingen", "carports", "maatwerk", "Noord-Holland", "Henk Oost"],
   },
   tuinBuitenHoutwerk: {
     pageTitle: "Tuin & Buiten Houtwerk Specialist - Klusbedrijf Henk Oost",
