@@ -340,7 +340,7 @@ app.get("/diensten/houten-kozijnen", (req, res) => {
 
 app.get("/diensten/kozijnen-ramen-deuren", (req, res) => {
   const pageConfig = pageDataConfig.kozijnenRamenDeuren;
-  // const pagePath = pageConfig.canonicalPath; // Define pagePath from config - Now defined within generateBaseSeoData call
+  const pagePath = pageConfig.canonicalPath; // Define pagePath from config
 
   // Define breadcrumbs for template rendering
   const breadcrumbsData = [
@@ -355,11 +355,6 @@ app.get("/diensten/kozijnen-ramen-deuren", (req, res) => {
     serviceType: "Kozijnen, Ramen & Deuren",
     description: pageConfig.serviceDescription, // Use description from config
   });
-
-// Redirect old service route permanently
-app.get("/diensten/houten-kozijnen", (req, res) => {
-  res.redirect(301, "/diensten/kozijnen-ramen-deuren");
-});
 
   // Generate base SEO data using config
   const seoData = generateBaseSeoData({
@@ -555,8 +550,6 @@ app.get("/diensten/maatwerk-timmerwerk", (req, res) => {
   // Add JSON-LD script and breadcrumbs data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema]);
   seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
-
-  res.render("diensten/maatwerk-timmerwerk", seoData);
 
   res.render("diensten/maatwerk-timmerwerk", seoData);
 });
