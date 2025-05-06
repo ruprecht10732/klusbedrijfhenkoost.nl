@@ -122,4 +122,4 @@ const pageData = {
   },
 };
 
-module.exports = pageData;
+module.exports = Object.freeze(pageData);
