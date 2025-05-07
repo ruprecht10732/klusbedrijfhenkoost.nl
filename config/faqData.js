@@ -17,7 +17,7 @@ const faqData = [
   {
     question: "Wat is jullie werkgebied?",
     answer:
-      "Ons primaire werkgebied is regio [Uw Regio/Stad], maar we nemen ook projecten aan in omliggende gemeenten. Neem contact op om te bespreken of uw locatie binnen ons werkgebied valt.", // Placeholder kept
+      "Ons primaire werkgebied is regio Kop van Noord-Holland, maar we nemen ook projecten aan in omliggende gemeenten. Neem contact op om te bespreken of uw locatie binnen ons werkgebied valt.", // Placeholder kept
   },
 ];
 
