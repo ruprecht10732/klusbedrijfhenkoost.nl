@@ -1,18 +1,29 @@
 <section
-  class="hero-service-detail relative pt-24 pb-20 md:pt-32 md:pb-28 bg-gradient-to-br from-white via-gray-50 to-warning/10"
+  class="hero-service-detail relative pt-24 pb-20 md:pt-32 md:pb-28 text-white"
 >
+  <div class="absolute inset-0 overflow-hidden z-0">
+    <video
+      src="/images/hero_bg_kozijnen.mp4"
+      autoplay
+      loop
+      muted
+      playsinline
+      class="w-full h-full object-cover"
+    ></video>
+    <div class="absolute inset-0 bg-black/50"></div> <!-- Dark overlay -->
+  </div>
   <div class="container mx-auto px-4 sm:px-6 relative z-10">
     <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
       <!-- Content -->
       <div class="lg:w-1/2 text-center lg:text-left">
         <!-- Main Heading -->
         <h1
-          class="text-4xl md:text-6xl font-black tracking-tight leading-tight text-black"
+          class="text-4xl md:text-6xl font-black tracking-tight leading-tight"
         >
           Kozijnen, ramen & deuren van hout
         </h1>
         <!-- Subtitle -->
-        <p class="mt-6 text-lg md:text-xl font-medium text-gray-700">
+        <p class="mt-6 text-lg md:text-xl font-medium">
           Vakkundige plaatsing, renovatie en reparatie van houten kozijnen, ramen en deuren. 
           Voor optimale functionaliteit, isolatie en een prachtige uitstraling van uw woning.
         </p>
@@ -40,28 +51,16 @@
           </a>
           <a
             href="#contact-faq"
-            class="btn btn-lg btn-ghost text-gray-700 hover:bg-gray-100 font-semibold text-lg"
+            class="btn btn-lg btn-ghost text-white hover:bg-white/20 hover:text-warning font-semibold text-lg"
           >
             Meer informatie
           </a>
         </div>
       </div>
-      <!-- Image -->
+      <!-- Image/Video Placeholder -->
       <div class="lg:w-1/2">
-        <div class="relative aspect-square max-w-xl mx-auto lg:mr-0">
-          <img
-            src="/images/frames_windows.png"
-            alt="Houten kozijnen, ramen en deuren"
-            class="w-full h-full object-cover rounded-2xl shadow-xl border border-gray-200"
-          />
-          <!-- Optional overlay element -->
-          <div
-            class="absolute -bottom-4 -right-4 w-24 h-24 bg-warning/20 rounded-full blur-xl hidden lg:block"
-          ></div>
-          <div
-            class="absolute -top-4 -left-4 w-32 h-32 bg-gray-200/30 rounded-lg blur-lg hidden lg:block"
-          ></div>
-        </div>
+        <!-- Removed image, video is now background -->
+        <!-- Optional overlay elements can be removed or repurposed if needed -->
       </div>
     </div>
     
