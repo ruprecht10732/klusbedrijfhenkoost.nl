@@ -73,13 +73,14 @@
 </div>
 
 {{! Mobile Drawer for Call and WhatsApp }}
-<div class="fixed bottom-0 left-0 right-0 z-50 sm:hidden">
-  <div class="drawer bg-base-100 shadow-lg flex justify-around py-3 transition-all duration-500 ease-in-out">
-    <a href="tel:+31629397687" class="btn btn-primary btn-circle shadow-md">
-      <i class="fas fa-phone-alt text-xl"></i>
-    </a>
-    <a href="https://wa.me/31629397687" class="btn btn-success btn-circle shadow-md">
-      <i class="fab fa-whatsapp text-xl"></i>
-    </a>
-  </div>
-</div>
+<nav class="mobile-nav bg-gray-100 fixed bottom-0 h-16 w-full flex justify-around items-center z-50 sm:hidden transition-all duration-500 ease-in-out shadow-lg drawer">
+  <a href="tel:+31629397687" class="bloc-icon flex justify-center items-center">
+    <i class="fas fa-phone text-primary text-2xl"></i>
+  </a>
+  <a href="https://wa.me/31629397687" class="bloc-icon flex justify-center items-center">
+    <i class="fab fa-whatsapp text-success text-2xl"></i>
+  </a>
+  <a href="/offerte-aanvragen" class="bloc-icon flex justify-center items-center">
+    <i class="fas fa-file-invoice text-warning text-2xl"></i>
+  </a>
+</nav>
