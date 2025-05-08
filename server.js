@@ -152,39 +152,50 @@ app.set("view engine", "handlebars");
 // Define base script sources
 const scriptSrcDirectives = [
   "'self'",
-  // "'unsafe-inline'", // Removed: Inline scripts moved to external files
   "https://kit.fontawesome.com", // Allow Font Awesome script
+  "https://www.googletagmanager.com", // Allow Google Tag Manager script
+  "'unsafe-inline'", // Allow inline scripts (temporary for initial fix)
+  "'unsafe-eval'",   // Allow eval (temporary for navbar.js and webpack dev)
 ];
-
-// Add 'unsafe-eval' only in development for Webpack devtool compatibility
-if (!isProduction) {
-  scriptSrcDirectives.push("'unsafe-eval'");
-}
 
 app.use(
   helmet.contentSecurityPolicy({
     directives: {
       defaultSrc: ["'self'"],
       scriptSrc: scriptSrcDirectives,
+      scriptSrcAttr: ["'unsafe-inline'"], // Allow inline event handlers (temporary)
       styleSrc: [
         "'self'",
         "'unsafe-inline'",
         "https://kit.fontawesome.com",
+        "https://fonts.googleapis.com", // For Google Fonts if used
       ],
       connectSrc: [
         "'self'",
         "https://ka-f.fontawesome.com",
+        "https://www.googletagmanager.com",
+        "https://*.google-analytics.com",
+        "https://*.analytics.google.com",
+        "https://stats.g.doubleclick.net",
       ],
       imgSrc: [
         "'self'",
         "data:",
         "https://via.placeholder.com",
-      ],      fontSrc: [
+        "https://*.google-analytics.com",
+        "https://*.googletagmanager.com",
+        "https://www.gstatic.com", // For reCAPTCHA etc.
+      ],
+      fontSrc: [ // Corrected formatting for fontSrc
         "'self'",
         "https://ka-f.fontawesome.com",
+        "https://fonts.gstatic.com", // For Google Fonts
       ],
-      // scriptSrcAttr: ["'unsafe-inline'"], // Removed: No longer needed
-      frameSrc: ["'self'", "https://snazzymaps.com"], // Added for Snazzy Maps iframe
+      frameSrc: [
+        "'self'",
+        "https://snazzymaps.com",
+        "https://www.googletagmanager.com", // For GTM debug/preview
+      ],
     },
   })
 );
