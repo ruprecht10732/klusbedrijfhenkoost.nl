@@ -95,7 +95,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
-    console.log('Mobile menu modal initialized successfully');
   } else {
     console.warn('Mobile menu modal elements not found. Navbar script not fully initialized.');
     if (!mobileMenuModal) console.warn('Could not find #mobileMenuModal');
