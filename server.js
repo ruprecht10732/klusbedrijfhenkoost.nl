@@ -346,7 +346,7 @@ app.get("/diensten/houten-kozijnen", (req, res) => {
     ogTitle: pageTitle,
     ogDescription: metaDescription,
     ogImage: pageConfig.ogImage || '/images/frames_windows.png', // Fallback if not in config
-    metaKeywords: pageConfig.metaKeywords ? pageConfig.metaKeywords.join(", ") + ", houten kozijnen op maat" : "houten kozijnen, kozijnrenovatie, kozijnplaatsing, duurzaam hout",
+    metaKeywords: pageConfig.metaKeywords ? [...pageConfig.metaKeywords, "houten kozijnen op maat"] : ["houten kozijnen", "kozijnrenovatie", "kozijnplaatsing", "duurzaam hout"],
   });
 
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema]);
