@@ -4,3 +4,34 @@
 
 /* Styles for #reviews-1832 have been migrated to Tailwind classes */
 /* in views/partials/index/testimonials.handlebars */
+
+/* Mobile Menu Styles */
+#mobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.9);
+  z-index: 40;
+  overflow-y: auto;
+  transform: translateY(-100%);
+  transition: transform 0.5s ease-in-out;
+}
+
+#mobileMenu.translate-y-0 {
+  transform: translateY(0);
+}
+
+#mobileMenu .absolute {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+body.overflow-hidden {
+  overflow: hidden;
+}

@@ -32,13 +32,13 @@
 <body>
     {{> shared/topbar}}
     {{> shared/navbar}}
-    {{{body}}} <!-- This is where view content will be injected -->
+    {{{body}}}
 
     {{> shared/cta}}
     {{> shared/footer}}
     <script src="{{asset 'validator.js'}}" defer></script>
     <script src="{{asset 'contact-forms.js'}}" defer></script>
-    <script src="{{asset 'navbar'}}" defer></script> <!-- Use entry point name 'navbar' -->
-    <script src="{{asset 'footer'}}" defer></script> <!-- Use entry point name 'footer' -->
+    <script src="{{asset 'navbar.js'}}" defer></script> 
+    <script src="{{asset 'footer'}}" defer></script> 
 </body>
 </html>
