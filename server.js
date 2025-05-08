@@ -272,37 +272,25 @@ app.get("/diensten", (req, res) => {
       {
         "@type": "ListItem",
         position: 1,
-        name: "Kozijnen, Ramen & Deuren", // Updated name
-        url: `${BASE_URL}/diensten/kozijnen-ramen-deuren`, // Updated URL
-      },
-       {
-        "@type": "ListItem",
-        position: 2, // Was 3
-        name: "Tuin & Buiten Houtwerk", // Added
-        url: `${BASE_URL}/diensten/tuin-buiten-houtwerk`,
-      },
-       {
-        "@type": "ListItem",
-        position: 3, // Was 4
-        name: "Interieur & Montage", // Added
-        url: `${BASE_URL}/diensten/interieur-montage`,
+        name: "Houten kozijnen",
+        url: `${BASE_URL}/diensten/houten-kozijnen`,
       },
       {
         "@type": "ListItem",
-        position: 4, // Was 5
-        name: "Deuren & Puien",
-        url: `${BASE_URL}/diensten/deuren-puien`, // Updated URL
+        position: 2,
+        name: "Deuren & puien",
+        url: `${BASE_URL}/diensten/deuren-puien`,
       },
       {
         "@type": "ListItem",
-        position: 5, // Was 6
-        name: "Maatwerk Timmerwerk", // Updated name
-        url: `${BASE_URL}/diensten/maatwerk-timmerwerk`, // Updated URL
+        position: 3,
+        name: "Maatwerk timmerwerk",
+        url: `${BASE_URL}/diensten/maatwerk-timmerwerk`,
       },
       {
         "@type": "ListItem",
-        position: 6, // Was 7
-        name: "Onderhoud & Reparatie",
+        position: 4,
+        name: "Onderhoud & reparatie",
         url: `${BASE_URL}/diensten/onderhoud-reparatie`,
       },
     ],
@@ -327,118 +315,49 @@ app.get("/diensten", (req, res) => {
 
   res.render("diensten", seoData);
 });
-// Keep the old route for backward compatibility
 app.get("/diensten/houten-kozijnen", (req, res) => {
-  res.redirect("/diensten/kozijnen-ramen-deuren");
-});
-
-app.get("/diensten/kozijnen-ramen-deuren", (req, res) => {
+  // Use kozijnenRamenDeuren config for Houten Kozijnen page as it's the closest match
   const pageConfig = pageDataConfig.kozijnenRamenDeuren;
-  const pagePath = pageConfig.canonicalPath; // Define pagePath from config
+  if (!pageConfig) {
+    logger.error("Page config for 'kozijnenRamenDeuren' (used for houten-kozijnen) not found!");
+    return res.status(404).render("404", { pageTitle: "Pagina niet gevonden", year: new Date().getFullYear() });
+  }
+  // Override canonicalPath for this specific page
+  const pagePath = "/diensten/houten-kozijnen";
+  const pageTitle = "Houten Kozijnen Specialist - Klusbedrijf Henk Oost"; // More specific title
+  const metaDescription = "Specialist in houten kozijnen: plaatsing, renovatie en onderhoud. Duurzaam en op maat gemaakt voor uw woning. Vraag een vrijblijvende offerte aan."; // More specific meta
 
-  // Define breadcrumbs for template rendering
   const breadcrumbsData = [
     { label: "Home", url: "/" },
     { label: "Diensten", url: "/diensten" },
-    { label: "Kozijnen, Ramen & Deuren" }, // Current page
+    { label: "Houten Kozijnen" },
   ];
 
-  // Generate schemas
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
   const serviceSchema = generateServiceSchema({
-    serviceType: "Kozijnen, Ramen & Deuren",
-    description: pageConfig.serviceDescription, // Use description from config
+    serviceType: "Houten Kozijnen", // Specific service type
+    description: metaDescription, // Use the more specific meta description
   });
 
-  // Generate base SEO data using config
   const seoData = generateBaseSeoData({
-    pageTitle: pageConfig.pageTitle,
-    metaDescription: pageConfig.metaDescription,
-    canonicalPath: pagePath,
-    ogTitle: pageConfig.pageTitle, // Use page title as OG title
-    ogDescription: pageConfig.metaDescription, // Use meta description as OG description
-    ogImage: pageConfig.ogImage,
-    metaKeywords: pageConfig.metaKeywords,
+    pageTitle: pageTitle,
+    metaDescription: metaDescription,
+    canonicalPath: pagePath, // Use the correct canonical path
+    ogTitle: pageTitle,
+    ogDescription: metaDescription,
+    ogImage: pageConfig.ogImage || '/images/frames_windows.png', // Fallback if not in config
+    metaKeywords: pageConfig.metaKeywords ? pageConfig.metaKeywords.join(", ") + ", houten kozijnen op maat" : "houten kozijnen, kozijnrenovatie, kozijnplaatsing, duurzaam hout",
   });
 
-  // Add JSON-LD script and breadcrumbs data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema]);
-  seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
-
-  res.render("diensten/kozijnen-ramen-deuren", seoData);
+  seoData.breadcrumbs = breadcrumbsData;
+  
+  res.render("diensten/houten-kozijnen", seoData);
 });
 
-app.get("/diensten/tuin-buiten-houtwerk", (req, res) => {
-  const pageConfig = pageDataConfig.tuinBuitenHoutWerk;
-  const pagePath = pageConfig.canonicalPath;
-
-  // Define breadcrumbs for template rendering
-  const breadcrumbsData = [
-    { label: "Home", url: "/" },
-    { label: "Diensten", url: "/diensten" },
-    { label: "Tuin & Buiten Houtwerk" }, // Current page
-  ];
-
-  // Generate schemas
-  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  const serviceSchema = generateServiceSchema({
-    serviceType: "Tuin & Buiten Houtwerk",
-    description: pageConfig.serviceDescription,
-  });
-
-  // Generate base SEO data using config
-  const seoData = generateBaseSeoData({
-    pageTitle: pageConfig.pageTitle,
-    metaDescription: pageConfig.metaDescription,
-    canonicalPath: pagePath,
-    ogTitle: pageConfig.pageTitle,
-    ogDescription: pageConfig.serviceDescription,
-    ogImage: pageConfig.ogImage,
-    metaKeywords: pageConfig.metaKeywords,
-  });
-
-  // Add JSON-LD script and breadcrumbs data to SEO data
-  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema]);
-  seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
-
-  res.render("diensten/tuin-buiten-houtwerk", seoData);
-});
-
-app.get("/diensten/interieur-montage", (req, res) => {
-  const pageConfig = pageDataConfig.interieurMontage;
-  const pagePath = pageConfig.canonicalPath;
-
-  // Define breadcrumbs for template rendering
-  const breadcrumbsData = [
-    { label: "Home", url: "/" },
-    { label: "Diensten", url: "/diensten" },
-    { label: "Interieur & Montage" }, // Current page
-  ];
-
-  // Generate schemas
-  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  const serviceSchema = generateServiceSchema({
-    serviceType: "Interieur & Montage",
-    description: pageConfig.serviceDescription,
-  });
-
-  // Generate base SEO data using config
-  const seoData = generateBaseSeoData({
-    pageTitle: pageConfig.pageTitle,
-    metaDescription: pageConfig.metaDescription,
-    canonicalPath: pagePath,
-    ogTitle: pageConfig.pageTitle,
-    ogDescription: pageConfig.serviceDescription,
-    ogImage: pageConfig.ogImage,
-    metaKeywords: pageConfig.metaKeywords,
-  });
-
-  // Add JSON-LD script and breadcrumbs data to SEO data
-  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema]);
-  seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
-
-  res.render("diensten/interieur-montage", seoData);
-});
+// Routes for /diensten/kozijnen-ramen-deuren, /diensten/tuin-buiten-houtwerk,
+// and /diensten/interieur-montage have been removed as per user request
+// to only keep services listed in detailed-grid.handlebars.
 
 app.get("/diensten/deuren-puien", (req, res) => {
   const pageConfig = pageDataConfig.deurenPuien;
