@@ -154,6 +154,7 @@ const scriptSrcDirectives = [
   "'self'",
   "https://kit.fontawesome.com", // Allow Font Awesome script
   "https://www.googletagmanager.com", // Allow Google Tag Manager script
+  "https://www.termsfeed.com", // Allow TermsFeed cookie consent script
   "'unsafe-inline'", // Allow inline scripts (temporary for initial fix)
   "'unsafe-eval'",   // Allow eval (temporary for navbar.js and webpack dev)
 ];
