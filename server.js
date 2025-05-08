@@ -272,8 +272,8 @@ app.get("/diensten", (req, res) => {
       {
         "@type": "ListItem",
         position: 1,
-        name: "Houten kozijnen",
-        url: `${BASE_URL}/diensten/houten-kozijnen`,
+        name: "Houten kozijnen", // Label remains "Houten kozijnen"
+        url: `${BASE_URL}/diensten/kozijnen-ramen-deuren`, // Points to the general page
       },
       {
         "@type": "ListItem",
@@ -315,44 +315,46 @@ app.get("/diensten", (req, res) => {
 
   res.render("diensten", seoData);
 });
+// Route /diensten/houten-kozijnen now redirects to /diensten/kozijnen-ramen-deuren
 app.get("/diensten/houten-kozijnen", (req, res) => {
-  // Use kozijnenRamenDeuren config for Houten Kozijnen page as it's the closest match
+  res.redirect(301, "/diensten/kozijnen-ramen-deuren"); // 301 for permanent redirect
+});
+
+// Restore the /diensten/kozijnen-ramen-deuren route
+app.get("/diensten/kozijnen-ramen-deuren", (req, res) => {
   const pageConfig = pageDataConfig.kozijnenRamenDeuren;
   if (!pageConfig) {
-    logger.error("Page config for 'kozijnenRamenDeuren' (used for houten-kozijnen) not found!");
+    logger.error("Page config for kozijnenRamenDeuren not found!");
     return res.status(404).render("404", { pageTitle: "Pagina niet gevonden", year: new Date().getFullYear() });
   }
-  // Override canonicalPath for this specific page
-  const pagePath = "/diensten/houten-kozijnen";
-  const pageTitle = "Houten Kozijnen Specialist - Klusbedrijf Henk Oost"; // More specific title
-  const metaDescription = "Specialist in houten kozijnen: plaatsing, renovatie en onderhoud. Duurzaam en op maat gemaakt voor uw woning. Vraag een vrijblijvende offerte aan."; // More specific meta
+  const pagePath = pageConfig.canonicalPath;
 
   const breadcrumbsData = [
     { label: "Home", url: "/" },
     { label: "Diensten", url: "/diensten" },
-    { label: "Houten Kozijnen" },
+    { label: "Kozijnen, Ramen & Deuren" },
   ];
 
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
   const serviceSchema = generateServiceSchema({
-    serviceType: "Houten Kozijnen", // Specific service type
-    description: metaDescription, // Use the more specific meta description
+    serviceType: "Kozijnen, Ramen & Deuren",
+    description: pageConfig.serviceDescription,
   });
 
   const seoData = generateBaseSeoData({
-    pageTitle: pageTitle,
-    metaDescription: metaDescription,
-    canonicalPath: pagePath, // Use the correct canonical path
-    ogTitle: pageTitle,
-    ogDescription: metaDescription,
-    ogImage: pageConfig.ogImage || '/images/frames_windows.png', // Fallback if not in config
-    metaKeywords: pageConfig.metaKeywords ? [...pageConfig.metaKeywords, "houten kozijnen op maat"] : ["houten kozijnen", "kozijnrenovatie", "kozijnplaatsing", "duurzaam hout"],
+    pageTitle: pageConfig.pageTitle,
+    metaDescription: pageConfig.metaDescription,
+    canonicalPath: pagePath,
+    ogTitle: pageConfig.ogTitle || pageConfig.pageTitle,
+    ogDescription: pageConfig.ogDescription || pageConfig.metaDescription,
+    ogImage: pageConfig.ogImage,
+    metaKeywords: pageConfig.metaKeywords, // pageData.js provides this as an array
   });
 
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema]);
   seoData.breadcrumbs = breadcrumbsData;
   
-  res.render("diensten/houten-kozijnen", seoData);
+  res.render("diensten/kozijnen-ramen-deuren", seoData);
 });
 
 // Routes for /diensten/kozijnen-ramen-deuren, /diensten/tuin-buiten-houtwerk,
