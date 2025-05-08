@@ -159,6 +159,7 @@ const scriptSrcDirectives = [
   "'unsafe-eval'",   // Allow eval (temporary for navbar.js and webpack dev)
 ];
 
+app.use(helmet.referrerPolicy({ policy: "strict-origin-when-cross-origin" }));
 app.use(
   helmet.contentSecurityPolicy({
     directives: {
