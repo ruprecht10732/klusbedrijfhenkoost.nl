@@ -517,14 +517,14 @@ app.get("/projecten", (req, res) => {
 });
 
 // Route for Over Ons page
-app.get("/over-ons", (req, res) => {
+app.get("/over-mij", (req, res) => {
   const pageConfig = pageDataConfig.overOns;
   const pagePath = pageConfig.canonicalPath;
 
   // Define breadcrumbs for template rendering
   const breadcrumbsData = [
     { label: "Home", url: "/" },
-    { label: "Over Ons" }, // Current page
+    { label: "Over mij" }, // Current page
   ];
 
   // Generate schemas
@@ -548,7 +548,7 @@ app.get("/over-ons", (req, res) => {
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, organizationSchema]);
   seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
 
-  res.render("over-ons", seoData);
+  res.render("over-mij", seoData);
 });
 
 // GET route for the contact page

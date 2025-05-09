@@ -28,23 +28,33 @@ async function preprocessImages() {
       if (stats.isDirectory()) {
         console.log(`Skipping directory: ${file}`);
         continue; // Skip directories
-      }
-
-      if (ext === '.jpg' || ext === '.jpeg') {
+      }      if (ext === '.jpg' || ext === '.jpeg') {
         try {
-          // Rotate based on EXIF, encode as JPEG, save to output
-          // Saving via sharp typically resets/strips orientation EXIF
-          await sharp(inputPath)
-            .rotate() // Auto-rotate based on EXIF
-            .jpeg({ quality: 90 }) // Adjust quality as needed
-            .toFile(outputPath);
-          console.log(`Processed and rotated (if needed): ${file}`);
-          processedCount++;
+          // Wrapped in try-catch to handle any errors during processing
+          try {
+            // Use sharp with failOnError set to false to avoid crashing on corrupt images
+            await sharp(inputPath, { failOnError: false })
+              .rotate() // Auto-rotate based on EXIF
+              .jpeg({ quality: 90 }) // Adjust quality as needed
+              .toFile(outputPath);
+            console.log(`Processed and rotated (if needed): ${file}`);
+            processedCount++;
+          } catch (sharpErr) {
+            // If sharp processing fails, just copy the file
+            await fs.copyFile(inputPath, outputPath);
+            console.log(`Sharp processing failed for ${file}, copied directly: ${sharpErr.message}`);
+            copiedCount++;
+          }
         } catch (err) {
-          console.error(`Error processing ${file}: ${err.message}. Copying instead.`);
-          // Fallback: Copy if sharp fails
-          await fs.copyFile(inputPath, outputPath);
-          copiedCount++;
+          console.error(`Error handling ${file}: ${err.message}. Attempting direct copy.`);
+          try {
+            // Last resort - try direct copy
+            await fs.copyFile(inputPath, outputPath);
+            console.log(`Directly copied ${file} after error`);
+            copiedCount++;
+          } catch (copyErr) {
+            console.error(`Failed to copy ${file}: ${copyErr.message}`);
+          }
         }
       } else {
         // Copy non-JPG files directly
