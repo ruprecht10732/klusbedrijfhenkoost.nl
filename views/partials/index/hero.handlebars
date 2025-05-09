@@ -16,105 +16,41 @@
   <!-- Overlay for text readability -->
   <div class="absolute inset-0 bg-black/40 z-0"></div>
 
-  <!-- Optional Subtle Grid Pattern Overlay -->
-  <!-- <div class="absolute inset-0 bg-grid-pattern opacity-5 z-0"></div> -->
-
   <div class="container mx-auto px-6 relative z-10">
-    <!-- Added z-10 to ensure content is above potential background pattern -->
     <div
       class="flex flex-col lg:flex-row items-center justify-between min-h-screen py-12 md:py-20 gap-12 lg:gap-16"
     >
-      <!-- Adjusted gap -->
-
       <!-- Content Section -->
       <div class="flex-1 text-left space-y-6 max-w-2xl">
-        <!-- Social Proof Kicker -->
-        <div class="flex items-center gap-3 py-2 w-fit">
-          <!-- DaisyUI Rating Component (Already aligned with yellow) -->
-          <div class="rating rating-sm rating-half mr-2">
-            <input type="radio" name="rating-10" class="rating-hidden" />
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-1" />
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-2" />
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-1" />
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-2" />
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-1" />
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-2" />
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-1" />
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-2" checked/>
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-1" />
-            <input type="radio" name="rating-10" class="bg-[#F87516] mask mask-star-2 mask-half-2" />
-          </div>
-          <!-- Small Text Style -->
-          <p class="text-sm font-medium text-gray-200">
-            Gebaseerd op 100+ tevreden klanten
-          </p>
-        </div>
+        <!-- Headline -->
+        <h1
+          class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight text-white animate-fade-in"
+        >
+          Uw onafhankelijke partner voor renovatie en timmerwerk
+        </h1>
 
-        <!-- Headlines & Paragraph -->
-        <div class="space-y-4">
-          <!-- Main Heading Style -->
-          <h1
-            class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight text-white animate-fade-in"
-          >
-            Uw expert in timmerwerk & onderhoud
-          </h1>
+        <!-- Subheadline -->
+        <p
+          class="text-lg md:text-xl font-medium text-gray-100 animate-fade-in-delay max-w-3xl"
+        >
+          Klusbedrijf Henk Oost is een zelfstandige aannemer gespecialiseerd in timmerwerk, renovaties en onderhoud. Met meer dan 20jaar ervaring leveren wij maatwerkoplossingen die aansluiten bij uw wensen en budget.
+        </p>
 
-          <!-- Body Text Style (adjusted size and color) -->
-          <p
-            class="text-lg md:text-xl font-medium text-gray-100 animate-fade-in-delay max-w-3xl"
-          >
-            Klusbedrijf Henk Oost: Vakkundig timmerwerk, renovaties en onderhoud in Den Helder en omstreken. Kwaliteit en betrouwbaarheid sinds 2008.
-          </p>
-        </div>
-
-        <!-- Feature Tags (Aligned with Style Guide) -->
-        <div class="flex flex-wrap gap-3 mt-8 animate-fade-in-delay-2">
-          <!-- Custom .feature-tag implementation -->
-          <div
-            class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow"
-          >
-            <i class="fas fa-hammer text-sm text-gray-700"></i>
-            <span class="text-sm font-medium text-gray-800">Vakmanschap</span>
-          </div>
-          <div
-            class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow"
-          >
-            <i class="fas fa-star text-sm text-gray-700"></i>
-            <span class="text-sm font-medium text-gray-800">Kwaliteit</span>
-          </div>
-          <div
-            class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow"
-          >
-            <i class="fas fa-shield-alt text-sm text-gray-700"></i>
-            <span class="text-sm font-medium text-gray-800">Betrouwbaar</span>
-          </div>
-        </div>
-
-        <!-- CTA Section (Aligned with Style Guide) -->
+        <!-- Call-to-Action -->
         <div
           class="flex flex-col sm:flex-row items-start sm:items-center gap-4 mt-10 animate-fade-in-delay-3"
         >
-          <!-- Stack on small screens -->
-          <!-- Button Style & Interactive State -->
           <a href="/offerte-aanvragen" class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2 shadow-lg">
-            Vraag offerte aan
+            Vraag een gratis offerte aan
             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </a>
           <a href="/diensten" class="btn btn-lg btn-outline border-white text-white hover:bg-white hover:text-black transition-all duration-300 font-semibold text-lg gap-2">
-            Bekijk onze diensten
+            Ontdek onze diensten
           </a>
         </div>
       </div>
-
-      <!-- Image Collage Section REMOVED -->
-      <!--
-      <div class="flex-1 relative max-w-xl lg:max-w-2xl">
-        <div class="grid grid-cols-2 gap-4 p-4">
-        </div>
-      </div>
-      -->
     </div>
   </div>
 </section>
