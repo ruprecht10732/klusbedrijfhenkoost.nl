@@ -78,14 +78,14 @@ const pageData = {
     // metaKeywords: [...]
   },
   overOns: {
-    pageTitle: "Over Ons - Klusbedrijf Henk Oost | Ervaring & Vakmanschap",
+    pageTitle: "Over Mij - Klusbedrijf Henk Oost | Ervaring & Vakmanschap",
     metaDescription: "Leer meer over Klusbedrijf Henk Oost, uw betrouwbare partner voor renovatie en timmerwerk in de kop van Noord-Holland. Ontdek onze ervaring, waarden en werkwijze.",
     canonicalPath: "/over-ons",
     ogTitle: "Over Klusbedrijf Henk Oost - Uw Partner in Vakmanschap",
     ogDescription: "Ontdek het verhaal achter Klusbedrijf Henk Oost, onze expertise en toewijding aan kwaliteit in timmerwerk en renovaties.",
     // ogImage: '/images/over-ons-og.jpg',
     twitterCard: "summary",
-    metaKeywords: ["over ons", "klusbedrijf", "ervaring", "vakmanschap", "Henk Oost", "Noord-Holland", "timmerwerk", "renovatie"],
+    metaKeywords: ["over mij", "klusbedrijf", "ervaring", "vakmanschap", "Henk Oost", "Noord-Holland", "timmerwerk", "renovatie"],
   },
   contact: {
     pageTitle: "Contact - Klusbedrijf Henk Oost",
