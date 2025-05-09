@@ -15,7 +15,7 @@ const pageData = {
     metaDescription: "Ontdek ons complete aanbod van professionele diensten: houten kozijnen, deuren, puien, maatwerk timmerwerk, onderhoud en meer. Vakmanschap en kwaliteit in kop van noord-holland.",
     canonicalPath: "/diensten",
     ogTitle: "Professionele Timmerdiensten - Klusbedrijf Henk Oost",
-    ogDescription: "Vakkundig timmerwerk op maat: kozijnen, deuren, puien en meer. Bekijk ons complete aanbod van diensten.",
+    ogDescription: "Vakkundig timmerwerk op maat: kozijnen, deuren, puien en meer. Bekijk het complete aanbod van diensten.",
     // ogImage: '/images/diensten-og.jpg', // Example: Specific OG image
     metaKeywords: ["diensten", "timmerwerk", "houten kozijnen", "deuren", "puien", "maatwerk", "onderhoud", "reparatie", "renovatie", "Noord-Holland", "Henk Oost"],
   },
