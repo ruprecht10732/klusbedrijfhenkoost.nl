@@ -1,0 +1,196 @@
+/*-- -------------------------- -->
+<---         Services           -->
+<--- -------------------------- -*/
+
+/* Mobile */
+@media only screen and (min-width: 0rem) {
+    #services-218 {
+        padding: var(--sectionPadding, 3rem 1rem);
+    }
+    #services-218 .cs-container {
+        width: 100%;
+        /* changes to 1280px at tablet */
+        max-width: 34.375rem;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* 48px - 64px */
+        gap: clamp(3rem, 6vw, 4rem);
+    }
+    #services-218 .cs-content {
+        /* set text align to left if content needs to be left aligned */
+        text-align: left;
+        width: 100%;
+        max-width: 32.625rem;
+        margin-right: auto;
+        display: flex;
+        flex-direction: column;
+        /* centers content horizontally, set to flex-start to left align */
+        align-items: flex-start;
+    }
+    #services-218 .cs-topper {
+        font-size: 0.9rem;
+        line-height: 1.2em;
+        text-transform: uppercase;
+        text-align: inherit;
+        letter-spacing: .1em;
+        font-weight: 700;
+        color: #F87516;
+        margin-bottom: 0.5rem;
+        display: block;
+    }
+    #services-218 .cs-title {
+        font-size: clamp(2rem, 5vw, 3rem);
+        font-weight: 900;
+        line-height: 1.2em;
+        text-align: inherit;
+        max-width: 43.75rem;
+        margin: 0 0 1rem 0;
+        color: var(--headerColor, #1a1a1a);
+    }
+    #services-218 .cs-text {
+        font-size: 1rem;
+        line-height: 1.5em;
+        text-align: inherit;
+        width: 100%;
+        max-width: 40.625rem;
+        margin: 0;
+        color: var(--bodyTextColor, #4e4b66);
+        margin-bottom: 1rem;
+    }
+    #services-218 .cs-text:last-of-type {
+        margin-bottom: 2rem;
+    }
+    #services-218 .cs-button-solid {
+        font-size: 1rem;
+        /* 46px - 56px */
+        line-height: clamp(2.875rem, 5.5vw, 3.5rem);
+        text-decoration: none;
+        font-weight: 700;
+        text-align: center;
+        margin: 0;
+        color: #fff;
+        min-width: 9.375rem;
+        padding: 0 1.5rem;
+        background-color: #F87516;
+        border-radius: 0.25rem;
+        display: inline-block;
+        position: relative;
+        z-index: 1;
+        /* prevents padding from adding to the width */
+        box-sizing: border-box;
+    }
+    #services-218 .cs-button-solid:before {
+        content: "";
+        position: absolute;
+        height: 100%;
+        width: 0%;
+        background: #000;
+        opacity: 1;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        border-radius: 0.25rem;
+        transition: width 0.3s;
+    }
+    #services-218 .cs-button-solid:hover:before {
+        width: 100%;
+    }
+    #services-218 .cs-card-group {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 2rem;
+    }
+    #services-218 .cs-item {
+        list-style: none;
+        width: 100%;
+        margin-right: 0.625rem;
+        /* padding left and right changes on tablet */
+        padding: 2.75rem 2rem;
+        /* prevents padding and border from affecting height and width */
+        box-sizing: border-box;
+        background-color: #fafbfc;
+        border: 1px solid #dad9e3;
+        border-radius: 0.3125rem;
+        position: relative;
+    }
+    #services-218 .cs-item:before {
+        /* top right box */
+        content: "";
+        width: 45%;
+        max-width: 11.25rem;
+        height: 50%;
+        max-height: 9rem;
+        background: #F87516;
+        border-radius: 1rem;
+        position: absolute;
+        display: block;
+        top: -0.625rem;
+        right: -0.625rem;
+        z-index: -1;
+    }
+    #services-218 .cs-icon {
+        /* 60px - 77px */
+        width: clamp(3.75rem, 7.6vw, 4.8125rem);
+        height: auto;
+        margin-bottom: 2.5rem;
+        display: block;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+    #services-218 .cs-h3 {
+        /* 20px - 25px */
+        font-size: clamp(1.25rem, 1.5vw, 1.5625rem);
+        line-height: 1.2em;
+        margin: 0;
+        margin-bottom: 1rem;
+        color: var(--headerColor, #1a1a1a);
+        font-weight: bold;
+    }
+    #services-218 .cs-item-text {
+        font-size: 1rem;
+        line-height: 1.5em;
+        margin: 0;
+        color: var(--bodyTextColor, #4e4b66);
+    }
+    #services-218 .cs-watermark {
+        display: none;
+    }
+}
+
+/* Tablet */
+@media only screen and (min-width: 48rem) {
+    #services-218 .cs-container {
+        max-width: 80rem;
+        position: relative;
+    }
+    #services-218 .cs-content {
+        width: 50%;
+    }
+    #services-218 .cs-card-group {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+    }
+    #services-218 .cs-item {
+        grid-column: span 4;
+        grid-row: span 1;
+        margin: 0;
+        /* makes each card the same height if you add or remove lines of text */
+        align-self: stretch;
+    }
+    #services-218 .cs-watermark {
+        width: 30%;
+        max-width: 14rem;
+        height: auto;
+        position: absolute;
+        top: 0;
+        right: 0;
+        display: block;
+    }
+}

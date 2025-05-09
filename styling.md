@@ -12,10 +12,10 @@ This style guide documents the design system for the project, covering colors, t
 
 | Purpose                | Class/Color                     | Notes                                         |
 |------------------------|--------------------------------|-----------------------------------------------|
-| **Primary Accent**     | `bg-warning`, `text-warning`   | Bright yellow, used for highlights, buttons, badges |
+| **Primary Accent**     | `bg-[#F87516]`, `text-[#F87516]`   | Bright yellow, used for highlights, buttons, badges |
 | **Backgrounds**        | `bg-white`, `bg-black`, `bg-gray-50`, `bg-gray-900`, `bg-base-100`, `bg-base-200` | Alternating light/dark sections              |
 | **Text**               | `text-black`, `text-white`, `text-gray-300`, `text-gray-500`, `text-gray-600`, `text-gray-700`, `text-gray-900`, `text-base-content`, `text-neutral-focus`, `text-neutral-content` | For contrast and hierarchy                   |
-| **Transparency**       | `bg-warning/10`, `bg-warning/80`, `bg-black/90`, `bg-white/80`, `bg-warning/5` | Overlays, hover states, decorative elements  |
+| **Transparency**       | `bg-[#F87516]/10`, `bg-[#F87516]/80`, `bg-black/90`, `bg-white/80`, `bg-[#F87516]/5` | Overlays, hover states, decorative elements  |
 | **Borders & Accents**  | `border-gray-200`, `border-gray-800`, `border-slate-300`, `border-slate-400`, `border-base-100` | For cards, images, separators                |
 | **Gradients**          | `bg-gradient-to-br from-white via-gray-50 to-warning/10`, `bg-gradient-to-b from-white to-base-200/50` | Hero and section backgrounds                 |
 
@@ -63,7 +63,7 @@ This style guide documents the design system for the project, covering colors, t
 - Large bold headline with yellow highlight
 - Subheadline with muted text
 - Feature tags (`.feature-tag`) for guarantees and benefits
-- CTA button: `btn btn-lg bg-warning text-black`
+- CTA button: `btn btn-lg bg-[#F87516] text-black`
 - Image collage with hover scale, rounded borders, shadows
 - DaisyUI rating stars with yellow fill
 
@@ -126,7 +126,7 @@ This style guide documents the design system for the project, covering colors, t
 
 - **Buttons:**
   - Hover scale: `hover:scale-105`
-  - Color change: `hover:bg-black/90`, `hover:text-warning`
+  - Color change: `hover:bg-black/90`, `hover:text-[#F87516]`
   - Smooth transitions: `transition-all duration-300`
 - **Icons:**
   - Translate on hover: `group-hover:translate-x-1` or `group-hover:translate-x-2`

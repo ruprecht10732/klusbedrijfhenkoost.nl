@@ -2,8 +2,8 @@
 <!-- Hero Section -->
 <section class="relative bg-gradient-to-br from-white via-warning/5 to-white py-10 md:py-14">
   <!-- Decorative elements -->
-  <div class="absolute top-0 left-0 w-96 h-96 bg-warning/10 rounded-full blur-[128px] -z-10"></div>
-  <div class="absolute bottom-0 right-0 w-96 h-96 bg-warning/5 rounded-full blur-[128px] -z-10"></div>
+  <div class="absolute top-0 left-0 w-96 h-96 bg-[#F87516]/10 rounded-full blur-[128px] -z-10"></div>
+  <div class="absolute bottom-0 right-0 w-96 h-96 bg-[#F87516]/5 rounded-full blur-[128px] -z-10"></div>
 
   <div class="container mx-auto px-4 sm:px-6">
     <div class="w-full max-w-4xl mx-auto">
@@ -14,12 +14,12 @@
           {{#each breadcrumbs}}
             <li class="flex items-center">
               {{#if this.url}}
-                <a href="{{this.url}}" class="text-gray-500 hover:text-warning">{{this.label}}</a>
+                <a href="{{this.url}}" class="text-gray-500 hover:text-[#F87516]">{{this.label}}</a>
                 <svg class="mx-2 h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                 </svg>
               {{else}}
-                <span class="text-warning font-medium">{{this.label}}</span>
+                <span class="text-[#F87516] font-medium">{{this.label}}</span>
               {{/if}}
             </li>
           {{/each}}
@@ -28,13 +28,13 @@
       {{/if}}
       
       <div class="text-center">
-      <span class="inline-block px-4 py-1 bg-warning/10 text-warning rounded-full text-sm font-medium mb-4">Werkgebied</span>      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+      <span class="inline-block px-4 py-1 bg-[#F87516]/10 text-[#F87516] rounded-full text-sm font-medium mb-4">Werkgebied</span>      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
         Ons werkgebied
       </h1>
       <p class="text-xl text-gray-600 mb-8">
         Klusbedrijf Henk Oost staat voor u klaar in Den Helder en de Kop van Noord-Holland
       </p>
-      <div class="w-24 h-1 bg-warning mx-auto rounded-full"></div>
+      <div class="w-24 h-1 bg-[#F87516] mx-auto rounded-full"></div>
     </div>
   </div>
 </section>
