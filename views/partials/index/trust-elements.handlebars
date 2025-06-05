@@ -1,74 +1,155 @@
-<section id="why-choose-us" class="py-16 md:py-24 bg-white overflow-hidden">
-    <div class="container mx-auto px-4 sm:px-6 flex flex-col lg:flex-row-reverse items-center gap-12 lg:gap-16">
-        <div class="w-full lg:w-1/2 relative">
-            <div class="relative aspect-square lg:aspect-[1/1.1] max-w-lg mx-auto lg:mx-0">
-                <picture
-                    class="absolute top-[5%] left-0 w-[45%] h-[50%] block rounded-lg shadow-lg overflow-hidden border border-gray-200">
-                    {{picture "/images/20200821_145413.jpg" "Vakman aan het werk" class="w-full h-full object-cover"
-                    loading="lazy"}}
-                </picture>
-                <picture
-                    class="absolute top-0 right-0 w-[50%] h-[45%] block rounded-lg shadow-lg overflow-hidden border border-gray-200">
-                    {{picture "/images/20201110_115939.jpg" "Detail van timmerwerk" class="w-full h-full object-cover"
-                    loading="lazy"}}
-                </picture>
-                <picture
-                    class="absolute bottom-0 left-0 w-[50%] h-[45%] block rounded-lg shadow-lg overflow-hidden border border-gray-200">
-                    {{picture "/images/20210616_101131.jpg" "Resultaat van renovatie" class="w-full h-full object-cover"
-                    loading="lazy"}}
-                </picture>
-                <picture
-                    class="absolute bottom-[5%] right-0 w-[45%] h-[50%] block rounded-lg shadow-lg overflow-hidden border border-gray-200">
-                    {{picture "/images/20190919_085314.jpg" "Team aan het werk" class="w-full h-full object-cover"
-                    loading="lazy"}}
-                </picture>
+<section id="why-choose-us"
+    class="py-20 md:py-32 bg-gradient-to-br from-white via-orange-50/20 to-slate-50 relative overflow-hidden">
+    <!-- Decorative background elements -->
+    <div
+        class="absolute top-0 left-0 w-[400px] h-[400px] bg-gradient-to-br from-[#F87516]/5 to-transparent rounded-full blur-[100px] -z-10">
+    </div>
+    <div
+        class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-gradient-to-tl from-orange-100/30 to-transparent rounded-full blur-[120px] -z-10">
+    </div>
+    <div
+        class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] bg-[#F87516]/3 rounded-full blur-[80px] -z-10">
+    </div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="flex flex-col lg:flex-row-reverse items-center gap-16 lg:gap-20">
+            <!-- Enhanced Image Gallery -->
+            <div class="w-full lg:w-1/2 relative" data-aos="fade-left" data-aos-duration="1000">
+                <div class="relative aspect-square lg:aspect-[1/1.1] max-w-lg mx-auto lg:mx-0">
+                    <picture
+                        class="absolute top-[5%] left-0 w-[45%] h-[50%] block rounded-2xl shadow-xl overflow-hidden border-2 border-white/80 hover:shadow-2xl hover:scale-105 transition-all duration-500 group">
+                        {{picture "/images/20200821_145413.jpg" "Vakman aan het werk" class="w-full h-full object-cover
+                        group-hover:scale-110 transition-transform duration-500" loading="lazy"}}
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                    </picture>
+                    <picture
+                        class="absolute top-0 right-0 w-[50%] h-[45%] block rounded-2xl shadow-xl overflow-hidden border-2 border-white/80 hover:shadow-2xl hover:scale-105 transition-all duration-500 group">
+                        {{picture "/images/20201110_115939.jpg" "Detail van timmerwerk" class="w-full h-full
+                        object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy"}}
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                    </picture>
+                    <picture
+                        class="absolute bottom-0 left-0 w-[50%] h-[45%] block rounded-2xl shadow-xl overflow-hidden border-2 border-white/80 hover:shadow-2xl hover:scale-105 transition-all duration-500 group">
+                        {{picture "/images/20210616_101131.jpg" "Resultaat van renovatie" class="w-full h-full
+                        object-cover group-hover:scale-110 transition-transform duration-500" loading="lazy"}}
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                    </picture>
+                    <picture
+                        class="absolute bottom-[5%] right-0 w-[45%] h-[50%] block rounded-2xl shadow-xl overflow-hidden border-2 border-white/80 hover:shadow-2xl hover:scale-105 transition-all duration-500 group">
+                        {{picture "/images/20190919_085314.jpg" "Team aan het werk" class="w-full h-full object-cover
+                        group-hover:scale-110 transition-transform duration-500" loading="lazy"}}
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                    </picture>
+                </div>
             </div>
-        </div>
-        <div class="w-full lg:w-1/2">
-            <span
-                class="inline-block bg-[#F87516] text-black text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
-                Waarom mij?
-            </span>
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-                Persoonlijke service & vakmanschap
-            </h2>
-            <p class="text-lg md:text-xl font-medium text-gray-700 mb-10 leading-relaxed">
-                U wilt een betrouwbare vakman die met u meedenkt en zorgt voor een duurzaam resultaat. Met mijn
-                jarenlange ervaring help ik u persoonlijk bij het realiseren van uw wensen, van advies tot oplevering.
-            </p>
-            <ul class="space-y-6 mb-10">
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-[#F87516] text-xl mt-1 flex-shrink-0"></i>
-                    <span class="text-gray-700"><strong>Ervaren vakman:</strong> Meer dan 20 jaar expertise in <a
-                            href="/diensten/maatwerk-timmerwerk" class="text-orange-500 hover:underline">timmerwerk</a>
-                        en <a href="/diensten/onderhoud-reparatie"
-                            class="text-orange-500 hover:underline">onderhoud</a>. Ik denk met u mee en geef eerlijk
-                        advies.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-[#F87516] text-xl mt-1 flex-shrink-0"></i>
-                    <span class="text-gray-700"><strong>Duidelijke communicatie:</strong> U krijgt altijd heldere
-                        afspraken en updates over de voortgang, zodat u precies weet waar u aan toe bent.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-[#F87516] text-xl mt-1 flex-shrink-0"></i>
-                    <span class="text-gray-700"><strong>Kwaliteitsmaterialen:</strong> Ik gebruik duurzame materialen
-                        voor een langdurig en mooi resultaat in uw woning of bedrijfspand.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                    <i class="fas fa-check-circle text-[#F87516] text-xl mt-1 flex-shrink-0"></i>
-                    <span class="text-gray-700"><strong>Garantie op werk:</strong> U krijgt garantie op het uitgevoerde
-                        werk, zodat u verzekerd bent van kwaliteit en service.</span>
-                </li>
-            </ul>
-            <a href="/contact"
-                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
-                Neem contact op
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-            </a>
+
+            <!-- Enhanced Content -->
+            <div class="w-full lg:w-1/2" data-aos="fade-right" data-aos-duration="1000">
+                <div class="max-w-2xl">
+                    <span
+                        class="inline-flex items-center px-6 py-2 bg-gradient-to-r from-[#F87516]/10 to-orange-100/50 text-[#F87516] rounded-full text-sm font-semibold mb-6 border border-orange-200/50">
+                        <i class="fas fa-award mr-2"></i>
+                        Waarom kiezen voor mij?
+                    </span>
+
+                    <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-8 leading-tight">
+                        Persoonlijke service &
+                        <span class="text-[#F87516] relative">
+                            vakmanschap
+                            <div
+                                class="absolute bottom-2 left-0 w-full h-2 bg-gradient-to-r from-[#F87516]/20 to-orange-300/20 rounded-full -z-10">
+                            </div>
+                        </span>
+                    </h2>
+
+                    <div class="flex justify-start mb-8">
+                        <div class="w-24 h-1 bg-gradient-to-r from-[#F87516] to-orange-300 rounded-full"></div>
+                    </div>
+
+                    <p class="text-xl md:text-2xl font-medium text-gray-700 mb-12 leading-relaxed">
+                        U wilt een <strong class="text-gray-900">betrouwbare vakman</strong> die met u meedenkt en zorgt
+                        voor een duurzaam resultaat. Met mijn jarenlange ervaring help ik u persoonlijk bij het
+                        realiseren van uw wensen, van advies tot oplevering.
+                    </p>
+
+                    <ul class="space-y-8 mb-12">
+                        <li class="flex items-start gap-4 group hover:bg-white/50 p-4 rounded-xl transition-all duration-300"
+                            data-aos="fade-up" data-aos-delay="100">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#F87516]/10 to-orange-100/50 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <i class="fas fa-check-circle text-[#F87516] text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-2">Ervaren vakman</h3>
+                                <p class="text-gray-700 leading-relaxed">Meer dan 20 jaar expertise in <a
+                                        href="/diensten/maatwerk-timmerwerk"
+                                        class="text-[#F87516] hover:text-orange-600 font-medium transition-colors underline decoration-2 underline-offset-2">timmerwerk</a>
+                                    en <a href="/diensten/onderhoud-reparatie"
+                                        class="text-[#F87516] hover:text-orange-600 font-medium transition-colors underline decoration-2 underline-offset-2">onderhoud</a>.
+                                    Ik denk met u mee en geef eerlijk advies.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 group hover:bg-white/50 p-4 rounded-xl transition-all duration-300"
+                            data-aos="fade-up" data-aos-delay="200">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#F87516]/10 to-orange-100/50 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <i class="fas fa-comments text-[#F87516] text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-2">Duidelijke communicatie</h3>
+                                <p class="text-gray-700 leading-relaxed">U krijgt altijd heldere afspraken en updates
+                                    over de voortgang, zodat u precies weet waar u aan toe bent.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 group hover:bg-white/50 p-4 rounded-xl transition-all duration-300"
+                            data-aos="fade-up" data-aos-delay="300">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#F87516]/10 to-orange-100/50 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <i class="fas fa-gem text-[#F87516] text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-2">Kwaliteitsmaterialen</h3>
+                                <p class="text-gray-700 leading-relaxed">Ik gebruik duurzame materialen voor een
+                                    langdurig en mooi resultaat in uw woning of bedrijfspand.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 group hover:bg-white/50 p-4 rounded-xl transition-all duration-300"
+                            data-aos="fade-up" data-aos-delay="400">
+                            <div
+                                class="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#F87516]/10 to-orange-100/50 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                                <i class="fas fa-shield-alt text-[#F87516] text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-2">Garantie op werk</h3>
+                                <p class="text-gray-700 leading-relaxed">U krijgt garantie op het uitgevoerde werk,
+                                    zodat u verzekerd bent van kwaliteit en service.</p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div data-aos="fade-up" data-aos-delay="500">
+                        <a href="/contact"
+                            class="group inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-[#F87516] to-orange-500 text-white rounded-2xl transition-all duration-300 font-bold text-lg shadow-2xl hover:shadow-3xl hover:scale-105 gap-3"
+                            aria-label="Neem contact op voor een vrijblijvende offerte">
+                            <i class="fas fa-phone text-xl group-hover:scale-110 transition-transform"></i>
+                            Neem contact op
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                class="h-6 w-6 group-hover:translate-x-1 transition-transform" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </section>
