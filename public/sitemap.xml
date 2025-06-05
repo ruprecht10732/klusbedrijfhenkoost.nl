@@ -66,4 +66,10 @@
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
       </url>
+<url>
+        <loc>https://www.klusbedrijfhenkoost.nl/diensten/kunststof-kozijnen-den-helder</loc>
+        <lastmod>2025-06-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+      </url>
     </urlset>
