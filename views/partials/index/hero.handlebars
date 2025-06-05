@@ -4,49 +4,119 @@
     src="/images/hero_bg.mp4">
     Your browser does not support the video tag.
   </video>
-  <!-- Overlay for text readability -->
-  <div class="absolute inset-0 bg-black/40 z-0"></div>
 
-  <div class="container mx-auto px-6 relative z-10">
-    <div class="flex flex-col lg:flex-row items-center justify-between min-h-screen py-12 md:py-20 gap-12 lg:gap-16">
+  <!-- Enhanced overlay with gradient -->
+  <div class="absolute inset-0 bg-gradient-to-br from-black/60 via-black/50 to-black/40 z-0"></div>
+
+  <!-- Decorative elements -->
+  <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#F87516] to-transparent z-10">
+  </div>
+  <div
+    class="absolute top-20 right-10 w-32 h-32 bg-gradient-to-br from-[#F87516]/10 to-transparent rounded-full blur-2xl">
+  </div>
+  <div
+    class="absolute bottom-20 left-10 w-24 h-24 bg-gradient-to-tr from-[#F87516]/15 to-transparent rounded-full blur-xl">
+  </div>
+
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="flex flex-col lg:flex-row items-center justify-center lg:justify-between min-h-screen py-16 md:py-20">
       <!-- Content Section -->
-      <div class="flex-1 text-left space-y-6 max-w-2xl">
+      <div class="flex-1 text-center lg:text-left space-y-8 max-w-4xl lg:max-w-3xl">
+        <!-- Badge -->
+        <div
+          class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 text-sm font-medium text-white animate-fade-in">
+          <span class="w-2 h-2 bg-[#F87516] rounded-full animate-pulse"></span>
+          20+ jaar ervaring in Noord-Holland
+        </div>
+
         <!-- Headline -->
-        <h1 class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight text-white animate-fade-in">
-          Renovatie & Onderhoud in Noord-Holland | Klusbedrijf Henk Oost
+        <h1
+          class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.1] text-white animate-fade-in">
+          <span class="block">Renovatie &</span>
+          <span
+            class="block bg-gradient-to-r from-white via-gray-100 to-white bg-clip-text text-transparent">Onderhoud</span>
+          <span
+            class="block text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#F87516] mt-2">Noord-Holland</span>
         </h1>
 
         <!-- Subheadline -->
-        <p class="text-lg md:text-xl font-medium text-gray-100 animate-fade-in-delay max-w-3xl">
-          Klusbedrijf Henk Oost, uw <a href="/over-mij" class="text-orange-500 hover:underline">betrouwbare zelfstandige
-            aannemer</a> in de <a href="/werkgebied" class="text-orange-500 hover:underline">Kop van Noord-Holland</a>,
-          is gespecialiseerd in vakkundig <a href="/diensten/maatwerk-timmerwerk"
-            class="text-orange-500 hover:underline">timmerwerk</a>, complete <a href="/diensten"
-            class="text-orange-500 hover:underline">woningrenovaties</a> en duurzaam <a
-            href="/diensten/onderhoud-reparatie" class="text-orange-500 hover:underline">onderhoud en reparaties</a>.
-          Met
-          meer dan 20 jaar <a href="/over-mij" class="text-orange-500 hover:underline">ervaring</a> leveren wij
-          hoogwaardige <a href="/diensten/maatwerk-timmerwerk"
-            class="text-orange-500 hover:underline">maatwerkoplossingen</a> die perfect aansluiten bij uw wensen en
-          budget, altijd met <a href="/algemene-voorwaarden" class="text-orange-500 hover:underline">10 jaar
-            garantie</a> op vele werkzaamheden.
-        </p>
+        <div class="space-y-4 animate-fade-in-delay">
+          <p class="text-xl md:text-2xl font-semibold text-white/90 leading-relaxed">
+            Klusbedrijf Henk Oost
+          </p>
+          <p class="text-lg md:text-xl font-medium text-gray-200 leading-relaxed max-w-3xl mx-auto lg:mx-0">
+            Uw <a href="/over-mij"
+              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">betrouwbare zelfstandige
+              aannemer</a> in de <a href="/werkgebied"
+              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">Kop van Noord-Holland</a>,
+            gespecialiseerd in vakkundig <a href="/diensten/maatwerk-timmerwerk"
+              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">timmerwerk</a>, complete <a
+              href="/diensten"
+              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">woningrenovaties</a> en
+            duurzaam <a href="/diensten/onderhoud-reparatie"
+              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">onderhoud en
+              reparaties</a>.
+          </p>
+        </div>
+
+        <!-- Features -->
+        <div
+          class="flex flex-wrap justify-center lg:justify-start gap-4 text-sm font-medium text-white/80 animate-fade-in-delay-2">
+          <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
+            <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                clip-rule="evenodd"></path>
+            </svg>
+            10 jaar garantie
+          </div>
+          <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
+            <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Gratis offerte
+          </div>
+          <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
+            <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                clip-rule="evenodd"></path>
+            </svg>
+            Maatwerkoplossingen
+          </div>
+        </div>
 
         <!-- Call-to-Action -->
-        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 mt-10 animate-fade-in-delay-3">
+        <div
+          class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4 animate-fade-in-delay-3">
           <a href="/offerte-aanvragen"
-            class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2 shadow-lg">
-            Vraag een gratis offerte aan
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
-              stroke="currentColor" stroke-width="2">
+            class="group relative overflow-hidden bg-gradient-to-r from-[#F87516] to-orange-600 hover:from-orange-600 hover:to-[#F87516] text-white font-bold text-lg px-8 py-4 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-[#F87516]/25 flex items-center gap-3">
+            <span class="relative z-10">Vraag een gratis offerte aan</span>
+            <svg xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
+              viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </a>
           <a href="/diensten"
-            class="btn btn-lg btn-outline border-white text-white hover:bg-white hover:text-black transition-all duration-300 font-semibold text-lg gap-2">
+            class="group border-2 border-white/30 hover:border-white text-white hover:bg-white hover:text-black font-semibold text-lg px-8 py-4 rounded-full transition-all duration-300 hover:scale-105 backdrop-blur-sm flex items-center gap-3">
             Ontdek onze diensten
+            <svg xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
+              viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
           </a>
         </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <div class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
+        <div class="w-1 h-3 bg-white/50 rounded-full mt-2 animate-pulse"></div>
       </div>
     </div>
   </div>
