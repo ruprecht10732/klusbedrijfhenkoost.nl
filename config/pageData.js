@@ -9,6 +9,10 @@ const pageData = {
     ogDescription: "Professionele en betrouwbare klusdiensten in kop van noord-holland. Vakkundige timmerlieden met 20+ jaar ervaring.",
     // ogImage: '/images/specific-home-og.jpg', // Example: Specific OG image path
     metaKeywords: ["klusbedrijf", "renovatie", "onderhoud", "timmerwerk", "garantie", "Henk Oost", "Noord-Holland", "offerte", "betrouwbaar"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "weekly",
+    sitemap_priority: "1.0",
   },
   diensten: {
     pageTitle: "Onze Diensten - Klusbedrijf Henk Oost",
@@ -18,6 +22,10 @@ const pageData = {
     ogDescription: "Vakkundig timmerwerk op maat: kozijnen, deuren, puien en meer. Bekijk het complete aanbod van diensten.",
     // ogImage: '/images/diensten-og.jpg', // Example: Specific OG image
     metaKeywords: ["diensten", "timmerwerk", "houten kozijnen", "deuren", "puien", "maatwerk", "onderhoud", "reparatie", "renovatie", "Noord-Holland", "Henk Oost"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "weekly",
+    sitemap_priority: "0.8",
   },
   kozijnenRamenDeuren: {
     pageTitle: "Kozijnen, Ramen & Deuren Specialist - Klusbedrijf Henk Oost",
@@ -26,6 +34,10 @@ const pageData = {
     serviceDescription: "Professionele plaatsing, renovatie en onderhoud van houten kozijnen, ramen en deuren. Vakkundige installatie en reparatie voor optimale functionaliteit en uitstraling.",
     ogImage: '/images/frames_windows.png',
     metaKeywords: ["kozijnen", "ramen", "deuren", "houten kozijnen", "renovatie", "onderhoud", "plaatsing", "reparatie", "Noord-Holland", "Henk Oost"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.7",
   },
   tuinBuitenHoutwerk: {
     pageTitle: "Tuin & Buiten Houtwerk Specialist - Klusbedrijf Henk Oost",
@@ -34,6 +46,10 @@ const pageData = {
     serviceDescription: "Vakkundige realisatie van houten constructies voor uw tuin en buitenruimte. Van schuttingen en tuinhekken tot tuinhuizen en schuren. Duurzaam en op maat gemaakt.",
     ogImage: '/images/other.png', // Consider a more specific image
     metaKeywords: ["tuin", "buiten", "houtwerk", "schuttingen", "tuinhuizen", "schuren", "balustrades", "Noord-Holland", "Henk Oost"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.5",
   },
   interieurMontage: {
     pageTitle: "Interieur & Montage Specialist - Klusbedrijf Henk Oost",
@@ -42,6 +58,10 @@ const pageData = {
     serviceDescription: "Vakkundige montage en installatie van interieur elementen. Van wandpanelen en gordijnrails tot zonwering. Precies en netjes uitgevoerd.",
     ogImage: '/images/other.png', // Consider a more specific image
     metaKeywords: ["interieur", "montage", "wandpanelen", "gordijnrails", "zonwering", "installatie", "Noord-Holland", "Henk Oost"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.5",
   },
   deurenPuien: {
     pageTitle: "Deuren & Puien Specialist - Klusbedrijf Henk Oost",
@@ -50,6 +70,10 @@ const pageData = {
     serviceDescription: "Vakkundige installatie van stijlvolle en veilige houten binnen- en buitendeuren, en schuifpuien. Maatwerk voor uw woning.",
     ogImage: '/images/doors.png',
     metaKeywords: ["deuren", "puien", "houten deuren", "schuifpuien", "renovatie", "maatwerk", "Noord-Holland", "Henk Oost"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.7",
   },
   maatwerkTimmerwerk: {
     pageTitle: "Maatwerk Timmerwerk Specialist - Klusbedrijf Henk Oost",
@@ -58,6 +82,10 @@ const pageData = {
     serviceDescription: "Vakkundig maatwerk timmerwerk voor uw woning: van inbouwkasten en lambrisering tot dakramen en schuttingen. Precies volgens uw wensen gerealiseerd.",
     ogImage: '/images/other.png', // Consider a more specific image
     metaKeywords: ["maatwerk", "timmerwerk", "inbouwkasten", "lambrisering", "dakramen", "schuttingen", "Noord-Holland", "Henk Oost"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.7",
   },
   onderhoudReparatie: {
     pageTitle: "Onderhoud & Reparatie Specialist - Klusbedrijf Henk Oost",
@@ -66,6 +94,10 @@ const pageData = {
     serviceDescription: "Professioneel onderhoud en reparatie van houten kozijnen, deuren, vloeren en ander timmerwerk. Verlengt de levensduur en voorkomt kostbare vervangingen.",
     ogImage: '/images/onderhoud-reparatie.jpg', // Corrected image path if needed
     metaKeywords: ["onderhoud", "reparatie", "kozijnen", "deuren", "vloeren", "timmerwerk", "levensduur", "Noord-Holland", "Henk Oost"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.7",
   },
   kunststofKozijnenDenHelder: {
     pageTitle: "Kunststof Kozijnen Den Helder | Klusbedrijf Henk Oost",
@@ -76,6 +108,10 @@ const pageData = {
     ogDescription: "Topkwaliteit kunststof kozijnen in Den Helder, vakkundig geïnstalleerd door Henk Oost. Energiezuinig, onderhoudsarm en duurzaam. Vraag direct uw offerte aan!",
     ogImage: '/images/hero_bg_kozijnen.mp4', // Placeholder, PRD: "hero_bg_kozijnen.mp4 kan overwogen worden", ideally a specific image
     metaKeywords: ["kunststof kozijnen Den Helder", "kunststof kozijnen installatie Den Helder", "klusbedrijf Henk Oost kunststof kozijnen", "Den Helder", "kunststof kozijnen", "kozijnen vervangen Den Helder", "isolatie kozijnen Den Helder", "onderhoudsarme kozijnen Den Helder", "houtlook kunststof kozijnen Den Helder", "ISDE subsidie kunststof kozijnen Den Helder", "Henk Oost", "offerte kunststof kozijnen Den Helder"],
+    sitemap_include: true,
+    sitemap_lastmod: "2025-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.7",
   },
   projecten: { // Data kept for potential future use, even though it redirects
     pageTitle: "Onze Projecten - Klusbedrijf Henk Oost",
@@ -86,6 +122,10 @@ const pageData = {
     // ogImage: '/images/projecten-og.jpg',
     schemaDescription: "Bekijk onze recente projecten en realisaties. Van kozijnrenovaties tot complete verbouwingen in kop van noord-holland.",
     // metaKeywords: [...]
+    sitemap_include: false,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "yearly",
+    sitemap_priority: "0.1",
   },
   overOns: {
     pageTitle: "Over Mij - Klusbedrijf Henk Oost | Ervaring & Vakmanschap",
@@ -96,6 +136,10 @@ const pageData = {
     // ogImage: '/images/over-mij-og.jpg',
     twitterCard: "summary",
     metaKeywords: ["over mij", "klusbedrijf", "ervaring", "vakmanschap", "Henk Oost", "Noord-Holland", "timmerwerk", "renovatie"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.8",
   },
   contact: {
     pageTitle: "Contact - Klusbedrijf Henk Oost",
@@ -106,6 +150,10 @@ const pageData = {
     // ogImage: '/images/og-contact.jpg',
     twitterCard: "summary",
     metaKeywords: ["contact", "telefoonnummer", "e-mail", "offerte", "vraag", "advies", "Henk Oost", "Noord-Holland", "klusbedrijf"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.8",
   },
   offerteAanvragen: {
     pageTitle: "Offerte Aanvragen - Klusbedrijf Henk Oost",
@@ -116,6 +164,10 @@ const pageData = {
     // ogImage: ...,
     twitterCard: "summary",
     metaKeywords: ["offerte", "prijsopgave", "aanvraag", "renovatie", "onderhoud", "timmerwerk", "Henk Oost", "Noord-Holland", "klusbedrijf"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.7",
   },
   werkgebied: {
     pageTitle: "Werkgebied | Klusbedrijf Henk Oost",
@@ -123,12 +175,20 @@ const pageData = {
     canonicalPath: "/werkgebied",
     // og/twitter data can be added if needed
     metaKeywords: ["werkgebied", "Den Helder", "Kop van Noord-Holland", "Anna Paulowna", "Callantsoog", "Julianadorp", "Breezand", "'t Zand", "klusbedrijf", "Henk Oost"],
+    sitemap_include: true,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.6",
   },
   thankYou: {
     pageTitle: "Bericht Ontvangen - Klusbedrijf Henk Oost",
     metaDescription: "Bedankt voor uw bericht aan Klusbedrijf Henk Oost. We nemen zo spoedig mogelijk contact met u op.",
     canonicalPath: "/thank-you", // Although maybe not strictly needed for SEO
     metaKeywords: ["bedankt", "bericht ontvangen", "contact", "bevestiging", "Henk Oost"],
+    sitemap_include: false,
+    sitemap_lastmod: "2024-06-05",
+    sitemap_changefreq: "yearly",
+    sitemap_priority: "0.1",
   },
 };
 
