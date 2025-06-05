@@ -67,6 +67,16 @@ const pageData = {
     ogImage: '/images/onderhoud-reparatie.jpg', // Corrected image path if needed
     metaKeywords: ["onderhoud", "reparatie", "kozijnen", "deuren", "vloeren", "timmerwerk", "levensduur", "Noord-Holland", "Henk Oost"],
   },
+  kunststofKozijnenDenHelder: {
+    pageTitle: "Kunststof Kozijnen Den Helder | Klusbedrijf Henk Oost",
+    metaDescription: "Specialist in kunststof kozijnen in Den Helder. Vakkundige installatie, persoonlijk advies & 10 jaar garantie. Vraag uw gratis offerte aan bij Henk Oost!",
+    canonicalPath: "/diensten/kunststof-kozijnen-den-helder",
+    serviceDescription: "Laat uw kunststof kozijnen in Den Helder vakkundig plaatsen door Klusbedrijf Henk Oost. Persoonlijk advies, topkwaliteit materialen, energiezuinig, onderhoudsarm en 10 jaar garantie.",
+    ogTitle: "Kunststof Kozijnen Den Helder - Klusbedrijf Henk Oost",
+    ogDescription: "Topkwaliteit kunststof kozijnen in Den Helder, vakkundig geïnstalleerd door Henk Oost. Energiezuinig, onderhoudsarm en duurzaam. Vraag direct uw offerte aan!",
+    ogImage: '/images/hero_bg_kozijnen.mp4', // Placeholder, PRD: "hero_bg_kozijnen.mp4 kan overwogen worden", ideally a specific image
+    metaKeywords: ["kunststof kozijnen Den Helder", "kunststof kozijnen installatie Den Helder", "klusbedrijf Henk Oost kunststof kozijnen", "Den Helder", "kunststof kozijnen", "kozijnen vervangen Den Helder", "isolatie kozijnen Den Helder", "onderhoudsarme kozijnen Den Helder", "houtlook kunststof kozijnen Den Helder", "ISDE subsidie kunststof kozijnen Den Helder", "Henk Oost", "offerte kunststof kozijnen Den Helder"],
+  },
   projecten: { // Data kept for potential future use, even though it redirects
     pageTitle: "Onze Projecten - Klusbedrijf Henk Oost",
     metaDescription: "Bekijk onze recente projecten en realisaties. Van kozijnrenovaties tot complete verbouwingen in kop van noord-holland. Vakmanschap en kwaliteit in elk project.",

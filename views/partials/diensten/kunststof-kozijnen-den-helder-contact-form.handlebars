@@ -1,0 +1,100 @@
+<div id="contact-form-section-kunststof-den-helder" class="w-full lg:w-1/2 bg-white p-6 md:p-8 rounded-xl shadow-xl">
+    <h2 class="text-3xl lg:text-4xl font-bold mb-4 text-gray-900">Offerte Aanvragen voor Kunststof Kozijnen in Den
+        Helder?</h2>
+    <p class="text-gray-700 mb-6 text-lg">Vul het formulier in of bel Henk direct voor advies: <a
+            href="tel:+31629397687" class="text-[#F87516] font-semibold hover:underline">+31 6 29397687</a>.
+    </p>
+
+    <div id="form-status-alert-kunststof-kozijnen-den-helder" class="mb-4"></div>
+
+    <form id="contact-form-kunststof-kozijnen-den-helder" action="/contact" method="POST" class="space-y-5">
+        <input type="hidden" name="service_interest" value="Kunststof Kozijnen Den Helder">
+        {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
+
+        <div class="form-control">
+            <label class="label pb-1" for="name-kunststof-kozijnen-den-helder"><span
+                    class="label-text text-base text-gray-700">Naam*</span></label>
+            <div class="relative">
+                <input type="text" id="name-kunststof-kozijnen-den-helder" name="name" placeholder="Uw naam"
+                    class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-[#F87516] focus:ring-[#F87516] focus:ring-1"
+                    required>
+                <span id="name-kunststof-kozijnen-den-helder-success-icon"
+                    class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+            </div>
+            <div class="min-h-6 mt-1">
+                <span id="name-kunststof-kozijnen-den-helder-error" class="text-error text-xs"></span>
+            </div>
+        </div>
+
+        <div class="form-control">
+            <label class="label pb-1" for="email-kunststof-kozijnen-den-helder"><span
+                    class="label-text text-base text-gray-700">E-mail*</span></label>
+            <div class="relative">
+                <input type="email" id="email-kunststof-kozijnen-den-helder" name="email"
+                    placeholder="uw.email@voorbeeld.nl"
+                    class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-[#F87516] focus:ring-[#F87516] focus:ring-1"
+                    required>
+                <span id="email-kunststof-kozijnen-den-helder-success-icon"
+                    class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+            </div>
+            <div class="min-h-6 mt-1">
+                <span id="email-kunststof-kozijnen-den-helder-error" class="text-error text-xs"></span>
+            </div>
+        </div>
+
+        <div class="form-control">
+            <label class="label pb-1" for="phone-kunststof-kozijnen-den-helder"><span
+                    class="label-text text-base text-gray-700">Telefoonnummer</span></label>
+            <div class="relative">
+                <input type="tel" id="phone-kunststof-kozijnen-den-helder" name="phone"
+                    placeholder="Uw telefoonnummer (optioneel)"
+                    class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-[#F87516] focus:ring-[#F87516] focus:ring-1">
+                <span id="phone-kunststof-kozijnen-den-helder-success-icon"
+                    class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+            </div>
+            <div class="min-h-6 mt-1">
+                {{!-- No error message for optional field --}}
+            </div>
+        </div>
+
+        <div class="form-control">
+            <label class="label pb-1" for="message-kunststof-kozijnen-den-helder"><span
+                    class="label-text text-base text-gray-700">Bericht*</span></label>
+            <div class="relative">
+                <textarea id="message-kunststof-kozijnen-den-helder" name="message" rows="4"
+                    placeholder="Beschrijf kort uw wensen voor kunststof kozijnen in Den Helder..."
+                    class="textarea textarea-bordered textarea-lg w-full bg-gray-50 text-gray-800 min-h-[120px] pr-10 focus:border-[#F87516] focus:ring-[#F87516] focus:ring-1"
+                    required></textarea>
+                <span id="message-kunststof-kozijnen-den-helder-success-icon" class="absolute right-4 top-6"></span>
+            </div>
+            <div class="min-h-6 mt-1">
+                <span id="message-kunststof-kozijnen-den-helder-error" class="text-error text-xs"></span>
+            </div>
+        </div>
+
+        <div class="form-control mt-6">
+            <button type="submit"
+                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 w-full font-semibold text-lg">
+                Verstuur Offerteaanvraag
+            </button>
+        </div>
+        <p class="text-xs text-gray-500 text-center mt-2">Uw gegevens worden vertrouwelijk behandeld.</p>
+    </form>
+
+    <!-- Success Card - Initially Hidden -->
+    <div id="success-card-kunststof-kozijnen-den-helder"
+        class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
+        <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        <h3 class="text-xl font-semibold text-green-800">Offerteaanvraag succesvol verzonden!</h3>
+        <p class="text-gray-700">Bedankt voor uw aanvraag. Henk Oost neemt zo spoedig mogelijk contact met u op voor uw
+            kunststof kozijnen in Den Helder.</p>
+        <button id="send-another-message-kunststof-kozijnen-den-helder" type="button"
+            class="btn btn-outline btn-success btn-sm mt-4">
+            Nog een bericht versturen
+        </button>
+    </div>
+</div>

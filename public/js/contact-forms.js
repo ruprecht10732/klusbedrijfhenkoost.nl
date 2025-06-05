@@ -114,43 +114,44 @@ function initServiceContactForms() {
         'tuin-buiten-houtwerk',
         'houten-kozijnen'
     ];
+    'kunststof-kozijnen-den-helder',
 
-    serviceSlugs.forEach(slug => {
-        const formId = `contact-form-${slug}`;
-        const formElement = document.getElementById(formId);
-        if (!formElement) {
-            return; // Skip if form not found on the current page
-        }
-
-        new FormValidator({
-            formId: formId,
-            statusAlertId: `form-status-alert-${slug}`,
-            successCardId: `success-card-${slug}`,
-            resetButtonId: `send-another-message-${slug}`,
-            submitEndpoint: '/contact',
-            fields: {
-                [`name-${slug}`]: {
-                    errorId: `name-${slug}-error`,
-                    successIconId: `name-${slug}-success-icon`,
-                    required: true
-                },
-                [`email-${slug}`]: {
-                    errorId: `email-${slug}-error`,
-                    successIconId: `email-${slug}-success-icon`,
-                    required: true,
-                    validator: FormValidator.validateEmail
-                },
-                [`phone-${slug}`]: {
-                    successIconId: `phone-${slug}-success-icon`,
-                    required: false,
-                    validator: FormValidator.validatePhone
-                },
-                [`message-${slug}`]: {
-                    errorId: `message-${slug}-error`,
-                    successIconId: `message-${slug}-success-icon`,
-                    required: true
-                }
+        serviceSlugs.forEach(slug => {
+            const formId = `contact-form-${slug}`;
+            const formElement = document.getElementById(formId);
+            if (!formElement) {
+                return; // Skip if form not found on the current page
             }
+
+            new FormValidator({
+                formId: formId,
+                statusAlertId: `form-status-alert-${slug}`,
+                successCardId: `success-card-${slug}`,
+                resetButtonId: `send-another-message-${slug}`,
+                submitEndpoint: '/contact',
+                fields: {
+                    [`name-${slug}`]: {
+                        errorId: `name-${slug}-error`,
+                        successIconId: `name-${slug}-success-icon`,
+                        required: true
+                    },
+                    [`email-${slug}`]: {
+                        errorId: `email-${slug}-error`,
+                        successIconId: `email-${slug}-success-icon`,
+                        required: true,
+                        validator: FormValidator.validateEmail
+                    },
+                    [`phone-${slug}`]: {
+                        successIconId: `phone-${slug}-success-icon`,
+                        required: false,
+                        validator: FormValidator.validatePhone
+                    },
+                    [`message-${slug}`]: {
+                        errorId: `message-${slug}-error`,
+                        successIconId: `message-${slug}-success-icon`,
+                        required: true
+                    }
+                }
+            });
         });
-    });
 }

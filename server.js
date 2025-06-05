@@ -366,10 +366,52 @@ app.get("/diensten/kozijnen-ramen-deuren", (req, res) => {
 
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema]);
   seoData.breadcrumbs = breadcrumbsData;
-  
+
   res.render("diensten/kozijnen-ramen-deuren", seoData);
 });
 
+// Route for Kunststof Kozijnen Den Helder
+app.get("/diensten/kunststof-kozijnen-den-helder", (req, res) => {
+  const pageConfig = pageDataConfig.kunststofKozijnenDenHelder;
+  if (!pageConfig) {
+    logger.error("Page config for kunststofKozijnenDenHelder not found!");
+    return res.status(404).render("404", { pageTitle: "Pagina niet gevonden", year: new Date().getFullYear() });
+  }
+  const pagePath = pageConfig.canonicalPath;
+
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: "Kunststof Kozijnen Den Helder" },
+  ];
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const serviceSchema = generateServiceSchema({
+    serviceType: "Kunststof Kozijnen Den Helder", // More specific service type
+    description: pageConfig.serviceDescription, // Use description from pageData.js
+    areaServed: "Den Helder", // Add areaServed as per PRD focus
+    provider: { // Add provider information
+      "@type": "LocalBusiness",
+      name: "Klusbedrijf Henk Oost",
+      // Potentially add more provider details if available/needed for schema
+    }
+  });
+
+  const seoData = generateBaseSeoData({
+    pageTitle: pageConfig.pageTitle,
+    metaDescription: pageConfig.metaDescription,
+    canonicalPath: pagePath,
+    ogTitle: pageConfig.ogTitle || pageConfig.pageTitle,
+    ogDescription: pageConfig.ogDescription || pageConfig.metaDescription,
+    ogImage: pageConfig.ogImage,
+    metaKeywords: pageConfig.metaKeywords,
+  });
+
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, generateBusinessSchema()]); // Added Business Schema
+  seoData.breadcrumbs = breadcrumbsData;
+
+  res.render("diensten/kunststof-kozijnen-den-helder", seoData);
+});
 // Routes for /diensten/kozijnen-ramen-deuren, /diensten/tuin-buiten-houtwerk,
 // and /diensten/interieur-montage have been removed as per user request
 // to only keep services listed in detailed-grid.handlebars.
@@ -554,7 +596,7 @@ app.get("/over-mij", (req, res) => {
 // GET route for the contact page
 app.get("/contact", (req, res) => {
   logger.info(`GET /contact - Rendering contact page`);
-  
+
   const pageConfig = pageDataConfig.contact;
   const pagePath = pageConfig.canonicalPath;
 
@@ -599,7 +641,7 @@ app.get("/contact", (req, res) => {
         break;
     }
   }
-   // Pass submitted data back to refill form (if available from POST error)
+  // Pass submitted data back to refill form (if available from POST error)
   seoData.formData = req.query.formData ? JSON.parse(decodeURIComponent(req.query.formData)) : {};
 
 
@@ -610,16 +652,16 @@ app.get("/contact", (req, res) => {
 app.post("/contact", async (req, res) => {
   // Check if this is an AJAX request (expecting JSON)
   const wantsJson = req.headers.accept && req.headers.accept.includes('application/json');
-  
+
   logger.info(`POST /contact - Headers: ${JSON.stringify(req.headers)}`);
   logger.info(`POST /contact - Body type: ${typeof req.body}`);
   logger.info(`POST /contact - Body content: ${JSON.stringify(req.body || {})}`);
   logger.info(`POST /contact - Wants JSON response: ${wantsJson}`);
-  
+
   // If body is empty, return more detailed error
   if (!req.body || Object.keys(req.body).length === 0) {
     logger.error("POST /contact - Empty request body. Form data not parsed correctly.");
-    
+
     if (wantsJson) {
       return res.status(400).json({
         success: false,
@@ -629,7 +671,7 @@ app.post("/contact", async (req, res) => {
       return res.redirect("/contact?message=error");
     }
   }
-  
+
   // Prepare common data for rendering the contact page in case of errors
   const pageConfig = pageDataConfig.contact;
   const breadcrumbsData = [{ label: "Home", url: "/" }, { label: "Contact" }];
@@ -658,19 +700,19 @@ app.post("/contact", async (req, res) => {
         return res.status(400).render("contact", seoData); // Send 400 status
       }
     }
-    
+
     // Log successful submission details (but mask email for privacy)
     const maskedEmail = email.replace(/(.{2})(.*)(@.*)/, "$1***$3");
     logger.info(`POST /contact - Valid submission from: ${name}, ${maskedEmail}, phone: ${phone || 'Not provided'}`);
-    
+
     // Format the message by replacing newlines with <br> tags for HTML email
     const formattedMessage = message.replace(/\n/g, '<br>');
-    
+
     // Email template is now loaded and compiled at startup (compiledContactTemplate)
-    
+
     // Removed template compilation - using pre-compiled template
     // const compiledTemplate = Handlebars.compile(emailTemplate); // Removed
-    
+
     // Render the template with data
     // Sanitize user input before rendering in template
     const htmlContent = compiledContactTemplate({ // Use pre-compiled template
@@ -680,7 +722,7 @@ app.post("/contact", async (req, res) => {
       message: escapeHTML(formattedMessage), // Escape the already formatted message
       logoUrl: `${process.env.BASE_URL || 'http://localhost:' + PORT}/images/logo.png`
     });
-    
+
     // Prepare email options
     const emailOptions = {
       to: [
@@ -697,12 +739,12 @@ app.post("/contact", async (req, res) => {
         email: email
       }
     };
-    
+
     // Send the email
     try {
       await sendTransactionalEmail(emailOptions);
       logger.info(`POST /contact - Email sent successfully to ${process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl'}`);
-      
+
       if (wantsJson) {
         // Return JSON response for AJAX requests
         return res.json({
@@ -715,7 +757,7 @@ app.post("/contact", async (req, res) => {
       }
     } catch (emailError) {
       logger.error(`POST /contact - Error sending email: ${emailError.message}`, { error: emailError });
-      
+
       if (wantsJson) {
         return res.status(500).json({
           success: false,
@@ -741,8 +783,8 @@ app.post("/contact", async (req, res) => {
       // Re-render form with general processing error
       seoData.errorMessage = "Er is iets misgegaan bij het verwerken van uw bericht. Probeer het later opnieuw.";
       return res.status(500).render("contact", seoData); // Send 500 status
-      } // Correct closing brace for the 'else' block in catch(error)
-    } // Correct closing brace for the main try...catch block
+    } // Correct closing brace for the 'else' block in catch(error)
+  } // Correct closing brace for the main try...catch block
 });
 
 // GET route for the thank-you page
@@ -760,7 +802,7 @@ app.get("/thank-you", (req, res) => {
 // GET route for the quote request page
 app.get("/offerte-aanvragen", (req, res) => {
   logger.info(`GET /offerte-aanvragen - Rendering quote request page`);
-  
+
   const pageConfig = pageDataConfig.offerteAanvragen;
   const pagePath = pageConfig.canonicalPath;
 
