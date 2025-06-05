@@ -387,15 +387,46 @@ app.get("/diensten/kunststof-kozijnen-den-helder", (req, res) => {
 
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
   const serviceSchema = generateServiceSchema({
-    serviceType: "Kunststof Kozijnen Den Helder", // More specific service type
-    description: pageConfig.serviceDescription, // Use description from pageData.js
-    areaServed: "Den Helder", // Add areaServed as per PRD focus
-    provider: { // Add provider information
+    serviceType: "Kunststof Kozijnen Den Helder",
+    description: pageConfig.serviceDescription,
+    areaServed: "Den Helder",
+    provider: {
       "@type": "LocalBusiness",
       name: "Klusbedrijf Henk Oost",
-      // Potentially add more provider details if available/needed for schema
     }
   });
+
+  const kunststofKozijnenDenHelderFaqs = [
+    {
+      question: "Hoe lang duurt de installatie van kunststof kozijnen gemiddeld in Den Helder?",
+      answer: "De installatieduur hangt af van het aantal en type kozijnen. Voor een gemiddelde eengezinswoning in Den Helder duurt het vervangen van alle kozijnen door kunststof kozijnen meestal enkele dagen tot een week. Henk Oost zorgt voor een efficiënte planning om de overlast te minimaliseren."
+    },
+    {
+      question: "Welke garantie geeft Henk Oost op kunststof kozijnen en de montage?",
+      answer: "Klusbedrijf Henk Oost biedt standaard 10 jaar garantie op de montage van uw kunststof kozijnen. De garantie op de kozijnen zelf is afhankelijk van de fabrikant, maar wij werken alleen met leveranciers die uitstekende garantievoorwaarden bieden (vaak ook 10 jaar of langer op profielen en kleurvastheid)."
+    },
+    {
+      question: "Zijn kunststof kozijnen echt onderhoudsarm?",
+      answer: "Ja, een van de grootste voordelen van kunststof kozijnen is dat ze zeer onderhoudsarm zijn. U hoeft ze nooit meer te schilderen! Regelmatig schoonmaken met een zachte doek en een mild sopje is voldoende om ze jarenlang mooi te houden. Dit bespaart u veel tijd en kosten in vergelijking met houten kozijnen."
+    },
+    {
+      question: "Wat is het verschil tussen kunststof en houten kozijnen qua isolatie, prijs en levensduur?",
+      answer: "<strong>Isolatie:</strong> Moderne kunststof kozijnen (vooral met meer-kamerprofielen en HR++ of triple glas) bieden uitstekende thermische en akoestische isolatie, vergelijkbaar met of soms beter dan hout.<br>    <strong>Prijs:</strong> Kunststof kozijnen zijn over het algemeen voordeliger in aanschaf dan hardhouten kozijnen. Ook het onderhoud is goedkoper (geen schilderkosten).<br>    <strong>Levensduur:</strong> Kwalitatieve kunststof kozijnen gaan gemiddeld 50 jaar of langer mee. Houten kozijnen kunnen langer meegaan, mits zeer goed onderhouden."
+    },
+    {
+      question: "Kan ik kunststof kozijnen krijgen met houtlook?",
+      answer: "Absoluut! Moderne kunststof kozijnen zijn verkrijgbaar met zeer realistische houtnerfstructuren en zelfs traditionele houtverbindingen (HV-look). Hiermee combineert u de warme uitstraling van hout met de onderhoudsarme voordelen van kunststof. Perfect voor woningen in Den Helder waar een klassieke look gewenst is."
+    },
+    {
+      question: "Hoe zit het met ventilatie bij kunststof kozijnen?",
+      answer: "Omdat kunststof kozijnen zeer goed isoleren en afsluiten, is goede ventilatie belangrijk. Wij adviseren en installeren desgewenst ventilatieroosters in uw nieuwe kunststof kozijnen. Dit zorgt voor een gezond binnenklimaat in uw Helderse woning zonder onnodig warmteverlies."
+    },
+    {
+      question: "Helpt Henk Oost ook met de subsidieaanvraag (ISDE) in Den Helder?",
+      answer: "Ja, Klusbedrijf Henk Oost voorziet u van de nodige informatie en documentatie over de geplaatste kunststof kozijnen en het glas, zodat u zelf de ISDE-subsidie kunt aanvragen. We wijzen u graag de weg en geven tips voor de aanvraagprocedure specifiek voor inwoners van Den Helder."
+    }
+  ];
+  const faqPageSchema = generateFaqSchema(kunststofKozijnenDenHelderFaqs);
 
   const seoData = generateBaseSeoData({
     pageTitle: pageConfig.pageTitle,
@@ -407,11 +438,12 @@ app.get("/diensten/kunststof-kozijnen-den-helder", (req, res) => {
     metaKeywords: pageConfig.metaKeywords,
   });
 
-  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, generateBusinessSchema()]); // Added Business Schema
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, generateBusinessSchema(), faqPageSchema]);
   seoData.breadcrumbs = breadcrumbsData;
 
   res.render("diensten/kunststof-kozijnen-den-helder", seoData);
 });
+
 // Routes for /diensten/kozijnen-ramen-deuren, /diensten/tuin-buiten-houtwerk,
 // and /diensten/interieur-montage have been removed as per user request
 // to only keep services listed in detailed-grid.handlebars.
