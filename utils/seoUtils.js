@@ -71,23 +71,30 @@ function generateBreadcrumbSchema(breadcrumbs) {
  * @param {string} details.serviceType - Name of the service.
  * @param {string} details.description - Description of the service.
  * @param {string} [details.price] - Price indication (e.g., "Op aanvraag"). Defaults to "Op aanvraag".
+ * @param {string} [details.areaServedName] - Specific area served for this service. Defaults to DEFAULT_AREA_SERVED_NAME.
+ * @param {string} [details.pageUrl] - The canonical URL path of the service page itself (e.g., '/diensten/kunststof-kozijnen').
  * @returns {object} Service schema object.
  */
 function generateServiceSchema(details) {
+  const serviceUrl = details.pageUrl ? `${BASE_URL}${details.pageUrl}` : undefined;
+
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    serviceType: details.serviceType,
+    ...(serviceUrl && { "@id": serviceUrl }),
+    name: details.serviceType, // Using 'name' for the service title
+    serviceType: details.serviceType, // 'serviceType' can be more specific if needed, or repeat name
+    description: details.description,
     provider: {
       "@type": "HomeAndConstructionBusiness",
+      "@id": `${BASE_URL}/#organization`, // Link to the main business schema
       name: DEFAULT_BUSINESS_NAME,
-      url: BASE_URL + "/",
+      url: `${BASE_URL}/`,
     },
     areaServed: {
       "@type": "Place",
-      name: DEFAULT_AREA_SERVED_NAME,
+      name: details.areaServedName || DEFAULT_AREA_SERVED_NAME,
     },
-    description: details.description,
     offers: {
       "@type": "Offer",
       priceSpecification: {
@@ -95,10 +102,11 @@ function generateServiceSchema(details) {
         price: details.price || "Op aanvraag",
         priceCurrency: "EUR",
       },
+      ...(serviceUrl && { url: serviceUrl }), // Offer is available at the service page URL
     },
+    ...(serviceUrl && { mainEntityOfPage: { "@type": "WebPage", "@id": serviceUrl } }),
   };
 }
-
 /**
  * Generates FAQPage schema.
  * @param {Array<{question: string, answer: string}>} faqData - Array of FAQ items.
@@ -124,46 +132,55 @@ function generateFaqSchema(faqData) {
  * @returns {object} HomeAndConstructionBusiness schema object.
  */
 function generateBusinessSchema() {
-    return {
-        "@type": "HomeAndConstructionBusiness",
-        name: DEFAULT_BUSINESS_NAME,
-        url: BASE_URL + "/",
-        logo: DEFAULT_LOGO,
-        description: `${DEFAULT_BUSINESS_NAME} biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in ${DEFAULT_AREA_SERVED_NAME}. Vraag vandaag nog een offerte aan!`,
-        address: DEFAULT_ADDRESS,
-        telephone: DEFAULT_TELEPHONE,
-        areaServed: {
-          "@type": "Place",
-          name: DEFAULT_AREA_SERVED_NAME,
-        },
-        openingHoursSpecification: {
-          "@type": "OpeningHoursSpecification",
-          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          opens: "08:00",
-          closes: "19:00",
-        },
-      };
+  return {
+    "@type": "HomeAndConstructionBusiness",
+    "@id": `${BASE_URL}/#organization`, // Unique ID for the main business entity
+    name: DEFAULT_BUSINESS_NAME,
+    url: `${BASE_URL}/`,
+    logo: DEFAULT_LOGO,
+    description: `${DEFAULT_BUSINESS_NAME} biedt professionele diensten voor al uw renovatie-, onderhouds- en timmerwerk in ${DEFAULT_AREA_SERVED_NAME}. Vraag vandaag nog een offerte aan!`,
+    address: DEFAULT_ADDRESS,
+    telephone: DEFAULT_TELEPHONE,
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: DEFAULT_TELEPHONE,
+      contactType: "Customer Service", // General contact type
+    },
+    areaServed: {
+      "@type": "Place",
+      name: DEFAULT_AREA_SERVED_NAME,
+    },
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "08:00",
+      closes: "19:00",
+    },
+  };
 }
 
 /**
- * Generates Organization schema (simplified version for pages like About Us).
+ * Generates Organization schema (HomeAndConstructionBusiness) for pages like About Us.
  * @param {string} description - Page-specific description for the organization schema.
+ * @param {string} pagePath - The canonical path of the page this schema is for (e.g., '/over-mij').
  * @returns {object} Organization schema object.
  */
-function generateOrganizationSchema(description) {
-    return {
-        "@type": "HomeAndConstructionBusiness", // Or Organization/LocalBusiness
-        name: DEFAULT_BUSINESS_NAME,
-        url: BASE_URL,
-        logo: DEFAULT_LOGO,
-        description: description,
-        address: DEFAULT_ADDRESS,
-        telephone: DEFAULT_TELEPHONE,
-        areaServed: {
-          "@type": "Place",
-          name: DEFAULT_AREA_SERVED_NAME,
-        },
-      };
+function generateOrganizationSchema(description, pagePath) {
+  return {
+    "@type": "HomeAndConstructionBusiness",
+    "@id": `${BASE_URL}${pagePath}#organization`, // Unique ID for this page's org representation
+    name: DEFAULT_BUSINESS_NAME,
+    url: `${BASE_URL}/`, // Main URL of the business
+    logo: DEFAULT_LOGO,
+    description: description, // Page-specific description
+    address: DEFAULT_ADDRESS,
+    telephone: DEFAULT_TELEPHONE,
+    areaServed: {
+      "@type": "Place",
+      name: DEFAULT_AREA_SERVED_NAME,
+    },
+    // Optionally, add openingHoursSpecification if relevant here too
+  };
 }
 
 

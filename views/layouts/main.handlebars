@@ -1,45 +1,49 @@
 <!DOCTYPE html>
 <html lang="en" style="color-scheme: light;">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ pageTitle }}</title>
-    <meta name="description" content="{{ metaDescription }}">
-    <link rel="canonical" href="{{ canonicalUrl }}">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ metaDescription }}">
+  <link rel="canonical" href="{{ canonicalUrl }}">
 
-    <meta name="keywords" content="{{#if metaKeywords}}{{metaKeywords}}{{else}}klusbedrijf, renovatie, onderhoud, Henk Oost, betrouwbaar{{/if}}">
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="{{ ogUrl }}">
-    <meta property="og:title" content="{{ ogTitle }}">
-    <meta property="og:description" content="{{ ogDescription }}">
-    <meta property="og:image" content="{{ ogImage }}">
+  <meta name="keywords"
+    content="{{#if metaKeywords}}{{metaKeywords}}{{else}}klusbedrijf, renovatie, onderhoud, Henk Oost, betrouwbaar{{/if}}">
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ ogUrl }}">
+  <meta property="og:title" content="{{ ogTitle }}">
+  <meta property="og:description" content="{{ ogDescription }}">
+  <meta property="og:image" content="{{ ogImage }}">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="{{ twitterCard }}">
-    <meta property="twitter:url" content="{{ twitterUrl }}">
-    <meta property="twitter:title" content="{{ twitterTitle }}">
-    <meta property="twitter:description" content="{{ twitterDescription }}">
-    <meta property="twitter:image" content="{{ twitterImage }}">
+  <!-- Twitter -->
+  <meta property="twitter:card" content="{{ twitterCard }}">
+  <meta property="twitter:url" content="{{ twitterUrl }}">
+  <meta property="twitter:title" content="{{ twitterTitle }}">
+  <meta property="twitter:description" content="{{ twitterDescription }}">
+  <meta property="twitter:image" content="{{ twitterImage }}">
 
-    <!-- JSON-LD Schema Markup -->
-    {{{ jsonLdSchema }}}
-    <!-- Bundled and optimized CSS -->
-    <link rel="stylesheet" href="{{asset 'main.css'}}">
-    <!-- Font Awesome CDN -->
-    <script src="https://kit.fontawesome.com/95f156f15b.js" crossorigin="anonymous"></script>
+  <!-- JSON-LD Schema Markup -->
+  {{{ jsonLdSchema }}}
+  <!-- Bundled and optimized CSS -->
+  <link rel="stylesheet" href="{{asset 'main.css'}}">
+  <!-- Font Awesome CDN -->
+  <script src="https://kit.fontawesome.com/95f156f15b.js" crossorigin="anonymous"></script>
 </head>
 <!-- Cookie Consent by TermsFeed https://www.TermsFeed.com -->
-<script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js" charset="UTF-8"></script>
+<script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
+  charset="UTF-8"></script>
 <script type="text/javascript" charset="UTF-8">
-document.addEventListener('DOMContentLoaded', function () {
-cookieconsent.run({"notice_banner_type":"simple","consent_type":"express","palette":"light","language":"nl","page_load_consent_levels":["strictly-necessary"],"notice_banner_reject_button_hide":false,"preferences_center_close_button_hide":false,"page_refresh_confirmation_buttons":false,"website_name":"https://www.klusbedrijfhenkoost.nl"});
-});
+  document.addEventListener('DOMContentLoaded', function () {
+    cookieconsent.run({ "notice_banner_type": "simple", "consent_type": "express", "palette": "light", "language": "nl", "page_load_consent_levels": ["strictly-necessary"], "notice_banner_reject_button_hide": false, "preferences_center_close_button_hide": false, "page_refresh_confirmation_buttons": false, "website_name": "https://www.klusbedrijfhenkoost.nl" });
+  });
 </script>
 
 <!-- GA -->
 
-<script type="text/plain" data-cookie-consent="targeting" async src="https://www.googletagmanager.com/gtag/js?id=G-XYPRGQP7BK"></script>
+<script type="text/plain" data-cookie-consent="targeting" async
+  src="https://www.googletagmanager.com/gtag/js?id=G-XYPRGQP7BK"></script>
 <script type="text/plain" data-cookie-consent="targeting">
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -59,27 +63,18 @@ cookieconsent.run({"notice_banner_type":"simple","consent_type":"express","palet
 
 
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XYPRGQP7BK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-XYPRGQP7BK');
-</script>
-
 <body>
-    {{> shared/topbar}}
-    {{> shared/navbar}}
-    {{{body}}}
+  {{> shared/topbar}}
+  {{> shared/navbar}}
+  {{{body}}}
 
-    {{> shared/cta}}
-    {{> shared/footer}}
-    <script src="{{asset 'validator.js'}}" defer></script>
-    <script src="{{asset 'contact-forms.js'}}" defer></script>
-    <script src="{{asset 'navbar.js'}}" defer></script> 
-    <script   src="{{asset 'footer.js'}}" defer></script>
-    <script src="/js/mobile-drawer.js"></script>
+  {{> shared/cta}}
+  {{> shared/footer}}
+  <script src="{{asset 'validator.js'}}" defer></script>
+  <script src="{{asset 'contact-forms.js'}}" defer></script>
+  <script src="{{asset 'navbar.js'}}" defer></script>
+  <script src="{{asset 'footer.js'}}" defer></script>
+  <script src="/js/mobile-drawer.js"></script>
 </body>
+
 </html>

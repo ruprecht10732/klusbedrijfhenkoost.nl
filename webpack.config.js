@@ -55,18 +55,16 @@ module.exports = {
     new CopyPlugin({
       patterns: [
         {
-          from: 'temp/images',
-          to: 'images/[name][ext]',
+          from: path.join(__dirname, 'public', 'processed_images', 'images'),
+          to: 'images/[path][name].[contenthash][ext]',
           noErrorOnMissing: true,
           globOptions: {
-            ignore: ['**/.*'],
+            ignore: ['**/.*'], // ignore dotfiles
           },
         },
-        {
-          from: 'public/images/*.mp4',
-          to: 'images/[name][ext]',
-          noErrorOnMissing: true,
-        }
+        // The rule for 'public/images/*.mp4' is removed as preprocess-images.js
+        // now copies all files from public/images to public/processed_images/images,
+        // and the above rule will handle them from there.
       ],
     }),
   ],

@@ -11,35 +11,40 @@
       {{#if breadcrumbs}}
       <nav class="mb-6 text-sm" aria-label="Breadcrumb">
         <ol class="flex flex-wrap items-center justify-center md:justify-start"></ol>
-          {{#each breadcrumbs}}
-            <li class="flex items-center">
-              {{#if this.url}}
-                <a href="{{this.url}}" class="text-gray-500 hover:text-[#F87516]">{{this.label}}</a>
-                <svg class="mx-2 h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                </svg>
-              {{else}}
-                <span class="text-[#F87516] font-medium">{{this.label}}</span>
-              {{/if}}
-            </li>
-          {{/each}}
+        {{#each breadcrumbs}}
+        <li class="flex items-center">
+          {{#if this.url}}
+          <a href="{{this.url}}" class="text-gray-500 hover:text-[#F87516]">{{this.label}}</a>
+          <svg class="mx-2 h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+          </svg>
+          {{else}}
+          <span class="text-[#F87516] font-medium">{{this.label}}</span>
+          {{/if}}
+        </li>
+        {{/each}}
         </ol>
       </nav>
       {{/if}}
-      
+
       <div class="text-center">
-        <span class="inline-block px-4 py-1 bg-[#F87516]/10 text-[#F87516] rounded-full text-sm font-medium mb-4">Mijn Actieve Regio</span>
+        <span class="inline-block px-4 py-1 bg-[#F87516]/10 text-[#F87516] rounded-full text-sm font-medium mb-4">Mijn
+          Actieve Regio</span>
         <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
-          Uw Project, Mijn Expertise – Lokaal in Den Helder & de Kop van Noord-Holland
+          Werkgebied Den Helder & Noord-Holland | Klusbedrijf Henk Oost
         </h1>
         <p class="text-lg md:text-xl text-gray-700 mb-8 max-w-3xl mx-auto">
-          Als uw toegewijde, zelfstandige vakman breng ik meer dan 20 jaar ervaring direct naar uw project in Den Helder, Julianadorp, Schagen, en de gehele Kop van Noord-Holland. Ik luister naar uw wensen voor timmerwerk, maatwerk oplossingen of onderhoud en zorg voor een resultaat dat perfect aansluit bij uw stijl en budget. Persoonlijke aandacht en vakmanschap staan bij mij voorop.
+          Als uw toegewijde, zelfstandige vakman breng ik meer dan 20 jaar ervaring direct naar uw project in Den
+          Helder, Julianadorp, Schagen, en de gehele Kop van Noord-Holland. Ik luister naar uw wensen voor timmerwerk,
+          maatwerk oplossingen of onderhoud en zorg voor een resultaat dat perfect aansluit bij uw stijl en budget.
+          Persoonlijke aandacht en vakmanschap staan bij mij voorop.
         </p>
         <div class="w-24 h-1 bg-[#F87516] mx-auto rounded-full"></div>
-        
+
         <!-- Call to Action -->
         <div class="mt-10">
-          <a href="/contact" class="inline-block bg-[#F87516] text-white text-lg font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-[#D96414] transition-colors duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#F87516] focus:ring-opacity-50">
+          <a href="/contact"
+            class="inline-block bg-[#F87516] text-white text-lg font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-[#D96414] transition-colors duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#F87516] focus:ring-opacity-50">
             Neem Contact Op Voor Uw Project
           </a>
         </div>

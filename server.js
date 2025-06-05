@@ -242,11 +242,12 @@ app.use((req, res, next) => {
 
 app.get("/", (req, res) => {
   // Import FAQ data
-  const faqData = require('./config/faqData');
+  const faqDataModule = require('./config/faqData');
+  const homeFaqs = faqDataModule.home || []; // Get 'home' FAQs, default to empty array if not found
 
   // Generate schemas
   const businessSchema = generateBusinessSchema();
-  const faqSchema = generateFaqSchema(faqData);
+  const faqSchema = generateFaqSchema(homeFaqs);
 
   // Generate base SEO data
   const homePageData = pageDataConfig.home;
@@ -262,7 +263,7 @@ app.get("/", (req, res) => {
 
   // Add JSON-LD script and raw FAQ data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([businessSchema, faqSchema]);
-  seoData.faqs = faqData; // Pass raw data for Handlebars rendering
+  seoData.faqs = homeFaqs; // Pass 'home' specific FAQs for Handlebars rendering
   res.render("index", seoData); // Pass all data to the template
 });
 
@@ -277,38 +278,38 @@ app.get("/diensten", (req, res) => {
 
   // Generate schemas
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  // Define Schema.org data specific to the Services page ItemList
-  const servicesSchema = {
+
+  // Define ItemList schema for services
+  const serviceItems = [
+    { name: "Kozijnen, Ramen & Deuren", urlPath: "/diensten/kozijnen-ramen-deuren", description: pageDataConfig.kozijnenRamenDeuren.serviceDescription },
+    { name: "Kunststof Kozijnen Den Helder", urlPath: "/diensten/kunststof-kozijnen-den-helder", description: pageDataConfig.kunststofKozijnenDenHelder.serviceDescription },
+    { name: "Deuren & Puien", urlPath: "/diensten/deuren-puien", description: pageDataConfig.deurenPuien.serviceDescription },
+    { name: "Maatwerk Timmerwerk", urlPath: "/diensten/maatwerk-timmerwerk", description: pageDataConfig.maatwerkTimmerwerk.serviceDescription },
+    { name: "Onderhoud & Reparatie", urlPath: "/diensten/onderhoud-reparatie", description: pageDataConfig.onderhoudReparatie.serviceDescription },
+    // Add other services if they have dedicated pages and are listed
+  ];
+
+  const servicesItemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Houten kozijnen", // Label remains "Houten kozijnen"
-        url: `${BASE_URL}/diensten/kozijnen-ramen-deuren`, // Points to the general page
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Deuren & puien",
-        url: `${BASE_URL}/diensten/deuren-puien`,
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: "Maatwerk timmerwerk",
-        url: `${BASE_URL}/diensten/maatwerk-timmerwerk`,
-      },
-      {
-        "@type": "ListItem",
-        position: 4,
-        name: "Onderhoud & reparatie",
-        url: `${BASE_URL}/diensten/onderhoud-reparatie`,
-      },
-    ],
+    name: "Diensten van Klusbedrijf Henk Oost",
+    description: "Overzicht van timmerwerk en renovatie diensten aangeboden door Klusbedrijf Henk Oost.",
+    itemListElement: serviceItems.map((service, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: {
+        "@type": "Service", // Could also be Product if it's more fitting, or just Thing
+        "@id": `${BASE_URL}${service.urlPath}`,
+        name: service.name,
+        description: service.description,
+        url: `${BASE_URL}${service.urlPath}`,
+        provider: {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": `${BASE_URL}/#organization`
+        }
+      }
+    }))
   };
-
 
   // Generate base SEO data
   const dienstenPageData = pageDataConfig.diensten;
@@ -323,7 +324,7 @@ app.get("/diensten", (req, res) => {
   });
 
   // Add JSON-LD script and breadcrumbs data to SEO data
-  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, servicesSchema]);
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, servicesItemListSchema]);
   seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
 
   res.render("diensten", seoData);
@@ -352,6 +353,7 @@ app.get("/diensten/kozijnen-ramen-deuren", (req, res) => {
   const serviceSchema = generateServiceSchema({
     serviceType: "Kozijnen, Ramen & Deuren",
     description: pageConfig.serviceDescription,
+    pageUrl: pagePath, // Pass the canonical path for @id and mainEntityOfPage
   });
 
   const seoData = generateBaseSeoData({
@@ -389,44 +391,15 @@ app.get("/diensten/kunststof-kozijnen-den-helder", (req, res) => {
   const serviceSchema = generateServiceSchema({
     serviceType: "Kunststof Kozijnen Den Helder",
     description: pageConfig.serviceDescription,
-    areaServed: "Den Helder",
-    provider: {
-      "@type": "LocalBusiness",
-      name: "Klusbedrijf Henk Oost",
-    }
+    areaServedName: "Den Helder", // Use areaServedName to specify
+    pageUrl: pagePath, // Pass the canonical path
+    // Provider details will be taken from the linked main business schema
   });
 
-  const kunststofKozijnenDenHelderFaqs = [
-    {
-      question: "Hoe lang duurt de installatie van kunststof kozijnen gemiddeld in Den Helder?",
-      answer: "De installatieduur hangt af van het aantal en type kozijnen. Voor een gemiddelde eengezinswoning in Den Helder duurt het vervangen van alle kozijnen door kunststof kozijnen meestal enkele dagen tot een week. Henk Oost zorgt voor een efficiënte planning om de overlast te minimaliseren."
-    },
-    {
-      question: "Welke garantie geeft Henk Oost op kunststof kozijnen en de montage?",
-      answer: "Klusbedrijf Henk Oost biedt standaard 10 jaar garantie op de montage van uw kunststof kozijnen. De garantie op de kozijnen zelf is afhankelijk van de fabrikant, maar wij werken alleen met leveranciers die uitstekende garantievoorwaarden bieden (vaak ook 10 jaar of langer op profielen en kleurvastheid)."
-    },
-    {
-      question: "Zijn kunststof kozijnen echt onderhoudsarm?",
-      answer: "Ja, een van de grootste voordelen van kunststof kozijnen is dat ze zeer onderhoudsarm zijn. U hoeft ze nooit meer te schilderen! Regelmatig schoonmaken met een zachte doek en een mild sopje is voldoende om ze jarenlang mooi te houden. Dit bespaart u veel tijd en kosten in vergelijking met houten kozijnen."
-    },
-    {
-      question: "Wat is het verschil tussen kunststof en houten kozijnen qua isolatie, prijs en levensduur?",
-      answer: "<strong>Isolatie:</strong> Moderne kunststof kozijnen (vooral met meer-kamerprofielen en HR++ of triple glas) bieden uitstekende thermische en akoestische isolatie, vergelijkbaar met of soms beter dan hout.<br>    <strong>Prijs:</strong> Kunststof kozijnen zijn over het algemeen voordeliger in aanschaf dan hardhouten kozijnen. Ook het onderhoud is goedkoper (geen schilderkosten).<br>    <strong>Levensduur:</strong> Kwalitatieve kunststof kozijnen gaan gemiddeld 50 jaar of langer mee. Houten kozijnen kunnen langer meegaan, mits zeer goed onderhouden."
-    },
-    {
-      question: "Kan ik kunststof kozijnen krijgen met houtlook?",
-      answer: "Absoluut! Moderne kunststof kozijnen zijn verkrijgbaar met zeer realistische houtnerfstructuren en zelfs traditionele houtverbindingen (HV-look). Hiermee combineert u de warme uitstraling van hout met de onderhoudsarme voordelen van kunststof. Perfect voor woningen in Den Helder waar een klassieke look gewenst is."
-    },
-    {
-      question: "Hoe zit het met ventilatie bij kunststof kozijnen?",
-      answer: "Omdat kunststof kozijnen zeer goed isoleren en afsluiten, is goede ventilatie belangrijk. Wij adviseren en installeren desgewenst ventilatieroosters in uw nieuwe kunststof kozijnen. Dit zorgt voor een gezond binnenklimaat in uw Helderse woning zonder onnodig warmteverlies."
-    },
-    {
-      question: "Helpt Henk Oost ook met de subsidieaanvraag (ISDE) in Den Helder?",
-      answer: "Ja, Klusbedrijf Henk Oost voorziet u van de nodige informatie en documentatie over de geplaatste kunststof kozijnen en het glas, zodat u zelf de ISDE-subsidie kunt aanvragen. We wijzen u graag de weg en geven tips voor de aanvraagprocedure specifiek voor inwoners van Den Helder."
-    }
-  ];
-  const faqPageSchema = generateFaqSchema(kunststofKozijnenDenHelderFaqs);
+  // Load FAQ data for this specific service page
+  const faqDataModule = require('./config/faqData');
+  const kunststofKozijnenFaqs = faqDataModule.kunststofKozijnen || [];
+  const faqPageSchema = generateFaqSchema(kunststofKozijnenFaqs);
 
   const seoData = generateBaseSeoData({
     pageTitle: pageConfig.pageTitle,
@@ -438,7 +411,11 @@ app.get("/diensten/kunststof-kozijnen-den-helder", (req, res) => {
     metaKeywords: pageConfig.metaKeywords,
   });
 
-  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, generateBusinessSchema(), faqPageSchema]);
+  // Ensure business schema is included if not already part of serviceSchema's provider linking
+  // generateBusinessSchema() creates the main #organization schema.
+  // The serviceSchema now links to it via provider @id.
+  // So, we need the main business schema, the service schema, and the FAQ schema.
+  seoData.jsonLdSchema = generateJsonLdScript([generateBusinessSchema(), breadcrumbSchema, serviceSchema, faqPageSchema]);
   seoData.breadcrumbs = breadcrumbsData;
 
   res.render("diensten/kunststof-kozijnen-den-helder", seoData);
@@ -464,6 +441,7 @@ app.get("/diensten/deuren-puien", (req, res) => {
   const serviceSchema = generateServiceSchema({
     serviceType: "Deuren & Puien",
     description: pageConfig.serviceDescription,
+    pageUrl: pagePath, // Pass the canonical path
   });
 
   // Generate base SEO data using config
@@ -500,6 +478,7 @@ app.get("/diensten/maatwerk-timmerwerk", (req, res) => {
   const serviceSchema = generateServiceSchema({
     serviceType: "Maatwerk Timmerwerk",
     description: pageConfig.serviceDescription,
+    pageUrl: pagePath, // Pass the canonical path
   });
 
   // Generate base SEO data using config
@@ -536,6 +515,7 @@ app.get("/diensten/onderhoud-reparatie", (req, res) => {
   const serviceSchema = generateServiceSchema({
     serviceType: "Onderhoud & Reparatie",
     description: pageConfig.serviceDescription,
+    pageUrl: pagePath, // Pass the canonical path
   });
 
   // Generate base SEO data using config
@@ -603,8 +583,8 @@ app.get("/over-mij", (req, res) => {
 
   // Generate schemas
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  // Use the specific organization schema generator for this page
-  const organizationSchema = generateOrganizationSchema(pageConfig.metaDescription); // Pass description from config
+  // Use the specific organization schema generator for this page, passing the pagePath
+  const organizationSchema = generateOrganizationSchema(pageConfig.metaDescription, pagePath);
 
   // Generate base SEO data using config
   const seoData = generateBaseSeoData({
@@ -638,8 +618,12 @@ app.get("/contact", (req, res) => {
     { label: "Contact" }, // Current page
   ];
 
-  // Generate schemas (only breadcrumbs needed for contact page)
+  // Generate schemas
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  // The main business schema already contains contactPoint details.
+  // We should include the main business schema here.
+  const businessSchema = generateBusinessSchema();
+
 
   // Generate base SEO data using config
   const seoData = generateBaseSeoData({
@@ -654,7 +638,7 @@ app.get("/contact", (req, res) => {
   });
 
   // Add JSON-LD script and breadcrumbs data to SEO data
-  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema]); // Only breadcrumb schema
+  seoData.jsonLdSchema = generateJsonLdScript([businessSchema, breadcrumbSchema]);
   seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
   seoData.layout = "main"; // Ensure layout is still passed
 
