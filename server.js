@@ -900,6 +900,24 @@ app.get("/werkgebied", (req, res) => {
   res.render("werkgebied", seoData);
 });
 
+// Legal Pages Routes
+app.get("/privacybeleid", (req, res) => {
+  const pageConfig = pageDataConfig.privacybeleid;
+  // Basic SEO and breadcrumbs can be added here if needed in the future
+  // For now, just rendering with the pageData
+  res.render("privacybeleid", pageConfig);
+});
+
+app.get("/algemene-voorwaarden", (req, res) => {
+  const pageConfig = pageDataConfig.algemeneVoorwaarden;
+  res.render("algemene-voorwaarden", pageConfig);
+});
+
+app.get("/cookie-beleid", (req, res) => {
+  const pageConfig = pageDataConfig.cookieBeleid;
+  res.render("cookie-beleid", pageConfig);
+});
+
 // Generic Error Handler (Must be the LAST middleware)
 app.use((err, req, res, next) => {
   logger.error(`Unhandled error: ${err.message}`, { stack: err.stack });

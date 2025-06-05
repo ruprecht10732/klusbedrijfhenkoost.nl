@@ -190,6 +190,42 @@ const pageData = {
     sitemap_changefreq: "yearly",
     sitemap_priority: "0.1",
   },
+  privacybeleid: {
+    pageTitle: "Privacybeleid - Klusbedrijf Henk Oost",
+    metaDescription: "Lees het privacybeleid van Klusbedrijf Henk Oost en ontdek hoe wij omgaan met uw persoonsgegevens.",
+    canonicalPath: "/privacybeleid",
+    ogTitle: "Privacybeleid - Klusbedrijf Henk Oost",
+    ogDescription: "Lees het privacybeleid van Klusbedrijf Henk Oost.",
+    metaKeywords: "privacybeleid klusbedrijf henk oost, avg, gdpr, persoonsgegevens, privacyverklaring",
+    sitemap_include: true,
+    sitemap_lastmod: "2025-06-05",
+    sitemap_changefreq: "yearly",
+    sitemap_priority: "0.3"
+  },
+  algemeneVoorwaarden: {
+    pageTitle: "Algemene Voorwaarden - Klusbedrijf Henk Oost",
+    metaDescription: "Bekijk de algemene voorwaarden van Klusbedrijf Henk Oost. Lees meer over onze leveringsvoorwaarden en afspraken.",
+    canonicalPath: "/algemene-voorwaarden",
+    ogTitle: "Algemene Voorwaarden - Klusbedrijf Henk Oost",
+    ogDescription: "Bekijk de algemene voorwaarden van Klusbedrijf Henk Oost.",
+    metaKeywords: "algemene voorwaarden klusbedrijf henk oost, leveringsvoorwaarden, contractvoorwaarden, servicevoorwaarden",
+    sitemap_include: true,
+    sitemap_lastmod: "2025-06-05",
+    sitemap_changefreq: "yearly",
+    sitemap_priority: "0.3"
+  },
+  cookieBeleid: {
+    pageTitle: "Cookiebeleid - Klusbedrijf Henk Oost",
+    metaDescription: "Informatie over het cookiebeleid van Klusbedrijf Henk Oost. Lees hoe wij cookies gebruiken op onze website.",
+    canonicalPath: "/cookie-beleid",
+    ogTitle: "Cookiebeleid - Klusbedrijf Henk Oost",
+    ogDescription: "Informatie over het cookiebeleid van Klusbedrijf Henk Oost.",
+    metaKeywords: "cookiebeleid klusbedrijf henk oost, cookies, website cookies, privacy cookies, cookieverklaring",
+    sitemap_include: true,
+    sitemap_lastmod: "2025-06-05",
+    sitemap_changefreq: "yearly",
+    sitemap_priority: "0.3"
+  },
 };
 
 module.exports = Object.freeze(pageData);
