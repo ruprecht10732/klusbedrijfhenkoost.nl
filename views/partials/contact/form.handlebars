@@ -5,18 +5,21 @@
         <div class="w-full lg:w-3/5 xl:w-1/2 mb-10 lg:mb-0 bg-gray-50 p-6 md:p-8 rounded-xl z-10">
             <!-- Content -->
             <div class="mb-8">
-                <span class="text-sm font-semibold uppercase text-[#F87516] tracking-wider mb-2 block">Neem contact op</span>
+                <span class="text-sm font-semibold uppercase text-[#F87516] tracking-wider mb-2 block">Neem contact
+                    op</span>
                 <h2 class="text-3xl font-bold text-gray-900 mb-4">Contacteer ons</h2>
                 <p class="text-gray-700">
-                    Heeft u een vraag of wilt u een vrijblijvende offerte aanvragen? Vul het onderstaande formulier in en wij nemen zo spoedig mogelijk contact met u op.
+                    Heeft u een vraag of wilt u een vrijblijvende offerte aanvragen? Vul het onderstaande formulier in
+                    en wij nemen zo spoedig mogelijk contact met u op.
                 </p>
             </div>
 
             {{!-- Placeholder for general form status alert --}}
-            <div id="form-status-alert-contact" class="mb-4"></div>
+            <div id="{{formIdBase}}-form-status-alert" class="mb-4"></div>
 
             <!-- Form -->
-            <form class="space-y-5" id="contact-page-form" action="/contact" method="POST" encType="application/x-www-form-urlencoded">
+            <form class="space-y-5" id="{{formIdBase}}-form" action="/contact" method="POST"
+                encType="application/x-www-form-urlencoded">
                 {{!-- CSRF Token Placeholder - Add if needed by backend framework --}}
                 {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
 
@@ -26,36 +29,44 @@
                         <span class="label-text text-base text-gray-700">Naam*</span>
                     </div>
                     <div class="relative">
-                        <input type="text" id="contact-name" name="name" placeholder="Uw volledige naam" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 pr-10 focus:border-warning focus:ring-warning focus:ring-1" required />
-                        <span id="contact-name-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+                        <input type="text" id="{{formIdBase}}-name" name="name" placeholder="Uw volledige naam"
+                            class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
+                            required />
+                        <span id="{{formIdBase}}-name-success-icon"
+                            class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
                     </div>
                     <div class="min-h-6 mt-1">
-                        <span id="contact-name-error" class="text-error text-xs"></span>
+                        <span id="{{formIdBase}}-name-error" class="text-error text-xs"></span>
                     </div>
                 </label>
 
                 <!-- Email Input -->
                 <label class="form-control w-full relative">
                     <div class="label pb-1">
-                         <span class="label-text text-base text-gray-700">Email*</span>
+                        <span class="label-text text-base text-gray-700">Email*</span>
                     </div>
                     <div class="relative">
-                        <input type="email" id="contact-email" name="email" placeholder="voorbeeld@email.com" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 pr-10 focus:border-warning focus:ring-warning focus:ring-1" required />
-                        <span id="contact-email-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+                        <input type="email" id="{{formIdBase}}-email" name="email" placeholder="voorbeeld@email.com"
+                            class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
+                            required />
+                        <span id="{{formIdBase}}-email-success-icon"
+                            class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
                     </div>
                     <div class="min-h-6 mt-1">
-                        <span id="contact-email-error" class="text-error text-xs"></span>
+                        <span id="{{formIdBase}}-email-error" class="text-error text-xs"></span>
                     </div>
                 </label>
 
                 <!-- Phone Input -->
-                 <label class="form-control w-full">
+                <label class="form-control w-full">
                     <div class="label pb-1">
                         <span class="label-text text-base text-gray-700">Telefoon (optioneel)</span>
                     </div>
                     <div class="relative">
-                        <input type="tel" id="contact-phone" name="phone" placeholder="Uw telefoonnummer" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1" />
-                        <span id="contact-phone-success-icon" class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+                        <input type="tel" id="{{formIdBase}}-phone" name="phone" placeholder="Uw telefoonnummer"
+                            class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1" />
+                        <span id="{{formIdBase}}-phone-success-icon"
+                            class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
                     </div>
                     <div class="min-h-6 mt-1">
                         {{!-- No error message for optional field --}}
@@ -63,36 +74,48 @@
                 </label>
 
                 <!-- Message Textarea -->
-                 <label class="form-control w-full relative">
+                <label class="form-control w-full relative">
                     <div class="label pb-1">
                         <span class="label-text text-base text-gray-700">Bericht*</span>
                     </div>
                     <div class="relative">
-                        <textarea id="contact-message" name="message" class="textarea textarea-bordered textarea-lg w-full bg-white placeholder:text-gray-400 min-h-[10rem] pr-10 focus:border-warning focus:ring-warning focus:ring-1" placeholder="Beschrijf hier uw vraag of project..." required></textarea>
-                        <span id="contact-message-success-icon" class="absolute right-4 top-6"></span>
+                        <textarea id="{{formIdBase}}-message" name="message"
+                            class="textarea textarea-bordered textarea-lg w-full bg-white placeholder:text-gray-400 min-h-[10rem] pr-10 focus:border-warning focus:ring-warning focus:ring-1"
+                            placeholder="Beschrijf hier uw vraag of project..." required></textarea>
+                        <span id="{{formIdBase}}-message-success-icon" class="absolute right-4 top-6"></span>
                     </div>
                     <div class="min-h-6 mt-1">
-                        <span id="contact-message-error" class="text-error text-xs"></span>
+                        <span id="{{formIdBase}}-message-error" class="text-error text-xs"></span>
                     </div>
                 </label>
 
-                 <!-- Submit Button -->
-                 <div class="pt-4">
-                     <button type="submit" class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold w-full border-none">
-                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                           <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                         </svg>
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit"
+                        class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold w-full border-none">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
                         Verstuur bericht
                     </button>
                 </div>
             </form>
 
             <!-- Success Card - Initially Hidden -->
-            <div id="contact-success-card" class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
-                <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+            <div id="{{formIdBase}}-success-card"
+                class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
+                <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
                 <h3 class="text-xl font-semibold text-green-800">Bericht succesvol verzonden!</h3>
-                <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact met u op.</p>
-                <button id="contact-send-another-message" type="button" class="btn btn-outline btn-success btn-sm mt-4">
+                <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact met
+                    u op.</p>
+                <button id="{{formIdBase}}-send-another-message" type="button"
+                    class="btn btn-outline btn-success btn-sm mt-4">
                     Nog een bericht versturen
                 </button>
             </div>
@@ -102,29 +125,34 @@
         <div class="w-full lg:w-2/5 xl:w-1/2 flex flex-col">
             <!-- Contact Info -->
             <div class="mb-8 p-6 md:p-8 rounded-xl bg-gray-50 order-2 lg:order-1">
-                 <h3 class="text-2xl font-bold text-gray-900 mb-6">Onze gegevens</h3>
+                <h3 class="text-2xl font-bold text-gray-900 mb-6">Onze gegevens</h3>
                 <div class="space-y-5">
                     <div class="cs-info">
-                        <span class="text-sm font-semibold uppercase text-[#F87516] tracking-wider mb-1 block">Locatie</span>
+                        <span
+                            class="text-sm font-semibold uppercase text-[#F87516] tracking-wider mb-1 block">Locatie</span>
                         <span class="text-gray-700 block">Soembastraat 46<br>1782 SP Den Helder</span>
                     </div>
                     <div class="cs-info">
-                        <span class="text-sm font-semibold uppercase text-[#F87516] tracking-wider mb-1 block">Werkuren</span>
+                        <span
+                            class="text-sm font-semibold uppercase text-[#F87516] tracking-wider mb-1 block">Werkuren</span>
                         <span class="text-gray-700 block">Maandag - vrijdag: 08:00 - 17:00</span>
                         <span class="text-gray-700 block">Zaterdag & zondag: gesloten</span>
                     </div>
                     <div class="cs-info">
-                        <span class="text-sm font-semibold uppercase text-[#F87516] tracking-wider mb-1 block">Contact</span>
+                        <span
+                            class="text-sm font-semibold uppercase text-[#F87516] tracking-wider mb-1 block">Contact</span>
                         <span class="text-gray-700 block">T: 06-29397687</span>
                         <span class="text-gray-700 block">E: info@klusbedrijfhenkoost.nl</span>
-                         {{!-- Add KVK/BTW if needed --}}
+                        {{!-- Add KVK/BTW if needed --}}
                     </div>
                 </div>
             </div>
 
-             <!-- Map -->
-            <div class="w-full h-64 md:h-80 lg:h-auto lg:flex-grow rounded-xl overflow-hidden order-1 lg:order-2 mb-8 lg:mb-0">
-                 <iframe src="https://snazzymaps.com/embed/705911" width="100%" height="600px" style="border:none;"></iframe>
+            <!-- Map -->
+            <div
+                class="w-full h-64 md:h-80 lg:h-auto lg:flex-grow rounded-xl overflow-hidden order-1 lg:order-2 mb-8 lg:mb-0">
+                <iframe src="https://snazzymaps.com/embed/705911" width="100%" height="600px"
+                    style="border:none;"></iframe>
             </div>
         </div>
     </div>
@@ -132,4 +160,4 @@
 </section>
 
 {{!-- Include validation scripts --}}
-<script src="/js/contact-forms.js"></script> 
+<script src="/js/contact-forms.js"></script>

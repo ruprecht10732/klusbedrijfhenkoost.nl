@@ -1,49 +1,49 @@
 <div id="contact-form-section" class="w-full lg:w-1/2 bg-white rounded-xl">
     <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Plan uw onderhoud in</h2>
     {{!-- Placeholder for success/error messages --}}
-    <div id="form-status-alert-onderhoud" class="mb-4"></div>
+    <div id="form-status-alert-onderhoud-reparatie" class="mb-4"></div>
     {{!-- Simplified Form - Assume validation/submission via JS --}}
-    <form id="contact-form-onderhoud" action="/contact" method="POST" class="space-y-5">
+    <form id="contact-form-onderhoud-reparatie" action="/contact" method="POST" class="space-y-5">
         <input type="hidden" name="service_interest" value="Onderhoud & Reparatie">
         {{!-- CSRF Token --}}
         {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
         <div class="form-control">
-            <label class="label pb-1" for="name-onderhoud"><span
+            <label class="label pb-1" for="name-onderhoud-reparatie"><span
                     class="label-text text-base text-gray-700">Naam*</span></label>
             <div class="relative">
-                <input type="text" id="name-onderhoud" name="name" placeholder="Uw naam"
+                <input type="text" id="name-onderhoud-reparatie" name="name" placeholder="Uw naam"
                     class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required>
-                <span id="name-onderhoud-success-icon"
+                <span id="name-onderhoud-reparatie-success-icon"
                     class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
             </div>
             <div class="min-h-6 mt-1">
-                <span id="name-onderhoud-error" class="text-error text-xs"></span>
+                <span id="name-onderhoud-reparatie-error" class="text-error text-xs"></span>
             </div>
         </div>
 
         <div class="form-control">
-            <label class="label pb-1" for="email-onderhoud"><span
+            <label class="label pb-1" for="email-onderhoud-reparatie"><span
                     class="label-text text-base text-gray-700">E-mail*</span></label>
             <div class="relative">
-                <input type="email" id="email-onderhoud" name="email" placeholder="uw.email@voorbeeld.nl"
+                <input type="email" id="email-onderhoud-reparatie" name="email" placeholder="uw.email@voorbeeld.nl"
                     class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required>
-                <span id="email-onderhoud-success-icon"
+                <span id="email-onderhoud-reparatie-success-icon"
                     class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
             </div>
             <div class="min-h-6 mt-1">
-                <span id="email-onderhoud-error" class="text-error text-xs"></span>
+                <span id="email-onderhoud-reparatie-error" class="text-error text-xs"></span>
             </div>
         </div>
 
         <div class="form-control">
-            <label class="label pb-1" for="phone-onderhoud"><span
+            <label class="label pb-1" for="phone-onderhoud-reparatie"><span
                     class="label-text text-base text-gray-700">Telefoonnummer</span></label>
             <div class="relative">
-                <input type="tel" id="phone-onderhoud" name="phone" placeholder="Uw telefoonnummer"
+                <input type="tel" id="phone-onderhoud-reparatie" name="phone" placeholder="Uw telefoonnummer"
                     class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-warning focus:ring-warning focus:ring-1">
-                <span id="phone-onderhoud-success-icon"
+                <span id="phone-onderhoud-reparatie-success-icon"
                     class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
             </div>
             <div class="min-h-6 mt-1">
@@ -52,17 +52,17 @@
         </div>
 
         <div class="form-control">
-            <label class="label pb-1" for="message-onderhoud"><span
+            <label class="label pb-1" for="message-onderhoud-reparatie"><span
                     class="label-text text-base text-gray-700">Bericht*</span></label>
             <div class="relative">
-                <textarea id="message-onderhoud" name="message" rows="4"
+                <textarea id="message-onderhoud-reparatie" name="message" rows="4"
                     placeholder="Beschrijf welk onderhoud of reparatie u nodig heeft..."
                     class="textarea textarea-bordered textarea-lg w-full bg-gray-50 text-gray-800 min-h-[120px] pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required></textarea>
-                <span id="message-onderhoud-success-icon" class="absolute right-4 top-6"></span>
+                <span id="message-onderhoud-reparatie-success-icon" class="absolute right-4 top-6"></span>
             </div>
             <div class="min-h-6 mt-1">
-                <span id="message-onderhoud-error" class="text-error text-xs"></span>
+                <span id="message-onderhoud-reparatie-error" class="text-error text-xs"></span>
             </div>
         </div>
 
@@ -75,7 +75,7 @@
     </form>
 
     <!-- Success Card - Initially Hidden -->
-    <div id="success-card-onderhoud"
+    <div id="success-card-onderhoud-reparatie"
         class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
         <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none"
             viewBox="0 0 24 24">
@@ -85,7 +85,8 @@
         <h3 class="text-xl font-semibold text-green-800">Bericht succesvol verzonden!</h3>
         <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact met u op.
         </p>
-        <button id="send-another-message-onderhoud" type="button" class="btn btn-outline btn-success btn-sm mt-4">
+        <button id="send-another-message-onderhoud-reparatie" type="button"
+            class="btn btn-outline btn-success btn-sm mt-4">
             Nog een bericht versturen
         </button>
     </div>

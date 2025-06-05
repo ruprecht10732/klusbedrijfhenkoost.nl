@@ -9,16 +9,17 @@
             <nav class="mb-6 text-sm" aria-label="Breadcrumb">
                 <ol class="flex flex-wrap items-center">
                     {{#each breadcrumbs}}
-                        <li class="flex items-center">
-                            {{#if this.url}}
-                                <a href="{{this.url}}" class="text-gray-500 hover:text-[#F87516]">{{this.label}}</a>
-                                <svg class="mx-2 h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                                </svg>
-                            {{else}}
-                                <span class="text-[#F87516] font-medium">{{this.label}}</span>
-                            {{/if}}
-                        </li>
+                    <li class="flex items-center">
+                        {{#if this.url}}
+                        <a href="{{this.url}}" class="text-gray-500 hover:text-[#F87516]">{{this.label}}</a>
+                        <svg class="mx-2 h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                        {{else}}
+                        <span class="text-[#F87516] font-medium">{{this.label}}</span>
+                        {{/if}}
+                    </li>
                     {{/each}}
                 </ol>
             </nav>
@@ -26,13 +27,14 @@
 
             <!-- Page Title -->
             <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Contact</h1>
-            <p class="text-gray-700 text-lg mb-8">Heeft u een vraag of wilt u meer informatie over onze diensten? Neem gerust contact met ons op, wij staan voor u klaar.</p>
+            <p class="text-gray-700 text-lg mb-8">Heeft u een vraag of wilt u meer informatie over onze diensten? Neem
+                gerust contact met ons op, wij staan voor u klaar.</p>
         </div>
     </div>
 </section>
 
 <!-- Main Content Section - Include the existing contact form partial -->
-{{> contact/form }}
+{{> contact/form formIdBase="contact-page" }}
 
 <!-- Call to Action -->
 <section class="py-12 md:py-16 bg-gray-100">
@@ -45,4 +47,3 @@
         </div>
     </div>
 </section>
-

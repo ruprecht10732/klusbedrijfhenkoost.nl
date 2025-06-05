@@ -1,49 +1,49 @@
 <div id="contact-form-section" class="w-full lg:w-1/2 bg-white rounded-xl">
     <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Vragen of direct een offerte?</h2>
     {{!-- Placeholder for success/error messages --}}
-    <div id="form-status-alert-kozijnen" class="mb-4"></div>
+    <div id="form-status-alert-kozijnen-ramen-deuren" class="mb-4"></div>
     {{!-- Simplified Form - Assume validation/submission via JS --}}
-    <form id="contact-form-kozijnen" action="/contact" method="POST" class="space-y-5">
+    <form id="contact-form-kozijnen-ramen-deuren" action="/contact" method="POST" class="space-y-5">
         <input type="hidden" name="service_interest" value="Kozijnen, Ramen & Deuren">
         {{!-- CSRF Token --}}
         {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
         <div class="form-control">
-            <label class="label pb-1" for="name-kozijnen"><span
+            <label class="label pb-1" for="name-kozijnen-ramen-deuren"><span
                     class="label-text text-base text-gray-700">Naam*</span></label>
             <div class="relative">
-                <input type="text" id="name-kozijnen" name="name" placeholder="Uw naam"
+                <input type="text" id="name-kozijnen-ramen-deuren" name="name" placeholder="Uw naam"
                     class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required>
-                <span id="name-kozijnen-success-icon"
+                <span id="name-kozijnen-ramen-deuren-success-icon"
                     class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
             </div>
             <div class="min-h-6 mt-1">
-                <span id="name-kozijnen-error" class="text-error text-xs"></span>
+                <span id="name-kozijnen-ramen-deuren-error" class="text-error text-xs"></span>
             </div>
         </div>
 
         <div class="form-control">
-            <label class="label pb-1" for="email-kozijnen"><span
+            <label class="label pb-1" for="email-kozijnen-ramen-deuren"><span
                     class="label-text text-base text-gray-700">E-mail*</span></label>
             <div class="relative">
-                <input type="email" id="email-kozijnen" name="email" placeholder="uw.email@voorbeeld.nl"
+                <input type="email" id="email-kozijnen-ramen-deuren" name="email" placeholder="uw.email@voorbeeld.nl"
                     class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required>
-                <span id="email-kozijnen-success-icon"
+                <span id="email-kozijnen-ramen-deuren-success-icon"
                     class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
             </div>
             <div class="min-h-6 mt-1">
-                <span id="email-kozijnen-error" class="text-error text-xs"></span>
+                <span id="email-kozijnen-ramen-deuren-error" class="text-error text-xs"></span>
             </div>
         </div>
 
         <div class="form-control">
-            <label class="label pb-1" for="phone-kozijnen"><span
+            <label class="label pb-1" for="phone-kozijnen-ramen-deuren"><span
                     class="label-text text-base text-gray-700">Telefoonnummer</span></label>
             <div class="relative">
-                <input type="tel" id="phone-kozijnen" name="phone" placeholder="Uw telefoonnummer"
+                <input type="tel" id="phone-kozijnen-ramen-deuren" name="phone" placeholder="Uw telefoonnummer"
                     class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-warning focus:ring-warning focus:ring-1">
-                <span id="phone-kozijnen-success-icon"
+                <span id="phone-kozijnen-ramen-deuren-success-icon"
                     class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
             </div>
             <div class="min-h-6 mt-1">
@@ -52,16 +52,17 @@
         </div>
 
         <div class="form-control">
-            <label class="label pb-1" for="message-kozijnen"><span
+            <label class="label pb-1" for="message-kozijnen-ramen-deuren"><span
                     class="label-text text-base text-gray-700">Bericht*</span></label>
             <div class="relative">
-                <textarea id="message-kozijnen" name="message" rows="4" placeholder="Beschrijf uw project of vraag..."
+                <textarea id="message-kozijnen-ramen-deuren" name="message" rows="4"
+                    placeholder="Beschrijf uw project of vraag..."
                     class="textarea textarea-bordered textarea-lg w-full bg-gray-50 text-gray-800 min-h-[120px] pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required></textarea>
-                <span id="message-kozijnen-success-icon" class="absolute right-4 top-6"></span>
+                <span id="message-kozijnen-ramen-deuren-success-icon" class="absolute right-4 top-6"></span>
             </div>
             <div class="min-h-6 mt-1">
-                <span id="message-kozijnen-error" class="text-error text-xs"></span>
+                <span id="message-kozijnen-ramen-deuren-error" class="text-error text-xs"></span>
             </div>
         </div>
 
@@ -74,7 +75,7 @@
     </form>
 
     <!-- Success Card - Initially Hidden -->
-    <div id="success-card-kozijnen"
+    <div id="success-card-kozijnen-ramen-deuren"
         class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
         <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none"
             viewBox="0 0 24 24">
@@ -84,7 +85,8 @@
         <h3 class="text-xl font-semibold text-green-800">Bericht succesvol verzonden!</h3>
         <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact met u op.
         </p>
-        <button id="send-another-message-kozijnen" type="button" class="btn btn-outline btn-success btn-sm mt-4">
+        <button id="send-another-message-kozijnen-ramen-deuren" type="button"
+            class="btn btn-outline btn-success btn-sm mt-4">
             Nog een bericht versturen
         </button>
     </div>

@@ -5,16 +5,19 @@
         <div class="flex flex-col lg:flex-row gap-12 lg:gap-16"> <!-- Style Guide: Container, Gaps -->
 
             {{!-- Contact Form Column --}}
-             <!-- Style Guide: Use light contrasting background like bg-gray-50 or bg-base-100 -->
-            <div class="w-full lg:w-1/2 bg-gray-50 p-8 lg:p-12 rounded-xl shadow-lg"> <!-- Changed BG, added shadow, rounded-xl -->
-                 <!-- Style Guide: Subheading Style -->                <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900"> <!-- Adjusted margin, color -->
+            <!-- Style Guide: Use light contrasting background like bg-gray-50 or bg-base-100 -->
+            <div class="w-full lg:w-1/2 bg-gray-50 p-8 lg:p-12 rounded-xl shadow-lg">
+                <!-- Changed BG, added shadow, rounded-xl -->
+                <!-- Style Guide: Subheading Style -->
+                <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900"> <!-- Adjusted margin, color -->
                     Neem contact op
                 </h2>
                 {{!-- Placeholder for success/error alert messages --}}
-                <div id="form-status-alert" class="mb-4"></div>
+                <div id="contact-form-status-alert" class="mb-4"></div>
 
                 {{!-- Form Section --}}
-                <form id="contact-form" action="/contact" method="POST" class="space-y-5" encType="application/x-www-form-urlencoded"> <!-- Adjusted spacing -->
+                <form id="contact-form" action="/contact" method="POST" class="space-y-5"
+                    encType="application/x-www-form-urlencoded"> <!-- Adjusted spacing -->
                     {{!-- CSRF Token Placeholder --}}
                     {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
 
@@ -23,7 +26,8 @@
                         <label for="name" class="label pb-1 pt-0">
                             <span class="label-text text-base font-medium text-gray-700">Naam</span>
                         </label>
-                        <input type="text" id="name" name="name" placeholder="Uw volledige naam" class="input input-bordered w-full" required> {{!-- Removed pl-10 --}}
+                        <input type="text" id="contact-name" name="name" placeholder="Uw volledige naam"
+                            class="input input-bordered w-full" required> {{!-- Removed pl-10 --}}
                         {{!-- Removed icon span --}}
                     </div>
 
@@ -32,30 +36,37 @@
                         <label for="email" class="label pb-1 pt-0">
                             <span class="label-text text-base font-medium text-gray-700">E-mailadres</span>
                         </label>
-                        <input type="email" id="email" name="email" placeholder="voorbeeld@email.com" class="input input-bordered w-full" required> {{!-- Removed pl-10 --}}
+                        <input type="email" id="contact-email" name="email" placeholder="voorbeeld@email.com"
+                            class="input input-bordered w-full" required> {{!-- Removed pl-10 --}}
                         {{!-- Removed icon span --}}
                     </div>
 
                     <!-- Phone Input -->
                     <div class="form-control">
                         <label for="phone" class="label pb-1 pt-0">
-                            <span class="label-text text-base font-medium text-gray-700">Telefoonnummer (optioneel)</span>
+                            <span class="label-text text-base font-medium text-gray-700">Telefoonnummer
+                                (optioneel)</span>
                         </label>
-                        <input type="tel" id="phone" name="phone" placeholder="Uw telefoonnummer" class="input input-bordered w-full"> {{!-- Removed pl-10 --}}
+                        <input type="tel" id="contact-phone" name="phone" placeholder="Uw telefoonnummer"
+                            class="input input-bordered w-full"> {{!-- Removed pl-10 --}}
                         {{!-- Removed icon span --}}
                     </div>
-                     <!-- Message Textarea -->
+                    <!-- Message Textarea -->
                     <div class="form-control"> {{!-- Removed relative --}}
                         <label for="message" class="label pb-1 pt-0">
                             <span class="label-text text-base font-medium text-gray-700">Bericht</span>
                         </label>
-                        <textarea id="message" name="message" rows="4" placeholder="Hoe kunnen we u helpen?" class="textarea textarea-bordered w-full pt-2" required></textarea> {{!-- Removed pl-10 --}}
+                        <textarea id="contact-message" name="message" rows="4" placeholder="Hoe kunnen we u helpen?"
+                            class="textarea textarea-bordered w-full pt-2" required></textarea> {{!-- Removed pl-10 --}}
                         {{!-- Removed icon span --}}
                     </div>
-                     <!-- Submit Button -->                     <!-- Style Guide: Primary CTA Style -->
-                    <button type="submit" class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold w-full md:w-auto px-8 border-none"> <!-- Adjusted size, style -->
+                    <!-- Submit Button --> <!-- Style Guide: Primary CTA Style -->
+                    <button type="submit"
+                        class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold w-full md:w-auto px-8 border-none">
+                        <!-- Adjusted size, style -->
                         Verstuur bericht
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" stroke-width="2">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                         </svg>
                     </button>
@@ -63,34 +74,46 @@
 
                 <!-- Success Card - Initially Hidden -->
                 <!-- Style Guide: Alert-like styling -->
-                <div id="success-card" class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                     <!-- Style Guide: Appropriate text styles -->
-                    <h3 class="text-xl font-semibold text-green-800">Bericht succesvol verzonden!</h3> <!-- Adjusted text color -->
-                    <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact met u op.</p> <!-- Adjusted text color -->
-                     <!-- Style Guide: Secondary/Outline Button -->
-                    <button id="send-another-message" type="button" class="btn btn-outline btn-success btn-sm mt-4"> <!-- Using DaisyUI outline style -->
+                <div id="contact-success-card"
+                    class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto"
+                        fill="none" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <!-- Style Guide: Appropriate text styles -->
+                    <h3 class="text-xl font-semibold text-green-800">Bericht succesvol verzonden!</h3>
+                    <!-- Adjusted text color -->
+                    <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact
+                        met u op.</p> <!-- Adjusted text color -->
+                    <!-- Style Guide: Secondary/Outline Button -->
+                    <button id="contact-send-another-message" type="button"
+                        class="btn btn-outline btn-success btn-sm mt-4"> <!-- Using DaisyUI outline style -->
                         Nog een bericht versturen
                     </button>
                 </div>
             </div>
 
             {{!-- FAQ Column --}}
-            <div class="w-full lg:w-1/2">                 <!-- Style Guide: Section Title/Subheading -->
+            <div class="w-full lg:w-1/2"> <!-- Style Guide: Section Title/Subheading -->
                 <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900"> <!-- Adjusted margin/color -->
                     Veelgestelde vragen
                 </h2>
                 <div class="space-y-2"> <!-- Adjusted spacing -->
                     {{#each faqs}}
                     <!-- Style Guide: DaisyUI Collapse component styling -->
-                    <div class="collapse collapse-plus bg-base-100 border border-base-300 rounded-lg shadow-sm"> <!-- Using collapse-plus, bg-base-100, border, rounded-lg -->
+                    <div class="collapse collapse-plus bg-base-100 border border-base-300 rounded-lg shadow-sm">
+                        <!-- Using collapse-plus, bg-base-100, border, rounded-lg -->
                         <input type="checkbox" class="peer" />
                         <!-- Style Guide: Title styling -->
-                        <div class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-base-200"> <!-- Adjusted styles, added peer-checked -->
+                        <div
+                            class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-base-200">
+                            <!-- Adjusted styles, added peer-checked -->
                             {{this.question}}
                         </div>
                         <!-- Style Guide: Content styling -->
-                        <div class="collapse-content text-base text-gray-700 bg-base-100 peer-checked:bg-base-200/50"> <!-- Adjusted styles, added peer-checked background -->
+                        <div class="collapse-content text-base text-gray-700 bg-base-100 peer-checked:bg-base-200/50">
+                            <!-- Adjusted styles, added peer-checked background -->
                             <p class="pt-2">{{this.answer}}</p>
                         </div>
                     </div>

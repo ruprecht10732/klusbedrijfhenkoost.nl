@@ -1,49 +1,49 @@
 <div id="contact-form-section" class="w-full lg:w-1/2 bg-white rounded-xl">
     <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Vragen of direct een offerte?</h2>
     {{!-- Placeholder for success/error messages --}}
-    <div id="form-status-alert-timmerwerk" class="mb-4"></div>
+    <div id="form-status-alert-maatwerk-timmerwerk" class="mb-4"></div>
     {{!-- Simplified Form - Assume validation/submission via JS --}}
-    <form id="contact-form-timmerwerk" action="/contact" method="POST" class="space-y-5">
+    <form id="contact-form-maatwerk-timmerwerk" action="/contact" method="POST" class="space-y-5">
         <input type="hidden" name="service_interest" value="Maatwerk Timmerwerk">
         {{!-- CSRF Token --}}
         {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
         <div class="form-control">
-            <label class="label pb-1" for="name-timmerwerk"><span
+            <label class="label pb-1" for="name-maatwerk-timmerwerk"><span
                     class="label-text text-base text-gray-700">Naam*</span></label>
             <div class="relative">
-                <input type="text" id="name-timmerwerk" name="name" placeholder="Uw naam"
+                <input type="text" id="name-maatwerk-timmerwerk" name="name" placeholder="Uw naam"
                     class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required>
-                <span id="name-timmerwerk-success-icon"
+                <span id="name-maatwerk-timmerwerk-success-icon"
                     class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
             </div>
             <div class="min-h-6 mt-1">
-                <span id="name-timmerwerk-error" class="text-error text-xs"></span>
+                <span id="name-maatwerk-timmerwerk-error" class="text-error text-xs"></span>
             </div>
         </div>
 
         <div class="form-control">
-            <label class="label pb-1" for="email-timmerwerk"><span
+            <label class="label pb-1" for="email-maatwerk-timmerwerk"><span
                     class="label-text text-base text-gray-700">E-mail*</span></label>
             <div class="relative">
-                <input type="email" id="email-timmerwerk" name="email" placeholder="uw.email@voorbeeld.nl"
+                <input type="email" id="email-maatwerk-timmerwerk" name="email" placeholder="uw.email@voorbeeld.nl"
                     class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required>
-                <span id="email-timmerwerk-success-icon"
+                <span id="email-maatwerk-timmerwerk-success-icon"
                     class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
             </div>
             <div class="min-h-6 mt-1">
-                <span id="email-timmerwerk-error" class="text-error text-xs"></span>
+                <span id="email-maatwerk-timmerwerk-error" class="text-error text-xs"></span>
             </div>
         </div>
 
         <div class="form-control">
-            <label class="label pb-1" for="phone-timmerwerk"><span
+            <label class="label pb-1" for="phone-maatwerk-timmerwerk"><span
                     class="label-text text-base text-gray-700">Telefoonnummer</span></label>
             <div class="relative">
-                <input type="tel" id="phone-timmerwerk" name="phone" placeholder="Uw telefoonnummer"
+                <input type="tel" id="phone-maatwerk-timmerwerk" name="phone" placeholder="Uw telefoonnummer"
                     class="input input-bordered input-lg w-full bg-gray-50 text-gray-800 pr-10 focus:border-warning focus:ring-warning focus:ring-1">
-                <span id="phone-timmerwerk-success-icon"
+                <span id="phone-maatwerk-timmerwerk-success-icon"
                     class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
             </div>
             <div class="min-h-6 mt-1">
@@ -52,16 +52,17 @@
         </div>
 
         <div class="form-control">
-            <label class="label pb-1" for="message-timmerwerk"><span
+            <label class="label pb-1" for="message-maatwerk-timmerwerk"><span
                     class="label-text text-base text-gray-700">Bericht*</span></label>
             <div class="relative">
-                <textarea id="message-timmerwerk" name="message" rows="4" placeholder="Beschrijf uw project of vraag..."
+                <textarea id="message-maatwerk-timmerwerk" name="message" rows="4"
+                    placeholder="Beschrijf uw project of vraag..."
                     class="textarea textarea-bordered textarea-lg w-full bg-gray-50 text-gray-800 min-h-[120px] pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required></textarea>
-                <span id="message-timmerwerk-success-icon" class="absolute right-4 top-6"></span>
+                <span id="message-maatwerk-timmerwerk-success-icon" class="absolute right-4 top-6"></span>
             </div>
             <div class="min-h-6 mt-1">
-                <span id="message-timmerwerk-error" class="text-error text-xs"></span>
+                <span id="message-maatwerk-timmerwerk-error" class="text-error text-xs"></span>
             </div>
         </div>
 
@@ -74,7 +75,7 @@
     </form>
 
     <!-- Success Card - Initially Hidden -->
-    <div id="success-card-timmerwerk"
+    <div id="success-card-maatwerk-timmerwerk"
         class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
         <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none"
             viewBox="0 0 24 24">
@@ -84,7 +85,8 @@
         <h3 class="text-xl font-semibold text-green-800">Bericht succesvol verzonden!</h3>
         <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact met u op.
         </p>
-        <button id="send-another-message-timmerwerk" type="button" class="btn btn-outline btn-success btn-sm mt-4">
+        <button id="send-another-message-maatwerk-timmerwerk" type="button"
+            class="btn btn-outline btn-success btn-sm mt-4">
             Nog een bericht versturen
         </button>
     </div>

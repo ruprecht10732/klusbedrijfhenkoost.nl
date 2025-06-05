@@ -1,28 +1,31 @@
 /**
- * Contact Forms Implementation
- * This file initializes the form validation for the contact forms
- */
-document.addEventListener('DOMContentLoaded', function() {
-    // Initialize the main contact form (from form.handlebars)
-    initMainContactForm();
-    
-    // Initialize the homepage contact form (from contact-faq.handlebars)
+     * Contact Forms Implementation
+     * This file initializes the form validation for all contact forms.
+     */
+document.addEventListener('DOMContentLoaded', function () {
+    // Initialize the homepage contact form
     initHomepageContactForm();
+
+    // Initialize the main contact page form
+    initMainContactPageForm();
+
+    // Initialize service-specific contact forms
+    initServiceContactForms();
 });
 
 /**
- * Initialize the main contact form (from form.handlebars)
+ * Initialize the homepage contact form.
+ * Uses formIdBase: "contact"
  */
-function initMainContactForm() {
-    // Check if the form exists on the page
-    if (!document.getElementById('contact-page-form')) {
+function initHomepageContactForm() {
+    const formId = 'contact-form';
+    if (!document.getElementById(formId)) {
         return;
     }
-    
-    // Create a new form validator instance
-    const mainContactValidator = new FormValidator({
-        formId: 'contact-page-form',
-        statusAlertId: 'form-status-alert-contact',
+
+    new FormValidator({
+        formId: formId,
+        statusAlertId: 'contact-form-status-alert',
         successCardId: 'contact-success-card',
         resetButtonId: 'contact-send-another-message',
         submitEndpoint: '/contact',
@@ -39,7 +42,6 @@ function initMainContactForm() {
                 validator: FormValidator.validateEmail
             },
             'contact-phone': {
-                // Phone is optional, so no error element needed
                 successIconId: 'contact-phone-success-icon',
                 required: false,
                 validator: FormValidator.validatePhone
@@ -54,44 +56,101 @@ function initMainContactForm() {
 }
 
 /**
- * Initialize the homepage contact form (from contact-faq.handlebars)
+ * Initialize the main contact page form.
+ * Uses formIdBase: "contact-page"
  */
-function initHomepageContactForm() {
-    // Check if the form exists on the page
-    if (!document.getElementById('contact-form')) {
+function initMainContactPageForm() {
+    const formId = 'contact-page-form';
+    if (!document.getElementById(formId)) {
         return;
     }
-    
-    // Create a new form validator instance
-    const homepageContactValidator = new FormValidator({
-        formId: 'contact-form',
-        statusAlertId: 'form-status-alert',
-        successCardId: 'success-card',
-        resetButtonId: 'send-another-message',
+
+    new FormValidator({
+        formId: formId,
+        statusAlertId: 'contact-page-form-status-alert',
+        successCardId: 'contact-page-success-card',
+        resetButtonId: 'contact-page-send-another-message',
         submitEndpoint: '/contact',
         fields: {
-            'name': {
-                errorId: 'name-error',
-                successIconId: 'name-success-icon',
+            'contact-page-name': {
+                errorId: 'contact-page-name-error',
+                successIconId: 'contact-page-name-success-icon',
                 required: true
             },
-            'email': {
-                errorId: 'email-error',
-                successIconId: 'email-success-icon',
+            'contact-page-email': {
+                errorId: 'contact-page-email-error',
+                successIconId: 'contact-page-email-success-icon',
                 required: true,
                 validator: FormValidator.validateEmail
             },
-            'phone': {
-                // Phone is optional, so no error element needed
-                successIconId: 'phone-success-icon',
+            'contact-page-phone': {
+                successIconId: 'contact-page-phone-success-icon',
                 required: false,
                 validator: FormValidator.validatePhone
             },
-            'message': {
-                errorId: 'message-error',
-                successIconId: 'message-success-icon',
+            'contact-page-message': {
+                errorId: 'contact-page-message-error',
+                successIconId: 'contact-page-message-success-icon',
                 required: true
             }
         }
     });
-} 
+}
+
+/**
+ * Initialize service-specific contact forms.
+ * Forms IDs are contact-form-[service-slug]
+ * Element IDs for status, success, reset are [type]-[service-slug]
+ * Field input IDs are [field-name]-[service-slug]
+ * Field error/success icon IDs are [field-name]-[service-slug]-[error/success-icon]
+ */
+function initServiceContactForms() {
+    const serviceSlugs = [
+        'deuren-puien',
+        'kozijnen-ramen-deuren',
+        'maatwerk-timmerwerk',
+        'onderhoud-reparatie',
+        'interieur-montage',
+        'tuin-buiten-houtwerk',
+        'houten-kozijnen'
+    ];
+
+    serviceSlugs.forEach(slug => {
+        const formId = `contact-form-${slug}`;
+        const formElement = document.getElementById(formId);
+        if (!formElement) {
+            return; // Skip if form not found on the current page
+        }
+
+        new FormValidator({
+            formId: formId,
+            statusAlertId: `form-status-alert-${slug}`,
+            successCardId: `success-card-${slug}`,
+            resetButtonId: `send-another-message-${slug}`,
+            submitEndpoint: '/contact',
+            fields: {
+                [`name-${slug}`]: {
+                    errorId: `name-${slug}-error`,
+                    successIconId: `name-${slug}-success-icon`,
+                    required: true
+                },
+                [`email-${slug}`]: {
+                    errorId: `email-${slug}-error`,
+                    successIconId: `email-${slug}-success-icon`,
+                    required: true,
+                    validator: FormValidator.validateEmail
+                },
+                [`phone-${slug}`]: {
+                    successIconId: `phone-${slug}-success-icon`,
+                    required: false,
+                    validator: FormValidator.validatePhone
+                },
+                [`message-${slug}`]: {
+                    errorId: `message-${slug}-error`,
+                    successIconId: `message-${slug}-success-icon`,
+                    required: true
+                }
+            }
+        });
+    });
+}
