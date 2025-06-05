@@ -1,123 +1,169 @@
 {{! filepath: c:\Users\oostr\Documents\apps\klusbedrijfhenkoost.nl\views\partials\index\contact-faq.handlebars }}
 {{!-- views/partials/index/contact-faq.handlebars --}}
-<section class="py-16 md:py-24 bg-white"> <!-- Style Guide: Padding, Background -->
-    <div class="container mx-auto px-4 sm:px-6">
-        <div class="flex flex-col lg:flex-row gap-12 lg:gap-16"> <!-- Style Guide: Container, Gaps -->
+<section class="py-20 md:py-32 bg-gradient-to-br from-gray-50 via-white to-orange-50/30 relative overflow-hidden">
+    <!-- Decorative background elements -->
+    <div
+        class="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-[#F87516]/5 to-transparent rounded-full blur-3xl">
+    </div>
+    <div
+        class="absolute bottom-0 left-0 w-80 h-80 bg-gradient-to-tr from-gray-200/20 to-transparent rounded-full blur-3xl">
+    </div>
+
+    <div class="container mx-auto px-4 sm:px-6 relative z-10">
+        <!-- Section Header -->
+        <div class="text-center mb-16">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-4 text-gray-900">
+                Contact & <span class="text-[#F87516]">Vragen</span>
+            </h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                Heeft u een vraag of wilt u een offerte aanvragen? Neem contact op of bekijk onze veelgestelde vragen.
+            </p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-16 lg:gap-20">
 
             {{!-- Contact Form Column --}}
-            <!-- Style Guide: Use light contrasting background like bg-gray-50 or bg-base-100 -->
-            <div class="w-full lg:w-1/2 bg-gray-50 p-8 lg:p-12 rounded-xl shadow-lg">
-                <!-- Changed BG, added shadow, rounded-xl -->
-                <!-- Style Guide: Subheading Style -->
-                <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900"> <!-- Adjusted margin, color -->
-                    Neem contact op
-                </h2>
-                {{!-- Placeholder for success/error alert messages --}}
-                <div id="contact-form-status-alert" class="mb-4"></div>
-
-                {{!-- Form Section --}}
-                <form id="contact-form" action="/contact" method="POST" class="space-y-5"
-                    encType="application/x-www-form-urlencoded"> <!-- Adjusted spacing -->
-                    {{!-- CSRF Token Placeholder --}}
-                    {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
-
-                    <!-- Name Input -->
-                    <div class="form-control"> {{!-- Removed relative --}}
-                        <label for="name" class="label pb-1 pt-0">
-                            <span class="label-text text-base font-medium text-gray-700">Naam</span>
-                        </label>
-                        <input type="text" id="contact-name" name="name" placeholder="Uw volledige naam"
-                            class="input input-bordered w-full" required> {{!-- Removed pl-10 --}}
-                        {{!-- Removed icon span --}}
+            <div class="w-full lg:w-1/2">
+                <div
+                    class="bg-white p-8 lg:p-12 rounded-2xl shadow-xl border border-gray-100 hover:shadow-2xl transition-all duration-300">
+                    <div class="flex items-center gap-3 mb-8">
+                        <div class="w-12 h-12 bg-[#F87516] rounded-xl flex items-center justify-center">
+                            <i class="fas fa-envelope text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl lg:text-3xl font-bold text-gray-900">
+                            Neem contact op
+                        </h3>
                     </div>
 
-                    <!-- Email Input -->
-                    <div class="form-control"> {{!-- Removed relative --}}
-                        <label for="email" class="label pb-1 pt-0">
-                            <span class="label-text text-base font-medium text-gray-700">E-mailadres</span>
-                        </label>
-                        <input type="email" id="contact-email" name="email" placeholder="voorbeeld@email.com"
-                            class="input input-bordered w-full" required> {{!-- Removed pl-10 --}}
-                        {{!-- Removed icon span --}}
-                    </div>
+                    <div id="contact-form-status-alert" class="mb-6"></div>
 
-                    <!-- Phone Input -->
-                    <div class="form-control">
-                        <label for="phone" class="label pb-1 pt-0">
-                            <span class="label-text text-base font-medium text-gray-700">Telefoonnummer
-                                (optioneel)</span>
-                        </label>
-                        <input type="tel" id="contact-phone" name="phone" placeholder="Uw telefoonnummer"
-                            class="input input-bordered w-full"> {{!-- Removed pl-10 --}}
-                        {{!-- Removed icon span --}}
-                    </div>
-                    <!-- Message Textarea -->
-                    <div class="form-control"> {{!-- Removed relative --}}
-                        <label for="message" class="label pb-1 pt-0">
-                            <span class="label-text text-base font-medium text-gray-700">Bericht</span>
-                        </label>
-                        <textarea id="contact-message" name="message" rows="4" placeholder="Hoe kunnen we u helpen?"
-                            class="textarea textarea-bordered w-full pt-2" required></textarea> {{!-- Removed pl-10 --}}
-                        {{!-- Removed icon span --}}
-                    </div>
-                    <!-- Submit Button --> <!-- Style Guide: Primary CTA Style -->
-                    <button type="submit"
-                        class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold w-full md:w-auto px-8 border-none">
-                        <!-- Adjusted size, style -->
-                        Verstuur bericht
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" fill="none" viewBox="0 0 24 24"
-                            stroke="currentColor" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                        </svg>
-                    </button>
-                </form>
+                    <form id="contact-form" action="/contact" method="POST" class="space-y-6"
+                        encType="application/x-www-form-urlencoded">
 
-                <!-- Success Card - Initially Hidden -->
-                <!-- Style Guide: Alert-like styling -->
-                <div id="contact-success-card"
-                    class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto"
-                        fill="none" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                    <!-- Style Guide: Appropriate text styles -->
-                    <h3 class="text-xl font-semibold text-green-800">Bericht succesvol verzonden!</h3>
-                    <!-- Adjusted text color -->
-                    <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact
-                        met u op.</p> <!-- Adjusted text color -->
-                    <!-- Style Guide: Secondary/Outline Button -->
-                    <button id="contact-send-another-message" type="button"
-                        class="btn btn-outline btn-success btn-sm mt-4"> <!-- Using DaisyUI outline style -->
-                        Nog een bericht versturen
-                    </button>
+                        <!-- Name Input -->
+                        <div class="form-control">
+                            <label for="name" class="label pb-2 pt-0">
+                                <span class="label-text text-base font-semibold text-gray-800 flex items-center gap-2">
+                                    <i class="fas fa-user text-[#F87516] text-sm"></i>
+                                    Naam
+                                </span>
+                            </label>
+                            <input type="text" id="contact-name" name="name" placeholder="Uw volledige naam"
+                                class="input input-bordered w-full h-12 text-base bg-gray-50 border-gray-200 focus:border-[#F87516] focus:bg-white focus:ring-2 focus:ring-[#F87516]/20 transition-all duration-200"
+                                required>
+                        </div>
+
+                        <!-- Email Input -->
+                        <div class="form-control">
+                            <label for="email" class="label pb-2 pt-0">
+                                <span class="label-text text-base font-semibold text-gray-800 flex items-center gap-2">
+                                    <i class="fas fa-envelope text-[#F87516] text-sm"></i>
+                                    E-mailadres
+                                </span>
+                            </label>
+                            <input type="email" id="contact-email" name="email" placeholder="voorbeeld@email.com"
+                                class="input input-bordered w-full h-12 text-base bg-gray-50 border-gray-200 focus:border-[#F87516] focus:bg-white focus:ring-2 focus:ring-[#F87516]/20 transition-all duration-200"
+                                required>
+                        </div>
+
+                        <!-- Phone Input -->
+                        <div class="form-control">
+                            <label for="phone" class="label pb-2 pt-0">
+                                <span class="label-text text-base font-semibold text-gray-800 flex items-center gap-2">
+                                    <i class="fas fa-phone text-[#F87516] text-sm"></i>
+                                    Telefoonnummer
+                                    <span class="text-sm font-normal text-gray-500">(optioneel)</span>
+                                </span>
+                            </label>
+                            <input type="tel" id="contact-phone" name="phone" placeholder="Uw telefoonnummer"
+                                class="input input-bordered w-full h-12 text-base bg-gray-50 border-gray-200 focus:border-[#F87516] focus:bg-white focus:ring-2 focus:ring-[#F87516]/20 transition-all duration-200">
+                        </div>
+
+                        <!-- Message Textarea -->
+                        <div class="form-control">
+                            <label for="message" class="label pb-2 pt-0">
+                                <span class="label-text text-base font-semibold text-gray-800 flex items-center gap-2">
+                                    <i class="fas fa-comment-dots text-[#F87516] text-sm"></i>
+                                    Bericht
+                                </span>
+                            </label>
+                            <textarea id="contact-message" name="message" rows="5"
+                                placeholder="Vertel ons over uw project of stel uw vraag..."
+                                class="textarea textarea-bordered w-full text-base bg-gray-50 border-gray-200 focus:border-[#F87516] focus:bg-white focus:ring-2 focus:ring-[#F87516]/20 transition-all duration-200 resize-none"
+                                required></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit"
+                            class="btn btn-lg bg-[#F87516] text-white hover:bg-[#e56a0f] hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 font-semibold w-full px-8 border-none shadow-lg hover:shadow-xl">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Verstuur bericht
+                        </button>
+                    </form>
+
+                    <!-- Success Card -->
+                    <div id="contact-success-card"
+                        class="hidden mt-8 p-6 bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl border border-green-200">
+                        <div class="text-center space-y-4">
+                            <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto">
+                                <i class="fas fa-check text-green-600 text-2xl"></i>
+                            </div>
+                            <h4 class="text-xl font-bold text-green-800">Bericht succesvol verzonden!</h4>
+                            <p class="text-green-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren
+                                contact met u op.</p>
+                            <button id="contact-send-another-message" type="button"
+                                class="btn btn-outline btn-success btn-sm hover:scale-105 transition-transform duration-200">
+                                <i class="fas fa-plus mr-2"></i>
+                                Nog een bericht versturen
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </div>
 
             {{!-- FAQ Column --}}
-            <div class="w-full lg:w-1/2"> <!-- Style Guide: Section Title/Subheading -->
-                <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900"> <!-- Adjusted margin/color -->
-                    Veelgestelde vragen
-                </h2>
-                <div class="space-y-2"> <!-- Adjusted spacing -->
+            <div class="w-full lg:w-1/2">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-12 h-12 bg-gray-900 rounded-xl flex items-center justify-center">
+                        <i class="fas fa-question-circle text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl lg:text-3xl font-bold text-gray-900">
+                        Veelgestelde vragen
+                    </h3>
+                </div>
+
+                <div class="space-y-4">
                     {{#each faqs}}
-                    <!-- Style Guide: DaisyUI Collapse component styling -->
-                    <div class="collapse collapse-plus bg-base-100 border border-base-300 rounded-lg shadow-sm">
-                        <!-- Using collapse-plus, bg-base-100, border, rounded-lg -->
+                    <div
+                        class="collapse collapse-plus bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md hover:border-[#F87516]/30 transition-all duration-200">
                         <input type="checkbox" class="peer" />
-                        <!-- Style Guide: Title styling -->
                         <div
-                            class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-base-200">
-                            <!-- Adjusted styles, added peer-checked -->
-                            {{this.question}}
+                            class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-orange-50/50 hover:bg-gray-50/50 transition-all duration-200 flex items-center gap-3">
+                            <i class="fas fa-lightbulb text-[#F87516] text-sm opacity-70"></i>
+                            <span class="flex-1">{{this.question}}</span>
                         </div>
-                        <!-- Style Guide: Content styling -->
-                        <div class="collapse-content text-base text-gray-700 bg-base-100 peer-checked:bg-base-200/50">
-                            <!-- Adjusted styles, added peer-checked background -->
-                            <p class="pt-2">{{this.answer}}</p>
+                        <div
+                            class="collapse-content text-base text-gray-700 bg-white peer-checked:bg-orange-50/30 transition-all duration-200">
+                            <div class="pt-4 pb-2 leading-relaxed">
+                                {{{this.answer}}}
+                            </div>
                         </div>
                     </div>
                     {{/each}}
+                </div>
+
+                <!-- CTA at bottom of FAQ -->
+                <div
+                    class="mt-8 p-6 bg-gradient-to-r from-[#F87516]/5 to-orange-100/30 rounded-xl border border-orange-200/50">
+                    <div class="text-center">
+                        <h4 class="text-lg font-semibold text-gray-900 mb-2">Uw vraag staat er niet tussen?</h4>
+                        <p class="text-gray-600 mb-4">Neem gerust contact op voor persoonlijk advies</p>
+                        <a href="tel:+31223123456"
+                            class="btn btn-outline btn-sm hover:bg-[#F87516] hover:border-[#F87516] hover:text-white transition-all duration-200">
+                            <i class="fas fa-phone mr-2"></i>
+                            Direct bellen
+                        </a>
+                    </div>
                 </div>
             </div>
 
