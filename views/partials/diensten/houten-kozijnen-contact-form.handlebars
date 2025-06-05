@@ -1,36 +1,83 @@
 <div id="contact-form-section" class="w-full lg:w-1/2 bg-white rounded-xl">
-    <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Vragen of direct een offerte?</h2>
-    {{!-- Placeholder for success/error messages --}}
-    <div id="form-status-alert-kozijnen" class="mb-4"></div>
-    {{!-- Simplified Form - Assume validation/submission via JS --}}
-    <form id="contact-form-kozijnen" action="/contact" method="POST" class="space-y-5">
-         <input type="hidden" name="service_interest" value="Houten Kozijnen">
-         {{!-- CSRF Token --}}
-         {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
-         <div class="form-control">
-            <label class="label pb-1" for="name-kozijn"><span class="label-text text-base text-gray-700">Naam*</span></label>
-            <input type="text" id="name-kozijn" name="name" placeholder="Uw naam" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1" required />
+   <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Vragen of direct een offerte?</h2>
+   {{!-- Placeholder for success/error messages --}}
+   <div id="form-status-alert-houten-kozijnen" class="mb-4"></div>
+   {{!-- Simplified Form - Assume validation/submission via JS --}}
+   <form id="contact-form-houten-kozijnen" action="/contact" method="POST" class="space-y-5">
+      <input type="hidden" name="service_interest" value="Houten Kozijnen">
+      {{!-- CSRF Token --}}
+      {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
+      <div class="form-control">
+         <label class="label pb-1" for="name-houten-kozijnen"><span
+               class="label-text text-base text-gray-700">Naam*</span></label>
+         <div class="relative">
+            <input type="text" id="name-houten-kozijnen" name="name" placeholder="Uw naam"
+               class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
+               required />
+            <span id="name-houten-kozijnen-success-icon"
+               class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
          </div>
-          <div class="form-control">
-            <label class="label pb-1" for="email-kozijn"><span class="label-text text-base text-gray-700">Email*</span></label>
-            <input type="email" id="email-kozijn" name="email" placeholder="Uw emailadres" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1" required />
+         <div class="min-h-6 mt-1">
+            <span id="name-houten-kozijnen-error" class="text-error text-xs"></span>
          </div>
-         <div class="form-control">
-            <label class="label pb-1" for="phone-kozijn"><span class="label-text text-base text-gray-700">Telefoon</span></label>
-            <input type="tel" id="phone-kozijn" name="phone" placeholder="Uw telefoonnummer" class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 focus:border-warning focus:ring-warning focus:ring-1" />
+      </div>
+      <div class="form-control">
+         <label class="label pb-1" for="email-houten-kozijnen"><span
+               class="label-text text-base text-gray-700">Email*</span></label>
+         <div class="relative">
+            <input type="email" id="email-houten-kozijnen" name="email" placeholder="Uw emailadres"
+               class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 pr-10 focus:border-warning focus:ring-warning focus:ring-1"
+               required />
+            <span id="email-houten-kozijnen-success-icon"
+               class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
          </div>
-         <div class="form-control">
-            <label class="label pb-1" for="message-kozijn"><span class="label-text text-base text-gray-700">Uw vraag / projectomschrijving*</span></label>
-            <textarea id="message-kozijn" name="message" class="textarea textarea-bordered textarea-lg w-full bg-white placeholder:text-gray-400 min-h-[8rem] focus:border-warning focus:ring-warning focus:ring-1" placeholder="Beschrijf kort uw vraag of project..." required></textarea>
+         <div class="min-h-6 mt-1">
+            <span id="email-houten-kozijnen-error" class="text-error text-xs"></span>
          </div>
-        <button type="submit" class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold w-full md:w-auto px-8 border-none">
-            Verstuur aanvraag
-        </button>
-    </form>
-     <!-- Success Message -->
-     <div id="success-card-kozijnen" class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
-        <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-        <h3 class="text-xl font-semibold text-green-800">Aanvraag succesvol verzonden!</h3>
-        <p class="text-gray-700">Bedankt! Wij nemen z.s.m. contact met u op voor een offerte of antwoord op uw vraag.</p>
-    </div>
+      </div>
+      <div class="form-control">
+         <label class="label pb-1" for="phone-houten-kozijnen"><span
+               class="label-text text-base text-gray-700">Telefoon</span></label>
+         <div class="relative">
+            <input type="tel" id="phone-houten-kozijnen" name="phone" placeholder="Uw telefoonnummer"
+               class="input input-bordered input-lg w-full bg-white placeholder:text-gray-400 pr-10 focus:border-warning focus:ring-warning focus:ring-1" />
+            <span id="phone-houten-kozijnen-success-icon"
+               class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+         </div>
+         <div class="min-h-6 mt-1">
+            {{!-- No error message for optional field --}}
+         </div>
+      </div>
+      <div class="form-control">
+         <label class="label pb-1" for="message-houten-kozijnen"><span class="label-text text-base text-gray-700">Uw
+               vraag / projectomschrijving*</span></label>
+         <div class="relative">
+            <textarea id="message-houten-kozijnen" name="message"
+               class="textarea textarea-bordered textarea-lg w-full bg-white placeholder:text-gray-400 min-h-[8rem] pr-10 focus:border-warning focus:ring-warning focus:ring-1"
+               placeholder="Beschrijf kort uw vraag of project..." required></textarea>
+            <span id="message-houten-kozijnen-success-icon" class="absolute right-4 top-6"></span>
+         </div>
+         <div class="min-h-6 mt-1">
+            <span id="message-houten-kozijnen-error" class="text-error text-xs"></span>
+         </div>
+      </div>
+      <button type="submit"
+         class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold w-full md:w-auto px-8 border-none">
+         Verstuur aanvraag
+      </button>
+   </form>
+   <!-- Success Message -->
+   <div id="success-card-houten-kozijnen"
+      class="hidden space-y-4 text-center p-6 mt-6 bg-green-50 rounded-lg border border-success">
+      <svg xmlns="http://www.w3.org/2000/svg" class="stroke-success shrink-0 h-12 w-12 mx-auto" fill="none"
+         viewBox="0 0 24 24">
+         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+      <h3 class="text-xl font-semibold text-green-800">Aanvraag succesvol verzonden!</h3>
+      <p class="text-gray-700">Bedankt! Wij nemen z.s.m. contact met u op voor een offerte of antwoord op uw vraag.</p>
+      <button id="send-another-message-houten-kozijnen" type="button" class="btn btn-outline btn-success btn-sm mt-4">
+         Nog een bericht versturen
+      </button>
+   </div>
 </div>

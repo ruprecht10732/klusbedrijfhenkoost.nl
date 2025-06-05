@@ -12,7 +12,6 @@ module.exports = {
   // Entry point for CSS processing
   entry: {
     main: './src/input.css',
-    contactForm: './src/js/contact-form.js',
     navbar: './public/js/navbar.js',
     footer: './public/js/footer.js',
   },
