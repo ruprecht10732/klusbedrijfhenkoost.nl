@@ -144,6 +144,24 @@ const handlebars = exphbs.create({
 
       return new Handlebars.SafeString(pictureHtml);
     },
+    // Helper to generate a range of numbers
+    range: function (start, end) {
+      let arr = [];
+      let s = 0;
+      let e;
+
+      if (end === undefined) {
+        e = start;
+      } else {
+        s = start;
+        e = end;
+      }
+
+      for (let i = s; i < e; ++i) {
+        arr.push(i);
+      }
+      return arr;
+    },
   },
 });
 
