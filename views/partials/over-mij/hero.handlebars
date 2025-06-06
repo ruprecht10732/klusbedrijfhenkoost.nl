@@ -1,53 +1,107 @@
 <!-- Hero Section -->
 <section
-    class="hero-about relative pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-br from-white via-gray-50 to-warning/10 bg-grid-pattern"
+    class="hero-about relative pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-br from-white via-gray-50 to-orange-50/30 overflow-hidden"
     aria-label="Over Klusbedrijf Henk Oost Introductie">
+
+    <!-- Background decorations -->
+    <div class="absolute inset-0 bg-gradient-to-r from-[#F87516]/5 via-transparent to-[#F87516]/5 opacity-50"></div>
+    <div
+        class="absolute top-10 right-10 w-72 h-72 bg-gradient-to-br from-[#F87516]/10 to-orange-300/10 rounded-full blur-3xl">
+    </div>
+    <div
+        class="absolute bottom-10 left-10 w-96 h-96 bg-gradient-to-tr from-orange-200/20 to-[#F87516]/10 rounded-full blur-3xl">
+    </div>
+
     <div class="container mx-auto px-4 sm:px-6 relative z-10 text-center">
         <!-- Badge -->
         <span
-            class="inline-block bg-[#F87516] text-black text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+            class="inline-block bg-gradient-to-r from-[#F87516] to-orange-500 text-white text-xs font-semibold uppercase tracking-wider px-4 py-2 rounded-full mb-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/30 transition-all duration-300 transform hover:scale-105"
+            data-aos="fade-up" data-aos-delay="100">
             Uw Project, Mijn Expertise
         </span>
-        <!-- Main Heading -->
-        <h1
-            class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight text-black max-w-4xl mx-auto">
-            Over Henk Oost: Ervaring & Vakmanschap | Klusbedrijf Henk Oost
-        </h1>
-        <!-- Subtitle -->
-        <p class="mt-6 text-lg md:text-xl font-medium text-gray-700 max-w-3xl mx-auto">
-            Als uw zelfstandige <a href="/diensten/maatwerk-timmerwerk"
-                class="text-orange-500 hover:underline">timmerman</a> in de <a href="/werkgebied"
-                class="text-orange-500 hover:underline">Kop van Noord-Holland</a>, sta ik klaar voor al uw <a
-                href="/diensten" class="text-orange-500 hover:underline">timmer-</a>, <a
-                href="/diensten/maatwerk-timmerwerk" class="text-orange-500 hover:underline">maat-</a> en
-            <a href="/diensten/onderhoud-reparatie" class="text-orange-500 hover:underline">onderhoudswerk</a>. Met meer
-            dan 20 jaar ervaring luister ik naar uw wensen, denk ik met u mee en zorg ik voor
-            een resultaat dat perfect aansluit bij uw stijl en budget. Neem vandaag nog <a href="/contact"
-                class="text-orange-500 hover:underline">contact op</a> om uw project te
-            starten.
-        </p>
 
-        <!-- Feature Tags (Aligned with styling.md) -->
-        <div class="flex flex-wrap justify-center gap-3 mt-8 animate-fade-in-delay-2">
-            <div class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow">
-                <i class="fas fa-medal w-4 h-4 text-[#F87516]"></i>
-                <span class="text-xs font-bold uppercase tracking-wider text-gray-900"><a href="/over-mij"
-                        class="hover:underline">20+ jaar ervaring</a></span>
+        <!-- Main Heading -->
+        <h1 class="text-4xl md:text-5xl xl:text-6xl font-black tracking-tight leading-tight text-gray-900 max-w-5xl mx-auto mb-8"
+            data-aos="fade-up" data-aos-delay="200">
+            Over <span class="text-[#F87516]">Henk Oost</span>:
+            <br class="hidden sm:block">
+            Ervaring & <span class="relative">
+                Vakmanschap
+                <div
+                    class="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-[#F87516] to-orange-500 rounded-full transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500">
+                </div>
+            </span>
+        </h1>
+
+        <!-- Subtitle -->
+        <div class="max-w-4xl mx-auto mb-12" data-aos="fade-up" data-aos-delay="300">
+            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed mb-6">
+                Als uw zelfstandige <a href="/diensten/maatwerk-timmerwerk"
+                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">timmerman</a>
+                in de <a href="/werkgebied"
+                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">Kop
+                    van Noord-Holland</a>, sta ik klaar voor al uw <a href="/diensten"
+                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">timmer-</a>,
+                <a href="/diensten/maatwerk-timmerwerk"
+                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">maat-</a>
+                en
+                <a href="/diensten/onderhoud-reparatie"
+                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">onderhoudswerk</a>.
+            </p>
+            <p class="text-base md:text-lg text-gray-600 leading-relaxed">
+                Met meer dan 20 jaar ervaring luister ik naar uw wensen, denk ik met u mee en zorg ik voor
+                een resultaat dat perfect aansluit bij uw stijl en budget. Neem vandaag nog <a href="/contact"
+                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">contact
+                    op</a> om uw project te
+                starten.
+            </p>
+        </div>
+
+        <!-- Feature Tags -->
+        <div class="flex flex-wrap justify-center gap-4 mt-12" data-aos="fade-up" data-aos-delay="400">
+            <div
+                class="feature-tag group flex items-center gap-3 rounded-full bg-white/80 backdrop-blur-sm border border-gray-100 py-3 px-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/20 transition-all duration-300 hover:scale-105 hover:-translate-y-1">
+                <span
+                    class="flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-[#F87516] to-orange-500 text-white shadow-md group-hover:shadow-lg group-hover:scale-110 transition-all duration-300">
+                    <i class="fas fa-medal text-sm"></i>
+                </span>
+                <span
+                    class="text-sm font-bold uppercase tracking-wider text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                    <a href="/over-mij" class="hover:underline">20+ jaar ervaring</a>
+                </span>
             </div>
-            <div class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow">
-                <i class="fas fa-star w-4 h-4 text-[#F87516]"></i>
-                <span class="text-xs font-bold uppercase tracking-wider text-gray-900"><a href="/over-mij"
-                        class="hover:underline">Vakmanschap</a></span>
+            <div
+                class="feature-tag group flex items-center gap-3 rounded-full bg-white/80 backdrop-blur-sm border border-gray-100 py-3 px-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/20 transition-all duration-300 hover:scale-105 hover:-translate-y-1">
+                <span
+                    class="flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-[#F87516] to-orange-500 text-white shadow-md group-hover:shadow-lg group-hover:scale-110 transition-all duration-300">
+                    <i class="fas fa-star text-sm"></i>
+                </span>
+                <span
+                    class="text-sm font-bold uppercase tracking-wider text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                    <a href="/over-mij" class="hover:underline">Vakmanschap</a>
+                </span>
             </div>
-            <div class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow">
-                <i class="fas fa-shield-alt w-4 h-4 text-[#F87516]"></i>
-                <span class="text-xs font-bold uppercase tracking-wider text-gray-900"><a href="/over-mij"
-                        class="hover:underline">Betrouwbaar</a></span>
+            <div
+                class="feature-tag group flex items-center gap-3 rounded-full bg-white/80 backdrop-blur-sm border border-gray-100 py-3 px-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/20 transition-all duration-300 hover:scale-105 hover:-translate-y-1">
+                <span
+                    class="flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-[#F87516] to-orange-500 text-white shadow-md group-hover:shadow-lg group-hover:scale-110 transition-all duration-300">
+                    <i class="fas fa-shield-alt text-sm"></i>
+                </span>
+                <span
+                    class="text-sm font-bold uppercase tracking-wider text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                    <a href="/over-mij" class="hover:underline">Betrouwbaar</a>
+                </span>
             </div>
-            <div class="feature-tag flex items-center gap-2 rounded-full bg-white/80 backdrop-blur-sm py-2 px-4 shadow">
-                <i class="fas fa-award w-4 h-4 text-[#F87516]"></i>
-                <span class="text-xs font-bold uppercase tracking-wider text-gray-900"><a href="/over-mij"
-                        class="hover:underline">Garantie</a></span>
+            <div
+                class="feature-tag group flex items-center gap-3 rounded-full bg-white/80 backdrop-blur-sm border border-gray-100 py-3 px-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/20 transition-all duration-300 hover:scale-105 hover:-translate-y-1">
+                <span
+                    class="flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-[#F87516] to-orange-500 text-white shadow-md group-hover:shadow-lg group-hover:scale-110 transition-all duration-300">
+                    <i class="fas fa-award text-sm"></i>
+                </span>
+                <span
+                    class="text-sm font-bold uppercase tracking-wider text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                    <a href="/over-mij" class="hover:underline">Garantie</a>
+                </span>
             </div>
         </div>
     </div>
