@@ -1,46 +1,186 @@
-<section
-  class="hero-service-detail relative pt-24 pb-20 md:pt-32 md:pb-28 bg-gradient-to-br from-white via-gray-50 to-warning/10">
-  <div class="container mx-auto px-4 sm:px-6 relative z-10">
-    <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+<section class="hero-service-detail relative pt-32 pb-28 md:pt-40 md:pb-36 lg:pt-44 lg:pb-40 overflow-hidden"
+  aria-labelledby="hero-title">
+  <!-- Background Video -->
+  <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0" aria-hidden="true">
+    <source src="/images/dueren_puien_hero_bg.mp4" type="video/mp4">
+  </video>
+
+  <!-- Gradient Overlay -->
+  <div class="absolute inset-0 bg-gradient-to-b from-black/30 via-black/50 to-black/60 z-0"></div>
+
+  <!-- Animated Background Elements -->
+  <div class="absolute inset-0 z-0">
+    <div class="absolute top-1/4 left-1/4 w-32 h-32 bg-orange-500/10 rounded-full blur-3xl animate-pulse"></div>
+    <div
+      class="absolute bottom-1/3 right-1/4 w-24 h-24 bg-orange-400/10 rounded-full blur-2xl animate-pulse delay-1000">
+    </div>
+  </div>
+
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="flex justify-center">
       <!-- Content -->
-      <div class="lg:w-1/2 text-center lg:text-left">
+      <div class="w-full max-w-5xl text-center">
+        <!-- Badge -->
+        <div
+          class="inline-flex items-center px-4 py-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full text-white/80 text-sm font-medium mb-8 animate-fade-in-up">
+          <span class="w-2 h-2 bg-orange-400 rounded-full mr-2 animate-pulse"></span>
+          Specialist in maatwerk deuren & puien
+        </div>
+
         <!-- Main Heading -->
-        <h1 class="text-4xl md:text-6xl font-black tracking-tight leading-tight text-black">
-          Houten Deuren & Schuifpuien op Maat | Klusbedrijf Henk Oost
+        <h1 id="hero-title"
+          class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.05] text-white mb-8 animate-fade-in-up delay-200">
+          <span class="block mb-2">Houten Deuren &</span>
+          <span
+            class="block text-transparent bg-clip-text bg-gradient-to-r from-orange-300 via-orange-400 to-orange-500 animate-gradient-x">
+            Schuifpuien op Maat
+          </span>
+          <span class="block text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-slate-200/90 mt-6">
+            Klusbedrijf Henk Oost
+          </span>
         </h1>
+
         <!-- Subtitle -->
-        <p class="mt-6 text-lg md:text-xl font-medium text-gray-700">
-          Verhoog de uitstraling en veiligheid van uw woning met vakkundig geplaatste
-          <a href="/diensten/deuren-puien" class="text-orange-500 hover:underline">binnen- en buitendeuren</a> en <a
-            href="/diensten/deuren-puien" class="text-orange-500 hover:underline">schuifpuien</a>. <a
-            href="/diensten/maatwerk-timmerwerk" class="text-orange-500 hover:underline">Maatwerk</a> door Klusbedrijf
-          Henk Oost.
-        </p>
-        <!-- CTA -->
-        <div class="mt-10 flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+        <div class="animate-fade-in-up delay-400">
+          <p
+            class="text-lg sm:text-xl md:text-2xl font-medium text-slate-200/90 leading-relaxed max-w-4xl mx-auto mb-4">
+            Verhoog de uitstraling en veiligheid van uw woning met vakkundig geplaatste
+            <a href="/diensten/deuren-puien"
+              class="text-orange-300 hover:text-orange-200 underline decoration-2 underline-offset-4 decoration-orange-400/50 hover:decoration-orange-300 transition-all duration-300 font-semibold">
+              binnen- en buitendeuren
+            </a> en
+            <a href="/diensten/deuren-puien"
+              class="text-orange-300 hover:text-orange-200 underline decoration-2 underline-offset-4 decoration-orange-400/50 hover:decoration-orange-300 transition-all duration-300 font-semibold">
+              schuifpuien
+            </a>.
+          </p>
+          <p class="text-base sm:text-lg text-slate-300/80 max-w-3xl mx-auto">
+            <a href="/diensten/maatwerk-timmerwerk"
+              class="text-orange-300 hover:text-orange-200 underline decoration-2 underline-offset-4 decoration-orange-400/50 hover:decoration-orange-300 transition-all duration-300 font-semibold">
+              Maatwerk
+            </a>
+            en vakmanschap door Klusbedrijf Henk Oost - Uw partner voor duurzame oplossingen.
+          </p>
+        </div>
+
+        <!-- Key Features -->
+        <div class="flex flex-wrap justify-center gap-6 mt-10 mb-12 animate-fade-in-up delay-600">
+          <div class="flex items-center text-slate-200/80 text-sm font-medium">
+            <svg class="w-5 h-5 text-orange-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                clip-rule="evenodd" />
+            </svg>
+            25+ jaar ervaring
+          </div>
+          <div class="flex items-center text-slate-200/80 text-sm font-medium">
+            <svg class="w-5 h-5 text-orange-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                clip-rule="evenodd" />
+            </svg>
+            Maatwerk garantie
+          </div>
+          <div class="flex items-center text-slate-200/80 text-sm font-medium">
+            <svg class="w-5 h-5 text-orange-400 mr-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                clip-rule="evenodd" />
+            </svg>
+            Gratis advies
+          </div>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in-up delay-800">
           <a href="/offerte-aanvragen"
-            class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
-            Direct offerte aanvragen
+            class="group relative inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white rounded-2xl font-bold text-lg shadow-2xl hover:shadow-orange-500/25 transform hover:-translate-y-1 hover:scale-105 transition-all duration-300 gap-3 overflow-hidden"
+            aria-label="Direct een offerte aanvragen">
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 -skew-x-12 translate-x-full group-hover:translate-x-0 transition-transform duration-700">
+            </div>
+            <span class="relative">Direct offerte aanvragen</span>
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
-              stroke="currentColor" class="w-6 h-6">
+              stroke="currentColor"
+              class="w-6 h-6 group-hover:translate-x-1 transition-transform duration-300 relative">
               <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
             </svg>
           </a>
-          <a href="#service-details" class="btn btn-lg btn-ghost text-gray-700 hover:bg-gray-100 font-semibold text-lg">
-            Meer informatie over deuren en puien
+
+          <a href="#service-details"
+            class="group inline-flex items-center justify-center px-10 py-5 bg-white/90 backdrop-blur-sm border-2 border-white/30 text-slate-700 hover:bg-white hover:border-orange-300 hover:text-orange-600 hover:shadow-xl rounded-2xl font-semibold text-lg transition-all duration-300 hover:-translate-y-0.5"
+            aria-label="Meer informatie over onze diensten">
+            <span>Meer informatie</span>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+              stroke="currentColor" class="w-5 h-5 ml-3 group-hover:translate-y-1 transition-transform duration-300">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+            </svg>
           </a>
-        </div>
-      </div>
-      <!-- Image -->
-      <div class="lg:w-1/2">
-        <div class="relative aspect-square max-w-xl mx-auto lg:mr-0">
-          <img src="/images/doors.png" alt="Stijlvolle houten deuren en puien"
-            class="w-full h-full object-cover rounded-2xl shadow-xl border border-gray-200" loading="eager" />
-          <!-- Optional overlay element -->
-          <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-[#F87516]/20 rounded-full blur-xl hidden lg:block"></div>
-          <div class="absolute -top-4 -left-4 w-32 h-32 bg-gray-200/30 rounded-lg blur-lg hidden lg:block"></div>
         </div>
       </div>
     </div>
   </div>
+
+  <!-- Scroll Indicator -->
+  <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+    <div class="w-6 h-10 border-2 border-white/40 rounded-full flex justify-center">
+      <div class="w-1 h-3 bg-white/60 rounded-full mt-2 animate-pulse"></div>
+    </div>
+  </div>
 </section>
+
+<style>
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes gradient-x {
+
+    0%,
+    100% {
+      background-size: 200% 200%;
+      background-position: left center;
+    }
+
+    50% {
+      background-size: 200% 200%;
+      background-position: right center;
+    }
+  }
+
+  .animate-fade-in-up {
+    animation: fade-in-up 0.8s ease-out forwards;
+  }
+
+  .animate-gradient-x {
+    animation: gradient-x 3s ease infinite;
+  }
+
+  .delay-200 {
+    animation-delay: 0.2s;
+  }
+
+  .delay-400 {
+    animation-delay: 0.4s;
+  }
+
+  .delay-600 {
+    animation-delay: 0.6s;
+  }
+
+  .delay-800 {
+    animation-delay: 0.8s;
+  }
+
+  .delay-1000 {
+    animation-delay: 1s;
+  }
+</style>
