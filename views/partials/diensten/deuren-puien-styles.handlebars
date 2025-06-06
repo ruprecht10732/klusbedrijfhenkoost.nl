@@ -1,92 +1,184 @@
-<section id="types-styles" class="py-16 md:py-24 bg-white">
+<section id="types-styles" class="py-16 md:py-24 bg-gradient-to-b from-gray-50 to-white">
   <div class="container mx-auto px-4 sm:px-6">
-    <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
-      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+    <!-- Header -->
+    <div class="text-center mb-16 max-w-4xl mx-auto">
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
         Stijlen en materialen
       </h2>
-      <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed">
-        Kies de perfecte stijl en materiaal die past bij het karakter van uw
-        woning.
+      <p class="text-lg md:text-xl text-gray-700 leading-relaxed mb-8">
+        Kies de perfecte stijl en materiaal die past bij het karakter van uw woning.
+        Van klassiek tot modern, van massief hout tot duurzaam aluminium.
       </p>
     </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-      <!-- Style Example 1 -->
-      <a href="/diensten/deuren-puien"
-        class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-        <img src="/images/klassiek.png" alt="Voorbeeld van een klassieke houten deur met traditionele panelen"
-          class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" />
-        <div class="p-4 bg-white">
-          <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Klassieke stijl</h3>
-          <p class="text-sm text-gray-600 mt-1">Tijdloze uitstraling met
-            traditionele details en panelen.</p>
-        </div>
-      </a>
 
-      <!-- Style Example 2 -->
-      <a href="/diensten/deuren-puien"
-        class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-        <img src="/images/modern.png" alt="Voorbeeld van een moderne deur met strakke lijnen"
-          class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" />
-        <div class="p-4 bg-white">
-          <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Moderne stijl</h3>
-          <p class="text-sm text-gray-600 mt-1">Strakke lijnen en
-            minimalistische vormgeving voor een hedendaagse look.</p>
-        </div>
-      </a>
+    <!-- Styles Section -->
+    <div class="mb-16">
+      <div class="flex items-center justify-center mb-8">
+        <div class="h-px bg-gradient-to-r from-transparent via-orange-300 to-transparent flex-1"></div>
+        <h3 class="text-2xl font-semibold text-gray-800 px-6 bg-white">Stijlen</h3>
+        <div class="h-px bg-gradient-to-r from-transparent via-orange-300 to-transparent flex-1"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Style Example 1 -->
+        <article
+          class="group relative bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 hover:shadow-xl hover:border-orange-200 transition-all duration-500 transform hover:-translate-y-1">
+          <div class="absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-medium z-10">
+            Stijl
+          </div>
+          <div class="overflow-hidden">
+            <img src="/images/klassiek.png" alt="Klassieke houten deur met traditionele panelen en tijdloze uitstraling"
+              class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-orange-600 transition-colors">
+              Klassieke stijl
+            </h4>
+            <p class="text-gray-600 leading-relaxed">
+              Tijdloze uitstraling met traditionele details en panelen. Perfect voor karakteristieke woningen.
+            </p>
+          </div>
+          <a href="/diensten/deuren-puien" class="absolute inset-0"
+            aria-label="Meer informatie over klassieke stijl deuren"></a>
+        </article>
 
-      <!-- Style Example 3 -->
-      <a href="/diensten/deuren-puien"
-        class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-        <img src="/images/schuifpui.png" alt="Voorbeeld van een elegante schuifpui voor maximaal lichtinval"
-          class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" />
-        <div class="p-4 bg-white">
-          <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Schuifpuien</h3>
-          <p class="text-sm text-gray-600 mt-1">Maximaal licht en ruimtegevoel
-            met elegante schuifsystemen.</p>
-        </div>
-      </a>
+        <!-- Style Example 2 -->
+        <article
+          class="group relative bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 hover:shadow-xl hover:border-orange-200 transition-all duration-500 transform hover:-translate-y-1">
+          <div class="absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-medium z-10">
+            Stijl
+          </div>
+          <div class="overflow-hidden">
+            <img src="/images/modern.png" alt="Moderne deur met strakke lijnen en minimalistische vormgeving"
+              class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-orange-600 transition-colors">
+              Moderne stijl
+            </h4>
+            <p class="text-gray-600 leading-relaxed">
+              Strakke lijnen en minimalistische vormgeving voor een hedendaagse look die bij elke woning past.
+            </p>
+          </div>
+          <a href="/diensten/deuren-puien" class="absolute inset-0"
+            aria-label="Meer informatie over moderne stijl deuren"></a>
+        </article>
 
-      <!-- Material Example 1 -->
-      <a href="/diensten/deuren-puien"
-        class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-        <img src="/images/massief.png" alt="Voorbeeld van een deur gemaakt van massief hout"
-          class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" />
-        <div class="p-4 bg-white">
-          <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Massief hout</h3>
-          <p class="text-sm text-gray-600 mt-1">Natuurlijke uitstraling en goede
-            isolatie. Diverse houtsoorten beschikbaar.</p>
-        </div>
-      </a>
-
-      <!-- Material Example 2 -->
-      <a href="/contact"
-        class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-        <img src="/images/aluminium.png" alt="Voorbeeld van een duurzame aluminium deur in een modern design"
-          class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" />
-        <div class="p-4 bg-white">
-          <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Aluminium</h3>
-          <p class="text-sm text-gray-600 mt-1">Duurzaam, onderhoudsarm en
-            geschikt voor moderne designs. Neem contact op voor mogelijkheden.</p>
-        </div>
-      </a>
-
-      <!-- Material Example 3 -->
-      <a href="/diensten/deuren-puien"
-        class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-        <img src="/images/combinatie.png"
-          alt="Voorbeeld van een deur met een combinatie van materialen, zoals hout en glas"
-          class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" />
-        <div class="p-4 bg-white">
-          <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Combinatie materialen</h3>
-          <p class="text-sm text-gray-600 mt-1">Het beste van beide werelden:
-            hout met aluminium of glas met hout.</p>
-        </div>
-      </a>
+        <!-- Style Example 3 -->
+        <article
+          class="group relative bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 hover:shadow-xl hover:border-orange-200 transition-all duration-500 transform hover:-translate-y-1">
+          <div class="absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded-full text-xs font-medium z-10">
+            Stijl
+          </div>
+          <div class="overflow-hidden">
+            <img src="/images/schuifpui.png" alt="Elegante schuifpui voor maximaal lichtinval en ruimtegevoel"
+              class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-orange-600 transition-colors">
+              Schuifpuien
+            </h4>
+            <p class="text-gray-600 leading-relaxed">
+              Maximaal licht en ruimtegevoel met elegante schuifsystemen. Ideaal voor tuindeuren.
+            </p>
+          </div>
+          <a href="/diensten/deuren-puien" class="absolute inset-0" aria-label="Meer informatie over schuifpuien"></a>
+        </article>
+      </div>
     </div>
-    <div class="text-center mt-12 md:mt-16">
+
+    <!-- Materials Section -->
+    <div class="mb-16">
+      <div class="flex items-center justify-center mb-8">
+        <div class="h-px bg-gradient-to-r from-transparent via-blue-300 to-transparent flex-1"></div>
+        <h3 class="text-2xl font-semibold text-gray-800 px-6 bg-white">Materialen</h3>
+        <div class="h-px bg-gradient-to-r from-transparent via-blue-300 to-transparent flex-1"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Material Example 1 -->
+        <article
+          class="group relative bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 hover:shadow-xl hover:border-blue-200 transition-all duration-500 transform hover:-translate-y-1">
+          <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-xs font-medium z-10">
+            Materiaal
+          </div>
+          <div class="overflow-hidden">
+            <img src="/images/massief.png" alt="Deur van massief hout met natuurlijke uitstraling en goede isolatie"
+              class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
+              Massief hout
+            </h4>
+            <p class="text-gray-600 leading-relaxed">
+              Natuurlijke uitstraling en uitstekende isolatie. Diverse houtsoorten beschikbaar.
+            </p>
+          </div>
+          <a href="/diensten/deuren-puien" class="absolute inset-0"
+            aria-label="Meer informatie over massief houten deuren"></a>
+        </article>
+
+        <!-- Material Example 2 -->
+        <article
+          class="group relative bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 hover:shadow-xl hover:border-blue-200 transition-all duration-500 transform hover:-translate-y-1">
+          <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-xs font-medium z-10">
+            Materiaal
+          </div>
+          <div class="overflow-hidden">
+            <img src="/images/aluminium.png" alt="Duurzame aluminium deur in modern design, onderhoudsarm en veelzijdig"
+              class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
+              Aluminium
+            </h4>
+            <p class="text-gray-600 leading-relaxed">
+              Duurzaam, onderhoudsarm en geschikt voor moderne designs. Neem contact op voor mogelijkheden.
+            </p>
+            <div class="mt-3 inline-flex items-center text-sm text-blue-600 font-medium">
+              Contact opnemen
+              <svg class="ml-1 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+              </svg>
+            </div>
+          </div>
+          <a href="/contact" class="absolute inset-0" aria-label="Contact opnemen voor aluminium deuren"></a>
+        </article>
+
+        <!-- Material Example 3 -->
+        <article
+          class="group relative bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100 hover:shadow-xl hover:border-blue-200 transition-all duration-500 transform hover:-translate-y-1">
+          <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-xs font-medium z-10">
+            Materiaal
+          </div>
+          <div class="overflow-hidden">
+            <img src="/images/combinatie.png"
+              alt="Deur met combinatie van materialen zoals hout en glas voor optimale functionaliteit"
+              class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+          </div>
+          <div class="p-6">
+            <h4 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
+              Combinatie materialen
+            </h4>
+            <p class="text-gray-600 leading-relaxed">
+              Het beste van beide werelden: hout met aluminium of glas met hout voor optimale functionaliteit.
+            </p>
+          </div>
+          <a href="/diensten/deuren-puien" class="absolute inset-0"
+            aria-label="Meer informatie over deuren met combinatie materialen"></a>
+        </article>
+      </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="text-center bg-gradient-to-r from-orange-50 to-blue-50 rounded-2xl p-8 md:p-12">
+      <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+        Klaar voor uw ideale deur of pui?
+      </h3>
+      <p class="text-gray-600 mb-8 max-w-2xl mx-auto">
+        Onze specialisten helpen u graag bij het kiezen van de perfecte combinatie van stijl en materiaal.
+      </p>
       <a href="/offerte-aanvragen"
-        class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
-        Vraag een offerte aan voor uw ideale deur of pui
+        class="inline-flex items-center gap-3 bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-semibold text-lg px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+        <span>Vraag een offerte aan</span>
         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"
           stroke-width="2">
           <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
