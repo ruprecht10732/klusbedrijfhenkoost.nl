@@ -1,23 +1,17 @@
-/**
- * Basic HTML escaping function.
- * Replaces &, <, >, ", ' with their HTML entities.
- * @param {string} str The string to escape.
- * @returns {string} The escaped string.
- */
+// utils/sanitizeUtils.js
 function escapeHTML(str) {
   if (typeof str !== 'string') {
-    return str; // Return non-strings as is
+    return str;
   }
-  return str.replace(/[&<>"']/g, function(match) {
-    switch (match) {
-      case '&': return '&';
-      case '<': return '<';
-      case '>': return '>';
-      case '"': return '"';
-      case "'": return "'"; // Use double quotes for the return string
-      default: return match;
-    }
-  });
+  // This is the correct mapping to prevent XSS
+  const escape = {
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  };
+  return str.replace(/[&<>"']/g, (match) => escape[match]);
 }
 
 module.exports = { escapeHTML };

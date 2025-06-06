@@ -11,9 +11,8 @@ module.exports = {
   mode: isProduction ? 'production' : 'development',
   // Entry point for CSS processing
   entry: {
-    main: './src/input.css',
-    navbar: './public/js/navbar.js',
-    footer: './public/js/footer.js',
+    main: './src/input.css', // Existing CSS entry point
+    app: './src/app.js',   // New single JS entry point
   },
   output: {
     path: path.resolve(__dirname, 'dist'),
