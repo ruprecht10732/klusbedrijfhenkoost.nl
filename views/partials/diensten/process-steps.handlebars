@@ -1,100 +1,135 @@
 <!-- ============================================ -->
 <!--             Process Steps Section            -->
 <!-- ============================================ -->
-<section id="process-steps" class="py-16 md:py-24 bg-base-100">
-    <div class="container mx-auto px-4 sm:px-6 flex flex-col lg:flex-row items-start gap-12 lg:gap-16">
+<section id="process-steps"
+    class="py-16 md:py-24 bg-gradient-to-br from-gray-50 via-white to-gray-50/50 relative overflow-hidden">
+    <!-- Background decoration -->
+    <div class="absolute inset-0 bg-gradient-to-r from-[#F87516]/5 via-transparent to-orange-400/5 opacity-50"></div>
+
+    <div class="container mx-auto px-4 sm:px-6 flex flex-col lg:flex-row items-start gap-12 lg:gap-20 relative z-10">
         <!-- Left Content (Sticky Column) -->
-        <div class="w-full lg:w-1/3 lg:sticky lg:top-28">
+        <div class="w-full lg:w-2/5 lg:sticky lg:top-28">
             <span
-                class="inline-block bg-[#F87516] text-black text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
-                Aanpak
+                class="inline-block bg-gradient-to-r from-[#F87516] to-orange-500 text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full mb-6 shadow-lg">
+                Werkwijze
             </span>
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-                Van eerste contact tot perfect resultaat
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+                Van eerste contact tot
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#F87516] to-orange-500">perfect
+                    resultaat</span>
             </h2>
-            <p class="text-lg md:text-xl font-medium text-gray-700 mb-10 leading-relaxed">
+            <p class="text-lg md:text-xl text-gray-600 mb-10 leading-relaxed">
                 Als zelfstandig vakman sta ik voor persoonlijke aandacht en transparante communicatie. Elk project wordt
                 met zorg en precisie uitgevoerd.
             </p>
             <a href="/contact"
-                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
-                Plan een afspraak voor uw project
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor" stroke-width="2">
+                class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-[#F87516] to-orange-500 hover:from-orange-600 hover:to-[#F87516] text-white font-bold rounded-xl shadow-lg hover:shadow-xl hover:shadow-[#F87516]/25 transition-all duration-500 hover:scale-105 group">
+                <span>Plan een afspraak voor uw project</span>
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5 ml-3 transition-transform duration-300 group-hover:translate-x-1" fill="none"
+                    viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
             </a>
         </div>
+
         <!-- Right Steps List -->
-        <div class="w-full lg:w-2/3">
-            <ul class="relative space-y-12">
-                <div class="absolute left-5 top-5 bottom-5 w-0.5 border-l-2 border-dashed border-gray-300 hidden sm:block"
+        <div class="w-full lg:w-3/5">
+            <ul class="relative space-y-8 md:space-y-12">
+                <!-- Enhanced timeline line -->
+                <div class="absolute left-6 top-8 bottom-8 w-0.5 bg-gradient-to-b from-[#F87516] via-orange-300 to-[#F87516] hidden sm:block rounded-full"
                     aria-hidden="true"></div>
+
                 <!-- Step 1 -->
-                <li class="relative flex items-start gap-6">
-                    <div
-                        class="relative z-10 flex-shrink-0 w-10 h-10 bg-[#F87516] rounded-full flex items-center justify-center shadow">
-                        <span class="text-black font-bold text-sm">01</span>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-semibold mb-2 text-gray-900">
-                            Persoonlijk adviesgesprek
-                        </h3>
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            Tijdens een vrijblijvend gesprek bespreek ik uw wensen, bekijk de situatie ter plaatse en
-                            adviseer over de beste oplossingen en materialen. U ontvangt een heldere, gedetailleerde <a
-                                href="/offerte-aanvragen" class="text-orange-500 hover:underline">offerte</a>.
-                        </p>
+                <li class="relative group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-start gap-6 md:gap-8">
+                        <div
+                            class="relative z-10 flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#F87516] to-orange-500 rounded-full flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                            <span class="text-white font-bold text-sm">01</span>
+                        </div>
+                        <div
+                            class="bg-white/80 backdrop-blur-sm border border-gray-100 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/10 transition-all duration-500 flex-1 group-hover:border-[#F87516]/30 group-hover:-translate-y-1">
+                            <h3
+                                class="text-xl md:text-2xl font-bold mb-3 text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                                Persoonlijk adviesgesprek
+                            </h3>
+                            <p class="text-base text-gray-600 leading-relaxed">
+                                Tijdens een vrijblijvend gesprek bespreek ik uw wensen, bekijk de situatie ter plaatse
+                                en
+                                adviseer over de beste oplossingen en materialen. U ontvangt een heldere, gedetailleerde
+                                <a href="/offerte-aanvragen"
+                                    class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">offerte</a>.
+                            </p>
+                        </div>
                     </div>
                 </li>
+
                 <!-- Step 2 -->
-                <li class="relative flex items-start gap-6">
-                    <div
-                        class="relative z-10 flex-shrink-0 w-10 h-10 bg-[#F87516] rounded-full flex items-center justify-center shadow">
-                        <span class="text-black font-bold text-sm">02</span>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-semibold mb-2 text-gray-900">
-                            Projectplanning
-                        </h3>
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            Na uw akkoord plan ik de werkzaamheden zorgvuldig in, bestel de benodigde materialen en tref
-                            alle voorbereidingen voor een vlotte uitvoering.
-                        </p>
+                <li class="relative group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-start gap-6 md:gap-8">
+                        <div
+                            class="relative z-10 flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#F87516] to-orange-500 rounded-full flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                            <span class="text-white font-bold text-sm">02</span>
+                        </div>
+                        <div
+                            class="bg-white/80 backdrop-blur-sm border border-gray-100 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/10 transition-all duration-500 flex-1 group-hover:border-[#F87516]/30 group-hover:-translate-y-1">
+                            <h3
+                                class="text-xl md:text-2xl font-bold mb-3 text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                                Projectplanning
+                            </h3>
+                            <p class="text-base text-gray-600 leading-relaxed">
+                                Na uw akkoord plan ik de werkzaamheden zorgvuldig in, bestel de benodigde materialen en
+                                tref
+                                alle voorbereidingen voor een vlotte uitvoering.
+                            </p>
+                        </div>
                     </div>
                 </li>
+
                 <!-- Step 3 -->
-                <li class="relative flex items-start gap-6">
-                    <div
-                        class="relative z-10 flex-shrink-0 w-10 h-10 bg-[#F87516] rounded-full flex items-center justify-center shadow">
-                        <span class="text-black font-bold text-sm">03</span>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-semibold mb-2 text-gray-900">
-                            Vakkundige uitvoering
-                        </h3>
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            Als <a href="/over-mij" class="text-orange-500 hover:underline">ervaren vakman</a> werk ik
-                            nauwkeurig en efficiënt aan uw project. U blijft steeds op de hoogte van de voortgang en
-                            kunt met al uw vragen bij mij terecht.
-                        </p>
+                <li class="relative group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-start gap-6 md:gap-8">
+                        <div
+                            class="relative z-10 flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#F87516] to-orange-500 rounded-full flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                            <span class="text-white font-bold text-sm">03</span>
+                        </div>
+                        <div
+                            class="bg-white/80 backdrop-blur-sm border border-gray-100 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/10 transition-all duration-500 flex-1 group-hover:border-[#F87516]/30 group-hover:-translate-y-1">
+                            <h3
+                                class="text-xl md:text-2xl font-bold mb-3 text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                                Vakkundige uitvoering
+                            </h3>
+                            <p class="text-base text-gray-600 leading-relaxed">
+                                Als <a href="/over-mij"
+                                    class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">ervaren
+                                    vakman</a> werk ik
+                                nauwkeurig en efficiënt aan uw project. U blijft steeds op de hoogte van de voortgang en
+                                kunt met al uw vragen bij mij terecht.
+                            </p>
+                        </div>
                     </div>
                 </li>
+
                 <!-- Step 4 -->
-                <li class="relative flex items-start gap-6">
-                    <div
-                        class="relative z-10 flex-shrink-0 w-10 h-10 bg-[#F87516] rounded-full flex items-center justify-center shadow">
-                        <span class="text-black font-bold text-sm">04</span>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-semibold mb-2 text-gray-900">
-                            Kwaliteitscontrole & garantie
-                        </h3>
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            Bij de oplevering inspecteren we samen het eindresultaat. Ik sta <a href="/over-mij"
-                                class="text-orange-500 hover:underline">garant voor kwaliteit</a> en bied persoonlijke
-                            nazorg. Uw tevredenheid staat voorop.
-                        </p>
+                <li class="relative group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="flex items-start gap-6 md:gap-8">
+                        <div
+                            class="relative z-10 flex-shrink-0 w-12 h-12 bg-gradient-to-br from-[#F87516] to-orange-500 rounded-full flex items-center justify-center shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                            <span class="text-white font-bold text-sm">04</span>
+                        </div>
+                        <div
+                            class="bg-white/80 backdrop-blur-sm border border-gray-100 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/10 transition-all duration-500 flex-1 group-hover:border-[#F87516]/30 group-hover:-translate-y-1">
+                            <h3
+                                class="text-xl md:text-2xl font-bold mb-3 text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                                Kwaliteitscontrole & garantie
+                            </h3>
+                            <p class="text-base text-gray-600 leading-relaxed">
+                                Bij de oplevering inspecteren we samen het eindresultaat. Ik sta <a href="/over-mij"
+                                    class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">garant
+                                    voor kwaliteit</a> en bied persoonlijke
+                                nazorg. Uw tevredenheid staat voorop.
+                            </p>
+                        </div>
                     </div>
                 </li>
             </ul>
