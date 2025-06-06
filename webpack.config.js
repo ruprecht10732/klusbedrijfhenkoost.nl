@@ -19,28 +19,31 @@ module.exports = {
     filename: isProduction ? 'js/[name].[contenthash].js' : 'js/[name].js',
     assetModuleFilename: 'images/[name].[contenthash][ext][query]',
     clean: true,
-  },
-  module: {
-    rules: [
-      {
-        test: /\.css$/i,
-        use: [
-          MiniCssExtractPlugin.loader,
-          'css-loader',
-          'postcss-loader',
-        ],
-      },
-      {
-        test: /\.(png|svg|jpg|jpeg|gif|webp)$/i,
-        type: 'asset/resource',
-      },
-      {
-        test: /\.(mp4|webm|ogg)$/i,
-        type: 'asset/resource',
-        generator: {
-          filename: 'videos/[name][ext]'
-        }
-      },
+  }, module: {
+    rules: [{
+      test: /\.js$/,
+      exclude: /node_modules/,
+      use: 'babel-loader'
+    },
+    {
+      test: /\.css$/i,
+      use: [
+        MiniCssExtractPlugin.loader,
+        'css-loader',
+        'postcss-loader',
+      ],
+    },
+    {
+      test: /\.(png|svg|jpg|jpeg|gif|webp)$/i,
+      type: 'asset/resource',
+    },
+    {
+      test: /\.(mp4|webm|ogg)$/i,
+      type: 'asset/resource',
+      generator: {
+        filename: 'videos/[name][ext]'
+      }
+    },
     ],
   },
   plugins: [

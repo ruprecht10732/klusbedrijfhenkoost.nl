@@ -20,13 +20,13 @@ class FormValidator {
         this.successCard = document.getElementById(config.successCardId);
         this.resetButton = document.getElementById(config.resetButtonId);
         this.submitEndpoint = config.submitEndpoint || '/contact';
-        
+
         this.fields = {};
         this.fieldConfigs = config.fields || {};
-        
+
         this.initialize();
     }
-    
+
     /**
      * Initialize the validator
      */
@@ -35,12 +35,12 @@ class FormValidator {
             console.error(`Form with ID "${this.config.formId}" not found.`);
             return;
         }
-        
+
         // Initialize fields and event listeners
         this.initializeFields();
         this.initializeEventListeners();
     }
-    
+
     /**
      * Initialize field objects from config
      */
@@ -48,12 +48,12 @@ class FormValidator {
         for (const fieldId in this.fieldConfigs) {
             const fieldConfig = this.fieldConfigs[fieldId];
             const element = document.getElementById(fieldId);
-            
+
             if (!element) {
                 console.warn(`Field with ID "${fieldId}" not found.`);
                 continue;
             }
-            
+
             this.fields[fieldId] = {
                 element,
                 errorElement: document.getElementById(fieldConfig.errorId),
@@ -62,19 +62,19 @@ class FormValidator {
                 validator: fieldConfig.validator || null,
                 valid: false
             };
-            
+
             // Add input event listener for real-time validation
             element.addEventListener('input', () => {
                 this.validateField(fieldId);
             });
-            
+
             // Also validate on blur for a better UX
             element.addEventListener('blur', () => {
                 this.validateField(fieldId);
             });
         }
     }
-    
+
     /**
      * Initialize form event listeners
      */
@@ -86,7 +86,7 @@ class FormValidator {
                 this.handleSubmit();
             });
         }
-        
+
         // Reset button
         if (this.resetButton) {
             this.resetButton.addEventListener('click', () => {
@@ -94,7 +94,7 @@ class FormValidator {
             });
         }
     }
-    
+
     /**
      * Validate a specific field
      * @param {string} fieldId - The ID of the field to validate
@@ -102,15 +102,15 @@ class FormValidator {
      */
     validateField(fieldId) {
         const field = this.fields[fieldId];
-        
+
         if (!field) {
             return false;
         }
-        
+
         const value = field.element.value.trim();
         let isValid = true;
         let errorMessage = '';
-        
+
         // Required validation
         if (field.required && value === '') {
             isValid = false;
@@ -122,16 +122,16 @@ class FormValidator {
             isValid = validationResult.valid;
             errorMessage = validationResult.message || '';
         }
-        
+
         // Update UI based on validation result
         this.updateFieldUI(field, isValid, errorMessage);
-        
+
         // Update field state
         field.valid = isValid;
-        
+
         return isValid;
     }
-    
+
     /**
      * Update field UI based on validation result
      * @param {Object} field - The field object
@@ -143,7 +143,7 @@ class FormValidator {
         if (field.errorElement) {
             field.errorElement.textContent = errorMessage;
         }
-        
+
         // Update success icon
         if (field.successIcon) {
             if (isValid && field.element.value.trim() !== '') {
@@ -154,7 +154,7 @@ class FormValidator {
                 field.successIcon.classList.add('hidden');
             }
         }
-        
+
         // Apply validation classes to the input
         if (isValid) {
             field.element.classList.remove('input-error');
@@ -166,24 +166,24 @@ class FormValidator {
             field.element.classList.remove('border-success');
         }
     }
-    
+
     /**
      * Validate all fields
      * @returns {boolean} - Whether all fields are valid
      */
     validateAllFields() {
         let allValid = true;
-        
+
         for (const fieldId in this.fields) {
             const isValid = this.validateField(fieldId);
             if (!isValid) {
                 allValid = false;
             }
         }
-        
+
         return allValid;
     }
-    
+
     /**
      * Handle form submission
      */
@@ -192,29 +192,29 @@ class FormValidator {
         if (this.statusAlert) {
             this.statusAlert.innerHTML = '';
         }
-        
+
         // Validate all fields
         const isValid = this.validateAllFields();
-        
+
         if (!isValid) {
             // Show general error alert
             this.showAlert('error', 'Controleer de invoervelden en probeer het opnieuw.');
             return;
         }
-        
+
         // Show loading state
         this.showLoadingState(true);
-        
+
         // Submit form
         this.submitForm();
     }
-    
+
     /**
      * Submit the form via AJAX
      */
     submitForm() {
         const formData = new FormData(this.form);
-        
+
         fetch(this.submitEndpoint, {
             method: 'POST',
             headers: {
@@ -223,42 +223,42 @@ class FormValidator {
             },
             body: new URLSearchParams(formData).toString()
         })
-        .then(response => {
-            // Check if the response is JSON before trying to parse it
-            const contentType = response.headers.get('content-type');
-            if (contentType && contentType.includes('application/json')) {
-                return response.json();
-            } else {
-                // For non-JSON responses (like HTML), create a simple result object
-                return {
-                    success: response.ok,
-                    message: response.ok ? 'Bericht succesvol verzonden!' : 'Er is een fout opgetreden.'
-                };
-            }
-        })
-        .then(data => {
-            this.showLoadingState(false);
-            
-            if (data.success) {
-                this.showSuccessState();
-            } else {
-                this.showAlert('error', data.message || 'Er is een fout opgetreden bij het verzenden van het formulier.');
-            }
-        })
-        .catch(error => {
-            this.showLoadingState(false);
-            this.showAlert('error', 'Er is een fout opgetreden bij het verzenden van het formulier.');
-            console.error('Form submission error:', error);
-        });
+            .then(response => {
+                // Check if the response is JSON before trying to parse it
+                const contentType = response.headers.get('content-type');
+                if (contentType && contentType.includes('application/json')) {
+                    return response.json();
+                } else {
+                    // For non-JSON responses (like HTML), create a simple result object
+                    return {
+                        success: response.ok,
+                        message: response.ok ? 'Bericht succesvol verzonden!' : 'Er is een fout opgetreden.'
+                    };
+                }
+            })
+            .then(data => {
+                this.showLoadingState(false);
+
+                if (data.success) {
+                    this.showSuccessState();
+                } else {
+                    this.showAlert('error', data.message || 'Er is een fout opgetreden bij het verzenden van het formulier.');
+                }
+            })
+            .catch(error => {
+                this.showLoadingState(false);
+                this.showAlert('error', 'Er is een fout opgetreden bij het verzenden van het formulier.');
+                console.error('Form submission error:', error);
+            });
     }
-    
+
     /**
      * Show loading state
      * @param {boolean} isLoading - Whether the form is loading
      */
     showLoadingState(isLoading) {
         const submitButton = this.form.querySelector('button[type="submit"]');
-        
+
         if (submitButton) {
             if (isLoading) {
                 submitButton.disabled = true;
@@ -270,7 +270,7 @@ class FormValidator {
             }
         }
     }
-    
+
     /**
      * Show success state
      */
@@ -280,14 +280,14 @@ class FormValidator {
             this.successCard.classList.remove('hidden');
         }
     }
-    
+
     /**
      * Reset the form
      */
     resetForm() {
         if (this.form) {
             this.form.reset();
-            
+
             // Clear all validation states
             for (const fieldId in this.fields) {
                 const field = this.fields[fieldId];
@@ -299,20 +299,20 @@ class FormValidator {
                 }
                 field.element.classList.remove('input-error', 'border-success');
             }
-            
+
             // Hide success card if visible
             if (this.successCard) {
                 this.successCard.classList.add('hidden');
                 this.form.style.display = 'block';
             }
-            
+
             // Clear status alert
             if (this.statusAlert) {
                 this.statusAlert.innerHTML = '';
             }
         }
     }
-    
+
     /**
      * Show an alert message
      * @param {string} type - The type of alert (error, success, info, warning)
@@ -322,7 +322,7 @@ class FormValidator {
         if (!this.statusAlert) {
             return;
         }
-        
+
         let alertClass = 'alert ';
         switch (type) {
             case 'error':
@@ -340,14 +340,14 @@ class FormValidator {
             default:
                 alertClass += 'alert-info';
         }
-        
+
         this.statusAlert.innerHTML = `
             <div class="${alertClass}">
                 <span>${message}</span>
             </div>
         `;
     }
-    
+
     /**
      * Get success icon SVG
      * @returns {string} - SVG html for success icon
@@ -357,7 +357,7 @@ class FormValidator {
             <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
         </svg>`;
     }
-    
+
     /**
      * Email validation helper
      * @param {string} email - The email to validate
@@ -370,7 +370,7 @@ class FormValidator {
             message: regex.test(email) ? '' : 'Voer een geldig e-mailadres in'
         };
     }
-    
+
     /**
      * Phone validation helper
      * @param {string} phone - The phone number to validate
@@ -384,10 +384,9 @@ class FormValidator {
                 message: ''
             };
         }
-        
+
         // Basic Dutch phone number validation (very simplified)
-        const regex = /^((\+|00(\s|\s?\-\s?)?)31(\s|\s?\-\s?)?(\(0\)[\-\s]?)?|0)[1-9]((\s|\s?\-\s?)?[0-9]){8}$/;
-        return {
+        const regex = /^((\+|00(\s|\s?\-\s?)?)31(\s|\s?\-\s?)?(\(0\)[\-\s]?)?|0)[1-9]((\s|\s?\-\s?)?[0-9]){8}$/; return {
             valid: regex.test(phone),
             message: regex.test(phone) ? '' : 'Voer een geldig telefoonnummer in'
         };
@@ -397,4 +396,4 @@ class FormValidator {
 // Export for module use
 if (typeof module !== 'undefined' && module.exports) {
     module.exports = FormValidator;
-} 
+}
