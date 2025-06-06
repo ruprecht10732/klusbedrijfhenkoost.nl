@@ -1,45 +1,102 @@
-<section class="hero-services relative pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden"
+<section class="hero-services relative min-h-screen flex items-center overflow-hidden"
     aria-label="Mijn dienst introductie">
     <video autoplay loop muted playsinline class="absolute top-0 left-0 w-full h-full object-cover z-0">
         <source src="/images/bg_diensten.mp4" type="video/mp4">
         Your browser does not support the video tag.
     </video>
     <div
-        class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-gray-900/80 via-gray-900/70 to-gray-900/30 z-1">
+        class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-gray-900/85 via-gray-800/75 to-gray-900/60 z-1">
+    </div>
+    <div class="absolute top-0 left-0 w-full h-full bg-black/20 z-2"></div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center py-20">
+        <div class="max-w-5xl mx-auto">
+            <span
+                class="inline-block bg-gradient-to-r from-[#F87516] to-orange-400 text-black text-sm font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-6 shadow-lg animate-pulse">
+                ✨ Expertise
+            </span>
+
+            <h1
+                class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black tracking-tight leading-[0.9] text-white mb-8 animate-fade-in">
+                <span class="block bg-gradient-to-r from-white via-gray-100 to-white bg-clip-text text-transparent">
+                    Timmerwerk &
+                </span>
+                <span
+                    class="block bg-gradient-to-r from-[#F87516] via-orange-400 to-[#F87516] bg-clip-text text-transparent">
+                    Renovatie Diensten
+                </span>
+                <span
+                    class="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-medium text-gray-300 mt-2">
+                    Klusbedrijf Henk Oost
+                </span>
+            </h1>
+
+            <p class="text-lg sm:text-xl md:text-2xl font-medium text-gray-200 mb-10 leading-relaxed max-w-4xl mx-auto">
+                Van <a href="/diensten/maatwerk-timmerwerk"
+                    class="text-[#F87516] hover:text-orange-400 font-semibold hover:underline transition-colors duration-300">klein
+                    timmerwerk</a> tot
+                <a href="/diensten/maatwerk-timmerwerk"
+                    class="text-[#F87516] hover:text-orange-400 font-semibold hover:underline transition-colors duration-300">maatwerk</a>
+                – ik vertaal uw
+                woonwensen naar tastbare resultaten. Met persoonlijke
+                aandacht en <strong class="text-white">ruim 20 jaar ervaring</strong> in het vak.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <div
+                    class="group feature-tag flex items-center gap-3 rounded-2xl bg-white/15 backdrop-blur-lg py-3 px-6 shadow-2xl border border-white/30 hover:bg-white/25 hover:border-white/50 hover:scale-105 transition-all duration-500 ease-out cursor-pointer">
+                    <div
+                        class="p-2 bg-[#F87516]/20 rounded-full group-hover:bg-[#F87516]/30 transition-colors duration-300">
+                        <i
+                            class="fas fa-ruler-combined text-[#F87516] text-lg group-hover:scale-110 transition-transform duration-300"></i>
+                    </div>
+                    <span class="text-sm font-bold uppercase tracking-wide text-white">Maatwerk Oplossing</span>
+                </div>
+
+                <div
+                    class="group feature-tag flex items-center gap-3 rounded-2xl bg-white/15 backdrop-blur-lg py-3 px-6 shadow-2xl border border-white/30 hover:bg-white/25 hover:border-white/50 hover:scale-105 transition-all duration-500 ease-out cursor-pointer">
+                    <div
+                        class="p-2 bg-[#F87516]/20 rounded-full group-hover:bg-[#F87516]/30 transition-colors duration-300">
+                        <i
+                            class="fas fa-check-circle text-[#F87516] text-lg group-hover:scale-110 transition-transform duration-300"></i>
+                    </div>
+                    <span class="text-sm font-bold uppercase tracking-wide text-white">
+                        <a href="/over-mij" class="hover:text-[#F87516] transition-colors duration-300">Vakmanschap &
+                            Kwaliteit</a>
+                    </span>
+                </div>
+
+                <div
+                    class="group feature-tag flex items-center gap-3 rounded-2xl bg-white/15 backdrop-blur-lg py-3 px-6 shadow-2xl border border-white/30 hover:bg-white/25 hover:border-white/50 hover:scale-105 transition-all duration-500 ease-out cursor-pointer">
+                    <div
+                        class="p-2 bg-[#F87516]/20 rounded-full group-hover:bg-[#F87516]/30 transition-colors duration-300">
+                        <i
+                            class="fas fa-shield-alt text-[#F87516] text-lg group-hover:scale-110 transition-transform duration-300"></i>
+                    </div>
+                    <span class="text-sm font-bold uppercase tracking-wide text-white">10 Jaar Garantie</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="/offerte-aanvragen"
+                    class="group inline-flex items-center gap-3 bg-gradient-to-r from-[#F87516] to-orange-500 hover:from-orange-500 hover:to-[#F87516] text-black font-bold text-lg px-8 py-4 rounded-2xl shadow-2xl hover:shadow-[#F87516]/25 hover:scale-105 transition-all duration-500 ease-out">
+                    <i class="fas fa-calculator group-hover:rotate-12 transition-transform duration-300"></i>
+                    Gratis Offerte Aanvragen
+                </a>
+
+                <a href="tel:+31629397687"
+                    class="group inline-flex items-center gap-3 bg-white/15 backdrop-blur-lg hover:bg-white/25 text-white font-bold text-lg px-8 py-4 rounded-2xl border-2 border-white/30 hover:border-white/50 shadow-2xl hover:scale-105 transition-all duration-500 ease-out">
+                    <i class="fas fa-phone group-hover:animate-bounce"></i>
+                    +31 629 397 687
+                </a>
+            </div>
+        </div>
     </div>
 
-    <div class="container mx-auto px-4 sm:px-6 relative z-10 text-center">
-        <span
-            class="inline-block bg-[#F87516] text-black text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
-            Expertise
-        </span>
-        <h1
-            class="text-4xl md:text-6xl xl:text-7xl font-black tracking-tight leading-tight text-white max-w-4xl mx-auto">
-            Timmerwerk & Renovatie Diensten | Klusbedrijf Henk Oost
-        </h1>
-        <p class="mt-6 text-lg md:text-xl font-medium text-gray-300 max-w-3xl mx-auto">
-            Van <a href="/diensten/maatwerk-timmerwerk" class="text-orange-500 hover:underline">klein timmerwerk</a> tot
-            <a href="/diensten/maatwerk-timmerwerk" class="text-orange-500 hover:underline">maatwerk</a> – ik vertaal uw
-            woonwensen naar tastbare resultaten. Met persoonlijke
-            aandacht en ruim 20 jaar ervaring in het vak.
-        </p>
-        <div class="flex flex-wrap justify-center gap-3 mt-8 animate-fade-in-delay-2">
-            <div
-                class="feature-tag flex items-center gap-2 rounded-full bg-white/20 backdrop-blur-md py-2 px-4 shadow-lg border border-white/40 transform hover:-translate-y-1 hover:bg-white/30 hover:shadow-xl transition-all duration-300 ease-in-out">
-                <i class="fas fa-ruler-combined w-4 h-4 text-[#F87516]"></i>
-                <span class="text-xs font-bold uppercase tracking-wider text-white">Maatwerk Oplossing</span>
-            </div>
-            <div
-                class="feature-tag flex items-center gap-2 rounded-full bg-white/20 backdrop-blur-md py-2 px-4 shadow-lg border border-white/40 transform hover:-translate-y-1 hover:bg-white/30 hover:shadow-xl transition-all duration-300 ease-in-out">
-                <i class="fas fa-check-circle w-4 h-4 text-[#F87516]"></i>
-                <span class="text-xs font-bold uppercase tracking-wider text-white"><a href="/over-mij"
-                        class="hover:underline">Vakmanschap & Kwaliteit</a></span>
-            </div>
-            <div
-                class="feature-tag flex items-center gap-2 rounded-full bg-white/20 backdrop-blur-md py-2 px-4 shadow-lg border border-white/40 transform hover:-translate-y-1 hover:bg-white/30 hover:shadow-xl transition-all duration-300 ease-in-out">
-                <i class="fas fa-shield-alt w-4 h-4 text-[#F87516]"></i>
-                <span class="text-xs font-bold uppercase tracking-wider text-white">10 Jaar Garantie</span>
-            </div>
+    {{! Scroll indicator }}
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
+        <div class="w-6 h-10 border-2 border-white/50 rounded-full flex justify-center">
+            <div class="w-1 h-3 bg-white/70 rounded-full mt-2 animate-pulse"></div>
         </div>
     </div>
 </section>
