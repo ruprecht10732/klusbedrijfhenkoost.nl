@@ -1,23 +1,30 @@
 {{!-- Main view for the Contact page --}}
 
 <!-- Header Section -->
-<section class="bg-gray-50 py-10 md:py-14">
-    <div class="container mx-auto px-4">
+<section class="bg-gradient-to-br from-gray-50 via-white to-gray-50 py-16 md:py-24 relative overflow-hidden">
+    <!-- Background Pattern -->
+    <div class="absolute inset-0 opacity-5">
+        <div class="absolute top-10 left-10 w-32 h-32 bg-[#F87516] rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-20 w-40 h-40 bg-orange-300 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="w-full max-w-4xl mx-auto">
             <!-- Breadcrumbs -->
             {{#if breadcrumbs}}
-            <nav class="mb-6 text-sm" aria-label="Breadcrumb">
+            <nav class="mb-8 text-sm" aria-label="Breadcrumb" data-aos="fade-up">
                 <ol class="flex flex-wrap items-center">
                     {{#each breadcrumbs}}
                     <li class="flex items-center">
                         {{#if this.url}}
-                        <a href="{{this.url}}" class="text-gray-500 hover:text-[#F87516]">{{this.label}}</a>
-                        <svg class="mx-2 h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <a href="{{this.url}}"
+                            class="text-gray-500 hover:text-[#F87516] transition-colors duration-300 font-medium">{{this.label}}</a>
+                        <svg class="mx-3 h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
                             </path>
                         </svg>
                         {{else}}
-                        <span class="text-[#F87516] font-medium">{{this.label}}</span>
+                        <span class="text-[#F87516] font-semibold">{{this.label}}</span>
                         {{/if}}
                     </li>
                     {{/each}}
@@ -26,9 +33,16 @@
             {{/if}}
 
             <!-- Page Title -->
-            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">Contact</h1>
-            <p class="text-gray-700 text-lg mb-8">Heeft u een vraag of wilt u meer informatie over onze diensten? Neem
-                gerust contact met ons op, wij staan voor u klaar.</p>
+            <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                    <span
+                        class="bg-gradient-to-r from-[#F87516] to-orange-500 bg-clip-text text-transparent">Contact</span>
+                </h1>
+                <p class="text-gray-600 text-lg md:text-xl mb-8 max-w-3xl mx-auto leading-relaxed">
+                    Heeft u een vraag of wilt u meer informatie over onze diensten? Neem gerust contact met ons op,
+                    <span class="font-semibold text-[#F87516]">wij staan voor u klaar</span>.
+                </p>
+            </div>
         </div>
     </div>
 </section>
@@ -37,13 +51,44 @@
 {{> contact/form formIdBase="contact-page" }}
 
 <!-- Call to Action -->
-<section class="py-12 md:py-16 bg-gray-100">
-    <div class="container mx-auto px-4 text-center max-w-4xl">
-        <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Interesse in onze diensten?</h2>
-        <p class="text-gray-700 mb-8">Bekijk onze diensten of vraag direct een vrijblijvende offerte aan.</p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="/diensten" class="btn btn-outline btn-warning">Onze diensten</a>
-            <a href="/offerte-aanvragen" class="btn btn-outline">Offerte aanvragen</a>
+<section class="py-20 md:py-28 bg-gradient-to-br from-gray-50 via-white to-gray-100 relative overflow-hidden">
+    <!-- Background Elements -->
+    <div class="absolute inset-0 opacity-5">
+        <div class="absolute top-20 right-10 w-36 h-36 bg-[#F87516] rounded-full blur-3xl"></div>
+        <div class="absolute bottom-32 left-16 w-28 h-28 bg-orange-400 rounded-full blur-2xl"></div>
+    </div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="bg-white/80 backdrop-blur-sm rounded-3xl shadow-xl border border-gray-100 p-12 md:p-16"
+                data-aos="fade-up" data-aos-duration="800">
+                <div class="mb-8">
+                    <div
+                        class="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#F87516] to-orange-500 rounded-2xl shadow-lg mb-6">
+                        <i class="fas fa-handshake text-white text-2xl"></i>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                        Interesse in onze <span class="text-[#F87516]">diensten</span>?
+                    </h2>
+                    <p class="text-gray-600 text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">
+                        Ontdek wat Klusbedrijf Henk Oost voor u kan betekenen. Bekijk onze uitgebreide diensten
+                        of vraag direct een vrijblijvende offerte aan.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                    <a href="/diensten"
+                        class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-[#F87516] to-orange-500 text-white font-bold rounded-xl shadow-lg hover:shadow-xl hover:shadow-[#F87516]/25 transition-all duration-300 hover:scale-105 hover:-translate-y-1">
+                        <i class="fas fa-tools mr-3"></i>
+                        Onze diensten
+                    </a>
+                    <a href="/offerte-aanvragen"
+                        class="inline-flex items-center justify-center px-8 py-4 bg-white text-[#F87516] font-bold rounded-xl border-2 border-[#F87516] shadow-lg hover:bg-[#F87516] hover:text-white transition-all duration-300 hover:scale-105 hover:-translate-y-1">
+                        <i class="fas fa-calculator mr-3"></i>
+                        Offerte aanvragen
+                    </a>
+                </div>
+            </div>
         </div>
     </div>
 </section>
