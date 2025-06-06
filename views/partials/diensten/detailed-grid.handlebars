@@ -1,56 +1,88 @@
-<section id="uw-dienst-detail" class="py-16 md:py-24 bg-gradient-to-b from-base-100 to-base-200">
-    <div class="container mx-auto px-4 sm:px-6">
-        <div class="text-center mb-12 md:mb-20 max-w-3xl mx-auto" data-aos="fade-up" data-aos-duration="1000">
-            <span class="text-[#F87516] font-semibold text-sm md:text-base uppercase tracking-wider mb-3 block">Uw
-                wensen gerealiseerd</span>
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-                Uw timmerprojecten, perfect uitgevoerd
+<section id="uw-dienst-detail"
+    class="py-20 md:py-32 bg-gradient-to-br from-gray-50 via-white to-orange-50/30 relative overflow-hidden">
+    {{! Background decorative elements }}
+    <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=" 60" height="60" viewBox="0 0 60 60"
+        xmlns="http://www.w3.org/2000/svg" %3E%3Cg fill="none" fill-rule="evenodd" %3E%3Cg fill="%23F87516"
+        fill-opacity="0.02" %3E%3Ccircle cx="30" cy="30" r="2" /%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-40"></div>
+
+    <div class="container mx-auto px-4 sm:px-6 relative z-10">
+        <div class="text-center mb-16 md:mb-24 max-w-4xl mx-auto" data-aos="fade-up" data-aos-duration="1000">
+            <div
+                class="inline-flex items-center gap-2 bg-gradient-to-r from-[#F87516]/10 to-orange-400/10 rounded-full px-6 py-2 mb-6">
+                <div class="w-2 h-2 bg-[#F87516] rounded-full animate-pulse"></div>
+                <span class="text-[#F87516] font-bold text-sm uppercase tracking-wider">Uw wensen gerealiseerd</span>
+            </div>
+
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 mb-8 leading-tight">
+                Uw <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-[#F87516] to-orange-600">timmerprojecten</span>,<br>
+                perfect uitgevoerd
             </h2>
-            <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-2xl mx-auto">
+
+            <p class="text-xl md:text-2xl text-gray-600 leading-relaxed max-w-3xl mx-auto font-light">
                 Zoekt u een betrouwbare vakman voor uw <a href="/diensten/maatwerk-timmerwerk"
-                    class="text-orange-500 hover:underline">timmerwerk</a>? Of het nu gaat om een <a
-                    href="/diensten/onderhoud-reparatie" class="text-orange-500 hover:underline">kleine reparatie</a> of
-                een grote
-                <a href="/diensten" class="text-orange-500 hover:underline">renovatie</a>, u kunt rekenen op een
+                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">timmerwerk</a>?
+                Of het nu gaat om een <a href="/diensten/onderhoud-reparatie"
+                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">kleine
+                    reparatie</a> of
+                een grote <a href="/diensten"
+                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">renovatie</a>,
+                u kunt rekenen op een
                 oplossing die perfect aansluit bij uw behoeften en budget.
             </p>
         </div>
 
-        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 xl:gap-10 max-w-7xl mx-auto" role="list">
+        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10 xl:gap-12 max-w-8xl mx-auto"
+            role="list">
             <li class="group" data-aos="fade-up" data-aos-delay="100">
                 <div
-                    class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
-                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                    class="cs-item h-full bg-white/80 backdrop-blur-sm border border-gray-100 rounded-3xl shadow-xl hover:shadow-2xl hover:shadow-[#F87516]/10 p-8 transition-all duration-700 ease-out flex flex-col relative overflow-hidden hover:border-[#F87516]/30 hover:-translate-y-2 hover:scale-[1.02]">
+                    {{! Card glow effect }}
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-[#F87516]/5 via-transparent to-orange-400/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl">
+                    </div>
+
+                    <div
+                        class="cs-image-group aspect-[4/3] mb-8 relative rounded-2xl overflow-hidden ring-1 ring-gray-200/50 group-hover:ring-[#F87516]/30 transition-all duration-500">
                         <picture class="cs-picture block w-full h-full">
                             {{picture "/images/frames_windows.png" "Houten kozijnen en ramen voor uw woning"
-                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            class="w-full h-full object-cover transition-all duration-1000 group-hover:scale-110
+                            group-hover:brightness-110"
                             loading="lazy"}}
                         </picture>
                         <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700">
+                        </div>
+                        {{! Icon overlay }}
+                        <div
+                            class="absolute top-4 right-4 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-500">
+                            <i class="fas fa-home text-[#F87516] text-lg"></i>
                         </div>
                     </div>
-                    <div class="cs-info flex flex-col flex-grow z-10">
+
+                    <div class="cs-info flex flex-col flex-grow z-10 relative">
                         <h3
-                            class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                            class="text-2xl md:text-2xl font-bold leading-tight mb-4 text-gray-900 group-hover:text-[#F87516] transition-colors duration-500">
                             Nieuwe kozijnen, ramen & deuren: comfort en stijl voor uw huis
                         </h3>
-                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                        <p class="text-base text-gray-700 leading-relaxed mb-8 flex-grow">
                             Geef uw woning een upgrade in stijl en energie-efficiëntie. Wij zorgen voor de vakkundige
                             <a href="/diensten/kozijnen-ramen-deuren"
-                                class="text-orange-500 hover:underline">plaatsing</a>, <a
-                                href="/diensten/onderhoud-reparatie" class="text-orange-500 hover:underline">reparatie
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">plaatsing</a>,
+                            <a href="/diensten/onderhoud-reparatie"
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">reparatie
                                 of renovatie</a> van uw <a href="/diensten/kozijnen-ramen-deuren"
-                                class="text-orange-500 hover:underline">houten kozijnen, ramen en deuren</a>.
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">houten
+                                kozijnen, ramen en deuren</a>.
                         </p>
                         <a href="/diensten/kozijnen-ramen-deuren"
-                            class="inline-flex items-center justify-center px-6 py-3 bg-[#F87516]/10 text-[#F87516] font-semibold rounded-lg transition-all duration-300 hover:bg-[#F87516] hover:text-white group/link"
+                            class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-[#F87516]/10 to-orange-400/10 hover:from-[#F87516] hover:to-orange-500 text-[#F87516] hover:text-white font-bold rounded-xl border-2 border-[#F87516]/20 hover:border-[#F87516] transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-[#F87516]/25 group/link"
                             aria-label="Ontdek onze oplossingen voor houten kozijnen, ramen en deuren">
-                            <span>Ontdek onze oplossingen voor houten kozijnen, ramen en deuren</span>
+                            <span>Bekijk kozijnen & ramen</span>
                             <svg xmlns="http://www.w3.org/2000/svg"
-                                class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
+                                class="h-5 w-5 ml-3 transition-transform duration-300 group-hover/link:translate-x-1"
                                 fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                     d="M17 8l4 4m0 0l-4 4m4-4H3" />
                             </svg>
                         </a>
@@ -60,38 +92,51 @@
 
             <li class="group" data-aos="fade-up" data-aos-delay="200">
                 <div
-                    class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
-                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                    class="cs-item h-full bg-white/80 backdrop-blur-sm border border-gray-100 rounded-3xl shadow-xl hover:shadow-2xl hover:shadow-[#F87516]/10 p-8 transition-all duration-700 ease-out flex flex-col relative overflow-hidden hover:border-[#F87516]/30 hover:-translate-y-2 hover:scale-[1.02]">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-[#F87516]/5 via-transparent to-orange-400/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl">
+                    </div>
+
+                    <div
+                        class="cs-image-group aspect-[4/3] mb-8 relative rounded-2xl overflow-hidden ring-1 ring-gray-200/50 group-hover:ring-[#F87516]/30 transition-all duration-500">
                         <picture class="cs-picture block w-full h-full">
                             {{picture "/images/doors.png" "Houten deuren en puien op maat" class="w-full h-full
-                            object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                            object-cover transition-all duration-1000 group-hover:scale-110 group-hover:brightness-110"
+                            loading="lazy"}}
                         </picture>
                         <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700">
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-500">
+                            <i class="fas fa-door-open text-[#F87516] text-lg"></i>
                         </div>
                     </div>
-                    <div class="cs-info flex flex-col flex-grow z-10">
+
+                    <div class="cs-info flex flex-col flex-grow z-10 relative">
                         <h3
-                            class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                            class="text-2xl md:text-2xl font-bold leading-tight mb-4 text-gray-900 group-hover:text-[#F87516] transition-colors duration-500">
                             Creëer de perfecte entree met houten deuren en puien
                         </h3>
-                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                        <p class="text-base text-gray-700 leading-relaxed mb-8 flex-grow">
                             Van een gastvrije <a href="/diensten/deuren-puien"
-                                class="text-orange-500 hover:underline">voordeur</a> tot elegante <a
-                                href="/diensten/deuren-puien" class="text-orange-500 hover:underline">binnendeuren</a>
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">voordeur</a>
+                            tot elegante <a href="/diensten/deuren-puien"
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">binnendeuren</a>
                             of een naadloze overgang naar uw tuin
                             met een <a href="/diensten/deuren-puien"
-                                class="text-orange-500 hover:underline">schuifpui</a> – wij realiseren de oplossing die
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">schuifpui</a>
+                            – wij realiseren de oplossing die
                             uw woning verrijkt en beveiligt.
                         </p>
                         <a href="/diensten/deuren-puien"
-                            class="inline-flex items-center justify-center px-6 py-3 bg-[#F87516]/10 text-[#F87516] font-semibold rounded-lg transition-all duration-300 hover:bg-[#F87516] hover:text-white group/link"
+                            class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-[#F87516]/10 to-orange-400/10 hover:from-[#F87516] hover:to-orange-500 text-[#F87516] hover:text-white font-bold rounded-xl border-2 border-[#F87516]/20 hover:border-[#F87516] transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-[#F87516]/25 group/link"
                             aria-label="Vind uw ideale houten deur of pui">
-                            <span>Vind uw ideale houten deur of pui</span>
+                            <span>Bekijk deuren & puien</span>
                             <svg xmlns="http://www.w3.org/2000/svg"
-                                class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
+                                class="h-5 w-5 ml-3 transition-transform duration-300 group-hover/link:translate-x-1"
                                 fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                     d="M17 8l4 4m0 0l-4 4m4-4H3" />
                             </svg>
                         </a>
@@ -101,38 +146,50 @@
 
             <li class="group" data-aos="fade-up" data-aos-delay="300">
                 <div
-                    class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
-                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                    class="cs-item h-full bg-white/80 backdrop-blur-sm border border-gray-100 rounded-3xl shadow-xl hover:shadow-2xl hover:shadow-[#F87516]/10 p-8 transition-all duration-700 ease-out flex flex-col relative overflow-hidden hover:border-[#F87516]/30 hover:-translate-y-2 hover:scale-[1.02]">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-[#F87516]/5 via-transparent to-orange-400/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl">
+                    </div>
+
+                    <div
+                        class="cs-image-group aspect-[4/3] mb-8 relative rounded-2xl overflow-hidden ring-1 ring-gray-200/50 group-hover:ring-[#F87516]/30 transition-all duration-500">
                         <picture class="cs-picture block w-full h-full">
                             {{picture "/images/other.png" "Maatwerk timmerwerk voor uw unieke project" class="w-full
-                            h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            h-full object-cover transition-all duration-1000 group-hover:scale-110
+                            group-hover:brightness-110"
                             loading="lazy"}}
                         </picture>
                         <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700">
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-500">
+                            <i class="fas fa-tools text-[#F87516] text-lg"></i>
                         </div>
                     </div>
-                    <div class="cs-info flex flex-col flex-grow z-10">
+
+                    <div class="cs-info flex flex-col flex-grow z-10 relative">
                         <h3
-                            class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                            class="text-2xl md:text-2xl font-bold leading-tight mb-4 text-gray-900 group-hover:text-[#F87516] transition-colors duration-500">
                             Uw ideeën, perfect op maat gemaakt
                         </h3>
-                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                        <p class="text-base text-gray-700 leading-relaxed mb-8 flex-grow">
                             Heeft u een uniek project in gedachten, zoals een <a href="/diensten/maatwerk-timmerwerk"
-                                class="text-orange-500 hover:underline">inbouwkast</a> die elke centimeter benut of
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">inbouwkast</a>
+                            die elke centimeter benut of
                             een <a href="/diensten/tuin-buiten-houtwerk"
-                                class="text-orange-500 hover:underline">schutting</a> die privacy en sfeer biedt? Wij
-                            realiseren uw visie met precisie en
-                            vakmanschap.
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">schutting</a>
+                            die privacy en sfeer biedt? Wij
+                            realiseren uw visie met precisie en vakmanschap.
                         </p>
                         <a href="/diensten/maatwerk-timmerwerk"
-                            class="inline-flex items-center justify-center px-6 py-3 bg-[#F87516]/10 text-[#F87516] font-semibold rounded-lg transition-all duration-300 hover:bg-[#F87516] hover:text-white group/link"
+                            class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-[#F87516]/10 to-orange-400/10 hover:from-[#F87516] hover:to-orange-500 text-[#F87516] hover:text-white font-bold rounded-xl border-2 border-[#F87516]/20 hover:border-[#F87516] transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-[#F87516]/25 group/link"
                             aria-label="Bespreek uw maatwerk timmerproject">
-                            <span>Bespreek uw maatwerk timmerproject</span>
+                            <span>Bekijk maatwerk</span>
                             <svg xmlns="http://www.w3.org/2000/svg"
-                                class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
+                                class="h-5 w-5 ml-3 transition-transform duration-300 group-hover/link:translate-x-1"
                                 fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                     d="M17 8l4 4m0 0l-4 4m4-4H3" />
                             </svg>
                         </a>
@@ -142,37 +199,50 @@
 
             <li class="group" data-aos="fade-up" data-aos-delay="400">
                 <div
-                    class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
-                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                    class="cs-item h-full bg-white/80 backdrop-blur-sm border border-gray-100 rounded-3xl shadow-xl hover:shadow-2xl hover:shadow-[#F87516]/10 p-8 transition-all duration-700 ease-out flex flex-col relative overflow-hidden hover:border-[#F87516]/30 hover:-translate-y-2 hover:scale-[1.02]">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-[#F87516]/5 via-transparent to-orange-400/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl">
+                    </div>
+
+                    <div
+                        class="cs-image-group aspect-[4/3] mb-8 relative rounded-2xl overflow-hidden ring-1 ring-gray-200/50 group-hover:ring-[#F87516]/30 transition-all duration-500">
                         <picture class="cs-picture block w-full h-full">
                             {{picture "/images/onderhoud_image.png" "Onderhoud en reparatie voor duurzaam houtwerk"
-                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            class="w-full h-full object-cover transition-all duration-1000 group-hover:scale-110
+                            group-hover:brightness-110"
                             loading="lazy"}}
                         </picture>
                         <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700">
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-500">
+                            <i class="fas fa-wrench text-[#F87516] text-lg"></i>
                         </div>
                     </div>
-                    <div class="cs-info flex flex-col flex-grow z-10">
+
+                    <div class="cs-info flex flex-col flex-grow z-10 relative">
                         <h3
-                            class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                            class="text-2xl md:text-2xl font-bold leading-tight mb-4 text-gray-900 group-hover:text-[#F87516] transition-colors duration-500">
                             Zorgeloos genieten van duurzaam houtwerk
                         </h3>
-                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                        <p class="text-base text-gray-700 leading-relaxed mb-8 flex-grow">
                             Laat uw houtwerk zijn schoonheid en functionaliteit behouden. Wij bieden <a
-                                href="/diensten/onderhoud-reparatie" class="text-orange-500 hover:underline">vakkundig
+                                href="/diensten/onderhoud-reparatie"
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">vakkundig
                                 onderhoud</a>
-                            en <a href="/diensten/onderhoud-reparatie" class="text-orange-500 hover:underline">snelle
+                            en <a href="/diensten/onderhoud-reparatie"
+                                class="text-[#F87516] hover:text-orange-600 font-medium hover:underline transition-all duration-300">snelle
                                 reparaties</a> om de levensduur te verlengen en problemen te voorkomen.
                         </p>
                         <a href="/diensten/onderhoud-reparatie"
-                            class="inline-flex items-center justify-center px-6 py-3 bg-[#F87516]/10 text-[#F87516] font-semibold rounded-lg transition-all duration-300 hover:bg-[#F87516] hover:text-white group/link"
+                            class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-[#F87516]/10 to-orange-400/10 hover:from-[#F87516] hover:to-orange-500 text-[#F87516] hover:text-white font-bold rounded-xl border-2 border-[#F87516]/20 hover:border-[#F87516] transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-[#F87516]/25 group/link"
                             aria-label="Plan onderhoud of reparatie voor uw houtwerk in">
-                            <span>Plan onderhoud of reparatie voor uw houtwerk in</span>
+                            <span>Plan onderhoud in</span>
                             <svg xmlns="http://www.w3.org/2000/svg"
-                                class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
+                                class="h-5 w-5 ml-3 transition-transform duration-300 group-hover/link:translate-x-1"
                                 fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                     d="M17 8l4 4m0 0l-4 4m4-4H3" />
                             </svg>
                         </a>
@@ -182,33 +252,44 @@
 
             <li class="group" data-aos="fade-up" data-aos-delay="500">
                 <div
-                    class="cs-item h-full bg-white border border-gray-200 rounded-2xl shadow-lg hover:shadow-2xl p-6 transition-all duration-500 ease-out flex flex-col relative overflow-hidden hover:border-warning/50 hover:-translate-y-1">
-                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-xl overflow-hidden">
+                    class="cs-item h-full bg-white/80 backdrop-blur-sm border border-gray-100 rounded-3xl shadow-xl hover:shadow-2xl hover:shadow-[#F87516]/10 p-8 transition-all duration-700 ease-out flex flex-col relative overflow-hidden hover:border-[#F87516]/30 hover:-translate-y-2 hover:scale-[1.02]">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-br from-[#F87516]/5 via-transparent to-orange-400/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl">
+                    </div>
+
+                    <div
+                        class="cs-image-group aspect-[4/3] mb-8 relative rounded-2xl overflow-hidden ring-1 ring-gray-200/50 group-hover:ring-[#F87516]/30 transition-all duration-500">
                         <picture class="cs-picture block w-full h-full">
                             {{picture "/images/frames_windows.png" "Kunststof kozijnen Den Helder" class="w-full h-full
-                            object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy"}}
+                            object-cover transition-all duration-1000 group-hover:scale-110 group-hover:brightness-110"
+                            loading="lazy"}}
                         </picture>
                         <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                            class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700">
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-500">
+                            <i class="fas fa-window-maximize text-[#F87516] text-lg"></i>
                         </div>
                     </div>
-                    <div class="cs-info flex flex-col flex-grow z-10">
+
+                    <div class="cs-info flex flex-col flex-grow z-10 relative">
                         <h3
-                            class="text-xl md:text-2xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
+                            class="text-2xl md:text-2xl font-bold leading-tight mb-4 text-gray-900 group-hover:text-[#F87516] transition-colors duration-500">
                             Kunststof Kozijnen Den Helder: Plaatsing & Advies
                         </h3>
-                        <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                        <p class="text-base text-gray-700 leading-relaxed mb-8 flex-grow">
                             Ontdek de voordelen van duurzame en onderhoudsarme kunststof kozijnen, speciaal voor uw
                             woning in Den Helder. Vakkundige plaatsing en advies op maat.
                         </p>
                         <a href="/diensten/kunststof-kozijnen-den-helder"
-                            class="inline-flex items-center justify-center px-6 py-3 bg-[#F87516]/10 text-[#F87516] font-semibold rounded-lg transition-all duration-300 hover:bg-[#F87516] hover:text-white group/link"
+                            class="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-[#F87516]/10 to-orange-400/10 hover:from-[#F87516] hover:to-orange-500 text-[#F87516] hover:text-white font-bold rounded-xl border-2 border-[#F87516]/20 hover:border-[#F87516] transition-all duration-500 hover:scale-105 hover:shadow-lg hover:shadow-[#F87516]/25 group/link"
                             aria-label="Ontdek onze kunststof kozijnen voor Den Helder">
                             <span>Bekijk kunststof kozijnen</span>
                             <svg xmlns="http://www.w3.org/2000/svg"
-                                class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
+                                class="h-5 w-5 ml-3 transition-transform duration-300 group-hover/link:translate-x-1"
                                 fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
                                     d="M17 8l4 4m0 0l-4 4m4-4H3" />
                             </svg>
                         </a>
