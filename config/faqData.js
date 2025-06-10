@@ -3,7 +3,7 @@ const faqData = {
     {
       question: "Wat voor timmerwerk doet u voornamelijk?",
       answer:
-        "Ik ben gespecialiseerd in <a href=\"/diensten/kozijnen-ramen-deuren\" class=\"text-orange-500 hover:underline\">houten kozijnen, ramen en deuren</a>, <a href=\"/diensten/maatwerk-timmerwerk\" class=\"text-orange-500 hover:underline\">maatwerk</a> zoals inbouwkasten, en <a href=\"/diensten/onderhoud-reparatie\" class=\"text-orange-500 hover:underline\">onderhoud en reparatie</a>. Eigenlijk al het timmerwerk in en om het huis. Heeft u een specifieke klus? <a href=\"/contact\" class=\"text-orange-500 hover:underline\">Bel of mail me gerust</a> om het te bespreken.",
+        "Ik ben gespecialiseerd in <a href=\"/houten-kozijnen-plaatsen-renoveren\" class=\"text-orange-500 hover:underline\">houten kozijnen, ramen en deuren</a>, <a href=\"/maatwerk-timmerwerk-den-helder\" class=\"text-orange-500 hover:underline\">maatwerk</a> zoals inbouwkasten, en <a href=\"/onderhoud-en-reparatie-houtwerk\" class=\"text-orange-500 hover:underline\">onderhoud en reparatie</a>. Eigenlijk al het timmerwerk in en om het huis. Heeft u een specifieke klus? <a href=\"/contact\" class=\"text-orange-500 hover:underline\">Bel of mail me gerust</a> om het te bespreken.",
     },
     {
       question: "Geeft u garantie op uw werk?",

@@ -276,12 +276,12 @@ app.use((req, res, next) => {
 });
 // -- 301 REDIRECTS FOR SEO --
 const redirects = {
-  '/diensten/kozijnen-ramen-deuren': '/houten-kozijnen-plaatsen-renoveren',
-  '/diensten/deuren-puien': '/deuren-en-puien-op-maat',
-  '/diensten/maatwerk-timmerwerk': '/maatwerk-timmerwerk-den-helder',
-  '/diensten/onderhoud-reparatie': '/onderhoud-en-reparatie-houtwerk',
+  '/houten-kozijnen-plaatsen-renoveren': '/houten-kozijnen-plaatsen-renoveren',
+  '/deuren-en-puien-op-maat': '/deuren-en-puien-op-maat',
+  '/maatwerk-timmerwerk-den-helder': '/maatwerk-timmerwerk-den-helder',
+  '/onderhoud-en-reparatie-houtwerk': '/onderhoud-en-reparatie-houtwerk',
   '/diensten/interieur-montage': '/interieur-montage-en-afwerking',
-  '/diensten/tuin-buiten-houtwerk': '/tuin-houtwerk-op-maat'
+  '/tuin-houtwerk-op-maat': '/tuin-houtwerk-op-maat'
 };
 
 for (const [oldPath, newPath] of Object.entries(redirects)) {
