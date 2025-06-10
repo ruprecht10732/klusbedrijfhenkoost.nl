@@ -677,39 +677,44 @@
 {{/if}}
 
 {{! Booking Form Modal }}
-<div id="bookingModal"
-    class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-    <div
-        class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full relative max-h-[90vh] overflow-y-auto border border-gray-200">
-        <div class="sticky top-0 bg-white rounded-t-3xl border-b border-gray-200 p-6 flex justify-between items-center">
-            <div>
-                <h2 class="text-3xl font-bold text-gray-900">Boek uw klus</h2>
-                <p class="text-gray-600 mt-1">Vul onderstaand formulier in om uw klus te boeken</p>
+<div id="bookingModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden">
+    <!-- Mobile: fullscreen, Desktop: centered -->
+    <div class="h-full w-full md:flex md:items-center md:justify-center md:p-4">
+        <div
+            class="bg-white h-full w-full md:h-auto md:max-h-[90vh] md:rounded-3xl md:shadow-2xl md:max-w-2xl md:w-full relative overflow-y-auto border-0 md:border md:border-gray-200">
+            <div
+                class="sticky top-0 bg-white md:rounded-t-3xl border-b border-gray-200 p-4 sm:p-6 flex justify-between items-center">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900">Boek uw klus</h2>
+                    <p class="text-gray-600 mt-1 text-sm sm:text-base">Vul onderstaand formulier in om uw klus te boeken
+                    </p>
+                </div>
+                <button id="closeBookingModalBtn"
+                    class="text-gray-500 hover:text-gray-700 p-2 sm:p-3 hover:bg-gray-100 rounded-full transition-all duration-200 group flex-shrink-0">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6 group-hover:scale-110 transition-transform duration-200"
+                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                        </path>
+                    </svg>
+                </button>
             </div>
-            <button id="closeBookingModalBtn"
-                class="text-gray-500 hover:text-gray-700 p-3 hover:bg-gray-100 rounded-full transition-all duration-200 group">
-                <svg class="w-6 h-6 group-hover:scale-110 transition-transform duration-200" fill="none"
-                    stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
-                    </path>
-                </svg>
-            </button>
-        </div>
-        <div class="p-6 lg:p-8">
-            <div class="mb-6 p-4 bg-orange-50 border border-orange-200 rounded-2xl">
-                <div class="flex items-center space-x-3">
-                    <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0">
-                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                    </div>
-                    <div>
-                        <div class="font-semibold text-orange-900">Geselecteerde service</div>
-                        <div class="text-orange-700 text-sm" id="selected-service">{{pageData.serviceName}}</div>
+            <div class="p-4 sm:p-6 lg:p-8 pb-safe">
+                <div class="mb-6 p-4 bg-orange-50 border border-orange-200 rounded-2xl">
+                    <div class="flex items-center space-x-3">
+                        <div
+                            class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-orange-900">Geselecteerde service</div>
+                            <div class="text-orange-700 text-sm" id="selected-service">{{pageData.serviceName}}</div>
+                        </div>
                     </div>
                 </div>
+                {{> booking/form }}
             </div>
-            {{> booking/form }}
         </div>
     </div>
 </div>
@@ -746,7 +751,15 @@
         // Function to open modal
         function openBookingModal() {
             modal.classList.remove('hidden');
+            modal.classList.add('flex');
             document.body.style.overflow = 'hidden';
+        }
+
+        // Function to close modal
+        function closeBookingModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
         }
 
         // Add event listeners to all booking buttons including floating button
@@ -754,16 +767,20 @@
             button.addEventListener('click', openBookingModal);
         });
 
-        closeButton.addEventListener('click', function () {
-            modal.classList.add('hidden');
-            document.body.style.overflow = 'auto';
+        closeButton.addEventListener('click', closeBookingModal);
+
+        // Close modal when clicking outside (only on desktop)
+        modal.addEventListener('click', function (e) {
+            // Only close on backdrop click for desktop (when modal has centering)
+            if (e.target === modal && window.innerWidth >= 768) {
+                closeBookingModal();
+            }
         });
 
-        // Close modal when clicking outside
-        modal.addEventListener('click', function (e) {
-            if (e.target === modal) {
-                modal.classList.add('hidden');
-                document.body.style.overflow = 'auto';
+        // Handle escape key
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeBookingModal();
             }
         });
 
