@@ -1,0 +1,150 @@
+<div id="contact-form-section"
+    class="w-full lg:w-1/2 bg-white rounded-2xl shadow-lg border border-gray-100 p-8 lg:p-10">
+    <div class="mb-8">
+        <span
+            class="inline-block bg-[#F87516] text-black text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+            Contact
+        </span>
+        <h2 class="text-3xl lg:text-4xl font-bold mb-4 text-gray-900">Plan een Vrijblijvend Adviesgesprek</h2>
+        <p class="text-gray-600 text-lg">Klaar om uw woning veiliger en comfortabeler te maken? Vul het formulier in en
+            Henk neemt persoonlijk contact met u op.</p>
+    </div>
+
+    {{!-- Placeholder for success/error messages --}}
+    <div id="form-status-alert-woningaanpassingen" class="mb-6"></div>
+
+    {{!-- Enhanced Form --}}
+    <form id="contact-form-woningaanpassingen" action="/contact" method="POST" class="space-y-6">
+        <input type="hidden" name="service_interest" value="Woningaanpassingen">
+        {{!-- CSRF Token --}}
+        {{!-- <input type="hidden" name="_csrf" value="{{csrfToken}}"> --}}
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="form-control">
+                <label class="label pb-2" for="name-woningaanpassingen">
+                    <span class="label-text text-base font-medium text-gray-700 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z"
+                                clip-rule="evenodd" />
+                        </svg>
+                        Naam*
+                    </span>
+                </label>
+                <div class="relative">
+                    <input type="text" id="name-woningaanpassingen" name="name" placeholder="Uw volledige naam"
+                        class="input input-bordered w-full bg-gray-50 text-gray-800 pr-12 h-12 border-gray-200 focus:border-[#F87516] focus:ring-2 focus:ring-[#F87516]/20 focus:bg-white transition-all duration-200"
+                        required>
+                    <span id="name-woningaanpassingen-success-icon"
+                        class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+                </div>
+                <div class="min-h-6 mt-1">
+                    <span id="name-woningaanpassingen-error" class="text-error text-sm"></span>
+                </div>
+            </div>
+
+            <div class="form-control">
+                <label class="label pb-2" for="phone-woningaanpassingen">
+                    <span class="label-text text-base font-medium text-gray-700 flex items-center gap-2">
+                        <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                        </svg>
+                        Telefoonnummer
+                    </span>
+                </label>
+                <div class="relative">
+                    <input type="tel" id="phone-woningaanpassingen" name="phone" placeholder="06 12 34 56 78"
+                        class="input input-bordered w-full bg-gray-50 text-gray-800 pr-12 h-12 border-gray-200 focus:border-[#F87516] focus:ring-2 focus:ring-[#F87516]/20 focus:bg-white transition-all duration-200">
+                    <span id="phone-woningaanpassingen-success-icon"
+                        class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+                </div>
+                <div class="min-h-6 mt-1">
+                    {{!-- No error message for optional field --}}
+                </div>
+            </div>
+        </div>
+
+        <div class="form-control">
+            <label class="label pb-2" for="email-woningaanpassingen">
+                <span class="label-text text-base font-medium text-gray-700 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                    </svg>
+                    E-mailadres*
+                </span>
+            </label>
+            <div class="relative">
+                <input type="email" id="email-woningaanpassingen" name="email" placeholder="uw.email@voorbeeld.nl"
+                    class="input input-bordered w-full bg-gray-50 text-gray-800 pr-12 h-12 border-gray-200 focus:border-[#F87516] focus:ring-2 focus:ring-[#F87516]/20 focus:bg-white transition-all duration-200"
+                    required>
+                <span id="email-woningaanpassingen-success-icon"
+                    class="absolute right-4 top-1/2 transform -translate-y-1/2"></span>
+            </div>
+            <div class="min-h-6 mt-1">
+                <span id="email-woningaanpassingen-error" class="text-error text-sm"></span>
+            </div>
+        </div>
+
+        <div class="form-control">
+            <label class="label pb-2" for="message-woningaanpassingen">
+                <span class="label-text text-base font-medium text-gray-700 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd"
+                            d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z"
+                            clip-rule="evenodd" />
+                    </svg>
+                    Uw bericht*
+                </span>
+            </label>
+            <div class="relative">
+                <textarea id="message-woningaanpassingen" name="message" rows="4"
+                    placeholder="Beschrijf uw situatie, gewenste aanpassing, of stel uw vraag."
+                    class="textarea textarea-bordered w-full bg-gray-50 text-gray-800 min-h-[120px] pr-12 border-gray-200 focus:border-[#F87516] focus:ring-2 focus:ring-[#F87516]/20 focus:bg-white transition-all duration-200 resize-none"
+                    required></textarea>
+                <span id="message-woningaanpassingen-success-icon" class="absolute right-4 top-4"></span>
+            </div>
+            <div class="min-h-6 mt-1">
+                <span id="message-woningaanpassingen-error" class="text-error text-sm"></span>
+            </div>
+        </div>
+
+        <div class="form-control mt-8">
+            <button type="submit"
+                class="btn bg-gradient-to-r from-[#F87516] to-orange-500 text-white hover:from-orange-600 hover:to-orange-700 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 w-full h-14 font-semibold text-lg shadow-lg hover:shadow-xl border-0 group">
+                <svg class="w-5 h-5 mr-2 group-hover:translate-x-1 transition-transform duration-200" fill="none"
+                    stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                </svg>
+                Verstuur Adviesaanvraag
+            </button>
+        </div>
+    </form>
+
+    <!-- Enhanced Success Card -->
+    <div id="success-card-woningaanpassingen"
+        class="hidden space-y-6 text-center p-8 mt-8 bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl border-2 border-green-200 shadow-lg">
+        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto">
+            <svg xmlns="http://www.w3.org/2000/svg" class="stroke-green-600 h-8 w-8" fill="none" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+        </div>
+        <div>
+            <h3 class="text-2xl font-bold text-green-800 mb-2">Bericht succesvol verzonden!</h3>
+            <p class="text-gray-700 text-lg leading-relaxed">
+                Bedankt voor uw vertrouwen. Wij hebben uw bericht ontvangen en nemen <span
+                    class="font-semibold text-green-700">binnen 24 kantooruren</span> contact met u op om uw
+                project te bespreken.
+            </p>
+        </div>
+        <button id="send-another-message-woningaanpassingen" type="button"
+            class="btn btn-outline border-green-500 text-green-700 hover:bg-green-500 hover:text-white hover:scale-105 transition-all duration-200 px-6">
+            <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+            </svg>
+            Nog een bericht versturen
+        </button>
+    </div>
+</div>

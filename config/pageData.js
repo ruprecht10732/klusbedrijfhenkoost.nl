@@ -113,6 +113,20 @@ const pageData = {
     sitemap_changefreq: "monthly",
     sitemap_priority: "0.7",
   },
+  woningaanpassingenDenHelder: {
+    pageTitle: "Woningaanpassingen & Toegankelijkheid Den Helder | Klusbedrijf Henk Oost",
+    metaDescription: "Specialist in woningaanpassingen in Den Helder voor ouderen en minder validen. Veilige & comfortabele oplossingen. Vraag gratis advies & offerte aan!",
+    canonicalPath: "/diensten/woningaanpassingen-den-helder",
+    serviceDescription: "Laat uw woning in Den Helder vakkundig aanpassen door Klusbedrijf Henk Oost. Persoonlijk advies, veilige oplossingen en comfort voor ouderen en minder validen.",
+    ogTitle: "Woningaanpassingen Den Helder - Klusbedrijf Henk Oost",
+    ogDescription: "Veilig en comfortabel wonen in Den Helder met woningaanpassingen van Henk Oost. Vakkundig en betrouwbaar. Vraag direct uw offerte aan!",
+    ogImage: '/images/woningaanpassingen_og.jpg', // Placeholder, to be replaced with a relevant image
+    metaKeywords: ["woningaanpassingen Den Helder", "levensloopbestendig wonen Den Helder", "WMO aanpassingen Den Helder", "badkamer aanpassen ouderen Den Helder", "drempels verwijderen Den Helder", "seniorenwoning aanpassen Den Helder", "Henk Oost", "offerte woningaanpassing Den Helder"],
+    sitemap_include: true,
+    sitemap_lastmod: "2025-06-10",
+    sitemap_changefreq: "monthly",
+    sitemap_priority: "0.7",
+  },
   projecten: { // Data kept for potential future use, even though it redirects
     pageTitle: "Bekijk Onze Projecten & Realisaties | Klusbedrijf Henk Oost",
     metaDescription: "Bekijk projecten van Klusbedrijf Henk Oost in Noord-Holland. Van kozijnrenovatie tot verbouwing. Vakmanschap & kwaliteit. Ontdek onze realisaties!",

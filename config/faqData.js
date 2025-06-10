@@ -50,6 +50,20 @@ const faqData = {
       question: "Helpt Henk Oost ook met de subsidieaanvraag (ISDE) in Den Helder?",
       answer: "Ja, Klusbedrijf Henk Oost voorziet u van de nodige informatie en documentatie over de geplaatste kunststof kozijnen en het glas, zodat u zelf de ISDE-subsidie kunt aanvragen. We wijzen u graag de weg en geven tips voor de aanvraagprocedure specifiek voor inwoners van Den Helder."
     }
+  ],
+  woningaanpassingen: [
+    {
+      question: "Hoeveel overlast veroorzaakt een aanpassing?",
+      answer: "Ik begrijp dat een verbouwing overlast kan geven. Ik plan de werkzaamheden zorgvuldig en werk zo efficiënt mogelijk om de hinder te minimaliseren. Ik zorg voor een opgeruimde werkplek en communiceer duidelijk over de planning."
+    },
+    {
+      question: "Kan ik subsidie krijgen voor deze aanpassingen?",
+      answer: "In veel gevallen kunt u via de gemeente (WMO) een vergoeding of subsidie krijgen voor noodzakelijke woningaanpassingen. Daarnaast zijn er soms landelijke subsidies beschikbaar. Ik kan u informeren over de mogelijkheden en u helpen met de benodigde documentatie voor de aanvraag."
+    },
+    {
+      question: "Wat is de levertijd van de materialen?",
+      answer: "De levertijd van materialen zoals speciale beugels, een traplift of een aangepast toilet kan variëren. Ik bestel de benodigde materialen tijdig en houd u op de hoogte van de verwachte levertijden, zodat we de werkzaamheden goed kunnen inplannen."
+    }
   ]
 };
 

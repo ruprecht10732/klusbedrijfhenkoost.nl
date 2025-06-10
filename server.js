@@ -411,6 +411,27 @@ app.get('/diensten/tuin-buiten-houtwerk', (req, res) => {
   res.render('diensten/tuin-buiten-houtwerk', seoData);
 });
 
+app.get('/diensten/woningaanpassingen-den-helder', (req, res) => {
+  const pageConfig = pageDataConfig.woningaanpassingenDenHelder;
+  const faqDataModule = require('./config/faqData');
+  const woningaanpassingenFaqs = faqDataModule.woningaanpassingen || [];
+
+  const seoData = generateBaseSeoData(pageConfig);
+
+  const serviceSchema = generateServiceSchema({
+    serviceType: "Woningaanpassingen voor ouderen en minder validen",
+    description: pageConfig.serviceDescription,
+    pageUrl: pageConfig.canonicalPath,
+  });
+
+  const faqSchema = generateFaqSchema(woningaanpassingenFaqs);
+
+  seoData.jsonLdSchema = generateJsonLdScript([serviceSchema, faqSchema]);
+  seoData.faqs = woningaanpassingenFaqs;
+
+  res.render('diensten/woningaanpassingen-den-helder', seoData);
+});
+
 // Projecten page route (placeholder for future implementation)
 app.get("/projecten", (req, res) => {
   const pageConfig = pageDataConfig.projecten;
