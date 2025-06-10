@@ -347,6 +347,1058 @@ const pageData = {
         { type: 'p', text: 'Of u nu gekozen heeft voor een moderne, gladde deur, een klassieke paneeldeur, een stompe of een opdekdeur, ik zorg voor een vlekkeloze installatie. Heeft u meerdere deuren die geplaatst moeten worden? Dan maak ik graag een <a href="/offerte-aanvragen" class="text-orange-600 hover:underline">scherpe offerte op maat</a> voor u.' }
       ]
     },
+    'klusjesman-per-uur-boeken': {
+      // --- SEO & Metadata (Required) ---
+      pageTitle: "Klusjesman per Uur Boeken in Den Helder | Snel & Vakkundig",
+      metaDescription: "Heeft u diverse kleine klusjes in huis? Boek een vakkundige klusjesman per uur in Den Helder. Efficiënt, betrouwbaar en snel uw problemen opgelost.",
+      canonicalPath: "/klus/klusjesman-per-uur-boeken",
+
+      // --- Core Service Data (Required) ---
+      serviceName: "Klusjesman per uur boeken",
+      price: "55",
+      image: {
+        path: "/images/klusjesman-per-uur.jpg", // Placeholder, will be updated
+        alt: "Vakkundige klusjesman met gereedschapskist in een woning in Den Helder."
+      },
+
+      // --- Hero Section Content (Required) ---
+      hero: {
+        subtitle: "Voor al uw kleine klussen in en om het huis",
+        description1: "Een lijst met <strong>kleine, vervelende klusjes</strong> die maar blijven liggen? Geen tijd, zin of het juiste gereedschap? Ik neem het graag van u over.",
+        description2: "Boek een vakkundige klusjesman per uur in Den Helder en zie uw to-do lijst snel krimpen.",
+        highlights: [
+          { title: "Efficiënt", subtitle: "Meerdere klusjes in één afspraak", icon: "fas fa-rocket" },
+          { title: "Flexibel", subtitle: "U bepaalt de prioriteiten", icon: "fas fa-user-clock" },
+          { title: "Vakkundig", subtitle: "Direct goed en veilig uitgevoerd", icon: "fas fa-check-circle" }
+        ]
+      },
+
+      // --- Price Card Content (Required) ---
+      priceCard: {
+        description: "per uur, incl. BTW, excl. materiaal",
+        benefits: [
+          "Ideaal voor diverse kleine reparaties",
+          "Geen voorrijkosten binnen Den Helder",
+          "Duidelijke afrekening per kwartier"
+        ]
+      },
+
+      // --- Service Details (Required) ---
+      details: {
+        included: [
+          "Uitvoering van een breed scala aan kleine klussen",
+          "Gebruik van professioneel gereedschap",
+          "Advies over de beste aanpak en eventuele materialen"
+        ],
+        not_included: [
+          "Materiaalkosten (deze worden apart berekend)",
+          "Grote verbouwingen of specialistisch werk (vraag hiervoor een offerte aan)",
+          "Afvoeren van groot afval"
+        ]
+      },
+
+      // --- Persuasion Section (Required) ---
+      why: [
+        "Krijg eindelijk die slepende klusjeslijst afgewerkt zonder stress.",
+        "Bespaar de kosten en het gedoe van het zelf aanschaffen van speciaal gereedschap.",
+        "Vertrouw op een lokale vakman die uw huis met respect behandelt."
+      ],
+
+      // --- FAQ Section (Required) ---
+      faq: [
+        { question: "Wat valt er onder 'kleine klusjes'?", answer: "Denk aan het ophangen van een schilderij, het vervangen van een deurbel, het monteren van een meubelstuk, of het repareren van een lekkende kraan. Eigenlijk alles wat binnen een paar uur door één vakman kan worden opgelost.", icon: "fas fa-question-circle" },
+        { question: "Hoe weet ik hoeveel uur ik moet boeken?", answer: "U kunt het beste een lijstje maken van de klussen. Tijdens het boeken kunt u dit beschrijven. Ik kan dan een goede inschatting maken. We kunnen ook starten met een uur en ter plekke overleggen of er meer tijd nodig is.", icon: "fas fa-question-circle" },
+        { question: "Moet ik zelf voor materialen zorgen?", answer: "Dat kan, maar het hoeft niet. Ik kan de benodigde materialen zoals schroeven, pluggen of kit voor u meenemen. De kosten hiervan worden apart en transparant op de factuur vermeld.", icon: "fas fa-question-circle" }
+      ],
+
+      // --- Main Content for SEO & User Info (Required) ---
+      mainContent: [
+        { type: 'h2', text: 'Waarom een klusjesman per uur inhuren?' },
+        { type: 'p', text: 'Soms heeft u geen grote verbouwing, maar een reeks kleine taken die uw aandacht vragen. Een loszittende trapleuning, een schilderij dat al maanden wacht om opgehangen te worden, of plinten die vastgezet moeten worden. Voor dit soort werk is het inhuren van een klusjesman per uur de perfecte oplossing. U betaalt alleen voor de tijd die nodig is en krijgt een professional over de vloer die de klussen efficiënt en correct voor u uitvoert.' },
+        { type: 'h3', text: 'Voorbeelden van klussen die we kunnen aanpakken:' },
+        {
+          type: 'ul', items: [
+            { strong: 'Montagewerk:', text: 'Kleine meubels, planken, lampen, gordijnrails.' },
+            { strong: 'Reparaties:', text: 'Een klemmende deur, een lekkende kraan, losse tegels.' },
+            { strong: 'Afwerking:', text: 'Kitranden vernieuwen, plinten plaatsen, kleine schilderklusjes.' },
+            { strong: 'Ophangwerk:', text: 'Schilderijen, spiegels, rookmelders, wanddecoratie.' }
+          ]
+        }
+      ]
+    },
+    'lamp-laten-ophangen': {
+      // --- SEO & Metadata (Required) ---
+      pageTitle: "Lamp Laten Ophangen in Den Helder | Veilig & Snel",
+      metaDescription: "Wilt u een lamp laten ophangen in Den Helder? Ik zorg voor een veilige en professionele montage. Vaste prijs, geen gedoe. Boek direct.",
+      canonicalPath: "/klus/lamp-laten-ophangen",
+
+      // --- Core Service Data (Required) ---
+      serviceName: "Lamp laten ophangen",
+      price: "75",
+      image: {
+        path: "/images/lamp-ophangen.jpg", // Placeholder, will be updated
+        alt: "Veilig opgehangen moderne hanglamp boven een eettafel in Den Helder."
+      },
+
+      // --- Hero Section Content (Required) ---
+      hero: {
+        subtitle: "Direct de juiste sfeer en veiligheid in huis",
+        description1: "Een nieuwe lamp gekocht, maar ziet u op tegen de <strong>montage en elektrische aansluiting</strong>? Laat het veilig en vakkundig doen.",
+        description2: "Ik hang uw lamp professioneel op in de regio Den Helder, zodat u direct kunt genieten van perfecte verlichting.",
+        highlights: [
+          { title: "Veilige Aansluiting", subtitle: "Gecertificeerde aanpak", icon: "fas fa-shield-alt" },
+          { title: "Alle Soorten Lampen", subtitle: "Van hanglamp tot spotjes", icon: "fas fa-lightbulb" },
+          { title: "Strakke Afwerking", subtitle: "Geen zichtbare draden", icon: "fas fa-check-circle" }
+        ]
+      },
+
+      // --- Price Card Content (Required) ---
+      priceCard: {
+        description: "per lamp, incl. BTW & montage",
+        benefits: [
+          "Inclusief klein montagemateriaal",
+          "Plafondhoogte tot 3 meter",
+          "Geen voorrijkosten in Den Helder"
+        ]
+      },
+
+      // --- Service Details (Required) ---
+      details: {
+        included: [
+          "Demonteren van de oude lamp (indien aanwezig)",
+          "Vakkundig monteren van de nieuwe lamp aan het plafond of de muur",
+          "Veilig aansluiten op het bestaande lichtpunt",
+          "Testen van de werking"
+        ],
+        not_included: [
+          "Het aanleggen van nieuwe lichtpunten of verleggen van leidingen",
+          "Het monteren van een dimmer (kan tegen meerprijs)",
+          "Lampen zwaarder dan 15 kg of met een complexe montage"
+        ]
+      },
+
+      // --- Persuasion Section (Required) ---
+      why: [
+        "Voorkom het risico op kortsluiting of onveilige montage.",
+        "Bespaar uzelf de frustratie van ingewikkelde handleidingen en onhandig boven uw hoofd werken.",
+        "Weet zeker dat uw dure nieuwe lamp stevig hangt en perfect werkt."
+      ],
+
+      // --- FAQ Section (Required) ---
+      faq: [
+        { question: "Is mijn plafond wel geschikt voor deze lamp?", answer: "Ik kan dit ter plekke voor u beoordelen. Voor de meeste plafonds (beton, gipsplaat) heb ik de juiste montagematerialen bij me om een veilige bevestiging te garanderen.", icon: "fas fa-question-circle" },
+        { question: "Kunt u ook helpen met het monteren van een dimmer?", answer: "Jazeker. Het installeren van een dimmer is mogelijk tegen een kleine meerprijs. Geef dit alstublieft aan bij het boeken, zodat ik de juiste materialen kan meenemen.", icon: "fas fa-question-circle" },
+        { question: "Wat als er nog geen lichtpunt is op de plek waar de lamp moet komen?", answer: "Deze service gaat uit van een bestaand lichtpunt. Het creëren van een nieuw lichtpunt is een grotere klus. Neem daarvoor contact op voor een aparte offerte.", icon: "fas fa-question-circle" }
+      ],
+
+      // --- Main Content for SEO & User Info (Required) ---
+      mainContent: [
+        { type: 'h2', text: 'Een lamp ophangen: meer dan alleen een haakje' },
+        { type: 'p', text: 'Het correct ophangen van een lamp is cruciaal voor de sfeer en veiligheid in uw woning. Het gaat niet alleen om het boren van een gat, maar ook om de juiste elektrische aansluiting. Zeker bij zwaardere hanglampen of op lastige plekken is het verstandig dit over te laten aan een professional. Ik zorg ervoor dat de bedrading netjes wordt weggewerkt en de lamp waterpas en stevig hangt.' },
+        { type: 'h3', text: 'Mijn werkwijze:' },
+        {
+          type: 'ul', items: [
+            { strong: 'Inspectie:', text: 'We bepalen de exacte positie en ik controleer het bestaande lichtpunt.' },
+            { strong: 'Montage:', text: 'Ik monteer de beugel en hang de lamp op de juiste hoogte.' },
+            { strong: 'Aansluiting:', text: 'Ik sluit de bedrading veilig aan en werk alles netjes weg.' },
+            { strong: 'Controle:', text: 'We testen samen of de lamp naar wens functioneert.' }
+          ]
+        }
+      ]
+    },
+    'kattenluik-laten-plaatsen': {
+      // --- SEO & Metadata (Required) ---
+      pageTitle: "Kattenluik Laten Plaatsen in Den Helder | Professionele Montage",
+      metaDescription: "Wilt u een kattenluik laten plaatsen in uw deur of muur in Den Helder? Ik zorg voor een tochtvrije en professionele installatie. Vrijheid voor uw kat, gemak voor u.",
+      canonicalPath: "/klus/kattenluik-laten-plaatsen",
+
+      // --- Core Service Data (Required) ---
+      serviceName: "Kattenluik laten plaatsen",
+      price: "95",
+      image: {
+        path: "/images/kattenluik-plaatsen.jpg", // Placeholder, will be updated
+        alt: "Professioneel geplaatst kattenluik in een achterdeur in Den Helder."
+      },
+
+      // --- Hero Section Content (Required) ---
+      hero: {
+        subtitle: "Geef uw kat de vrijheid, zonder tocht in huis",
+        description1: "Wilt u uw kat veilig naar buiten laten zonder <strong>constant de deur open te moeten doen</strong>? Een professioneel geïnstalleerd kattenluik is de ideale oplossing.",
+        description2: "Ik installeer kattenluiken vakkundig in deuren en muren in de regio Den Helder, voor een perfecte, tochtvrije afwerking.",
+        highlights: [
+          { title: "Tochtvrije Installatie", subtitle: "Perfecte afdichting", icon: "fas fa-wind" },
+          { title: "Voor Deur & Muur", subtitle: "In diverse materialen", icon: "fas fa-door-open" },
+          { title: "Veilig & Betrouwbaar", subtitle: "Juiste techniek", icon: "fas fa-check-circle" }
+        ]
+      },
+
+      // --- Price Card Content (Required) ---
+      priceCard: {
+        description: "per stuk, incl. BTW & montage",
+        benefits: [
+          "Geschikt voor hout, kunststof & muren",
+          "Advies over het juiste type luik",
+          "Nette en schone installatie"
+        ]
+      },
+
+      // --- Service Details (Required) ---
+      details: {
+        included: [
+          "Precies uitzagen van de opening in hout of kunststof",
+          "Monteren en afdichten van het kattenluik",
+          "Tocht- en watervrije afwerking"
+        ],
+        not_included: [
+          "Het kattenluik zelf (deze levert u aan)",
+          "Installatie in (dubbel) glas",
+          "Complexe muurinstallaties (bijv. met spouw)"
+        ]
+      },
+
+      // --- Persuasion Section (Required) ---
+      why: [
+        "Geef uw kat de vrijheid om zelf naar binnen en buiten te gaan.",
+        "Voorkom onnodig warmteverlies door een constant openstaande deur.",
+        "Een professionele installatie voorkomt schade aan uw deur of muur."
+      ],
+
+      // --- FAQ Section (Required) ---
+      faq: [
+        { question: "Kan een kattenluik in elke deur?", answer: "In de meeste deuren van hout of kunststof (PVC) kan een kattenluik geplaatst worden. Voor installatie in glazen deuren is een andere aanpak nodig, neem daarvoor contact op.", icon: "fas fa-question-circle" },
+        { question: "Hoe weet ik zeker dat het niet gaat tochten?", answer: "Ik zorg voor een naadloze installatie en gebruik de juiste afdichtingsmaterialen, zodat u gegarandeerd geen last heeft van tocht.", icon: "fas fa-question-circle" },
+        { question: "Moet ik zelf een kattenluik kopen?", answer: "Ja, u schaft zelf het kattenluik aan dat het beste bij uw kat en uw wensen past (bijv. met chip-lezer). Ik kan u wel adviseren over de verschillende types en merken.", icon: "fas fa-question-circle" }
+      ],
+
+      // --- Main Content for SEO & User Info (Required) ---
+      mainContent: [
+        { type: 'h2', text: 'De juiste installatie van uw kattenluik' },
+        { type: 'p', text: 'Een kattenluik installeren lijkt misschien eenvoudig, maar een verkeerde plaatsing kan leiden tot tocht, lekkage of permanente schade aan uw deur. Ik zorg voor de juiste positionering, een nauwkeurig uitgezaagde opening en een waterdichte, tochtvrije afwerking. Zo geniet u van het gemak en uw kat van de vrijheid, zonder nadelen.' },
+        { type: 'h3', text: 'Geschikte materialen voor installatie:' },
+        {
+          type: 'ul', items: [
+            { strong: 'Houten deuren:', text: 'De meest voorkomende en eenvoudige installatie.' },
+            { strong: 'Kunststof (PVC) deuren:', text: 'Vereist zorgvuldigheid om de structuur van de deur niet te beschadigen.' },
+            { strong: 'Muren:', text: 'Ideaal als een deur geen optie is, vereist een tunnelstuk voor de doorgang.' }
+          ]
+        }
+      ]
+    },
+    'gordijnrail-laten-monteren': {
+      // --- SEO & Metadata (Required) ---
+      pageTitle: "Gordijnrail Laten Monteren in Den Helder | Strak & Waterpas",
+      metaDescription: "Laat uw gordijnrail professioneel monteren in Den Helder. Ik zorg voor een strakke, waterpasse montage aan plafond of muur. Voor alle soorten rails.",
+      canonicalPath: "/klus/gordijnrail-laten-monteren",
+
+      // --- Core Service Data (Required) ---
+      serviceName: "Gordijnrail laten monteren",
+      price: "85",
+      image: {
+        path: "/images/gordijnrail-monteren.jpg", // Placeholder, will be updated
+        alt: "Strak gemonteerde witte gordijnrail aan het plafond in een woonkamer in Den Helder."
+      },
+
+      // --- Hero Section Content (Required) ---
+      hero: {
+        subtitle: "Voor perfect hangende gordijnen",
+        description1: "Nieuwe gordijnen gekocht? Een <strong>perfect gemonteerde gordijnrail</strong> is de basis voor een strak en sfeervol resultaat. Voorkom scheve rails en loszittende steunen.",
+        description2: "Ik monteer uw gordijnrails waterpas en stevig in de regio Den Helder, zodat uw gordijnen soepel glijden en prachtig vallen.",
+        highlights: [
+          { title: "Waterpas Garantie", subtitle: "Voor een strak resultaat", icon: "fas fa-ruler-horizontal" },
+          { title: "Plafond & Muur", subtitle: "De juiste bevestiging", icon: "fas fa-home" },
+          { title: "Alle Soorten Rails", subtitle: "Van standaard tot design", icon: "fas fa-check-circle" }
+        ]
+      },
+
+      // --- Price Card Content (Required) ---
+      priceCard: {
+        description: "per rail, incl. BTW & montage",
+        benefits: [
+          "Montage tot 4 meter lengte",
+          "Inclusief standaard montagemateriaal",
+          "Geen voorrijkosten in Den Helder"
+        ]
+      },
+
+      // --- Service Details (Required) ---
+      details: {
+        included: [
+          "Nauwkeurig uitmeten en bepalen van de positie",
+          "Stevig monteren van de steunen aan muur of plafond",
+          "Bevestigen en afstellen van de gordijnrail",
+          "Plaatsen van de eindstops en runners"
+        ],
+        not_included: [
+          "De gordijnrail en gordijnen zelf",
+          "Het inkorten van de gordijnrail (kan tegen meerprijs)",
+          "Complexe erkers of rails met meerdere bochten"
+        ]
+      },
+
+      // --- Persuasion Section (Required) ---
+      why: [
+        "Weet zeker dat uw gordijnen recht en op de perfecte hoogte hangen.",
+        "Voorkom schade aan uw muren of plafonds door verkeerd boren.",
+        "Bespaar tijd en het gedoe met onhandig gereedschap op een trapje."
+      ],
+
+      // --- FAQ Section (Required) ---
+      faq: [
+        { question: "Kan de rail ook aan een gipsplafond worden bevestigd?", answer: "Ja, met de juiste hollewandpluggen is het geen enkel probleem om een gordijnrail stevig aan een gipsplafond te monteren. Ik heb de juiste materialen hiervoor.", icon: "fas fa-question-circle" },
+        { question: "Mijn rail is te lang, kunt u deze inkorten?", answer: "Ja, het inkorten van een standaard aluminium of stalen gordijnrail kan ik voor u doen tegen een kleine meerprijs. Geef dit graag vooraf aan.", icon: "fas fa-question-circle" },
+        { question: "Monteren jullie ook roedes of andere ophangsystemen?", answer: "Jazeker, deze service is voor alle type gordijnrails en roedes. De aanpak is vergelijkbaar en de prijs is hetzelfde.", icon: "fas fa-question-circle" }
+      ],
+
+      // --- Main Content for SEO & User Info (Required) ---
+      mainContent: [
+        { type: 'h2', text: 'De basis voor uw raamdecoratie' },
+        { type: 'p', text: 'Een goed gemonteerde gordijnrail is essentieel. Het zorgt ervoor dat uw gordijnen soepel openen en sluiten en dat ze mooi en strak hangen. Ik neem het meet- en montagewerk volledig uit handen. Of het nu gaat om een rail aan de muur of aan het plafond, ik zorg voor een robuuste bevestiging die jarenlang meegaat.' },
+        { type: 'h3', text: 'Het proces van A tot Z:' },
+        {
+          type: 'ul', items: [
+            { strong: 'Uitmeten:', text: 'Samen bepalen we de ideale positie voor een optisch mooi resultaat.' },
+            { strong: 'Boren:', text: 'Ik boor de gaten op de juiste plekken met professioneel gereedschap om rommel te minimaliseren.' },
+            { strong: 'Monteren:', text: 'De steunen worden waterpas en stevig verankerd.' },
+            { strong: 'Afwerking:', text: 'De rail wordt geplaatst en de laatste details worden afgewerkt.' }
+          ]
+        }
+      ]
+    },
+    'reparatie-en-onderhoud-service': {
+      pageTitle: "Reparatie & Onderhoud Service in Den Helder | Voor Houtwerk",
+      metaDescription: "Houtwerk in topconditie houden? Maak gebruik van de reparatie en onderhoud-service in Den Helder. Snel, vakkundig en voorkomt grotere schade.",
+      canonicalPath: "/klus/reparatie-en-onderhoud-service",
+      serviceName: "Reparatie en onderhoud-service",
+      price: "60",
+      image: { path: "/images/reparatie-onderhoud.jpg", alt: "Vakkundige reparatie van een houten kozijn in Den Helder." },
+      hero: {
+        subtitle: "Voorkom problemen, verleng de levensduur",
+        description1: "Een klemmende deur, een beschadigd kozijn of beginnende houtrot? <strong>Wacht niet tot het erger wordt.</strong> Klein onderhoud bespaart u op termijn veel geld.",
+        description2: "Mijn reparatie- en onderhoudsservice in Den Helder is gericht op het snel en vakkundig verhelpen van kleine gebreken aan al uw houtwerk.",
+        highlights: [
+          { title: "Schade Voorkomen", subtitle: "Tijdig ingrijpen", icon: "fas fa-shield-alt" },
+          { title: "Kostenbesparend", subtitle: "Voorkom dure vervanging", icon: "fas fa-euro-sign" },
+          { title: "Waardebehoud", subtitle: "Houd uw woning in topstaat", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per uur, incl. BTW, excl. materiaal",
+        benefits: ["Inspectie van het probleem", "Directe kleine reparaties", "Advies voor lange termijn"]
+      },
+      details: {
+        included: ["Vastzetten van losse onderdelen", "Repareren van kleine beschadigingen", "Smeren en afstellen van hang- en sluitwerk"],
+        not_included: ["Grote houtrot-sanering (aparte offerte)", "Schilderwerk", "Vervanging van complete onderdelen"]
+      },
+      why: ["Een kleine reparatie nu voorkomt een grote, dure vervanging later.", "Goed onderhouden houtwerk gaat tientallen jaren langer mee.", "Vertrouw op een snelle en eerlijke oplossing voor uw probleem."],
+      faq: [
+        { question: "Wat voor soort reparaties voert u uit?", answer: "Denk aan het repareren van een klemmende lade, het vastzetten van een trapleuning, het herstellen van een kleine houtbeschadiging in een deurpost of het vervangen van een kapot scharnier.", icon: "fas fa-question-circle" },
+        { question: "Is dit ook voor buitenhoutwerk?", answer: "Jazeker. Ik repareer en onderhoud ook zaken als schuttingdeuren, houten gevelbekleding of de boeidelen van uw dakrand, mits de schade beperkt is.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Klein onderhoud, groot verschil' },
+        { type: 'p', text: 'Het onderhoud van uw woning is een doorlopend proces. Door kleine problemen direct aan te pakken, houdt u uw huis in perfecte staat en voorkomt u dat kleine irritaties uitgroeien tot serieuze en kostbare schadeposten. Ik help u hier graag bij met vakkundig advies en een snelle service.' }
+      ]
+    },
+    'rolgordijn-laten-ophangen': {
+      pageTitle: "Rolgordijn Laten Ophangen in Den Helder | Strak & Recht",
+      metaDescription: "Laat uw rolgordijn vakkundig ophangen in Den Helder. Ik zorg voor een perfect rechte en stevige montage, in of op het kozijn. Voor alle merken.",
+      canonicalPath: "/klus/rolgordijn-laten-ophangen",
+      serviceName: "Rolgordijn laten ophangen",
+      price: "70",
+      image: { path: "/images/rolgordijn-ophangen.jpg", alt: "Perfect op maat gemonteerd verduisterend rolgordijn in een slaapkamer in Den Helder." },
+      hero: {
+        subtitle: "Voor een strakke en functionele raambekleding",
+        description1: "Een rolgordijn ophangen lijkt simpel, maar voor een <strong>strak en recht resultaat</strong> is precisie vereist. Voorkom een scheef hangend gordijn of schade aan uw kozijn.",
+        description2: "Ik monteer uw rolgordijnen snel en vakkundig in de regio Den Helder, precies zoals u het wilt.",
+        highlights: [
+          { title: "Waterpas Garantie", subtitle: "Altijd perfect recht", icon: "fas fa-ruler-horizontal" },
+          { title: "In of op het Kozijn", subtitle: "De beste montage voor u", icon: "fas fa-box-open" },
+          { title: "Alle Merken", subtitle: "IKEA, Leen Bakker, etc.", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per stuk, incl. BTW & montage",
+        benefits: ["Montage op hout, kunststof of steen", "Inclusief standaard montagemateriaal", "Geen voorrijkosten in Den Helder"]
+      },
+      details: {
+        included: ["Nauwkeurig bepalen van de positie", "Stevig monteren van de beugels", "Plaatsen en testen van het rolgordijn"],
+        not_included: ["Het rolgordijn zelf", "Het op maat maken of inkorten van het rolgordijn", "Speciale montagesituaties (bijv. op een dakraam)"]
+      },
+      why: ["Geniet direct van uw nieuwe raamdecoratie zonder montage-stress.", "Een perfect recht rolgordijn rolt soepeler en gaat langer mee.", "Voorkom lelijke boorgaten op de verkeerde plek in uw kozijn of muur."],
+      faq: [
+        { question: "Kunt u het rolgordijn ook voor mij inkorten?", answer: "Het inkorten van een rolgordijn is specialistisch werk dat ik niet standaard aanbied. Het is aan te raden het rolgordijn op de juiste maat te kopen.", icon: "fas fa-question-circle" },
+        { question: "Wat is beter: 'in de dag' of 'op de dag' montage?", answer: "'In de dag' (in het kozijn) geeft een strakkere look. 'Op de dag' (op de muur/kozijn) zorgt voor betere verduistering. Ik kan u ter plekke adviseren wat de beste keuze is voor uw situatie.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Precisiewerk voor een strak resultaat' },
+        { type: 'p', text: 'De montage van een rolgordijn bepaalt het uiteindelijke uiterlijk. Ik zorg ervoor dat de beugels exact op dezelfde hoogte en waterpas worden gemonteerd, zodat het gordijn perfect recht hangt en soepel op- en afrolt. Of het nu in of op het kozijn is, ik gebruik de juiste bevestigingsmaterialen voor een solide montage.' }
+      ]
+    },
+    'vouwgordijn-laten-ophangen': {
+      pageTitle: "Vouwgordijn Laten Ophangen in Den Helder | Sfeervol & Precies",
+      metaDescription: "Laat uw vouwgordijn professioneel ophangen in Den Helder. Ik zorg voor een nauwkeurige en waterpasse montage voor een luxe uitstraling.",
+      canonicalPath: "/klus/vouwgordijn-laten-ophangen",
+      serviceName: "Vouwgordijn laten ophangen",
+      price: "80",
+      image: { path: "/images/vouwgordijn-ophangen.jpg", alt: "Lichtdoorlatend vouwgordijn, strak gemonteerd in een erker in Den Helder." },
+      hero: {
+        subtitle: "De finishing touch voor uw interieur",
+        description1: "Vouwgordijnen geven een warme, luxe uitstraling, mits ze <strong>perfect recht en strak</strong> hangen. Een precieze montage van het ophangsysteem is hierbij cruciaal.",
+        description2: "Ik zorg voor een vakkundige installatie van uw vouwgordijnen in de regio Den Helder, voor een resultaat waar u jarenlang van geniet.",
+        highlights: [
+          { title: "Nauwkeurige Montage", subtitle: "Voor perfecte plooien", icon: "fas fa-ruler-combined" },
+          { title: "Waterpas & Stevig", subtitle: "Gegarandeerd recht", icon: "fas fa-check-double" },
+          { title: "Zorgvuldige Afstelling", subtitle: "Soepele bediening", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per stuk, incl. BTW & montage",
+        benefits: ["Montage op muur of plafond", "Inclusief standaard montagemateriaal", "Geen voorrijkosten in Den Helder"]
+      },
+      details: {
+        included: ["Uitmeten en monteren van het ophangsysteem", "Bevestigen van het vouwgordijn", "Afstellen van de koorden voor soepele bediening"],
+        not_included: ["Het vouwgordijn zelf", "Het op maat maken van het gordijn", "Elektrische systemen"]
+      },
+      why: ["Een perfect gemonteerd vouwgordijn is een sieraad voor uw raam.", "Voorkom dat de koorden in de knoop raken door een scheef systeem.", "Laat het precisiewerk over aan een vakman voor een zorgeloos resultaat."],
+      faq: [
+        { question: "Mijn vouwgordijn is erg breed, is dat een probleem?", answer: "Voor de meeste standaardmaten is dat geen probleem. Bij extreem brede of zware vouwgordijnen kunnen extra steunen nodig zijn. Ik beoordeel dit ter plekke.", icon: "fas fa-question-circle" },
+        { question: "Hoe hoog moet het vouwgordijn hangen?", answer: "Dat hangt af van uw wensen. Meestal wordt het systeem strak tegen het plafond of net boven het kozijn gemonteerd voor een zo hoog mogelijke lichtinval wanneer het gordijn is opgetrokken. We bepalen de ideale positie samen.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Luxe uitstraling door perfecte montage' },
+        { type: 'p', text: 'De schoonheid van een vouwgordijn zit in de manier waarop de stof zich opvouwt. Dit effect wordt alleen bereikt als het ophangsysteem 100% waterpas en stevig is gemonteerd. Ik besteed hier de grootste zorg aan, zodat u kunt genieten van een sfeervol en perfect functionerend vouwgordijn.' }
+      ]
+    },
+    'gordijn-laten-ophangen': {
+      pageTitle: "Gordijnen Laten Ophangen in Den Helder | Netjes & Snel",
+      metaDescription: "Hulp nodig met het ophangen van uw nieuwe gordijnen in Den Helder? Ik haak de gordijnen voor u in en hang ze netjes op aan de rail of roede.",
+      canonicalPath: "/klus/gordijn-laten-ophangen",
+      serviceName: "Gordijn laten ophangen",
+      price: "65",
+      image: { path: "/images/gordijn-ophangen.jpg", alt: "Perfect ingehaakte en opgehangen gordijnen in een woonkamer in Den Helder." },
+      hero: {
+        subtitle: "De laatste stap naar een sfeervol huis",
+        description1: "De rails hangen, de gordijnen zijn binnen, maar nu nog het <strong>tijdrovende werk van het inhaken</strong> en ophangen. Een klus waar veel mensen tegenop zien.",
+        description2: "Bespaar uzelf de moeite. Ik zorg ervoor dat uw gordijnen met de juiste plooi en op de juiste manier worden opgehangen in de regio Den Helder.",
+        highlights: [
+          { title: "Gelijkmatige Plooien", subtitle: "Voor een luxe uitstraling", icon: "fas fa-swatchbook" },
+          { title: "Snel & Efficiënt", subtitle: "Bespaar uzelf uren werk", icon: "fas fa-rocket" },
+          { title: "Geen Gedoe", subtitle: "Direct genieten van het resultaat", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per paar, incl. BTW",
+        benefits: ["Inhaken van de gordijnhaken", "Ophangen aan de rail/roede", "Controleren op een soepele loop"]
+      },
+      details: {
+        included: ["Gelijkmatig verdelen en insteken van de haken", "Ophangen van de gordijnen in de runners of aan de ringen", "Controleren of de gordijnen netjes vallen en soepel glijden"],
+        not_included: ["Het monteren van de gordijnrail of roede (zie andere service)", "Gordijnen op maat maken of vermaken", "Stomen of strijken van de gordijnen"]
+      },
+      why: ["Voorkom de frustratie van het tellen van runners en het priegelen met haakjes.", "Weet zeker dat de plooien mooi en gelijkmatig verdeeld zijn.", "Geniet sneller van uw nieuwe gordijnen zonder rugpijn of een stijve nek."],
+      faq: [
+        { question: "Wat voor type plooi kunt u maken?", answer: "Ik zorg voor een correcte inhaking voor de meest voorkomende plooien, zoals de enkele plooi, dubbele (vlinder)plooi of de platte plooi. De plooi wordt bepaald door het stiksel in het gordijn.", icon: "fas fa-question-circle" },
+        { question: "Mijn gordijnen zijn erg zwaar, is dat een probleem?", answer: "Nee, zolang de gordijnrail of roede stevig gemonteerd is, is het gewicht van de gordijnen geen probleem voor het ophangen.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Het zit hem in de details' },
+        { type: 'p', text: 'De manier waarop een gordijn is ingehaakt, bepaalt de uiteindelijke look. Een gelijkmatige verdeling van de haken zorgt voor een consistente, rijke plooival. Dit is een precies en vaak tijdrovend werkje. Ik neem deze zorgvuldige taak graag van u over, zodat u verzekerd bent van een professioneel en sfeervol eindresultaat.' }
+      ]
+    },
+    'stellingkast-laten-monteren': {
+      pageTitle: "Stellingkast Laten Monteren in Den Helder | Stevig & Stabiel",
+      metaDescription: "Laat uw stellingkast (voor garage, schuur of berging) vakkundig monteren in Den Helder. Snel, stevig en veilig voor al uw zware spullen.",
+      canonicalPath: "/klus/stellingkast-laten-monteren",
+      serviceName: "Stellingkast laten monteren",
+      price: "75",
+      image: { path: "/images/stellingkast-monteren.jpg", alt: "Stevig gemonteerde metalen stellingkast in een garage in Den Helder." },
+      hero: {
+        subtitle: "Creëer snel en veilig extra opbergruimte",
+        description1: "Een stellingkast is ideaal voor de garage, schuur of berging, maar de montage kan een <strong>frustrerende en pijnlijke klus</strong> zijn. Voorkom verbogen onderdelen en instabiele kasten.",
+        description2: "Ik monteer uw stellingkast snel en correct in de regio Den Helder, zodat u hem direct veilig kunt volladen.",
+        highlights: [
+          { title: "Correcte Montage", subtitle: "Geen verbogen onderdelen", icon: "fas fa-wrench" },
+          { title: "Stabiel & Veilig", subtitle: "Indien nodig verankerd", icon: "fas fa-anchor" },
+          { title: "Alle Merken", subtitle: "Van bouwmarkt tot online", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per kast, incl. BTW & montage",
+        benefits: ["Montage van metalen of houten systemen", "Advies over de beste plaatsing", "Inclusief eventuele muurverankering"]
+      },
+      details: {
+        included: ["Correct in elkaar zetten van het frame", "Plaatsen van de legborden op de gewenste hoogte", "Controleren op stabiliteit en haaksheid", "Indien nodig en mogelijk: verankeren aan de muur"],
+        not_included: ["De stellingkast zelf", "Verplaatsen van zware objecten om ruimte te maken", "Afvoeren van de verpakking"]
+      },
+      why: ["Bespaar uzelf de pijnlijke vingers en frustratie van onduidelijke handleidingen.", "Een correct gemonteerde kast kan meer gewicht dragen en is veiliger.", "Weet zeker dat de kast stabiel staat en niet kan omvallen."],
+      faq: [
+        { question: "Moet de kast aan de muur vastgemaakt worden?", answer: "Voor hoge en zwaar beladen stellingkasten is dat sterk aan te raden om omvallen te voorkomen. Ik adviseer u hierover en kan de verankering direct voor u uitvoeren.", icon: "fas fa-question-circle" },
+        { question: "Monteren jullie ook andere, complexere kastsystemen?", answer: "Deze service is gericht op de typische (metalen) stellingkasten voor opslag. Voor complexe meubels of kledingkasten kunt u beter de 'klusjesman per uur' boeken.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Een stevige basis voor uw opslag' },
+        { type: 'p', text: 'Metalen stellingkasten lijken eenvoudig, maar de klik- of schroefsystemen kunnen lastig zijn. Een verkeerde montage leidt tot een instabiele kast die een veiligheidsrisico vormt. Ik zorg voor een snelle en correcte assemblage, waarbij alle onderdelen op de juiste manier worden bevestigd. Zo creëert u een veilige en duurzame opslagplek.' }
+      ]
+    },
+    'tochtstrips-laten-plaatsen': {
+      pageTitle: "Tochtstrips Laten Plaatsen in Den Helder | Bespaar Energie",
+      metaDescription: "Last van tocht? Laat professioneel tochtstrips plaatsen in uw deuren en ramen in Den Helder. Verhoog uw comfort en verlaag uw energierekening.",
+      canonicalPath: "/klus/tochtstrips-laten-plaatsen",
+      serviceName: "Tochtstrips laten plaatsen",
+      price: "80",
+      image: { path: "/images/tochtstrips-plaatsen.jpg", alt: "Vakkundig aangebrachte tochtstrip in een deurkozijn in Den Helder." },
+      hero: {
+        subtitle: "Direct meer comfort en een lagere energierekening",
+        description1: "Voelt u koude lucht langs uw deuren of ramen? <strong>Tocht is een grote bron van energieverlies</strong> en ongemak in huis. Een simpele tochtstrip maakt een wereld van verschil.",
+        description2: "Ik plaats de juiste soort tochtstrips op de juiste manier in de regio Den Helder, voor een maximale afdichting.",
+        highlights: [
+          { title: "Energiebesparing", subtitle: "Houd warmte binnen", icon: "fas fa-leaf" },
+          { title: "Meer Comfort", subtitle: "Geen koude luchtstromen", icon: "fas fa-couch" },
+          { title: "Geluidsisolatie", subtitle: "Dempt geluid van buiten", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "voor max. 2 deuren of 4 ramen",
+        benefits: ["Advies over het juiste type strip", "Inclusief aanbrengen en afwerken", "Geschikt voor deuren en ramen"]
+      },
+      details: {
+        included: ["Schoonmaken en ontvetten van de sponning", "Nauwkeurig op maat snijden en aanbrengen van de tochtstrip", "Controleren op een goede sluiting van de deur/raam"],
+        not_included: ["De tochtstrips zelf (ik kan wel adviseren)", "Reparatie van kromgetrokken deuren of ramen", "Het verhelpen van kieren groter dan 1 cm"]
+      },
+      why: ["Een kleine investering die u direct terugverdient op uw stookkosten.", "Verhoog het comfort in huis aanzienlijk, vooral in de herfst en winter.", "Laat het door een vakman doen voor een onzichtbare en effectieve afdichting."],
+      faq: [
+        { question: "Welk type tochtstrip moet ik kopen?", answer: "Dat hangt af van de grootte van de kier en het materiaal van uw kozijn. Ik kan u adviseren. Zelfklevende foamstrips zijn eenvoudig, maar ingefreesde 'kaderprofielen' zijn duurzamer en effectiever. Ik kan beide soorten voor u plaatsen.", icon: "fas fa-question-circle" },
+        { question: "Mijn deur klemt al, kan er dan wel een tochtstrip bij?", answer: "Dat is een goede vraag. Ik zal eerst de deur inspecteren. Soms moet de deur eerst een beetje bijgeschaafd worden voordat de tochtstrip geplaatst kan worden. Dit kan ik vaak direct voor u doen.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Een simpele oplossing met groots effect' },
+        { type: 'p', text: 'Tochtwering is een van de meest effectieve manieren om uw huis energiezuiniger en comfortabeler te maken. De juiste tochtstrip op de juiste plek zorgt voor een perfecte afdichting zonder dat de deur of het raam gaat klemmen. Ik zorg voor een professionele aanpak, van het kiezen van het materiaal tot de nauwkeurige plaatsing.' }
+      ]
+    },
+    'wandpaneel-laten-plaatsen': {
+      pageTitle: "Wandpaneel Laten Plaatsen in Den Helder | Stijlvol & Precies",
+      metaDescription: "Laat uw (akoestische) wandpanelen of lattenwand vakkundig monteren in Den Helder. Voor een stijlvolle en kaarsrechte afwerking van uw muur.",
+      canonicalPath: "/klus/wandpaneel-laten-plaatsen",
+      serviceName: "Wandpaneel laten plaatsen",
+      price: "150",
+      image: { path: "/images/wandpaneel-plaatsen.jpg", alt: "Stijlvolle akoestische wandpanelen (lattenwand) gemonteerd achter een TV in Den Helder." },
+      hero: {
+        subtitle: "Creëer een unieke en sfeervolle accentmuur",
+        description1: "Een lattenwand of ander type wandpaneel is een prachtige sfeermaker, maar een <strong>perfecte, naadloze montage</strong> is essentieel voor de uitstraling. ",
+        description2: "Ik monteer uw wandpanelen met precisie in de regio Den Helder, voor een kaarsrecht en professioneel resultaat.",
+        highlights: [
+          { title: "Kaarsrechte Montage", subtitle: "Perfect uitgelijnd", icon: "fas fa-ruler-vertical" },
+          { title: "Naadloze Afwerking", subtitle: "Onzichtbare overgangen", icon: "fas fa-layer-group" },
+          { title: "Alle Soorten Panelen", subtitle: "Hout, akoestisch, etc.", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per wand tot 6m², incl. BTW",
+        benefits: ["Inclusief montage op een vlakke muur", "Advies over positionering", "Nette afwerking rondom"]
+      },
+      details: {
+        included: ["Uitmeten en bepalen van de startlijn", "Monteren van de panelen op de muur", "Zorgen voor een strakke en naadloze aansluiting"],
+        not_included: ["De wandpanelen zelf", "Het maken van uitsparingen voor stopcontacten (kan tegen meerprijs)", "Montage op een onregelmatige of niet-vlakke muur"]
+      },
+      why: ["Weet zeker dat de panelen perfect recht en op gelijke afstand van elkaar worden gemonteerd.", "Voorkom een rommelig resultaat door zichtbare kieren of scheve lijnen.", "Een professionele montage garandeert dat de panelen stevig vastzitten."],
+      faq: [
+        { question: "Moet de muur eerst voorbewerkt worden?", answer: "De muur moet schoon, droog en vlak zijn. Kleine oneffenheden zijn meestal geen probleem. Bij grotere oneffenheden is het beter de muur eerst te egaliseren.", icon: "fas fa-question-circle" },
+        { question: "Kunt u ook uitsparingen maken voor stopcontacten?", answer: "Ja, het maken van nette uitsparingen voor stopcontacten of lichtschakelaars kan ik voor u verzorgen tegen een kleine meerprijs. Geef dit graag vooraf aan.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Precisiewerk voor een design-look' },
+        { type: 'p', text: 'Moderne wandpanelen, zoals de populaire akupanels, danken hun uitstraling aan een vlekkeloze montage. De lijnen moeten perfect doorlopen en de panelen moeten naadloos op elkaar aansluiten. Ik gebruik professioneel gereedschap en technieken om dit te garanderen, zodat uw accentmuur de luxe uitstraling krijgt die het verdient.' }
+      ]
+    },
+    'inmeetservice': {
+      pageTitle: "Inmeetservice in Den Helder | Zekerheid Vooraf",
+      metaDescription: "Voorkom meetfouten. Maak gebruik van de professionele inmeetservice in Den Helder voor uw kozijnen, deuren of maatwerk project. Zekerheid voor u bestelt.",
+      canonicalPath: "/klus/inmeetservice",
+      serviceName: "Inmeetservice",
+      price: "50",
+      image: { path: "/images/inmeetservice.jpg", alt: "Vakman die nauwkeurig een deurkozijn inmeet in een woning in Den Helder." },
+      hero: {
+        subtitle: "Twee keer meten, één keer bestellen",
+        description1: "Staat u op het punt een dure deur, een nieuw kozijn of maatwerk raamdecoratie te bestellen? <strong>Een kleine meetfout kan desastreuze gevolgen hebben</strong> en veel geld kosten.",
+        description2: "Met mijn inmeetservice in de regio Den Helder heeft u de garantie dat de maten 100% correct zijn, voordat u de bestelling plaatst.",
+        highlights: [
+          { title: "Voorkom Fouten", subtitle: "Geen dure miskopen", icon: "fas fa-times-circle" },
+          { title: "100% Zekerheid", subtitle: "Professioneel opgemeten", icon: "fas fa-ruler" },
+          { title: "Inclusief Advies", subtitle: "Tips voor de montage", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per project/woning, incl. BTW",
+        benefits: ["Nauwkeurig opmeten van de maten", "Duidelijk meetrapport voor uw leverancier", "Korting op de montage achteraf"]
+      },
+      details: {
+        included: ["Opmeten van de benodigde maten (hoogte, breedte, diepte)", "Controleren op haaksheid en eventuele obstakels", "Aanleveren van een overzichtelijk meetrapport"],
+        not_included: ["Het plaatsen van de bestelling bij de leverancier", "Verantwoordelijkheid voor de toleranties van de fabrikant"]
+      },
+      why: ["De kleine kosten van inmeten wegen niet op tegen de kosten van een verkeerd besteld product.", "Krijg zekerheid en gemoedsrust voordat u een grote uitgave doet.", "Profiteer van mijn praktijkervaring; ik zie vaak details die een leek over het hoofd ziet."],
+      faq: [
+        { question: "Voor wat voor producten is dit bedoeld?", answer: "Voornamelijk voor producten waarbij de maat cruciaal is, zoals binnendeuren, buitendeuren, kozijnen, raamdecoratie (rolgordijnen, vouwgordijnen) en maatwerk kasten.", icon: "fas fa-question-circle" },
+        { question: "Krijg ik de kosten van de inmeetservice terug?", answer: "Ja, als u besluit de montage van het ingemeten product ook door mij te laten uitvoeren, wordt de helft van de kosten voor de inmeetservice in mindering gebracht op de factuur voor de montage.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'De basis voor elk succesvol project' },
+        { type: 'p', text: 'Een correcte maatvoering is het fundament van elk maatwerk project. Ik gebruik gekalibreerd meetgereedschap en heb oog voor detail. Ik meet niet alleen de standaardmaten, maar kijk ook naar de situatie eromheen. Is de vloer waterpas? Loopt de muur recht? Dit zijn zaken die van invloed zijn op de uiteindelijke pasvorm van uw product. Met mijn inmeetservice bent u verzekerd van een perfecte start.' }
+      ]
+    },
+    'gaten-laten-boren': {
+      pageTitle: "Gaten Laten Boren in Den Helder | In Beton, Steen & Muren",
+      metaDescription: "Hulp nodig met het boren van gaten in een harde muur of plafond in Den Helder? Ik boor het voor u, op de juiste plek en met het juiste gereedschap.",
+      canonicalPath: "/klus/gaten-laten-boren",
+      serviceName: "Gaten laten boren",
+      price: "60",
+      image: { path: "/images/gaten-boren.jpg", alt: "Krachtige boormachine die een precies gat boort in een betonnen muur in Den Helder." },
+      hero: {
+        subtitle: "Het juiste gat, op de juiste plek, zonder gedoe",
+        description1: "Wilt u iets ophangen, maar komt uw eigen boormachine <strong>niet door die keiharde betonnen muur</strong>? Of bent u bang leidingen te raken?",
+        description2: "Ik boor snel en veilig de gaten die u nodig heeft in de regio Den Helder, in elk type muur of plafond.",
+        highlights: [
+          { title: "Krachtig Gereedschap", subtitle: "Door beton en steen", icon: "fas fa-tools" },
+          { title: "Precieze Plaatsing", subtitle: "Precies waar u het wilt", icon: "fas fa-crosshairs" },
+          { title: "Stofvrij Boren", subtitle: "Minimale overlast", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "voor max. 10 gaten, incl. BTW",
+        benefits: ["Inclusief gebruik van professionele boorhamer", "Geschikt voor alle steensoorten", "Inclusief standaard pluggen en schroeven"]
+      },
+      details: {
+        included: ["Bepalen van de boorpositie", "Boren van de gaten op de gewenste diepte en diameter", "Plaatsen van de juiste plug in het gat"],
+        not_included: ["Het daadwerkelijk ophangen van het object (kan tegen meerprijs)", "Boren in tegels (vereist meer precisie, aparte prijs)", "Detectie van leidingen (ik adviseer wel over logische plekken)"]
+      },
+      why: ["Bespaar de kosten en de aankoop van een dure boorhamer die u zelden gebruikt.", "Voorkom een muur vol mislukte boorgaten op de verkeerde plek.", "Weet zeker dat het gat goed is en de plug stevig vastzit."],
+      faq: [
+        { question: "Kunt u ook in tegels boren zonder dat ze barsten?", answer: "Ja, het boren in tegels is mogelijk. Dit vereist speciale boren en een voorzichtige aanpak. Vanwege de extra tijd en het risico geldt hiervoor een kleine meerprijs.", icon: "fas fa-question-circle" },
+        { question: "Hoe weet u zeker dat u geen leiding raakt?", answer: "Hoewel 100% garantie onmogelijk is zonder bouwtekeningen, kan ik op basis van de locatie van stopcontacten, schakelaars en waterpunten een zeer goede inschatting maken van waar leidingen lopen. Ik boor nooit op risicovolle plekken.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'De kracht van professioneel gereedschap' },
+        { type: 'p', text: 'Voor het boren in harde materialen zoals (gewapend) beton is een standaard klopboor vaak niet voldoende. Een professionele boorhamer is dan essentieel. Ik beschik over het juiste gereedschap om snel, efficiënt en met minimale overlast de gaten te boren die u nodig heeft. Zo kunt u eindelijk die zware spiegel of dat boekenplankje ophangen.' }
+      ]
+    },
+    'traphekje-laten-plaatsen': {
+      pageTitle: "Traphekje Laten Plaatsen in Den Helder | Veilig & Stevig",
+      metaDescription: "Laat uw traphekje veilig en stevig monteren in Den Helder. Ik zorg voor een professionele installatie van alle merken. Voor de veiligheid van uw kind.",
+      canonicalPath: "/klus/traphekje-laten-plaatsen",
+      serviceName: "Traphekje laten plaatsen",
+      price: "85",
+      image: { path: "/images/traphekje-plaatsen.jpg", alt: "Veilig en stevig gemonteerd wit traphekje bovenaan een trap in een woning in Den Helder." },
+      hero: {
+        subtitle: "Voor de veiligheid van uw meest dierbaren",
+        description1: "De veiligheid van uw kind staat voorop. Een <strong>correct en stevig gemonteerd traphekje</strong> is daarbij onmisbaar. Voorkom een onveilige situatie door een loszittend hekje.",
+        description2: "Ik installeer uw traphekje vakkundig en robuust in de regio Den Helder, zodat u met een gerust hart uw kind kunt laten spelen.",
+        highlights: [
+          { title: "Extra Stevige Montage", subtitle: "Veiligheid voorop", icon: "fas fa-shield-alt" },
+          { title: "Alle Merken & Typen", subtitle: "Schroef- en klemhekjes", icon: "fas fa-baby" },
+          { title: "Perfect Afgesteld", subtitle: "Soepele en veilige sluiting", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per hekje, incl. BTW & montage",
+        benefits: ["Montage op muur of trappost", "Advies over de veiligste plaatsing", "Inclusief extra stevig montagemateriaal"]
+      },
+      details: {
+        included: ["Bepalen van de veiligste en meest praktische positie", "Monteren van het hekje volgens de instructies van de fabrikant", "Gebruik van de juiste, stevige pluggen en schroeven", "Afstellen van de sluiting"],
+        not_included: ["Het traphekje zelf", "Installatie op glazen of metalen balustrades", "Het aanpassen van het hekje zelf"]
+      },
+      why: ["Neem geen enkel risico als het om de veiligheid van uw kind gaat.", "Een professionele montage garandeert dat het hekje de krachten kan weerstaan.", "Bespaar uzelf de stress en onzekerheid van de montage."],
+      faq: [
+        { question: "Mijn muren zijn van gipsplaat, is dat wel stevig genoeg?", answer: "Ja, ook op gipsplaten muren kan een traphekje veilig gemonteerd worden. Ik gebruik hiervoor speciale hollewandpluggen die zorgen voor een zeer sterke verankering.", icon: "fas fa-question-circle" },
+        { question: "Ik heb een klemhekje, kunt u dat ook installeren?", answer: "Jazeker. Hoewel klemhekjes geen schroeven vereisen, is het cruciaal dat ze met de juiste spanning en perfect waterpas worden geplaatst om wegglijden te voorkomen. Ik zorg voor een correcte en veilige installatie.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Veiligheid zonder compromis' },
+        { type: 'p', text: 'Een traphekje moet bestand zijn tegen duwen, trekken en rammelen. De montage is daarom van het grootste belang. Ik volg niet alleen de handleiding van de fabrikant, maar gebruik ook mijn ervaring om de meest solide bevestigingsmethode voor uw specifieke situatie te kiezen. Of het nu op een houten trappost of een stenen muur is, ik zorg voor een montage waarop u kunt vertrouwen.' }
+      ]
+    },
+    'deur-laten-inkorten': {
+      pageTitle: "Deur Laten Inkorten in Den Helder | Precies & Splintervrij",
+      metaDescription: "Nieuwe vloer gelegd en nu klemt de deur? Laat uw deur professioneel inkorten in Den Helder. Precies op maat, zonder splinters. Voor alle soorten deuren.",
+      canonicalPath: "/klus/deur-laten-inkorten",
+      serviceName: "Deur laten inkorten",
+      price: "70",
+      image: { path: "/images/deur-inkorten.jpg", alt: "Vakman die een binnendeur nauwkeurig inkort met een professionele zaag in Den Helder." },
+      hero: {
+        subtitle: "Laat uw deuren weer soepel sluiten",
+        description1: "Een nieuwe vloer is prachtig, maar vaak het begin van een nieuw probleem: <strong>een klemmende deur</strong>. Zelf zagen geeft vaak een scheef en splinterig resultaat.",
+        description2: "Ik kort uw deur vakkundig in in de regio Den Helder, met professioneel gereedschap voor een kaarsrechte en splintervrije zaagsnede.",
+        highlights: [
+          { title: "Splintervrij Resultaat", subtitle: "Dankzij professionele zaag", icon: "fas fa-leaf" },
+          { title: "Precies op Maat", subtitle: "Niet te veel, niet te weinig", icon: "fas fa-ruler" },
+          { title: "Alle Soorten Deuren", subtitle: "Opdek- en stompe deuren", icon: "fas fa-check-circle" }
+        ]
+      },
+      'inmeetservice': {
+        pageTitle: "Inmeetservice in Den Helder | Zekerheid Vooraf",
+        metaDescription: "Voorkom meetfouten. Maak gebruik van de professionele inmeetservice in Den Helder voor uw kozijnen, deuren of maatwerk project. Zekerheid voor u bestelt.",
+        canonicalPath: "/klus/inmeetservice",
+        serviceName: "Inmeetservice",
+        price: "50",
+        image: { path: "/images/inmeetservice.jpg", alt: "Vakman die nauwkeurig een deurkozijn inmeet in een woning in Den Helder." },
+        hero: {
+          subtitle: "Twee keer meten, één keer bestellen",
+          description1: "Staat u op het punt een dure deur, een nieuw kozijn of maatwerk raamdecoratie te bestellen? <strong>Een kleine meetfout kan desastreuze gevolgen hebben</strong> en veel geld kosten.",
+          description2: "Met mijn inmeetservice in de regio Den Helder heeft u de garantie dat de maten 100% correct zijn, voordat u de bestelling plaatst.",
+          highlights: [
+            { title: "Voorkom Fouten", subtitle: "Geen dure miskopen", icon: "fas fa-times-circle" },
+            { title: "100% Zekerheid", subtitle: "Professioneel opgemeten", icon: "fas fa-ruler" },
+            { title: "Inclusief Advies", subtitle: "Tips voor de montage", icon: "fas fa-check-circle" }
+          ]
+        },
+        priceCard: {
+          description: "per project/woning, incl. BTW",
+          benefits: ["Nauwkeurig opmeten van de maten", "Duidelijk meetrapport voor uw leverancier", "Korting op de montage achteraf"]
+        },
+        details: {
+          included: ["Opmeten van de benodigde maten (hoogte, breedte, diepte)", "Controleren op haaksheid en eventuele obstakels", "Aanleveren van een overzichtelijk meetrapport"],
+          not_included: ["Het plaatsen van de bestelling bij de leverancier", "Verantwoordelijkheid voor de toleranties van de fabrikant"]
+        },
+        why: ["De kleine kosten van inmeten wegen niet op tegen de kosten van een verkeerd besteld product.", "Krijg zekerheid en gemoedsrust voordat u een grote uitgave doet.", "Profiteer van mijn praktijkervaring; ik zie vaak details die een leek over het hoofd ziet."],
+        faq: [
+          { question: "Voor wat voor producten is dit bedoeld?", answer: "Voornamelijk voor producten waarbij de maat cruciaal is, zoals binnendeuren, buitendeuren, kozijnen, raamdecoratie (rolgordijnen, vouwgordijnen) en maatwerk kasten.", icon: "fas fa-question-circle" },
+          { question: "Krijg ik de kosten van de inmeetservice terug?", answer: "Ja, als u besluit de montage van het ingemeten product ook door mij te laten uitvoeren, wordt de helft van de kosten voor de inmeetservice in mindering gebracht op de factuur voor de montage.", icon: "fas fa-question-circle" }
+        ],
+        mainContent: [
+          { type: 'h2', text: 'De basis voor elk succesvol project' },
+          { type: 'p', text: 'Een correcte maatvoering is het fundament van elk maatwerk project. Ik gebruik gekalibreerd meetgereedschap en heb oog voor detail. Ik meet niet alleen de standaardmaten, maar kijk ook naar de situatie eromheen. Is de vloer waterpas? Loopt de muur recht? Dit zijn zaken die van invloed zijn op de uiteindelijke pasvorm van uw product. Met mijn inmeetservice bent u verzekerd van een perfecte start.' }
+        ]
+      },
+      priceCard: {
+        description: "per deur, incl. BTW",
+        benefits: ["Inclusief aftekenen en zagen", "Geschikt voor binnen- en buitendeuren", "Minimale overlast"]
+      },
+      details: {
+        included: ["Deur uit de scharnieren halen", "Nauwkeurig aftekenen van de juiste lengte", "Kaarsrecht en splintervrij afzagen", "Eventueel de onderkant licht afschuinen en terugplaatsen"],
+        not_included: ["Schilderen van de afgezaagde onderkant", "Het verplaatsen van het slot of de scharnieren", "Reparaties aan de deur zelf"]
+      },
+      why: ["Voorkom onherstelbare schade aan uw deur door een mislukte zaagpoging.", "Een professionele invalzaag zorgt voor een veel strakker resultaat dan een hand- of decoupeerzaag.", "Geniet snel weer van een soepel sluitende deur zonder beschadigingen aan uw nieuwe vloer."],
+      faq: [
+        { question: "Mijn deur is van hardhout, kunt u die ook inkorten?", answer: "Jazeker. Met mijn professionele gereedschap is het inkorten van zowel massief houten deuren als holle boarddeuren geen enkel probleem.", icon: "fas fa-question-circle" },
+        { question: "Moet de onderkant van de deur nabehandeld worden?", answer: "Het is aan te raden om de afgezaagde onderkant (de 'onderdorpel') even te schuren en in de grondverf te zetten om het hout te beschermen tegen vocht. Dit kan ik tegen een kleine meerprijs voor u doen.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Millimeterwerk voor een perfecte passing' },
+        { type: 'p', text: 'Het inkorten van een deur vereist precisie. Een paar millimeter te veel eraf en u heeft een lelijke kier, een paar millimeter te weinig en de deur klemt nog steeds. Ik neem de tijd om de deur perfect af te tekenen en gebruik een geleiderail voor een 100% rechte zaagsnede. Het resultaat is een deur die weer perfect vrijloopt boven uw nieuwe vloer.' }
+      ]
+    },
+    'schutting-laten-plaatsen': {
+      pageTitle: "Schutting Laten Plaatsen in Den Helder | Stevig & Recht",
+      metaDescription: "Laat uw nieuwe schutting professioneel plaatsen in Den Helder. Ik zorg voor een stevige verankering en een kaarsrechte lijn. Voor een duurzaam resultaat.",
+      canonicalPath: "/klus/schutting-laten-plaatsen",
+      serviceName: "Schutting laten plaatsen",
+      price: "45",
+      image: { path: "/images/schutting-plaatsen.jpg", alt: "Nieuwe, kaarsrecht geplaatste houten schutting in een achtertuin in Den Helder." },
+      hero: {
+        subtitle: "Creëer privacy en een prachtige tuinafscheiding",
+        description1: "Een nieuwe schutting is een flinke investering. De <strong>levensduur en uitstraling</strong> worden volledig bepaald door de kwaliteit van de plaatsing. Voorkom een scheve of wankele schutting.",
+        description2: "Ik zorg voor een vakkundige plaatsing van uw schutting in de regio Den Helder, met palen die stevig in de grond staan en schermen die perfect in lijn zijn.",
+        highlights: [
+          { title: "Stevig Verankerd", subtitle: "Bestand tegen storm", icon: "fas fa-anchor" },
+          { title: "Kaarsrecht Geplaatst", subtitle: "Voor een strakke look", icon: "fas fa-ruler-combined" },
+          { title: "Duurzaam Resultaat", subtitle: "Maximale levensduur", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per meter, incl. BTW (excl. materiaal)",
+        benefits: ["Plaatsen van de palen (in de grond of op betonpoeren)", "Monteren van de schuttingdelen", "Advies over de juiste materialen"]
+      },
+      details: {
+        included: ["Uitzetten van de lijn", "Graven van de gaten voor de palen", "Waterpas stellen en vastzetten van de palen", "Monteren van de tuinschermen"],
+        not_included: ["De schuttingmaterialen (palen, schermen, beton, etc.)", "Verwijderen en afvoeren van de oude schutting", "Grondwerk of het egaliseren van de tuin"]
+      },
+      why: ["Een correct geplaatste schutting is bestand tegen de Hollandse wind en storm.", "Een kaarsrechte schutting is een enorme upgrade voor de uitstraling van uw tuin.", "Bespaar uzelf het zware werk van het graven en het stellen van de palen."],
+      faq: [
+        { question: "Moeten de palen in het beton gestort worden?", answer: "Voor een maximale levensduur en stevigheid is het aan te raden de palen in een beetje snelbeton te zetten. Dit voorkomt dat ze na een paar jaar gaan verzakken of rotten.", icon: "fas fa-question-circle" },
+        { question: "Mijn tuin loopt schuin, kan de schutting dan wel recht?", answer: "Jazeker. We kunnen de schutting 'laten verlopen' met de tuin, of we kunnen de schermen trapsgewijs plaatsen zodat de bovenkant van de schutting waterpas blijft. Ik adviseer u over de mooiste oplossing.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Het fundament van uw tuinafscheiding' },
+        { type: 'p', text: 'Het geheim van een goede schutting zit onder de grond. De manier waarop de palen geplaatst en verankerd zijn, bepaalt de stevigheid en levensduur. Ik zorg ervoor dat de palen op de juiste diepte, op gelijke afstand en perfect in lijn worden geplaatst. Dit vormt de solide basis voor een schutting waar u tientallen jaren plezier van heeft.' }
+      ]
+    },
+    'houtrot-laten-repareren': {
+      pageTitle: "Houtrot Laten Repareren in Den Helder | Vakkundig Herstel",
+      metaDescription: "Houtrot in uw kozijn of deur? Laat het vakkundig repareren in Den Helder. Ik herstel de schade duurzaam en voorkom verdere aantasting.",
+      canonicalPath: "/klus/houtrot-laten-repareren",
+      serviceName: "Houtrot laten repareren",
+      price: "90",
+      image: { path: "/images/houtrot-repareren.jpg", alt: "Vakkundige reparatie van houtrot in een wit raamkozijn in Den Helder." },
+      hero: {
+        subtitle: "Stop houtrot voordat het te laat is",
+        description1: "Houtrot is meer dan een lelijk plekje; het is een <strong>aantasting van de constructie</strong> van uw kozijn of deur. Tijdig en vakkundig herstel is cruciaal.",
+        description2: "Ik repareer houtrot duurzaam in de regio Den Helder, door al het aangetaste hout te verwijderen en de plek te herstellen met een hoogwaardige 2-componenten epoxy.",
+        highlights: [
+          { title: "Duurzaam Herstel", subtitle: "Beter dan plamuur", icon: "fas fa-hammer" },
+          { title: "Stopt Verdere Aantasting", subtitle: "Bescherm uw houtwerk", icon: "fas fa-shield-alt" },
+          { title: "Kostenbesparend", subtitle: "Voorkom dure vervanging", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "vanaf, per reparatie, incl. BTW",
+        benefits: ["Inspectie van de schade", "Verwijderen van al het rotte hout", "Herstel met professionele houtrotvuller"]
+      },
+      details: {
+        included: ["Wegfrezen of -steken van het aangetaste hout tot op het gezonde hout", "Impregneren van het gezonde hout", "Opvullen en modelleren van de reparatieplek met 2-componenten epoxy"],
+        not_included: ["Schilderwerk (de reparatie is wel direct overschilderbaar)", "Vervanging van complete houten delen", "De oorzaak van de houtrot (bijv. lekkage) verhelpen"]
+      },
+      why: ["Een professionele reparatie is sterker en duurzamer dan zelf plamuren.", "Voorkom dat u op termijn een compleet nieuw en duur kozijn moet laten plaatsen.", "Herstel de constructieve integriteit en de waarde van uw woning."],
+      faq: [
+        { question: "Is de gerepareerde plek net zo sterk als het originele hout?", answer: "Ja, een reparatie met 2-componenten epoxy is na uitharding vaak zelfs harder en sterker dan het omliggende hout. Het is een zeer duurzame oplossing.", icon: "fas fa-question-circle" },
+        { question: "Wanneer is houtrot te erg om nog te repareren?", answer: "Als de houtrot een te groot deel van de constructie heeft aangetast (bijv. een complete hoekverbinding), kan deelvervanging of volledige vervanging van het kozijn een betere optie zijn. Ik geef u hierover altijd een eerlijk advies.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Meer dan alleen een cosmetische reparatie' },
+        { type: 'p', text: 'Houtrot repareren is een specialistische klus. Het is cruciaal dat al het aangetaste, zachte hout volledig wordt verwijderd. Gebeurt dit niet, dan woekert de rot onder de reparatielaag gewoon verder. Ik zorg voor een grondige aanpak, waarbij ik het hout tot op de gezonde vezels saneer en vervolgens opbouw met de beste materialen voor een langdurig en onzichtbaar herstel.' }
+      ]
+    },
+    'deurkozijn-laten-plaatsen': {
+      pageTitle: "Deurkozijn Laten Plaatsen in Den Helder | Binnendeurkozijn",
+      metaDescription: "Nieuw binnendeurkozijn laten plaatsen in Den Helder? Ik zorg voor een vakkundige en waterpasse montage van uw nieuwe deurkozijn. Strak en perfect passend.",
+      canonicalPath: "/klus/deurkozijn-laten-plaatsen",
+      serviceName: "Deurkozijn laten plaatsen",
+      price: "175",
+      image: { path: "/images/deurkozijn-plaatsen.jpg", alt: "Nieuw, wit afgelakt binnendeurkozijn, perfect waterpas geplaatst in een woning in Den Helder." },
+      hero: {
+        subtitle: "De perfecte basis voor uw nieuwe binnendeur",
+        description1: "Een nieuw deurkozijn plaatsen is de basis voor een mooi afgewerkte doorgang. Een <strong>perfect waterpasse en haakse montage</strong> is essentieel om een deur later goed te kunnen afhangen.",
+        description2: "Ik plaats uw nieuwe binnendeurkozijn met de grootste precisie in de regio Den Helder, voor een solide en strak eindresultaat.",
+        highlights: [
+          { title: "Waterpas & Haaks", subtitle: "Voor een perfect sluitende deur", icon: "fas fa-ruler-combined" },
+          { title: "Stevig Gemonteerd", subtitle: "Stabiel en duurzaam", icon: "fas fa-hammer" },
+          { title: "Nette Afwerking", subtitle: "Klaar voor de schilder", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per stuk, incl. BTW & montage",
+        benefits: ["Montage van stalen of houten kozijnen", "Inclusief vastzetten en afpurren", "Advies over de juiste maatvoering"]
+      },
+      details: {
+        included: ["In elkaar zetten van het kozijn (indien nodig)", "Waterpas en haaks stellen in de deuropening", "Verankeren van het kozijn in de muur", "Afdichten van de naad tussen kozijn en muur met purschuim"],
+        not_included: ["Het deurkozijn zelf", "Het afhangen van de deur (zie andere service)", "Sloopwerk van het oude kozijn", "Aftimmering en schilderwerk"]
+      },
+      why: ["Een scheef kozijn zorgt ervoor dat een deur nooit mooi zal sluiten.", "Voorkom een wiebelig kozijn dat na verloop van tijd loskomt uit de muur.", "Laat het precisiewerk over aan een vakman voor een professionele basis."],
+      faq: [
+        { question: "Mijn muur is niet helemaal recht, kan het kozijn dan wel waterpas?", answer: "Jazeker. Het kozijn wordt altijd perfect waterpas gesteld, onafhankelijk van de muur. De naad tussen de muur en het kozijn wordt opgevuld en kan later door een stucadoor of schilder netjes worden weggewerkt.", icon: "fas fa-question-circle" },
+        { question: "Wat is het verschil tussen een opdek- en een stomp kozijn?", answer: "Een stomp kozijn heeft een 'sponning' waar de deur invalt. Een opdekkozijn heeft een opdekrand waar de deur overheen valt. De keuze hangt af van het type deur dat u wilt plaatsen. Ik kan beide soorten kozijnen voor u monteren.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Het fundament voor iedere deur' },
+        { type: 'p', text: 'De montage van een deurkozijn is een klus die uiterste precisie vereist. Het kozijn moet niet alleen op het oog, maar ook met de waterpas perfect recht staan, zowel horizontaal als verticaal. Ik gebruik wiggen en stelplaten om het kozijn perfect te positioneren voordat ik het definitief veranker. Dit garandeert een solide basis waar elke deur perfect in kan worden afgehangen.' }
+      ]
+    },
+    'buiten-zonnescherm-laten-plaatsen': {
+      pageTitle: "Buiten Zonnescherm Laten Plaatsen in Den Helder | Veilig & Stevig",
+      metaDescription: "Laat uw zonnescherm of uitvalscherm vakkundig monteren in Den Helder. Ik zorg voor een veilige en oersterke verankering aan uw gevel.",
+      canonicalPath: "/klus/buiten-zonnescherm-laten-plaatsen",
+      serviceName: "Buiten zonnescherm laten plaatsen",
+      price: "250",
+      image: { path: "/images/zonnescherm-plaatsen.jpg", alt: "Groot, modern zonnescherm, veilig gemonteerd aan de gevel van een huis in Den Helder." },
+      hero: {
+        subtitle: "Geniet van de zomer, in de schaduw",
+        description1: "Een zonnescherm is een zware constructie die enorme krachten van de wind moet kunnen weerstaan. Een <strong>oersterke en veilige montage</strong> is van levensbelang.",
+        description2: "Ik zorg voor een vakkundige en veilige montage van uw zonnescherm in de regio Den Helder, met de juiste chemische ankers voor uw type muur.",
+        highlights: [
+          { title: "Veilige Verankering", subtitle: "Met chemische ankers", icon: "fas fa-shield-alt" },
+          { title: "Waterpas Montage", subtitle: "Voor soepele werking", icon: "fas fa-ruler-horizontal" },
+          { title: "Elektrisch Aansluiten", subtitle: "Indien van toepassing", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per stuk, incl. BTW & montage",
+        benefits: ["Montage van knikarm- en uitvalschermen", "Inclusief chemische ankers en montage", "Advies over de beste positie"]
+      },
+      details: {
+        included: ["Bepalen van de exacte montagepositie", "Boren van de gaten en plaatsen van de chemische ankers", "Monteren van de steunen en het scherm", "Elektrisch aansluiten (indien voorbereid) en afstellen"],
+        not_included: ["Het zonnescherm zelf", "Het aanleggen van een nieuw stroompunt", "Montage op een zwakke of ongeschikte muur"]
+      },
+      why: ["Neem geen enkel risico met een zware constructie die van de gevel kan vallen.", "Een correcte montage voorkomt schade aan uw gevel en het scherm zelf.", "Weet zeker dat het scherm soepel in- en uitrolt en perfect is afgesteld."],
+      faq: [
+        { question: "Is mijn muur wel sterk genoeg voor een zonnescherm?", answer: "De meeste gemetselde muren zijn sterk genoeg. Ik inspecteer de muur altijd vooraf. Bij twijfel of bij zwakkere muren (bijv. houtskeletbouw) bespreken we de mogelijkheden en eventuele extra verstevigingen.", icon: "fas fa-question-circle" },
+        { question: "Wat zijn chemische ankers?", answer: "Een chemisch anker is een 2-componentenlijm die in het boorgat wordt gespoten, waarna de draadstang erin wordt geplaatst. Na uitharding vormt dit een oersterke, spanningsvrije verbinding die veel sterker is dan een normale plug. Dit is de enige veilige methode voor zonneschermen.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Veiligheid boven alles' },
+        { type: 'p', text: 'De krachten die op een uitgerold zonnescherm komen te staan tijdens een windvlaag zijn enorm. Een standaard plug is absoluut onvoldoende en gevaarlijk. Ik werk uitsluitend met hoogwaardige chemische ankers om een verbinding te creëren die de zwaarste weersomstandigheden kan doorstaan. Ik zorg niet alleen voor een veilige montage, maar stel het scherm ook perfect af, zodat het soepel loopt en correct sluit.' }
+      ]
+    },
+    'klemmend-raam-laten-maken': {
+      pageTitle: "Klemmend Raam Laten Maken in Den Helder | Soepel & Tochtvrij",
+      metaDescription: "Last van een klemmend of moeilijk sluitend raam in Den Helder? Ik stel uw raam opnieuw af of schaaf het bij voor een soepele werking.",
+      canonicalPath: "/klus/klemmend-raam-laten-maken",
+      serviceName: "Klemmend raam laten maken",
+      price: "75",
+      image: { path: "/images/klemmend-raam.jpg", alt: "Vakman die een klemmend houten raam afstelt in een woning in Den Helder." },
+      hero: {
+        subtitle: "Open en sluit uw ramen weer zonder moeite",
+        description1: "Een klemmend raam is een dagelijkse ergernis en kan leiden tot <strong>schade aan het raam, het kozijn en het hang- en sluitwerk</strong>. Wacht niet tot het erger wordt.",
+        description2: "Ik verhelp uw klemmende ramen in de regio Den Helder door ze vakkundig bij te schaven en opnieuw af te stellen.",
+        highlights: [
+          { title: "Soepele Werking", subtitle: "Geen gewrik en geduw meer", icon: "fas fa-wind" },
+          { title: "Voorkomt Schade", subtitle: "Behoud van uw kozijn", icon: "fas fa-shield-alt" },
+          { title: "Betere Isolatie", subtitle: "Een goed sluitend raam", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per raam, incl. BTW",
+        benefits: ["Inspectie van de oorzaak", "Afstellen van de scharnieren", "Bijschaven waar nodig"]
+      },
+      details: {
+        included: ["Analyseren waar het raam klemt", "Afstellen van de scharnieren voor een betere passing", "Indien nodig: het raam (deels) verwijderen en op de juiste plek bijschaven"],
+        not_included: ["Vervangen van rotte houten delen", "Vervangen van defect hang- en sluitwerk", "Schilderwerk"]
+      },
+      why: ["Een goed sluitend raam voorkomt tocht en verbetert de isolatie.", "Voorkom geforceerd sluiten, wat leidt tot grotere schade aan scharnieren en sloten.", "Geniet weer van het gemak van een raam dat soepel open en dicht gaat."],
+      faq: [
+        { question: "Mijn raam is van kunststof, kunt u dat ook verhelpen?", answer: "Ja, ook kunststof ramen kunnen na verloop van tijd gaan klemmen. Deze kunnen meestal niet geschaafd worden, maar door het afstellen van de scharnieren en het sluitmechanisme is het probleem vaak goed op te lossen.", icon: "fas fa-question-circle" },
+        { question: "Komt het klemmen niet gewoon door de luchtvochtigheid?", answer: "Houten ramen kunnen inderdaad 'werken' door vocht. Als het probleem zich alleen voordoet bij zeer vochtig weer, kan het vanzelf overgaan. Als het raam constant klemt, is er meer aan de hand en is afstellen of schaven de juiste oplossing.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'De oorzaak van het probleem aanpakken' },
+        { type: 'p', text: 'Een klemmend raam kan verschillende oorzaken hebben: verzakte scharnieren, uitgezet hout of een kozijn dat zich in de loop der jaren gezet heeft. Ik kijk verder dan alleen het wegschaven van een stukje hout. Door het probleem correct te analyseren, zorg ik voor een duurzame oplossing. Vaak is het opnieuw afstellen van de scharnieren al voldoende om het raam weer perfect in het kozijn te laten vallen.' }
+      ]
+    },
+    'opdekdeur-laten-afhangen': {
+      pageTitle: "Opdekdeur Laten Afhangen in Den Helder | Perfect Passend",
+      metaDescription: "Nieuwe opdekdeur laten afhangen in Den Helder? Ik zorg voor een perfect passende en soepel sluitende deur. Inclusief montage van paumelle scharnieren.",
+      canonicalPath: "/klus/opdekdeur-laten-afhangen",
+      serviceName: "Opdekdeur laten afhangen",
+      price: "80",
+      image: { path: "/images/opdekdeur-afhangen.jpg", alt: "Nieuwe, witte opdekdeur die perfect wordt afgehangen in een stalen kozijn in Den Helder." },
+      hero: {
+        subtitle: "Een snelle en perfecte montage van uw nieuwe deur",
+        description1: "Een nieuwe opdekdeur kan uw interieur een enorme boost geven. De montage lijkt makkelijk, maar een <strong>perfecte, kierloze passing</strong> vereist de juiste techniek.",
+        description2: "Ik hang uw nieuwe opdekdeur vakkundig af in de regio Den Helder, voor een soepel en strak resultaat.",
+        highlights: [
+          { title: "Soepel Draaiend", subtitle: "Zonder aanlopen of klemmen", icon: "fas fa-door-open" },
+          { title: "Nette Afwerking", subtitle: "Perfecte passing in het kozijn", icon: "fas fa-ruler-vertical" },
+          { title: "Inclusief Deurbeslag", subtitle: "Montage van klink en slot", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per deur, incl. BTW & montage",
+        benefits: ["Montage van de paumelle scharnieren", "Plaatsen van de deur", "Monteren van het deurbeslag"]
+      },
+      details: {
+        included: ["Indraaien van de paumelle scharnieren in de deur en het kozijn", "Inhangen en afstellen van de deur", "Monteren van de deurklink en het slotgatplaatje"],
+        not_included: ["De deur en het deurbeslag zelf", "Het inkorten van de deur (zie andere service)", "Schilderwerk"]
+      },
+      why: ["Een correct afgehangen deur sluit beter en voorkomt tocht.", "Voorkom schade aan uw nieuwe deur of kozijn door verkeerde montage.", "Bespaar uzelf het gedoe met het precies opmeten en indraaien van de scharnieren."],
+      faq: [
+        { question: "Wat zijn paumelle scharnieren?", answer: "Dat zijn de typische scharnieren voor een opdekdeur, bestaande uit een pin- en een gat-gedeelte. Hierdoor kunt u de deur eenvoudig uit het kozijn tillen. De juiste plaatsing is cruciaal voor een goede werking.", icon: "fas fa-question-circle" },
+        { question: "Mijn kozijn is van staal, kan de deur daar ook in?", answer: "Jazeker, opdekdeuren worden zeer vaak in stalen kozijnen gehangen. De methode is nagenoeg hetzelfde. Ik zorg voor de juiste montage.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Eenvoudig en toch precies' },
+        { type: 'p', text: 'Het afhangen van een opdekdeur is sneller dan bij een stompe deur, maar de precisie is net zo belangrijk. De positie van de paumelle scharnieren bepaalt hoe de deur in het kozijn valt. Ik zorg voor een nauwkeurige montage, zodat de naad tussen de deur en het kozijn overal gelijk is en de deur soepel en stil sluit.' }
+      ]
+    },
+    'koof-laten-maken': {
+      pageTitle: "Koof Laten Maken in Den Helder | Leidingen & Spots Wegwerken",
+      metaDescription: "Laat een strakke koof op maat maken in Den Helder. Ideaal voor het wegwerken van leidingen, afzuigbuizen of het inbouwen van spotjes. Strak en modern.",
+      canonicalPath: "/klus/koof-laten-maken",
+      serviceName: "Koof laten maken",
+      price: "50",
+      image: { path: "/images/koof-maken.jpg", alt: "Strakke, wit gestucte koof met inbouwspots boven een keuken in Den Helder." },
+      hero: {
+        subtitle: "Een stijlvolle oplossing voor ontsierende elementen",
+        description1: "Lelijke leidingen, een afzuigkapbuis of een bundel kabels in het zicht? Een <strong>op maat gemaakte koof</strong> is de perfecte manier om dit strak en onzichtbaar weg te werken.",
+        description2: "Ik ontwerp en bouw een strakke koof op maat in de regio Den Helder, klaar om gestuct of geschilderd te worden.",
+        highlights: [
+          { title: "Strak & Onzichtbaar", subtitle: "Weg met lelijke leidingen", icon: "fas fa-eye-slash" },
+          { title: "Ideaal voor Spots", subtitle: "Creëer sfeerverlichting", icon: "fas fa-lightbulb" },
+          { title: "Perfect op Maat", subtitle: "Voor elke situatie", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per meter, incl. BTW (excl. materiaal)",
+        benefits: ["Houten rachelwerk constructie", "Afwerking met gipsplaten", "Advies over ontwerp en afmeting"]
+      },
+      details: {
+        included: ["Maken van een stevig houten rachelwerk", "Bekleden van het rachelwerk met gipsplaten", "Nette afwerking van de hoeken en naden"],
+        not_included: ["Het materiaal (hout, gipsplaten, schroeven)", "Het stuc- of schilderwerk", "Het installeren van elektra of spotjes (ik kan wel de gaten voorbereiden)"]
+      },
+      why: ["Verhoog de waarde en uitstraling van uw woning met een strakke afwerking.", "Creëer de mogelijkheid voor prachtige, indirecte verlichting of inbouwspots.", "Een op maat gemaakte koof is mooier en duurzamer dan een standaard kabelgoot."],
+      faq: [
+        { question: "Kan een koof in elke ruimte gemaakt worden?", answer: "Ja, een koof kan in principe overal gemaakt worden: in de keuken om de afzuigbuis, in de woonkamer om leidingen of in de badkamer (met vochtwerende gipsplaten).", icon: "fas fa-question-circle" },
+        { question: "Kunt u ook de spotjes voor mij installeren?", answer: "Het installeren van de elektra laat ik over aan een gecertificeerde elektricien. Ik kan echter wel, in overleg, de gaten voor de spotjes alvast op de juiste plekken in de koof boren. Dat scheelt de elektricien weer werk.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Functioneel en esthetisch' },
+        { type: 'p', text: 'Een koof is de ideale combinatie van functie en design. Het lost een praktisch probleem op (het wegwerken van lelijke elementen) en voegt tegelijkertijd een architectonisch detail toe aan uw interieur. Ik zorg voor een solide constructie die perfect haaks en recht is, zodat de stucadoor of schilder een perfecte basis heeft voor de eindafwerking.' }
+      ]
+    },
+    'dakraam-laten-plaatsen': {
+      pageTitle: "Dakraam Laten Plaatsen in Den Helder | Meer Licht op Zolder",
+      metaDescription: "Laat een VELUX of ander merk dakraam plaatsen in Den Helder. Voor direct meer daglicht en ventilatie op uw zolder. Vakkundige en waterdichte installatie.",
+      canonicalPath: "/klus/dakraam-laten-plaatsen",
+      serviceName: "Dakraam laten plaatsen",
+      price: "450",
+      image: { path: "/images/dakraam-plaatsen.jpg", alt: "Nieuw VELUX dakraam, perfect geplaatst in een schuin dak in Den Helder, wat zorgt voor veel licht." },
+      hero: {
+        subtitle: "Transformeer uw donkere zolder naar een lichte leefruimte",
+        description1: "Een donkere, benauwde zolder? Een <strong>dakraam is de snelste manier om daglicht</strong> en frisse lucht binnen te halen en een volwaardige kamer te creëren.",
+        description2: "Ik zorg voor een vakkundige en 100% waterdichte installatie van uw nieuwe dakraam in de regio Den Helder.",
+        highlights: [
+          { title: "100% Waterdicht", subtitle: "Professionele installatie", icon: "fas fa-tint-slash" },
+          { title: "Meer Daglicht & Ruimte", subtitle: "Transformeer uw zolder", icon: "fas fa-sun" },
+          { title: "Alle Merken", subtitle: "VELUX, FAKRO, etc.", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "vanaf, per stuk, incl. BTW & montage",
+        benefits: ["Inclusief maken van de daksparing", "Waterdichte montage en afwerking", "Nette binnenafwerking (aftimmering)"]
+      },
+      details: {
+        included: ["Maken van de opening in het dak (de 'sparing')", "Plaatsen en monteren van het dakraam", "Aanbrengen van de waterkerende manchet en gootstukken aan de buitenzijde", "Aftimmeren van de binnenzijde met een standaard afwerking"],
+        not_included: ["Het dakraam zelf en de benodigde gootstukken", "Verwijderen en opnieuw aanbrengen van dakpannen", "Stuc- en schilderwerk aan de binnenzijde"]
+      },
+      why: ["Een dakraam plaatsen is een complexe klus waarbij waterdichtheid cruciaal is. Neem geen risico.", "Verhoog de leefbaarheid en de waarde van uw woning aanzienlijk.", "Een professionele installatie garandeert een probleemloze werking voor vele jaren."],
+      faq: [
+        { question: "Is er een vergunning nodig voor het plaatsen van een dakraam?", answer: "Voor een standaard dakraam aan de achterzijde van de woning is meestal geen vergunning nodig. Aan de voorzijde of bij monumentale panden kunnen de regels anders zijn. Controleer dit altijd voor de zekerheid bij de gemeente Den Helder.", icon: "fas fa-question-circle" },
+        { question: "Hoe lang duurt het plaatsen van een dakraam?", answer: "Onder normale omstandigheden kan een dakraam binnen één dag geplaatst en afgewerkt worden. Het dak is dus maar voor korte tijd 'open'.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Een specialistische klus voor licht en lucht' },
+        { type: 'p', text: 'De installatie van een dakraam is meer dan een gat in het dak zagen. Het vereist kennis van dakconstructies en een uiterst nauwkeurige werkwijze om lekkages nu en in de toekomst te voorkomen. Ik werk volgens de voorschriften van de fabrikant en gebruik de juiste materialen om een naadloze en waterdichte aansluiting op uw dak te garanderen. De binnenzijde wordt netjes afgetimmerd, klaar voor de eindafwerking.' }
+      ]
+    },
+    'stompe-deur-laten-afhangen': {
+      pageTitle: "Stompe Deur Laten Afhangen in Den Helder | Vakkundig & Precies",
+      metaDescription: "Laat uw nieuwe stompe deur vakkundig afhangen in Den Helder. Inclusief infrezen van scharnieren en monteren van het slot. Perfect passend en sluitend.",
+      canonicalPath: "/klus/stompe-deur-laten-afhangen",
+      serviceName: "Stompe deur laten afhangen",
+      price: "125",
+      image: { path: "/images/stompe-deur-afhangen.jpg", alt: "Vakman die met een freesmal de scharnieren uitfreest in een nieuwe, stompe binnendeur in Den Helder." },
+      hero: {
+        subtitle: "Het klassieke vakmanschap voor een perfecte deur",
+        description1: "Een stompe deur, die volledig in het kozijn valt, vereist echt vakmanschap. Het <strong>inmeten, schaven en frezen van scharnieren</strong> moet perfect gebeuren voor een mooi resultaat.",
+        description2: "Ik hang uw stompe deur met de grootste zorg en precisie af in de regio Den Helder, voor een resultaat dat gezien mag worden.",
+        highlights: [
+          { title: "Precies Passend", subtitle: "Rondom 2mm naad", icon: "fas fa-ruler-combined" },
+          { title: "Ingefreesde Scharnieren", subtitle: "Voor een strakke look", icon: "fas fa-hammer" },
+          { title: "Inclusief Slotgat", subtitle: "Compleet gemonteerd", icon: "fas fa-check-circle" }
+        ]
+      },
+      priceCard: {
+        description: "per deur, incl. BTW & montage",
+        benefits: ["Op maat schaven van de deur", "Infrezen van scharnieren in deur & kozijn", "Monteren van slot en sluitplaat"]
+      },
+      details: {
+        included: ["Deur op de juiste maat maken (schaafwerk)", "Nauwkeurig aftekenen en infrezen van de scharnierkrozingen", "Boren van het slotgat en monteren van het slot", "Monteren van de sluitplaat in het kozijn en afhangen van de deur"],
+        not_included: ["De deur, scharnieren en het deurbeslag zelf", "Schilderwerk", "Het plaatsen van het kozijn zelf"]
+      },
+      why: ["Het afhangen van een stompe deur is een precisiewerk dat het beste aan een vakman overgelaten kan worden.", "Voorkom een klemmende of kierende deur door onnauwkeurig meet- of freeswerk.", "Een perfect afgehangen deur draagt bij aan de luxe uitstraling van uw interieur."],
+      faq: [
+        { question: "Wat is het voordeel van een stompe deur?", answer: "Stompe deuren liggen volledig vlak in het kozijn, wat een strakkere en vaak luxere uitstraling geeft. Daarnaast kunt u zelf het type en aantal scharnieren kiezen, wat ze geschikter maakt voor zware, massieve deuren.", icon: "fas fa-question-circle" },
+        { question: "Moet de deur geschilderd worden voor of na het afhangen?", answer: "Het is het beste om de deur en het kozijn volledig af te schilderen voordat de deur definitief wordt afgehangen. Dit geeft het strakste resultaat en zorgt ervoor dat ook de randen en scharnier-uitsparingen beschermd zijn.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Vakmanschap tot op de millimeter' },
+        { type: 'p', text: 'Waar een opdekdeur kleine imperfecties kan verbergen, moet een stompe deur perfect passend gemaakt worden. Ik zorg voor een gelijkmatige naad van ongeveer 2mm rondom de hele deur. Met professionele frees-mallen maak ik de uitsparingen voor de scharnieren, zodat deze perfect vlak in de deur en het kozijn liggen. Dit garandeert niet alleen een prachtige uitstraling, maar ook een soepele en duurzame werking.' }
+      ]
+    }
   },
 };
 
