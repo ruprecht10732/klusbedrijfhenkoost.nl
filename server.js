@@ -822,19 +822,32 @@ app.get("/werkgebied", (req, res) => {
 // Legal Pages Routes
 app.get("/privacybeleid", (req, res) => {
   const pageConfig = pageDataConfig.privacybeleid;
-  // Basic SEO and breadcrumbs can be added here if needed in the future
-  // For now, just rendering with the pageData
-  res.render("privacybeleid", pageConfig);
+  const seoData = generateBaseSeoData({
+    pageTitle: pageConfig.pageTitle,
+    metaDescription: pageConfig.metaDescription,
+    canonicalPath: '/privacybeleid'
+  }, req);
+  res.render("privacybeleid", seoData);
 });
 
 app.get("/algemene-voorwaarden", (req, res) => {
   const pageConfig = pageDataConfig.algemeneVoorwaarden;
-  res.render("algemene-voorwaarden", pageConfig);
+  const seoData = generateBaseSeoData({
+    pageTitle: pageConfig.pageTitle,
+    metaDescription: pageConfig.metaDescription,
+    canonicalPath: '/algemene-voorwaarden'
+  }, req);
+  res.render("algemene-voorwaarden", seoData);
 });
 
 app.get("/cookie-beleid", (req, res) => {
   const pageConfig = pageDataConfig.cookieBeleid;
-  res.render("cookie-beleid", pageConfig);
+  const seoData = generateBaseSeoData({
+    pageTitle: pageConfig.pageTitle,
+    metaDescription: pageConfig.metaDescription,
+    canonicalPath: '/cookie-beleid'
+  }, req);
+  res.render("cookie-beleid", seoData);
 });
 
 // Generic Error Handler (Must be the LAST middleware)
