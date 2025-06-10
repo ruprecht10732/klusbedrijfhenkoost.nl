@@ -331,23 +331,43 @@
                 Alles wat u moet weten
             </p>
         </div>
-        <div class="mt-10">
-            <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10">
+        <div class="mt-10 max-w-4xl mx-auto">
+            <div class="space-y-4">
                 {{#each pageData.faq}}
-                <div class="relative">
-                    <dt>
-                        <div
-                            class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-orange-500 text-white">
-                            <i class="{{this.icon}}"></i>
+                <div
+                    class="faq-item bg-white border border-gray-200 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300">
+                    <button
+                        class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 rounded-2xl group">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div
+                                    class="flex items-center justify-center h-10 w-10 rounded-lg bg-orange-500 text-white mr-4 flex-shrink-0">
+                                    <i class="{{this.icon}}"></i>
+                                </div>
+                                <h3
+                                    class="text-lg font-semibold text-gray-900 group-hover:text-orange-600 transition-colors duration-200">
+                                    {{this.question}}
+                                </h3>
+                            </div>
+                            <div class="ml-4">
+                                <svg class="faq-icon w-6 h-6 text-orange-500 transform transition-transform duration-300"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
                         </div>
-                        <p class="ml-16 text-lg leading-6 font-medium text-gray-900">{{this.question}}</p>
-                    </dt>
-                    <dd class="mt-2 ml-16 text-base text-gray-500">
-                        {{{this.answer}}}
-                    </dd>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300 max-h-0">
+                        <div class="px-6 pb-6">
+                            <div class="ml-14 text-gray-600 leading-relaxed">
+                                {{{this.answer}}}
+                            </div>
+                        </div>
+                    </div>
                 </div>
                 {{/each}}
-            </dl>
+            </div>
         </div>
     </div>
 </div>
@@ -543,6 +563,38 @@
                 modal.classList.add('hidden');
                 document.body.style.overflow = 'auto';
             }
+        });
+
+        // FAQ Accordion functionality
+        const faqButtons = document.querySelectorAll('.faq-question');
+
+        faqButtons.forEach(button => {
+            button.addEventListener('click', function () {
+                const faqItem = this.closest('.faq-item');
+                const answer = faqItem.querySelector('.faq-answer');
+                const icon = this.querySelector('.faq-icon');
+                const isOpen = faqItem.classList.contains('active');
+
+                // Close all other FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    if (item !== faqItem) {
+                        item.classList.remove('active');
+                        item.querySelector('.faq-answer').style.maxHeight = '0px';
+                        item.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
+                    }
+                });
+
+                // Toggle current FAQ item
+                if (isOpen) {
+                    faqItem.classList.remove('active');
+                    answer.style.maxHeight = '0px';
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    faqItem.classList.add('active');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
         });
     });
 </script>
