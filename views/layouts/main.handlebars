@@ -84,6 +84,9 @@
   <script src="{{asset 'footer.js'}}" defer></script>
   <script src="/js/mobile-drawer.js"></script>
   <script src="/js/booking-form.js" defer></script>
+  {{#if pageData.isServicePage}}
+  <script src="/js/service-page.js" defer></script>
+  {{/if}}
 </body>
 
 </html>

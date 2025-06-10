@@ -533,7 +533,10 @@ app.get('/klus/:slug', (req, res) => {
   // 5. Prepare the final data object for the view
   const viewData = {
     ...seoData,
-    pageData: serviceData,
+    pageData: {
+      ...serviceData,
+      isServicePage: true
+    },
     breadcrumbs: breadcrumbsData, // Pass breadcrumbs for display in the topbar
   };
 
