@@ -6,8 +6,3 @@
 
 @custom-variant dark (&:where(.never-apply-dark-mode, .never-apply-dark-mode *));
 /* Disable prefers-color-scheme dark mode */
-
-/* You can add custom CSS rules here if needed */
-.main-content-padding {
-  padding-top: 4rem;
-}
