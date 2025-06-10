@@ -12,7 +12,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Add transition styles for smooth animations
     navbar.style.transition = 'transform 0.3s ease-in-out, opacity 0.3s ease-in-out';
-    mainContent.style.transition = 'margin-top 0.3s ease-in-out';
 
     // Function to check if we're on mobile
     const isMobile = () => window.innerWidth < 1024; // lg breakpoint in Tailwind
@@ -21,14 +20,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const showNavbar = () => {
       navbar.style.transform = 'translateY(0)';
       navbar.style.opacity = '1';
-      mainContent.style.marginTop = '0';
     };
 
     // Function to hide navbar
     const hideNavbar = () => {
       navbar.style.transform = `translateY(-${navbarHeight}px)`;
       navbar.style.opacity = '0.95';
-      mainContent.style.marginTop = `-${navbarHeight}px`;
     };
 
     // Listen for scroll events
