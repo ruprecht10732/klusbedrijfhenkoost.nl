@@ -402,10 +402,11 @@ app.get('/interieur-montage-en-afwerking', (req, res) => {
 });
 
 app.get('/houten-kozijnen-plaatsen-renoveren', (req, res) => {
+  const pageConfig = pageDataConfig.houtenKozijnenPlaatsenRenoveren;
   const seoData = generateBaseSeoData({
-    pageTitle: 'Houten Kozijnen, Ramen en Deuren op Maat | Klusbedrijf Henk Oost',
-    metaDescription: 'Laat uw houten kozijnen, ramen of deuren op maat maken en plaatsen door Klusbedrijf Henk Oost. Kwaliteit en service in de regio Den Helder.',
-    canonicalPath: '/houten-kozijnen-plaatsen-renoveren'
+    pageTitle: pageConfig.pageTitle,
+    metaDescription: pageConfig.metaDescription,
+    canonicalPath: pageConfig.canonicalPath
   }, req);
   res.render('diensten/houten-kozijnen-plaatsen-renoveren', seoData);
 });
