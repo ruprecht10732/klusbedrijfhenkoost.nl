@@ -487,30 +487,55 @@ app.get('/klus/:slug', (req, res) => {
   const serviceData = pageDataConfig.klus_pages[slug];
 
   if (!serviceData) {
-    // If service is not found, render a 404 page or send a 404 status
-    // For now, sending a 404 status as a 404 page is not yet created
     return res.status(404).send('Pagina niet gevonden');
   }
 
-  // Generate base SEO data from the found service data
+  // --- START OF REVISED LOGIC ---
+
+  // 1. Generate Base SEO Data for <head> tags
   const seoData = generateBaseSeoData({
     pageTitle: serviceData.pageTitle,
     metaDescription: serviceData.metaDescription,
     canonicalPath: serviceData.canonicalPath,
-    // Add other SEO fields if they exist in klus_pages objects
-    ogTitle: serviceData.ogTitle,
-    ogDescription: serviceData.ogDescription,
+    ogTitle: serviceData.ogTitle || serviceData.pageTitle,
+    ogDescription: serviceData.ogDescription || serviceData.metaDescription,
+    ogImage: serviceData.image ? serviceData.image.path : null, // Use specific service image for OG
     metaKeywords: serviceData.metaKeywords,
   }, req);
 
-  // Pass the specific page data to the view
+  // 2. Prepare data for schemas
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: serviceData.serviceName },
+  ];
+
+  // 3. Generate all individual schemas
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const faqSchema = serviceData.faq ? generateFaqSchema(serviceData.faq) : null;
+  const serviceSchema = generateServiceSchema({
+    serviceType: serviceData.serviceName,
+    description: serviceData.metaDescription,
+    price: serviceData.price,
+    pageUrl: serviceData.canonicalPath,
+    image: serviceData.image, // Pass the image object
+  });
+
+  // 4. Combine all schemas into a graph for the JSON-LD script
+  // .filter(Boolean) safely removes any null schemas (e.g., if a page has no FAQs)
+  const allSchemas = [breadcrumbSchema, serviceSchema, faqSchema].filter(Boolean);
+  seoData.jsonLdSchema = generateJsonLdScript(allSchemas);
+
+  // 5. Prepare the final data object for the view
   const viewData = {
-    ...seoData, // Includes pageTitle, metaDescription etc.
-    pageData: serviceData // Pass the full service object, aliased as pageData for the template
+    ...seoData,
+    pageData: serviceData,
+    breadcrumbs: breadcrumbsData, // Pass breadcrumbs for display in the topbar
   };
 
-  console.log('Passing to template:', viewData.pageData); // Log the data being passed
+  // 6. Render the page with the combined data
   res.render('klus/service-page', viewData);
+  // --- END OF REVISED LOGIC ---
 });
 
 // Projecten page route (placeholder for future implementation)

@@ -75,9 +75,10 @@ function generateBreadcrumbSchema(breadcrumbs) {
  * @param {object} details - Service specific details.
  * @param {string} details.serviceType - Name of the service.
  * @param {string} details.description - Description of the service.
- * @param {string} [details.price] - Price indication (e.g., "Op aanvraag"). Defaults to "Op aanvraag".
- * @param {string} [details.areaServedName] - Specific area served for this service. Defaults to DEFAULT_AREA_SERVED_NAME.
- * @param {string} [details.pageUrl] - The canonical URL path of the service page itself (e.g., '/diensten/kunststof-kozijnen').
+ * @param {string} [details.price] - Price indication (e.g., "Op aanvraag").
+ * @param {string} [details.areaServedName] - Specific area served for this service.
+ * @param {string} [details.pageUrl] - The canonical URL path of the service page.
+ * @param {object} [details.image] - Image object with path property.
  * @returns {object} Service schema object.
  */
 function generateServiceSchema(details) {
@@ -90,6 +91,7 @@ function generateServiceSchema(details) {
     name: details.serviceType, // Using 'name' for the service title
     serviceType: details.serviceType, // 'serviceType' can be more specific if needed, or repeat name
     description: details.description,
+    ...(details.image && { image: `${BASE_URL}${details.image.path}` }),
     provider: {
       "@type": "HomeAndConstructionBusiness",
       "@id": `${BASE_URL}/#organization`, // Link to the main business schema

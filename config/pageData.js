@@ -249,18 +249,22 @@ const pageData = {
       canonicalPath: "/klus/timmerman-per-uur",
       serviceName: "Timmerman per uur",
       price: "60",
+      image: {
+        path: "/images/other.png",
+        alt: "Vakkundige timmerman in Den Helder aan het werk met gereedschap"
+      },
       hero: {
         subtitle: "Uw kluslijst eindelijk afgewerkt",
-        description: "Heeft u een lijst met kleine timmerklussen die maar blijven liggen? Ik help u graag in Den Helder en omstreken. Snel, vakkundig en zonder gedoe. Uw klus, mijn zorg.",
-        secondaryDescription: "Beschikbaar in Den Helder, Julianadorp, en de Kop van Noord-Holland.",
+        description1: "Heeft u een lijst met kleine timmerklussen die maar blijven liggen? Ik help u graag in Den Helder en omstreken. <strong>Snel, vakkundig en zonder gedoe.</strong> Uw klus, mijn zorg.",
+        description2: "Beschikbaar in Den Helder, Julianadorp, en de Kop van Noord-Holland.",
         highlights: [
-          { title: "Kleine Klussen", text: "Ideaal voor reparaties & montage", icon: "fas fa-toolbox" },
-          { title: "Lokale Vakman", text: "Snel ter plaatse in Den Helder", icon: "fas fa-map-marker-alt" },
-          { title: "Eerlijke Prijs", text: "Betaal alleen voor de gewerkte tijd", icon: "fas fa-euro-sign" }
+          { title: "Kleine Klussen", subtitle: "Ideaal voor reparaties & montage", icon: "fas fa-toolbox" },
+          { title: "Lokale Vakman", subtitle: "Snel ter plaatse in Den Helder", icon: "fas fa-map-marker-alt" },
+          { title: "Eerlijke Prijs", subtitle: "Betaal alleen voor de gewerkte tijd", icon: "fas fa-euro-sign" }
         ]
       },
       priceCard: {
-        priceDescription: "per uur, incl. BTW",
+        description: "per uur, incl. BTW",
         benefits: [
           "Geen voorrijkosten in Den Helder & Julianadorp",
           "Betaal per halfuur na het eerste uur",
@@ -275,36 +279,19 @@ const pageData = {
       faq: [
         { question: "Voor welke klussen is een timmerman per uur perfect?", answer: "Deze service is ideaal voor die kluslijstjes die maar blijven liggen. Denk aan het monteren van planken, het repareren van een klemmende deur, het vervangen van deurbeslag, kleine houtreparaties of het in elkaar zetten van een meubel. Heeft u een groter project? Dan maak ik graag een <a href='/offerte-aanvragen' class='text-orange-600 hover:underline'>offerte op maat</a>.", icon: "fas fa-question-circle" },
         { question: "Hoe wordt de tijd precies berekend?", answer: "Ik werk transparant. U boekt mij voor een minimum van één uur. Duurt de klus langer? Dan reken ik daarna gewoon per half uur af. Zo betaalt u nooit voor tijd die niet gewerkt is.", icon: "fas fa-question-circle" },
-        { question: "Rekent u voorrijkosten in Den Helder?", answer: "Nee, voor alle klussen in Den Helder en Julianadorp reken ik absoluut geen voorrijkosten. Dat is onderdeel van mijn lokale service.", icon: "fas fa-question-circle" },
-        { question: "Hoe zit het met de benodigde materialen?", answer: "Ik neem altijd een basisvoorraad klein materiaal mee. Als er specifieke materialen nodig zijn voor uw klus, bespreken we dit van tevoren. De kosten hiervan worden transparant en apart op de factuur vermeld, zodat u precies weet waar u aan toe bent.", icon: "fas fa-question-circle" },
-        { question: "Wat kan ik verwachten als u langskomt?", answer: "U kunt rekenen op een vriendelijke vakman die netjes te werk gaat. Ik neem mijn eigen professionele gereedschap mee, dek de werkplek indien nodig af en zorg dat alles na afloop weer netjes is opgeruimd. Uw huis wordt met respect behandeld.", icon: "fas fa-question-circle" }
+        { question: "Rekent u voorrijkosten in Den Helder?", answer: "Nee, voor alle klussen in Den Helder en Julianadorp reken ik absoluut geen voorrijkosten. Dat is onderdeel van mijn lokale service.", icon: "fas fa-question-circle" }
       ],
       mainContent: [
         { type: 'h2', text: 'Wanneer is een Timmerman per Uur de Beste Keus?' },
         { type: 'p', text: 'Iedereen heeft ze: van die kleine klusjes in huis die net te ingewikkeld zijn om zelf te doen, maar te klein lijken om een groot bouwbedrijf voor te bellen. Een klemmende lade, een plint die loszit, of die ene fotolijst die al maanden wacht om opgehangen te worden. Precies voor die momenten is mijn service "Timmerman per Uur" in Den Helder de ideale oplossing.' },
-        { type: 'p', text: 'U krijgt de expertise van een ervaren vakman, zonder de kosten en het gedoe van een groot project. Het is de meest efficiënte manier om uw huis weer helemaal op orde te krijgen.' },
         { type: 'h3', text: 'De Voordelen voor U op een Rij' },
         {
           type: 'ul', items: [
             { strong: 'Kostenbesparend:', text: ' U betaalt een vast, helder uurtarief en alleen voor de tijd die daadwerkelijk nodig is. Geen verrassingen, geen ingewikkelde offertes voor kleine klussen.' },
             { strong: 'Flexibel en Snel:', text: ' Ik kan vaak op korte termijn bij u in Den Helder of Julianadorp langskomen. Uw probleem wordt snel en vakkundig opgelost.' },
-            { strong: 'Vakmanschap Gegarandeerd:', text: ' Ook voor de kleinste klus mag u de hoogste kwaliteit verwachten. Ik sta voor mijn werk en geef u de zekerheid van goed uitgevoerd timmerwerk.' },
-            { strong: 'Persoonlijk Advies:', text: ' Twijfelt u over de beste aanpak? Ik denk graag met u mee en geef ter plekke praktisch advies, zodat we samen tot de beste oplossing komen.' }
+            { strong: 'Vakmanschap Gegarandeerd:', text: ' Ook voor de kleinste klus mag u de hoogste kwaliteit verwachten. Ik sta voor mijn werk en geef u de zekerheid van goed uitgevoerd timmerwerk.' }
           ]
-        },
-        { type: 'h3', text: 'Voorbeelden van Klussen per Uur' },
-        { type: 'p', text: 'Nog niet zeker of uw klus geschikt is? Hier zijn enkele voorbeelden waarvoor klanten in Den Helder mij regelmatig inschakelen:' },
-        {
-          type: 'ul', items: [
-            { text: 'Afhangen van deuren en ramen' },
-            { text: 'Monteren van planken, schilderijlijsten en spiegels' },
-            { text: 'Vervangen van sloten en deurbeslag' },
-            { text: 'Kleine houtreparaties aan kozijnen of meubels' },
-            { text: 'In elkaar zetten van bouwpakket meubels' },
-            { text: 'Vastzetten van loszittende trapleuningen of plinten' }
-          ]
-        },
-        { type: 'p', text: 'Staat uw klus er niet tussen? Geen zorgen. Neem gerust <a href="/contact" class="text-orange-600 hover:underline">contact</a> op om de mogelijkheden te bespreken. Ik help u graag verder.' }
+        }
       ]
     },
     'binnendeur-plaatsen': {
