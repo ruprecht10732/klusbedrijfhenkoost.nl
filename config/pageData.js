@@ -292,7 +292,10 @@ const pageData = {
             { strong: 'Vakmanschap Gegarandeerd:', text: ' Ook voor de kleinste klus mag u de hoogste kwaliteit verwachten. Ik sta voor mijn werk en geef u de zekerheid van goed uitgevoerd timmerwerk.' }
           ]
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'binnendeur-plaatsen': {
       pageTitle: "Binnendeur Laten Plaatsen Den Helder | Vakkundige Montage",
@@ -345,7 +348,10 @@ const pageData = {
         },
         { type: 'h3', text: 'Geschikt voor Elke Deur' },
         { type: 'p', text: 'Of u nu gekozen heeft voor een moderne, gladde deur, een klassieke paneeldeur, een stompe of een opdekdeur, ik zorg voor een vlekkeloze installatie. Heeft u meerdere deuren die geplaatst moeten worden? Dan maak ik graag een <a href="/offerte-aanvragen" class="text-orange-600 hover:underline">scherpe offerte op maat</a> voor u.' }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'klusjesman-per-uur-boeken': {
       // --- SEO & Metadata (Required) ---
@@ -448,7 +454,10 @@ const pageData = {
           title: 'Stellingkast Laten Monteren',
           description: 'Snel en stevig uw stellingkast gemonteerd.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'lamp-laten-ophangen': {
       // --- SEO & Metadata (Required) ---
@@ -552,7 +561,10 @@ const pageData = {
           title: 'Koof Laten Maken',
           description: 'Een strakke koof voor het wegwerken van leidingen of spotjes.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'kattenluik-laten-plaatsen': {
       // --- SEO & Metadata (Required) ---
@@ -654,7 +666,10 @@ const pageData = {
           title: 'Tochtstrips Laten Plaatsen',
           description: 'Bespaar energie en verhoog uw comfort met tochtstrips.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'gordijnrail-laten-monteren': {
       // --- SEO & Metadata (Required) ---
@@ -758,7 +773,10 @@ const pageData = {
           title: 'Vouwgordijn Laten Ophangen',
           description: 'Voor een luxe en sfeervolle uitstraling.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'reparatie-en-onderhoud-service': {
       pageTitle: "Reparatie & Onderhoud Service in Den Helder | Voor Houtwerk",
@@ -817,7 +835,10 @@ const pageData = {
           title: 'Deur Laten Inkorten',
           description: 'Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'rolgordijn-laten-ophangen': {
       pageTitle: "Rolgordijn Laten Ophangen in Den Helder | Strak & Recht",
@@ -876,7 +897,10 @@ const pageData = {
           title: 'Inmeetservice',
           description: 'Voorkom meetfouten en bestel met zekerheid.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'vouwgordijn-laten-ophangen': {
       pageTitle: "Vouwgordijn Laten Ophangen in Den Helder | Sfeervol & Precies",
@@ -935,7 +959,10 @@ const pageData = {
           title: 'Inmeetservice',
           description: 'Voorkom meetfouten en bestel met zekerheid.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'gordijn-laten-ophangen': {
       pageTitle: "Gordijnen Laten Ophangen in Den Helder | Netjes & Snel",
@@ -988,7 +1015,10 @@ const pageData = {
           title: 'Deur Laten Inkorten',
           description: 'Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'stellingkast-laten-monteren': {
       pageTitle: "Stellingkast Laten Monteren in Den Helder | Stevig & Stabiel",
