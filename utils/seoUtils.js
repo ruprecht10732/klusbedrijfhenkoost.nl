@@ -88,15 +88,20 @@ function generateServiceSchema(details) {
     "@context": "https://schema.org",
     "@type": "Service",
     ...(serviceUrl && { "@id": serviceUrl }),
-    name: details.serviceType, // Using 'name' for the service title
-    serviceType: details.serviceType, // 'serviceType' can be more specific if needed, or repeat name
+    name: details.serviceType,
+    serviceType: details.serviceType,
     description: details.description,
-    ...(details.image && { image: `${BASE_URL}${details.image.path}` }),
+    ...(details.image && {
+      image: {
+        "@type": "ImageObject",
+        "url": `${BASE_URL}${details.image.path}`,
+        "caption": details.image.alt
+      }
+    }),
     provider: {
       "@type": "HomeAndConstructionBusiness",
-      "@id": `${BASE_URL}/#organization`, // Link to the main business schema
+      "@id": `${BASE_URL}/#organization`,
       name: DEFAULT_BUSINESS_NAME,
-      url: `${BASE_URL}/`,
     },
     areaServed: {
       "@type": "Place",
@@ -104,12 +109,9 @@ function generateServiceSchema(details) {
     },
     offers: {
       "@type": "Offer",
-      priceSpecification: {
-        "@type": "PriceSpecification",
-        price: details.price || "Op aanvraag",
-        priceCurrency: "EUR",
-      },
-      ...(serviceUrl && { url: serviceUrl }), // Offer is available at the service page URL
+      price: details.price,
+      priceCurrency: "EUR",
+      ...(serviceUrl && { url: serviceUrl }),
     },
     ...(serviceUrl && { mainEntityOfPage: { "@type": "WebPage", "@id": serviceUrl } }),
   };
@@ -215,6 +217,38 @@ function generateJsonLdScript(schemas) {
   )}</script>`;
 }
 
+function generateArticleSchema(pageData) {
+  const firstParagraph = pageData.mainContent.find(item => item.type === 'p');
+  const articleDescription = firstParagraph ? firstParagraph.text.replace(/<[^>]*>?/gm, '') : pageData.metaDescription;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `${BASE_URL}${pageData.canonicalPath}`
+    },
+    "headline": pageData.pageTitle,
+    "description": articleDescription,
+    "image": `${BASE_URL}${pageData.image.path}`,
+    "author": {
+      "@type": "Organization",
+      "name": DEFAULT_BUSINESS_NAME,
+      "url": BASE_URL
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": DEFAULT_BUSINESS_NAME,
+      "logo": {
+        "@type": "ImageObject",
+        "url": DEFAULT_LOGO
+      }
+    },
+    "datePublished": "2023-10-26",
+    "dateModified": "2023-10-26"
+  };
+}
+
 module.exports = {
   generateBaseSeoData,
   generateBreadcrumbSchema,
@@ -223,5 +257,6 @@ module.exports = {
   generateBusinessSchema,
   generateOrganizationSchema,
   generateJsonLdScript,
+  generateArticleSchema,
   BASE_URL, // Export BASE_URL if needed elsewhere
 };
