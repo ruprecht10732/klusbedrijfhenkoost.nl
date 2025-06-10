@@ -276,12 +276,12 @@ app.use((req, res, next) => {
 });
 // -- 301 REDIRECTS FOR SEO --
 const redirects = {
-  '/houten-kozijnen-plaatsen-renoveren': '/houten-kozijnen-plaatsen-renoveren',
-  '/deuren-en-puien-op-maat': '/deuren-en-puien-op-maat',
-  '/maatwerk-timmerwerk-den-helder': '/maatwerk-timmerwerk-den-helder',
-  '/onderhoud-en-reparatie-houtwerk': '/onderhoud-en-reparatie-houtwerk',
+  '/diensten/kozijnen-ramen-deuren': '/houten-kozijnen-plaatsen-renoveren',
+  '/diensten/deuren-puien': '/deuren-en-puien-op-maat',
+  '/diensten/maatwerk-timmerwerk': '/maatwerk-timmerwerk-den-helder',
+  '/diensten/onderhoud-reparatie': '/onderhoud-en-reparatie-houtwerk',
   '/diensten/interieur-montage': '/interieur-montage-en-afwerking',
-  '/tuin-houtwerk-op-maat': '/tuin-houtwerk-op-maat'
+  '/diensten/tuin-buiten-houtwerk': '/tuin-houtwerk-op-maat'
 };
 
 for (const [oldPath, newPath] of Object.entries(redirects)) {
@@ -333,11 +333,11 @@ app.get("/diensten", (req, res) => {
 
   // Define ItemList schema for services
   const serviceItems = [
-    { name: "Kozijnen, Ramen & Deuren", urlPath: "/houten-kozijnen-plaatsen-renoveren", description: pageDataConfig.kozijnenRamenDeuren.serviceDescription },
+    { name: "Houten Kozijnen, Plaatsen & Renoveren", urlPath: "/houten-kozijnen-plaatsen-renoveren", description: pageDataConfig.houtenKozijnenPlaatsenRenoveren.serviceDescription },
     { name: "Kunststof Kozijnen Den Helder", urlPath: "/diensten/kunststof-kozijnen-den-helder", description: pageDataConfig.kunststofKozijnenDenHelder.serviceDescription },
-    { name: "Deuren & Puien", urlPath: "/deuren-en-puien-op-maat", description: pageDataConfig.deurenPuien.serviceDescription },
-    { name: "Maatwerk Timmerwerk", urlPath: "/maatwerk-timmerwerk-den-helder", description: pageDataConfig.maatwerkTimmerwerk.serviceDescription },
-    { name: "Onderhoud & Reparatie", urlPath: "/onderhoud-en-reparatie-houtwerk", description: pageDataConfig.onderhoudReparatie.serviceDescription },
+    { name: "Deuren & Puien op Maat", urlPath: "/deuren-en-puien-op-maat", description: pageDataConfig.deurenEnPuienOpMaat.serviceDescription },
+    { name: "Maatwerk Timmerwerk Den Helder", urlPath: "/maatwerk-timmerwerk-den-helder", description: pageDataConfig.maatwerkTimmerwerkDenHelder.serviceDescription },
+    { name: "Onderhoud & Reparatie Houtwerk", urlPath: "/onderhoud-en-reparatie-houtwerk", description: pageDataConfig.onderhoudEnReparatieHoutwerk.serviceDescription },
     // Add other services if they have dedicated pages and are listed
   ];
 
@@ -389,7 +389,7 @@ app.get('/deuren-en-puien-op-maat', (req, res) => {
     metaDescription: 'Op zoek naar houten deuren of een schuifpui op maat in de regio Den Helder? Klusbedrijf Henk Oost levert vakmanschap voor een duurzaam en stijlvol resultaat.',
     canonicalPath: '/deuren-en-puien-op-maat'
   }, req);
-  res.render('diensten/deuren-puien', seoData);
+  res.render('diensten/deuren-en-puien-op-maat', seoData);
 });
 
 app.get('/interieur-montage-en-afwerking', (req, res) => {
@@ -398,7 +398,7 @@ app.get('/interieur-montage-en-afwerking', (req, res) => {
     metaDescription: 'Van inbouwkasten tot complete wandbetimmering. Henk Oost verzorgt professionele interieur montage en timmerwerk op maat in de Kop van Noord-Holland.',
     canonicalPath: '/interieur-montage-en-afwerking'
   }, req);
-  res.render('diensten/interieur-montage', seoData);
+  res.render('diensten/interieur-montage-en-afwerking', seoData);
 });
 
 app.get('/houten-kozijnen-plaatsen-renoveren', (req, res) => {
@@ -407,7 +407,7 @@ app.get('/houten-kozijnen-plaatsen-renoveren', (req, res) => {
     metaDescription: 'Laat uw houten kozijnen, ramen of deuren op maat maken en plaatsen door Klusbedrijf Henk Oost. Kwaliteit en service in de regio Den Helder.',
     canonicalPath: '/houten-kozijnen-plaatsen-renoveren'
   }, req);
-  res.render('diensten/kozijnen-ramen-deuren', seoData);
+  res.render('diensten/houten-kozijnen-plaatsen-renoveren', seoData);
 });
 
 app.get('/diensten/kunststof-kozijnen-den-helder', (req, res) => {
@@ -425,7 +425,7 @@ app.get('/maatwerk-timmerwerk-den-helder', (req, res) => {
     metaDescription: 'Voor al uw maatwerk timmerwerk in en rond het huis. Van meubels tot complete aanbouwen, Henk Oost levert vakwerk op maat in Noord-Holland.',
     canonicalPath: '/maatwerk-timmerwerk-den-helder'
   }, req);
-  res.render('diensten/maatwerk-timmerwerk', seoData);
+  res.render('diensten/maatwerk-timmerwerk-den-helder', seoData);
 });
 
 app.get('/onderhoud-en-reparatie-houtwerk', (req, res) => {
@@ -434,7 +434,7 @@ app.get('/onderhoud-en-reparatie-houtwerk', (req, res) => {
     metaDescription: 'Houtrot reparatie, onderhoud van kozijnen of andere reparaties? Klusbedrijf Henk Oost zorgt voor een duurzaam herstel van uw timmerwerk.',
     canonicalPath: '/onderhoud-en-reparatie-houtwerk'
   }, req);
-  res.render('diensten/onderhoud-reparatie', seoData);
+  res.render('diensten/onderhoud-en-reparatie-houtwerk', seoData);
 });
 
 app.get('/tuin-houtwerk-op-maat', (req, res) => {
@@ -443,7 +443,7 @@ app.get('/tuin-houtwerk-op-maat', (req, res) => {
     metaDescription: 'Van schuttingen en vlonders tot overkappingen en tuinhuizen. Klusbedrijf Henk Oost realiseert uw droomtuin met duurzaam houtwerk.',
     canonicalPath: '/tuin-houtwerk-op-maat'
   }, req);
-  res.render('diensten/tuin-buiten-houtwerk', seoData);
+  res.render('diensten/tuin-houtwerk-op-maat', seoData);
 });
 
 app.get('/diensten/woningaanpassingen-den-helder', (req, res) => {

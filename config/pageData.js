@@ -14,7 +14,7 @@ const pageData = {
     sitemap_priority: "1.0",
   },
   diensten: {
-    pageTitle: "Mijn Diensten: Timmerwerk & Renovatie | Klusbedrijf Henk Oost",
+    pageTitle: "Diensten: Timmerwerk & Renovatie | Klusbedrijf Henk Oost",
     metaDescription: "Houten kozijnen, deuren, maatwerk interieur & onderhoud in Den Helder. Vakmanschap en duidelijke afspraken. Bekijk mijn diensten en vraag een offerte aan.",
     canonicalPath: "/diensten",
     ogTitle: "Vakkundig Timmerwerk op Maat | Klusbedrijf Henk Oost",
@@ -25,10 +25,10 @@ const pageData = {
     sitemap_changefreq: "weekly",
     sitemap_priority: "0.8",
   },
-  kozijnenRamenDeuren: {
-    pageTitle: "Houten Kozijnen, Ramen & Deuren | Klusbedrijf Henk Oost",
+  houtenKozijnenPlaatsenRenoveren: {
+    pageTitle: "Houten Kozijnen op Maat | Klusbedrijf Henk Oost",
     serviceName: "Houten Kozijnen, Ramen & Deuren",
-    slug: "houten-kozijnen-ramen-en-deuren",
+    slug: "houten-kozijnen-plaatsen-renoveren",
     metaDescription: "Houten kozijnen, ramen & deuren in Den Helder laten plaatsen of renoveren. Voor een authentieke uitstraling, perfecte isolatie en een duurzaam resultaat.",
     canonicalPath: "/houten-kozijnen-plaatsen-renoveren",
     serviceDescription: "Ik zorg voor de vakkundige plaatsing, renovatie en het onderhoud van uw houten kozijnen, ramen en deuren. Voor een resultaat dat niet alleen mooi is, but ook bijdraagt aan de waarde en het comfort van uw woning.",
@@ -40,10 +40,10 @@ const pageData = {
     sitemap_changefreq: "monthly",
     sitemap_priority: "0.7",
   },
-  tuinBuitenHoutwerk: {
+  tuinHoutwerkOpMaat: {
     pageTitle: "Duurzaam Tuin Houtwerk in Den Helder | Klusbedrijf Henk Oost",
     serviceName: "Duurzaam Tuin Houtwerk",
-    slug: "duurzaam-tuin-houtwerk",
+    slug: "tuin-houtwerk-op-maat",
     metaDescription: "Droomtuin met duurzaam houtwerk? Ik maak en plaats schuttingen, tuinhuizen en vlonders in Den Helder. Robuust, stijlvol en op maat. Vraag advies.",
     canonicalPath: "/tuin-houtwerk-op-maat",
     serviceDescription: "Ik help u graag met het realiseren van uw ideale buitenruimte. Denk aan een stevige nieuwe schutting, een praktisch tuinhuis of een sfeervolle overkapping. Alles op maat en naar uw wens.",
@@ -55,10 +55,10 @@ const pageData = {
     sitemap_changefreq: "monthly",
     sitemap_priority: "0.5",
   },
-  interieurMontage: {
+  interieurMontageEnAfwerking: {
     pageTitle: "Interieurmontage & Afwerking in Den Helder | Henk Oost",
     serviceName: "Interieurmontage & Afwerking",
-    slug: "interieurmontage-en-afwerking",
+    slug: "interieur-montage-en-afwerking",
     metaDescription: "Voor de perfecte afwerking van uw interieur in Den Helder. Ik monteer o.a. wandpanelen, plinten en zonwering. Nauwkeurig en netjes. Neem contact op.",
     canonicalPath: "/interieur-montage-en-afwerking",
     serviceDescription: "Een nieuw interieur is pas af met de juiste details. Ik zorg voor een vakkundige en precieze montage van bijvoorbeeld wandafwerking, kasten en raambekleding, zodat alles perfect op zijn plek valt.",
@@ -70,10 +70,10 @@ const pageData = {
     sitemap_changefreq: "monthly",
     sitemap_priority: "0.5",
   },
-  deurenPuien: {
+  deurenEnPuienOpMaat: {
     pageTitle: "Houten Deuren & Schuifpuien op Maat | Klusbedrijf Henk Oost",
     serviceName: "Houten Deuren & Schuifpuien",
-    slug: "houten-deuren-en-schuifpuien",
+    slug: "deuren-en-puien-op-maat",
     metaDescription: "Nieuwe voordeur, binnendeuren of houten schuifpui in Den Helder? Vakkundige plaatsing en afwerking. Stijlvol, veilig en op maat. Vraag een offerte aan.",
     canonicalPath: "/deuren-en-puien-op-maat",
     serviceDescription: "Ik installeer stijlvolle en veilige houten deuren en puien die perfect passen bij uw woning. Of u nu een klassieke of moderne uitstraling wenst, ik denk met u mee voor de beste oplossing.",
@@ -85,10 +85,10 @@ const pageData = {
     sitemap_changefreq: "monthly",
     sitemap_priority: "0.7",
   },
-  maatwerkTimmerwerk: {
+  maatwerkTimmerwerkDenHelder: {
     pageTitle: "Maatwerk Timmerwerk in Den Helder | Klusbedrijf Henk Oost",
     serviceName: "Maatwerk Timmerwerk",
-    slug: "maatwerk-timmerwerk",
+    slug: "maatwerk-timmerwerk-den-helder",
     metaDescription: "Specifieke wens? Ik realiseer uw ideeën met maatwerk timmerwerk in Den Helder. Van inbouwkasten tot unieke meubels. Precies zoals u het wilt.",
     canonicalPath: "/maatwerk-timmerwerk-den-helder",
     serviceDescription: "Uw wensen staan centraal bij mijn maatwerk. Ik vertaal uw ideeën naar een praktisch en mooi eindresultaat, of het nu gaat om een slimme opbergoplossing, een nieuw dakraam of een complete zolderverbouwing.",
@@ -100,11 +100,11 @@ const pageData = {
     sitemap_changefreq: "monthly",
     sitemap_priority: "0.7",
   },
-  onderhoudReparatie: {
+  onderhoudEnReparatieHoutwerk: {
     pageTitle: "Onderhoud & Reparatie van Houtwerk | Klusbedrijf Henk Oost",
     serviceName: "Onderhoud & Reparatie",
-    slug: "onderhoud-en-reparatie",
-    metaDescription: "Verleng de levensduur van uw houtwerk met vakkundig onderhoud en reparatie in Den Helder. Voorkom hoge kosten en laat uw kozijnen, deuren of vloer herstellen.",
+    slug: "onderhoud-en-reparatie-houtwerk",
+    metaDescription: "Vakkundig onderhoud en reparatie van houtwerk in Den Helder. Voorkom hoge kosten en laat uw kozijnen, deuren of vloer vakkundig herstellen.",
     canonicalPath: "/onderhoud-en-reparatie-houtwerk",
     serviceDescription: "Goed onderhoud is essentieel. Ik inspecteer en repareer uw houten kozijnen, deuren, en ander timmerwerk om problemen voor te zijn en de levensduur aanzienlijk te verlengen. Zo bespaart u op lange termijn.",
     ogImage: '/images/onderhoud_image.png',
