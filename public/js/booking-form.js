@@ -151,6 +151,13 @@ document.addEventListener('DOMContentLoaded', function () {
         messagesDiv.innerHTML = '';
 
         const formData = new FormData(bookingForm);
+        const streetName = formData.get('streetName');
+        const houseNumber = formData.get('houseNumber');
+        if (streetName && houseNumber) {
+            formData.set('address', `${streetName} ${houseNumber}`);
+        }
+        formData.delete('streetName');
+        formData.delete('houseNumber');
         // The backend expects 'service-category' and 'service-type', let's add them
         formData.append('service-category', 'Specifieke Klus'); // Or derive from page if needed
         formData.append('service-type', document.getElementById('serviceName').value);

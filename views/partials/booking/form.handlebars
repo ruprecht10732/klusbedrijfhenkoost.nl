@@ -17,15 +17,23 @@
             <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 1: Afspraaklocatie</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                 <div class="form-control">
-                    <label class="label" for="street"><span class="label-text font-medium">Straatnaam *</span></label>
-                    <input type="text" id="street" name="address" placeholder="Bijv. Hoofdstraat"
+                    <label class="label" for="streetName"><span class="label-text font-medium">Straatnaam
+                            *</span></label>
+                    <input type="text" id="streetName" name="streetName" placeholder="Bijv. Hoofdstraat"
+                        class="input input-bordered w-full focus:input-primary transition-colors" required>
+                    <div class="error-message text-error text-sm mt-1"></div>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="houseNumber"><span class="label-text font-medium">Huisnummer
+                            *</span></label>
+                    <input type="text" id="houseNumber" name="houseNumber" placeholder="Bijv. 123"
                         class="input input-bordered w-full focus:input-primary transition-colors" required>
                     <div class="error-message text-error text-sm mt-1"></div>
                 </div>
                 <div class="form-control">
                     <label class="label" for="postal-code"><span class="label-text font-medium">Postcode
                             *</span></label>
-                    <input type="text" id="postal-code" name="postalCode" placeholder="1234 AB"
+                    <input type="text" id="postal-code" name="postal-code" placeholder="1234 AB"
                         class="input input-bordered w-full focus:input-primary transition-colors" required
                         pattern="[0-9]{4}\s?[A-Za-z]{2}">
                     <div class="error-message text-error text-sm mt-1"></div>
