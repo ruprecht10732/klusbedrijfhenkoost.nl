@@ -1,8 +1,10 @@
 <section class="hero-service-detail relative min-h-screen flex items-center text-white overflow-hidden">
     <!-- Background Video with Enhanced Overlay -->
     <div class="absolute inset-0 z-0">
-        <video src="/images/hero_bg.mp4" autoplay loop muted playsinline
-            class="w-full h-full object-cover scale-105 transition-transform duration-[20s] ease-linear"></video>
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0"
+            aria-hidden="true">
+            <source src="/images/grab_bar.mp4" type="video/mp4">
+        </video>
         <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-orange-900/30"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
     </div>
