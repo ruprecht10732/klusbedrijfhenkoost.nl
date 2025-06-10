@@ -1071,7 +1071,10 @@ const pageData = {
           title: 'Gaten Laten Boren',
           description: 'Hulp nodig met boren in een harde muur of plafond?'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'tochtstrips-laten-plaatsen': {
       pageTitle: "Tochtstrips Laten Plaatsen in Den Helder | Bespaar Energie",
@@ -1124,7 +1127,10 @@ const pageData = {
           title: 'Houten Kozijnen Renoveren',
           description: 'Zorg voor perfect sluitende en geïsoleerde kozijnen.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'wandpaneel-laten-plaatsen': {
       pageTitle: "Wandpaneel Laten Plaatsen in Den Helder | Stijlvol & Precies",
@@ -1177,7 +1183,10 @@ const pageData = {
           title: 'Klusjesman per Uur',
           description: 'Voor diverse kleine montage- en afwerkklussen.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'inmeetservice': {
       pageTitle: "Inmeetservice in Den Helder | Zekerheid Vooraf",
@@ -1230,7 +1239,10 @@ const pageData = {
           title: 'Houten Kozijnen Plaatsen',
           description: 'Zorg voor perfect passende kozijnen door vooraf in te meten.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'gaten-laten-boren': {
       pageTitle: "Gaten Laten Boren in Den Helder | In Beton, Steen & Muren",
@@ -1283,7 +1295,10 @@ const pageData = {
           title: 'Stellingkast Laten Monteren',
           description: 'Snel en stevig uw stellingkast gemonteerd.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'traphekje-laten-plaatsen': {
       pageTitle: "Traphekje Laten Plaatsen in Den Helder | Veilig & Stevig",
