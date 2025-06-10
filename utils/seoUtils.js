@@ -1,6 +1,6 @@
 const path = require('path');
 
-const BASE_URL = process.env.BASE_URL || "http://localhost:3000";
+const BASE_URL = process.env.BASE_URL || "https://klusbedrijfhenkoost.nl";
 const DEFAULT_LOGO = `${BASE_URL}/images/logo.png`;
 const DEFAULT_BUSINESS_NAME = "Klusbedrijf Henk Oost";
 const DEFAULT_AREA_SERVED_NAME = "kop van noord-holland";
@@ -25,8 +25,9 @@ const DEFAULT_TELEPHONE = "+31629397687";
  * @param {string[]} [config.metaKeywords] - Array of meta keywords.
  * @returns {object} SEO data object.
  */
-function generateBaseSeoData(config) {
-  const canonicalUrl = `${BASE_URL}${config.canonicalPath}`;
+function generateBaseSeoData(config, req) {
+  // Construct the full URL using request properties
+  const canonicalUrl = `${req.protocol}://${req.get('host')}${req.originalUrl}`;
   const ogImage = config.ogImage ? `${BASE_URL}${config.ogImage}` : DEFAULT_LOGO;
 
   return {
@@ -34,15 +35,19 @@ function generateBaseSeoData(config) {
     metaDescription: config.metaDescription,
     canonicalUrl: canonicalUrl,
     ogUrl: canonicalUrl,
-    ogTitle: config.ogTitle || config.pageTitle, // Default OG title to page title
-    ogDescription: config.ogDescription || config.metaDescription, // Default OG description
+    ogTitle: config.ogTitle || config.pageTitle,
+    ogDescription: config.ogDescription || config.metaDescription,
     ogImage: ogImage,
+    ogImageDimensions: config.ogImageDimensions,
     twitterCard: config.twitterCard || "summary_large_image",
     twitterUrl: canonicalUrl,
-    twitterTitle: config.twitterTitle || config.pageTitle, // Default Twitter title
-    twitterDescription: config.twitterDescription || config.metaDescription, // Default Twitter description
-    twitterImage: ogImage, // Use the same image for Twitter
+    twitterTitle: config.twitterTitle || config.pageTitle,
+    twitterDescription: config.twitterDescription || config.metaDescription,
+    twitterImage: ogImage,
     metaKeywords: config.metaKeywords ? config.metaKeywords.join(', ') : '',
+    page: {
+      url: canonicalUrl
+    }
   };
 }
 

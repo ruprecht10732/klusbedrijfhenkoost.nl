@@ -54,15 +54,15 @@ const faqData = {
   woningaanpassingen: [
     {
       question: "Geeft het aanpassen van mijn woning veel overlast?",
-      answer: "Ik begrijp uw zorg. Ik probeer de overlast altijd tot een minimum te beperken door efficiënt te werken en alles netjes achter te laten. We overleggen de planning van tevoren, zodat u precies weet waar u aan toe bent."
+      answer: "Ik begrijp uw zorg en probeer de overlast altijd tot een minimum te beperken door efficiënt te werken en alles netjes achter te laten. We overleggen de planning van tevoren, zodat u precies weet waar u aan toe bent."
     },
     {
       question: "Kom ik in aanmerking voor een vergoeding of subsidie?",
-      answer: "Dat is goed mogelijk. Vaak kunt u via de Wet maatschappelijke ondersteuning (Wmo) van de gemeente een vergoeding krijgen. Ik kan u adviseren en de juiste documentatie aanleveren die u voor de aanvraag nodig heeft."
+      answer: "Dat is goed mogelijk. Vaak kunt u via de Wet maatschappelijke ondersteuning (Wmo) van de gemeente een vergoeding krijgen. Ik kan u adviseren en de juiste documentatie aanleveren voor de aanvraag."
     },
     {
       question: "Hoe lang duurt het voordat de materialen binnen zijn?",
-      answer: "Dat verschilt per product. Een traplift heeft bijvoorbeeld een langere levertijd dan een paar wandbeugels. Ik bestel alles zo snel mogelijk en houd u goed op de hoogte van de verwachte levertijd, zodat we de werkzaamheden daarop kunnen afstemmen."
+      answer: "Dat verschilt per product. Een traplift heeft een langere levertijd dan wandbeugels. Ik bestel alles zo snel mogelijk en houd u op de hoogte van de verwachte levertijd."
     }
   ]
 };

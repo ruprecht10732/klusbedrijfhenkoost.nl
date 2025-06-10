@@ -45,6 +45,47 @@ if (isProduction) {
 }
 app.locals.manifest = manifest; // Make manifest available in templates via app.locals
 
+// Force HTTPS redirect in production
+if (isProduction) {
+  app.use((req, res, next) => {
+    // Heroku and other hosts set this header
+    if (req.headers['x-forwarded-proto'] !== 'https') {
+      return res.redirect(`https://${req.hostname}${req.originalUrl}`);
+    }
+    next();
+  });
+}
+
+// Middleware for URL normalization and security headers
+app.use((req, res, next) => {
+  // Set security headers
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+
+  // URL normalization
+  const hasUpperCase = /[A-Z]/.test(req.path);
+  const hasTrailingSlash = req.path.length > 1 && req.path.endsWith('/');
+  const hasSpaces = /%20/.test(req.path);
+
+  if (hasUpperCase || hasTrailingSlash || hasSpaces) {
+    let newPath = req.path;
+    if (hasUpperCase) {
+      newPath = newPath.toLowerCase();
+    }
+    if (hasTrailingSlash) {
+      newPath = newPath.slice(0, -1);
+    }
+    if (hasSpaces) {
+      newPath = newPath.replace(/%20/g, '-');
+    }
+    // Preserve query parameters
+    const query = req.url.slice(req.path.length);
+    return res.redirect(301, newPath + query);
+  }
+
+  next();
+});
+
 // Configure Winston logger
 const logger = winston.createLogger({
   level: "info",
@@ -101,46 +142,20 @@ const handlebars = exphbs.create({
     },
     // Helper to generate <picture> elements using the manifest
     picture: function (originalImagePath, altText, options) {
-      const manifest = app.locals.manifest || {}; // Access manifest, default to empty object
-      const manifestKey = originalImagePath.startsWith("/")
-        ? originalImagePath.substring(1)
-        : originalImagePath; // Remove leading slash for manifest lookup
-      const webpPath = manifest[manifestKey]; // Get the WebP path from manifest
+      const processedImagePath = originalImagePath.replace('/images/', '/processed_images/images/');
+      const webpPath = processedImagePath.replace(/\.(jpg|jpeg|png)$/i, '.webp');
 
-      // Determine original image type
-      const ext = path.extname(originalImagePath).toLowerCase();
-      let originalType = "image/jpeg"; // Default
-      if (ext === ".png") originalType = "image/png";
-      else if (ext === ".gif") originalType = "image/gif";
-      else if (ext === ".svg") originalType = "image/svg+xml";
-      // Add other types if needed
+      const classAttr = options.hash.class ? ` class="${options.hash.class}"` : "";
+      const widthAttr = options.hash.width ? ` width="${options.hash.width}"` : "";
+      const heightAttr = options.hash.height ? ` height="${options.hash.height}"` : "";
+      const loadingAttr = options.hash.loading ? ` loading="${options.hash.loading}"` : ' loading="lazy"';
+      const decodingAttr = options.hash.decoding ? ` decoding="${options.hash.decoding}"` : ' decoding="async"';
 
-      const classAttr = options.hash.class
-        ? ` class="${options.hash.class}"`
-        : "";
-      const widthAttr = options.hash.width
-        ? ` width="${options.hash.width}"`
-        : "";
-      const heightAttr = options.hash.height
-        ? ` height="${options.hash.height}"`
-        : "";
-      const loadingAttr = options.hash.loading
-        ? ` loading="${options.hash.loading}"`
-        : ' loading="lazy"'; // Default to lazy loading
-
-      let pictureHtml = "";
-
-      if (isProduction && webpPath) {
-        // Production: Output <picture> with WebP source and original fallback
-        pictureHtml =
-          `<picture>\n` +
-          `  <source srcset="${webpPath}" type="image/webp">\n` +
-          `  <img src="${originalImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}>\n` + // Removed invalid type attribute
-          `</picture>`;
-      } else {
-        // Development or image not in manifest: Output standard <img> tag
-        pictureHtml = `<img src="${originalImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}>`;
-      }
+      const pictureHtml =
+        `<picture>\n` +
+        `  <source srcset="${webpPath}" type="image/webp">\n` +
+        `  <img src="${processedImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}${decodingAttr}>\n` +
+        `</picture>`;
 
       return new Handlebars.SafeString(pictureHtml);
     },
@@ -231,6 +246,7 @@ app.use(express.urlencoded({ extended: true }));
 // Serve built assets from dist (common for both prod and dev)
 app.use(express.static(path.join(__dirname, "dist")));
 logger.info("Serving static assets from ./dist");
+app.use("/processed_images", express.static(path.join(__dirname, "public/processed_images")));
 
 // Serve sitemap.xml and robots.txt from public (common for both prod and dev)
 app.use(
@@ -253,10 +269,27 @@ if (!isProduction) {
   app.use("/images", express.static(path.join(__dirname, "public/images")));
 }
 
+
 app.use((req, res, next) => {
   res.locals.year = new Date().getFullYear();
   next();
 });
+// -- 301 REDIRECTS FOR SEO --
+const redirects = {
+  '/diensten/kozijnen-ramen-deuren': '/houten-kozijnen-plaatsen-renoveren',
+  '/diensten/deuren-puien': '/deuren-en-puien-op-maat',
+  '/diensten/maatwerk-timmerwerk': '/maatwerk-timmerwerk-den-helder',
+  '/diensten/onderhoud-reparatie': '/onderhoud-en-reparatie-houtwerk',
+  '/diensten/interieur-montage': '/interieur-montage-en-afwerking',
+  '/diensten/tuin-buiten-houtwerk': '/tuin-houtwerk-op-maat'
+};
+
+for (const [oldPath, newPath] of Object.entries(redirects)) {
+  app.get(oldPath, (req, res) => {
+    res.redirect(301, newPath);
+  });
+}
+// -- END OF REDIRECTS --
 
 app.get("/", (req, res) => {
   // Import FAQ data
@@ -275,9 +308,10 @@ app.get("/", (req, res) => {
     canonicalPath: homePageData.canonicalPath,
     ogTitle: homePageData.ogTitle,
     ogDescription: homePageData.ogDescription,
-    ogImage: homePageData.ogImage, // Use value from config (or default if undefined)
+    ogImage: homePageData.ogImage,
+    ogImageDimensions: homePageData.ogImageDimensions,
     metaKeywords: homePageData.metaKeywords,
-  });
+  }, req);
 
   // Add JSON-LD script and raw FAQ data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([businessSchema, faqSchema]);
@@ -299,11 +333,11 @@ app.get("/diensten", (req, res) => {
 
   // Define ItemList schema for services
   const serviceItems = [
-    { name: "Kozijnen, Ramen & Deuren", urlPath: "/diensten/kozijnen-ramen-deuren", description: pageDataConfig.kozijnenRamenDeuren.serviceDescription },
+    { name: "Kozijnen, Ramen & Deuren", urlPath: "/houten-kozijnen-plaatsen-renoveren", description: pageDataConfig.kozijnenRamenDeuren.serviceDescription },
     { name: "Kunststof Kozijnen Den Helder", urlPath: "/diensten/kunststof-kozijnen-den-helder", description: pageDataConfig.kunststofKozijnenDenHelder.serviceDescription },
-    { name: "Deuren & Puien", urlPath: "/diensten/deuren-puien", description: pageDataConfig.deurenPuien.serviceDescription },
-    { name: "Maatwerk Timmerwerk", urlPath: "/diensten/maatwerk-timmerwerk", description: pageDataConfig.maatwerkTimmerwerk.serviceDescription },
-    { name: "Onderhoud & Reparatie", urlPath: "/diensten/onderhoud-reparatie", description: pageDataConfig.onderhoudReparatie.serviceDescription },
+    { name: "Deuren & Puien", urlPath: "/deuren-en-puien-op-maat", description: pageDataConfig.deurenPuien.serviceDescription },
+    { name: "Maatwerk Timmerwerk", urlPath: "/maatwerk-timmerwerk-den-helder", description: pageDataConfig.maatwerkTimmerwerk.serviceDescription },
+    { name: "Onderhoud & Reparatie", urlPath: "/onderhoud-en-reparatie-houtwerk", description: pageDataConfig.onderhoudReparatie.serviceDescription },
     // Add other services if they have dedicated pages and are listed
   ];
 
@@ -338,8 +372,9 @@ app.get("/diensten", (req, res) => {
     ogTitle: dienstenPageData.ogTitle,
     ogDescription: dienstenPageData.ogDescription,
     ogImage: dienstenPageData.ogImage,
+    ogImageDimensions: dienstenPageData.ogImageDimensions,
     metaKeywords: dienstenPageData.metaKeywords,
-  });
+  }, req);
 
   // Add JSON-LD script and breadcrumbs data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, servicesItemListSchema]);
@@ -348,30 +383,30 @@ app.get("/diensten", (req, res) => {
   res.render("diensten", seoData);
 });
 // Dynamic route for all service pages
-app.get('/diensten/deuren-puien', (req, res) => {
+app.get('/deuren-en-puien-op-maat', (req, res) => {
   const seoData = generateBaseSeoData({
     pageTitle: 'Houten Deuren & Schuifpuien op Maat | Klusbedrijf Henk Oost',
     metaDescription: 'Op zoek naar houten deuren of een schuifpui op maat in de regio Den Helder? Klusbedrijf Henk Oost levert vakmanschap voor een duurzaam en stijlvol resultaat.',
-    canonicalPath: '/diensten/deuren-puien'
-  });
+    canonicalPath: '/deuren-en-puien-op-maat'
+  }, req);
   res.render('diensten/deuren-puien', seoData);
 });
 
-app.get('/diensten/interieur-montage', (req, res) => {
+app.get('/interieur-montage-en-afwerking', (req, res) => {
   const seoData = generateBaseSeoData({
     pageTitle: 'Interieur Montage & Timmerwerk | Klusbedrijf Henk Oost',
     metaDescription: 'Van inbouwkasten tot complete wandbetimmering. Henk Oost verzorgt professionele interieur montage en timmerwerk op maat in de Kop van Noord-Holland.',
-    canonicalPath: '/diensten/interieur-montage'
-  });
+    canonicalPath: '/interieur-montage-en-afwerking'
+  }, req);
   res.render('diensten/interieur-montage', seoData);
 });
 
-app.get('/diensten/kozijnen-ramen-deuren', (req, res) => {
+app.get('/houten-kozijnen-plaatsen-renoveren', (req, res) => {
   const seoData = generateBaseSeoData({
     pageTitle: 'Houten Kozijnen, Ramen en Deuren op Maat | Klusbedrijf Henk Oost',
     metaDescription: 'Laat uw houten kozijnen, ramen of deuren op maat maken en plaatsen door Klusbedrijf Henk Oost. Kwaliteit en service in de regio Den Helder.',
-    canonicalPath: '/diensten/kozijnen-ramen-deuren'
-  });
+    canonicalPath: '/houten-kozijnen-plaatsen-renoveren'
+  }, req);
   res.render('diensten/kozijnen-ramen-deuren', seoData);
 });
 
@@ -379,35 +414,35 @@ app.get('/diensten/kunststof-kozijnen-den-helder', (req, res) => {
   const seoData = generateBaseSeoData({
     pageTitle: 'Kunststof Kozijnen Den Helder | Klusbedrijf Henk Oost',
     metaDescription: 'Kies voor duurzame en onderhoudsarme kunststof kozijnen in Den Helder. Klusbedrijf Henk Oost adviseert en plaatst vakkundig. Vraag nu een offerte aan.',
-    canonicalPath: '/diensten/kunststof-kozijnen-den-helder'
-  });
+    canonicalPath: '/kunststof-kozijnen-den-helder'
+  }, req);
   res.render('diensten/kunststof-kozijnen-den-helder', seoData);
 });
 
-app.get('/diensten/maatwerk-timmerwerk', (req, res) => {
+app.get('/maatwerk-timmerwerk-den-helder', (req, res) => {
   const seoData = generateBaseSeoData({
     pageTitle: 'Maatwerk Timmerwerk | Klusbedrijf Henk Oost',
     metaDescription: 'Voor al uw maatwerk timmerwerk in en rond het huis. Van meubels tot complete aanbouwen, Henk Oost levert vakwerk op maat in Noord-Holland.',
-    canonicalPath: '/diensten/maatwerk-timmerwerk'
-  });
+    canonicalPath: '/maatwerk-timmerwerk-den-helder'
+  }, req);
   res.render('diensten/maatwerk-timmerwerk', seoData);
 });
 
-app.get('/diensten/onderhoud-reparatie', (req, res) => {
+app.get('/onderhoud-en-reparatie-houtwerk', (req, res) => {
   const seoData = generateBaseSeoData({
     pageTitle: 'Onderhoud & Reparatie Timmerwerk | Klusbedrijf Henk Oost',
     metaDescription: 'Houtrot reparatie, onderhoud van kozijnen of andere reparaties? Klusbedrijf Henk Oost zorgt voor een duurzaam herstel van uw timmerwerk.',
-    canonicalPath: '/diensten/onderhoud-reparatie'
-  });
+    canonicalPath: '/onderhoud-en-reparatie-houtwerk'
+  }, req);
   res.render('diensten/onderhoud-reparatie', seoData);
 });
 
-app.get('/diensten/tuin-buiten-houtwerk', (req, res) => {
+app.get('/tuin-houtwerk-op-maat', (req, res) => {
   const seoData = generateBaseSeoData({
     pageTitle: 'Tuin & Buiten Houtwerk | Klusbedrijf Henk Oost',
     metaDescription: 'Van schuttingen en vlonders tot overkappingen en tuinhuizen. Klusbedrijf Henk Oost realiseert uw droomtuin met duurzaam houtwerk.',
-    canonicalPath: '/diensten/tuin-buiten-houtwerk'
-  });
+    canonicalPath: '/tuin-houtwerk-op-maat'
+  }, req);
   res.render('diensten/tuin-buiten-houtwerk', seoData);
 });
 
@@ -416,7 +451,7 @@ app.get('/diensten/woningaanpassingen-den-helder', (req, res) => {
   const faqDataModule = require('./config/faqData');
   const woningaanpassingenFaqs = faqDataModule.woningaanpassingen || [];
 
-  const seoData = generateBaseSeoData(pageConfig);
+  const seoData = generateBaseSeoData(pageConfig, req);
 
   const serviceSchema = generateServiceSchema({
     serviceType: "Woningaanpassingen voor ouderen en minder validen",
@@ -455,7 +490,7 @@ app.get("/projecten", (req, res) => {
     ogDescription: pageConfig.ogDescription,
     ogImage: pageConfig.ogImage,
     metaKeywords: pageConfig.metaKeywords, // Will be undefined, resulting in empty string
-  });
+  }, req);
 
   // Add JSON-LD script (will not be used due to redirect)
   seoData.jsonLdSchema = generateJsonLdScript([projectsSchema]);
@@ -490,9 +525,10 @@ app.get("/over-mij", (req, res) => {
     ogTitle: pageConfig.ogTitle, // Use OG title from config
     ogDescription: pageConfig.ogDescription, // Use OG description from config
     ogImage: pageConfig.ogImage,
+    ogImageDimensions: pageConfig.ogImageDimensions,
     twitterCard: pageConfig.twitterCard, // Use twitter card from config
     metaKeywords: pageConfig.metaKeywords,
-  });
+  }, req);
 
   // Add JSON-LD script and breadcrumbs data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, organizationSchema]);
@@ -528,10 +564,11 @@ app.get("/contact", (req, res) => {
     canonicalPath: pagePath,
     ogTitle: pageConfig.ogTitle,
     ogDescription: pageConfig.ogDescription,
-    ogImage: pageConfig.ogImage, // Will use default logo if not specified in config
+    ogImage: pageConfig.ogImage,
+    ogImageDimensions: pageConfig.ogImageDimensions,
     twitterCard: pageConfig.twitterCard,
     metaKeywords: pageConfig.metaKeywords,
-  });
+  }, req);
 
   // Add JSON-LD script and breadcrumbs data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([businessSchema, breadcrumbSchema]);
@@ -588,7 +625,7 @@ app.post("/contact", async (req, res) => {
   const pageConfig = pageDataConfig.contact;
   const breadcrumbsData = [{ label: "Home", url: "/" }, { label: "Contact" }];
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  const seoData = generateBaseSeoData(pageConfig);
+  const seoData = generateBaseSeoData(pageConfig, req);
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema]);
   seoData.breadcrumbs = breadcrumbsData;
   seoData.layout = "main";
@@ -632,7 +669,7 @@ app.post("/contact", async (req, res) => {
       email: email, // Email is used in replyTo, assumed valid format
       phone: escapeHTML(phone || 'Niet opgegeven'),
       message: escapeHTML(formattedMessage),
-      logoUrl: `${process.env.BASE_URL || 'http://localhost:' + PORT}/images/logo.png`
+      logoUrl: `${process.env.BASE_URL || 'https://klusbedrijfhenkoost.nl'}/images/logo.png`
     });
 
     // Prepare email options
@@ -734,10 +771,11 @@ app.get("/offerte-aanvragen", (req, res) => {
     canonicalPath: pagePath,
     ogTitle: pageConfig.ogTitle,
     ogDescription: pageConfig.ogDescription,
-    ogImage: pageConfig.ogImage, // Will use default logo if not specified
+    ogImage: pageConfig.ogImage,
+    ogImageDimensions: pageConfig.ogImageDimensions,
     twitterCard: pageConfig.twitterCard,
     metaKeywords: pageConfig.metaKeywords,
-  });
+  }, req);
 
   // Add JSON-LD script and breadcrumbs data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema]);
@@ -767,8 +805,9 @@ app.get("/werkgebied", (req, res) => {
     ogTitle: pageConfig.ogTitle, // Use defaults if not specified in config
     ogDescription: pageConfig.ogDescription,
     ogImage: pageConfig.ogImage,
+    ogImageDimensions: pageConfig.ogImageDimensions,
     metaKeywords: pageConfig.metaKeywords,
-  });
+  }, req);
 
   // Add JSON-LD script and breadcrumbs data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema]);

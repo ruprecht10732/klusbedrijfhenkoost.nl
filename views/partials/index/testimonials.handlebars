@@ -6,14 +6,16 @@
             </h2>
         </div>
 
-        <div class="w-full max-w-4xl mx-auto flex flex-col items-center gap-8 md:flex-row md:items-start md:gap-12 lg:gap-16">
+        <div
+            class="w-full max-w-4xl mx-auto flex flex-col items-center gap-8 md:flex-row md:items-start md:gap-12 lg:gap-16">
             <div class="flex-shrink-0 relative w-36 h-36 md:w-48 md:h-48 md:mt-4">
-                <img loading="lazy" decoding="async" src="/images/hero_image_1.png" alt="Jan de Vries"
-                     class="block w-full h-full object-cover rounded-full border-2 border-gray-200 shadow-lg">
+                {{picture "/images/hero_image_1.png" "Jan de Vries" class="block w-full h-full object-cover rounded-full
+                border-2 border-gray-200 shadow-lg" loading="lazy" decoding="async"}}
             </div>
             <div class="bg-base-100 p-8 rounded-xl shadow-xl relative w-full md:flex-grow">
                 <p class="italic text-base md:text-lg leading-relaxed text-gray-600 mb-6 text-center md:text-left">
-                    "Henk heeft uitstekend werk geleverd bij het repareren van ons lekkende dak. Snel, vakkundig en zeer redelijk geprijsd. Een echte aanrader!"
+                    "Henk heeft uitstekend werk geleverd bij het repareren van ons lekkende dak. Snel, vakkundig en zeer
+                    redelijk geprijsd. Een echte aanrader!"
                 </p>
                 <span class="block text-lg font-semibold text-gray-900 text-center mb-1 md:text-left">
                     Jan de Vries
@@ -25,10 +27,13 @@
         </div>
 
         <div class="w-full text-center mt-8">
-            <a href="/reviews" class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
+            <a href="/reviews"
+                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
                 Bekijk meer recensies
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
             </a>
         </div>

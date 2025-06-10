@@ -10,58 +10,55 @@
     </div>
     {{! Example Gallery Grid - Consider using a lightbox library }}
     <div class="grid grid-cols-2 md:grid-cols-3 gap-4 lg:gap-6">
-      <a href="/images/doors.png" data-lightbox="deuren" data-title="Klassieke voordeur renovatie"
+      <a href="/processed_images/images/doors.png" data-lightbox="deuren" data-title="Klassieke voordeur renovatie"
         class="group block rounded-lg overflow-hidden shadow-md relative aspect-square">
-        <img src="/images/doors.png"
-          alt="Gerenoveerde klassieke voordeur, onderdeel van portfolio Klusbedrijf Henk Oost"
-          class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+        {{picture "/images/doors.png" "Gerenoveerde klassieke voordeur"
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"}}
         <div
           class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
           <i class="fas fa-search-plus text-white text-3xl"></i>
         </div>
       </a>
-      <a href="/images/doors.png" data-lightbox="deuren" data-title="Moderne binnendeur installatie"
+      <a href="/processed_images/images/doors.png" data-lightbox="deuren" data-title="Moderne binnendeur installatie"
         class="group block rounded-lg overflow-hidden shadow-md relative aspect-square">
-        <img src="/images/doors.png" alt="Moderne binnendeur installatie, onderdeel van portfolio Klusbedrijf Henk Oost"
-          class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+        {{picture "/images/doors.png" "Moderne binnendeur installatie"
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"}}
         <div
           class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
           <i class="fas fa-search-plus text-white text-3xl"></i>
         </div>
       </a>
-      <a href="/images/doors.png" data-lightbox="deuren" data-title="Schuifpui plaatsing"
+      <a href="/processed_images/images/doors.png" data-lightbox="deuren" data-title="Schuifpui plaatsing"
         class="group block rounded-lg overflow-hidden shadow-md relative aspect-square">
-        <img src="/images/doors.png" alt="Geïnstalleerde schuifpui, onderdeel van portfolio Klusbedrijf Henk Oost"
-          class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+        {{picture "/images/doors.png" "Geïnstalleerde schuifpui"
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"}}
         <div
           class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
           <i class="fas fa-search-plus text-white text-3xl"></i>
         </div>
       </a>
-      <a href="/images/doors.png" data-lightbox="deuren" data-title="Dubbele deuren installatie"
+      <a href="/processed_images/images/doors.png" data-lightbox="deuren" data-title="Dubbele deuren installatie"
         class="group block rounded-lg overflow-hidden shadow-md relative aspect-square">
-        <img src="/images/doors.png" alt="Installatie van dubbele deuren, onderdeel van portfolio Klusbedrijf Henk Oost"
-          class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+        {{picture "/images/doors.png" "Installatie van dubbele deuren"
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"}}
         <div
           class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
           <i class="fas fa-search-plus text-white text-3xl"></i>
         </div>
       </a>
-      <a href="/images/doors.png" data-lightbox="deuren" data-title="Openslaande tuindeuren"
+      <a href="/processed_images/images/doors.png" data-lightbox="deuren" data-title="Openslaande tuindeuren"
         class="group block rounded-lg overflow-hidden shadow-md relative aspect-square">
-        <img src="/images/doors.png"
-          alt="Geplaatste openslaande tuindeuren, onderdeel van portfolio Klusbedrijf Henk Oost"
-          class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+        {{picture "/images/doors.png" "Geplaatste openslaande tuindeuren"
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"}}
         <div
           class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
           <i class="fas fa-search-plus text-white text-3xl"></i>
         </div>
       </a>
-      <a href="/images/doors.png" data-lightbox="deuren" data-title="Detail deurbeslag"
+      <a href="/processed_images/images/doors.png" data-lightbox="deuren" data-title="Detail deurbeslag"
         class="group block rounded-lg overflow-hidden shadow-md relative aspect-square">
-        <img src="/images/doors.png"
-          alt="Detail van deurbeslag op een deur, onderdeel van portfolio Klusbedrijf Henk Oost"
-          class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+        {{picture "/images/doors.png" "Detail van deurbeslag"
+        class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"}}
         <div
           class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-300 flex items-center justify-center opacity-0 group-hover:opacity-100">
           <i class="fas fa-search-plus text-white text-3xl"></i>
@@ -71,7 +68,7 @@
 
     <!-- Note about portfolio images -->
     <div class="mt-8 text-center text-gray-500 text-sm">
-      <p>Neem contact met ons op voor meer voorbeelden van ons werk of een
+      <p><a href="/contact" class="text-orange-600 hover:underline">Neem contact op</a> voor meer voorbeelden of een
         persoonlijk adviesgesprek.</p>
     </div>
   </div>
