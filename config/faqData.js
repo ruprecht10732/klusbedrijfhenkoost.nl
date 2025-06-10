@@ -1,68 +1,68 @@
 const faqData = {
   home: [
     {
-      question: "Wat voor soort klussen voer ik uit?",
+      question: "Wat voor timmerwerk doet u voornamelijk?",
       answer:
-        "Ik ben gespecialiseerd in een breed scala aan klussen, van kleine <a href=\"/diensten/onderhoud-reparatie\" class=\"text-orange-500 hover:underline\">reparaties en onderhoud</a> tot <a href=\"/diensten\" class=\"text-orange-500 hover:underline\">complete renovaties</a> van badkamers, keukens en zolders. Mijn expertise omvat <a href=\"/diensten/maatwerk-timmerwerk\" class=\"text-orange-500 hover:underline\">timmerwerk</a>, tegelzetten, loodgieterswerk, elektra, schilderwerk en meer - altijd uitgevoerd met vakmanschap en oog voor detail.",
+        "Ik ben gespecialiseerd in <a href=\"/diensten/kozijnen-ramen-deuren\" class=\"text-orange-500 hover:underline\">houten kozijnen, ramen en deuren</a>, <a href=\"/diensten/maatwerk-timmerwerk\" class=\"text-orange-500 hover:underline\">maatwerk</a> zoals inbouwkasten, en <a href=\"/diensten/onderhoud-reparatie\" class=\"text-orange-500 hover:underline\">onderhoud en reparatie</a>. Eigenlijk al het timmerwerk in en om het huis. Heeft u een specifieke klus? <a href=\"/contact\" class=\"text-orange-500 hover:underline\">Bel of mail me gerust</a> om het te bespreken.",
     },
     {
-      question: "Ben ik verzekerd?",
+      question: "Geeft u garantie op uw werk?",
       answer:
-        "Ja, ik ben volledig verzekerd tegen eventuele schade die tijdens de werkzaamheden zou kunnen ontstaan. Uw eigendom en mijn werkzaamheden zijn gedekt, zodat u met een gerust hart kunt genieten van het resultaat.",
+        "Jazeker. Ik sta achter mijn werk en geef daarom standaard 10 jaar garantie op de montage. Zo weet u zeker dat u kiest voor een duurzame en betrouwbare oplossing.",
     },
     {
-      question: "Hoe vraagt u een offerte aan?",
+      question: "Hoe kan ik het beste een offerte aanvragen?",
       answer:
-        "U kunt eenvoudig een <a href=\"/offerte-aanvragen\" class=\"text-orange-500 hover:underline\">vrijblijvende offerte</a> aanvragen via het <a href=\"/contact\" class=\"text-orange-500 hover:underline\">contactformulier op deze pagina</a>, door mij te bellen of een e-mail te sturen. Beschrijf uw project zo gedetailleerd mogelijk, en ik neem persoonlijk contact met u op voor een afspraak of een heldere prijsindicatie.",
+        "U kunt het makkelijkst een <a href=\"/offerte-aanvragen\" class=\"text-orange-500 hover:underline\">offerte aanvragen</a> via het formulier op de website. Omschrijf uw wensen zo duidelijk mogelijk, dan neem ik persoonlijk contact met u op om alles door te spreken en een heldere offerte op te stellen. Bellen mag natuurlijk ook altijd!",
     },
     {
-      question: "Wat is mijn werkgebied?",
+      question: "In welke regio bent u werkzaam?",
       answer:
-        "Mijn primaire <a href=\"/werkgebied\" class=\"text-orange-500 hover:underline\">werkgebied</a> is de regio Kop van Noord-Holland, maar ik neem ook projecten aan in omliggende gemeenten. <a href=\"/contact\" class=\"text-orange-500 hover:underline\">Neem contact op</a> om te bespreken of uw project binnen mijn bereik valt - ik denk graag met u mee over de mogelijkheden.",
+        "Ik werk voornamelijk in <a href=\"/werkgebied\" class=\"text-orange-500 hover:underline\">Den Helder en de Kop van Noord-Holland</a>. Woont u daarbuiten? Neem dan toch even <a href=\"/contact\" class=\"text-orange-500 hover:underline\">contact</a> op, dan kijken we samen wat er mogelijk is.",
     },
   ],
   kunststofKozijnen: [
     {
-      question: "Hoe lang duurt de installatie van kunststof kozijnen gemiddeld in Den Helder?",
-      answer: "De installatieduur hangt af van het aantal en type kozijnen. Voor een gemiddelde eengezinswoning in Den Helder duurt het vervangen van alle kozijnen door kunststof kozijnen meestal enkele dagen tot een week. Henk Oost zorgt voor een efficiënte planning om de overlast te minimaliseren."
+      question: "Hoe lang duurt het om kunststof kozijnen te plaatsen?",
+      answer: "Dat hangt natuurlijk af van de hoeveelheid kozijnen. Meestal ben ik voor een gemiddelde woning een paar dagen tot een week bezig. Ik plan het werk altijd zo dat u er zo min mogelijk last van heeft."
     },
     {
-      question: "Welke garantie geeft Henk Oost op kunststof kozijnen en de montage?",
-      answer: "Klusbedrijf Henk Oost biedt standaard 10 jaar garantie op de montage van uw kunststof kozijnen. De garantie op de kozijnen zelf is afhankelijk van de fabrikant, maar wij werken alleen met leveranciers die uitstekende garantievoorwaarden bieden (vaak ook 10 jaar of langer op profielen en kleurvastheid)."
+      question: "Welke garantie krijg ik op nieuwe kunststof kozijnen?",
+      answer: "U krijgt van mij standaard 10 jaar garantie op de montage. Voor de kozijnen zelf geldt de fabrieksgarantie, en ik werk alleen met merken die ook uitstekende, lange garantievoorwaarden hebben."
     },
     {
-      question: "Zijn kunststof kozijnen echt onderhoudsarm?",
-      answer: "Ja, een van de grootste voordelen van kunststof kozijnen is dat ze zeer onderhoudsarm zijn. U hoeft ze nooit meer te schilderen! Regelmatig schoonmaken met een zachte doek en een mild sopje is voldoende om ze jarenlang mooi te houden. Dit bespaart u veel tijd en kosten in vergelijking met houten kozijnen."
+      question: "Zijn kunststof kozijnen echt onderhoudsvrij?",
+      answer: "Ze zijn vooral onderhoudsarm. Schilderen is verleden tijd! Af en toe een doekje erover met een sopje is alles wat nodig is om ze mooi te houden. Dat scheelt u een hoop tijd en geld."
     },
     {
-      question: "Wat is het verschil tussen kunststof en houten kozijnen qua isolatie, prijs en levensduur?",
-      answer: "<strong>Isolatie:</strong> Moderne kunststof kozijnen (vooral met meer-kamerprofielen en HR++ of triple glas) bieden uitstekende thermische en akoestische isolatie, vergelijkbaar met of soms beter dan hout.<br>    <strong>Prijs:</strong> Kunststof kozijnen zijn over het algemeen voordeliger in aanschaf dan hardhouten kozijnen. Ook het onderhoud is goedkoper (geen schilderkosten).<br>    <strong>Levensduur:</strong> Kwalitatieve kunststof kozijnen gaan gemiddeld 50 jaar of langer mee. Houten kozijnen kunnen langer meegaan, mits zeer goed onderhouden."
+      question: "Wat is de betere keuze: kunststof of hout?",
+      answer: "Beide hebben hun voordelen. Kunststof is vaak voordeliger en onderhoudsarm. Hout heeft een authentieke, warme uitstraling. Moderne kunststof kozijnen kunnen die houtlook trouwens heel goed nabootsen. Ik adviseer u graag persoonlijk over wat de beste keuze is voor uw huis en uw wensen."
     },
     {
-      question: "Kan ik kunststof kozijnen krijgen met houtlook?",
-      answer: "Absoluut! Moderne kunststof kozijnen zijn verkrijgbaar met zeer realistische houtnerfstructuren en zelfs traditionele houtverbindingen (HV-look). Hiermee combineert u de warme uitstraling van hout met de onderhoudsarme voordelen van kunststof. Perfect voor woningen in Den Helder waar een klassieke look gewenst is."
+      question: "Kan ik ook kunststof kozijnen met een houtlook krijgen?",
+      answer: "Jazeker. De techniek staat niet stil. Tegenwoordig zijn er kunststof kozijnen met een niet van echt te onderscheiden houtnerfstructuur. Zo heeft u de uitstraling van hout en het gemak van kunststof."
     },
     {
-      question: "Hoe zit het met ventilatie bij kunststof kozijnen?",
-      answer: "Omdat kunststof kozijnen zeer goed isoleren en afsluiten, is goede ventilatie belangrijk. Wij adviseren en installeren desgewenst ventilatieroosters in uw nieuwe kunststof kozijnen. Dit zorgt voor een gezond binnenklimaat in uw Helderse woning zonder onnodig warmteverlies."
+      question: "Hoe zit het met de ventilatie in huis met die nieuwe, goed isolerende kozijnen?",
+      answer: "Dat is een goede vraag. Omdat nieuwe kozijnen veel beter isoleren, is goede ventilatie extra belangrijk. Ik adviseer u altijd over de mogelijkheden en kan ventilatieroosters direct in de nieuwe kozijnen plaatsen. Zo blijft het klimaat in huis gezond."
     },
     {
-      question: "Helpt Henk Oost ook met de subsidieaanvraag (ISDE) in Den Helder?",
-      answer: "Ja, Klusbedrijf Henk Oost voorziet u van de nodige informatie en documentatie over de geplaatste kunststof kozijnen en het glas, zodat u zelf de ISDE-subsidie kunt aanvragen. We wijzen u graag de weg en geven tips voor de aanvraagprocedure specifiek voor inwoners van Den Helder."
+      question: "Kunt u mij helpen met de ISDE-subsidieaanvraag?",
+      answer: "Ik zorg ervoor dat u van mij alle benodigde documenten en informatie krijgt over de geplaatste kozijnen en het glas. Daarmee kunt u vervolgens zelf eenvoudig de subsidie aanvragen. Ik wijs u graag de weg."
     }
   ],
   woningaanpassingen: [
     {
-      question: "Hoeveel overlast veroorzaakt een aanpassing?",
-      answer: "Ik begrijp dat een verbouwing overlast kan geven. Ik plan de werkzaamheden zorgvuldig en werk zo efficiënt mogelijk om de hinder te minimaliseren. Ik zorg voor een opgeruimde werkplek en communiceer duidelijk over de planning."
+      question: "Geeft het aanpassen van mijn woning veel overlast?",
+      answer: "Ik begrijp uw zorg. Ik probeer de overlast altijd tot een minimum te beperken door efficiënt te werken en alles netjes achter te laten. We overleggen de planning van tevoren, zodat u precies weet waar u aan toe bent."
     },
     {
-      question: "Kan ik subsidie krijgen voor deze aanpassingen?",
-      answer: "In veel gevallen kunt u via de gemeente (WMO) een vergoeding of subsidie krijgen voor noodzakelijke woningaanpassingen. Daarnaast zijn er soms landelijke subsidies beschikbaar. Ik kan u informeren over de mogelijkheden en u helpen met de benodigde documentatie voor de aanvraag."
+      question: "Kom ik in aanmerking voor een vergoeding of subsidie?",
+      answer: "Dat is goed mogelijk. Vaak kunt u via de Wet maatschappelijke ondersteuning (Wmo) van de gemeente een vergoeding krijgen. Ik kan u adviseren en de juiste documentatie aanleveren die u voor de aanvraag nodig heeft."
     },
     {
-      question: "Wat is de levertijd van de materialen?",
-      answer: "De levertijd van materialen zoals speciale beugels, een traplift of een aangepast toilet kan variëren. Ik bestel de benodigde materialen tijdig en houd u op de hoogte van de verwachte levertijden, zodat we de werkzaamheden goed kunnen inplannen."
+      question: "Hoe lang duurt het voordat de materialen binnen zijn?",
+      answer: "Dat verschilt per product. Een traplift heeft bijvoorbeeld een langere levertijd dan een paar wandbeugels. Ik bestel alles zo snel mogelijk en houd u goed op de hoogte van de verwachte levertijd, zodat we de werkzaamheden daarop kunnen afstemmen."
     }
   ]
 };

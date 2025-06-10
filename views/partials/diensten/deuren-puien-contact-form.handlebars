@@ -1,5 +1,9 @@
 <div id="contact-form-section" class="w-full lg:w-1/2 bg-white rounded-xl">
-    <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Vragen of direct een offerte?</h2>
+    <h2 class="text-3xl lg:text-4xl font-bold mb-4 text-gray-900">Ja, ik wil een vrijblijvende offerte voor een nieuwe
+        deur of pui!</h2>
+    <p class="text-gray-700 mb-6 text-lg">Vul het formulier in of bel Henk direct voor advies: <a
+            href="tel:+31629397687" class="text-[#F87516] font-semibold hover:underline">+31 6 29397687</a>.
+    </p>
     {{!-- Placeholder for success/error messages --}}
     <div id="form-status-alert-deuren" class="mb-4"></div>
     {{!-- Simplified Form - Assume validation/submission via JS --}}
@@ -52,7 +56,8 @@
             <label class="label pb-1" for="message-deuren"><span
                     class="label-text text-base text-gray-700">Bericht*</span></label>
             <div class="relative">
-                <textarea id="message-deuren" name="message" rows="4" placeholder="Beschrijf uw project of vraag..."
+                <textarea id="message-deuren" name="message" rows="4"
+                    placeholder="Beschrijf kort uw wensen voor een nieuwe voordeur, achterdeur of schuifpui..."
                     class="textarea textarea-bordered textarea-lg w-full bg-gray-50 text-gray-800 min-h-[120px] pr-10 focus:border-warning focus:ring-warning focus:ring-1"
                     required></textarea>
                 <span id="message-deuren-success-icon" class="absolute right-4 top-6"></span>
@@ -65,7 +70,7 @@
         <div class="form-control mt-6">
             <button type="submit"
                 class="btn bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 w-full font-semibold text-lg">
-                Verstuur bericht
+                Verstuur Offerteaanvraag
             </button>
         </div>
     </form>
@@ -79,7 +84,7 @@
                 d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
         </svg>
         <h3 class="text-xl font-semibold text-green-800">Bericht succesvol verzonden!</h3>
-        <p class="text-gray-700">Bedankt voor uw bericht. Wij nemen doorgaans binnen 24 kantooruren contact met u op.
+        <p class="text-gray-700">Bedankt voor uw aanvraag. Henk Oost neemt zo spoedig mogelijk contact met u op.
         </p>
         <button id="send-another-message-deuren" type="button" class="btn btn-outline btn-success btn-sm mt-4">
             Nog een bericht versturen
