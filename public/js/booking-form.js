@@ -1,22 +1,84 @@
 document.addEventListener('DOMContentLoaded', function () {
-    const bookingForm = document.getElementById('bookingForm');
+    const bookingModal = document.getElementById('bookingModal');
+    if (!bookingModal) return;
+
+    // --- Modal Opening/Closing Logic ---
+    const openBookingModalBtns = document.querySelectorAll('#open-booking-modal, #open-booking-modal-sidebar, #open-booking-modal-process, #floatingBookingBtn button');
+    const closeBookingModalBtn = document.getElementById('closeBookingModalBtn');
+
+    const openModal = (btn) => {
+        const serviceName = btn.dataset.serviceName;
+        const servicePrice = btn.dataset.servicePrice;
+        const servicePriceDescription = btn.dataset.servicePriceDescription;
+
+        const serviceNameInput = document.getElementById('serviceName');
+        if (serviceNameInput) serviceNameInput.value = serviceName || '';
+
+        const servicePriceInput = document.getElementById('servicePrice');
+        if (servicePriceInput) servicePriceInput.value = servicePrice || '';
+
+        const servicePriceDescriptionInput = document.getElementById('servicePriceDescription');
+        if (servicePriceDescriptionInput) servicePriceDescriptionInput.value = servicePriceDescription || '';
+
+        bookingModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+    };
+
+    const closeModal = () => {
+        bookingModal.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+    };
+
+    openBookingModalBtns.forEach(btn => {
+        btn.addEventListener('click', () => openModal(btn));
+    });
+
+    if (closeBookingModalBtn) {
+        closeBookingModalBtn.addEventListener('click', closeModal);
+    }
+
+    bookingModal.addEventListener('click', (event) => {
+        if (event.target === bookingModal) {
+            closeModal();
+        }
+    });
+
+
+    // --- Multi-Step Form Logic ---
+    const bookingForm = document.getElementById('booking-form');
     if (!bookingForm) {
+        console.warn('Booking form with ID "booking-form" not found.');
         return;
     }
 
-    const steps = Array.from(bookingForm.querySelectorAll('[data-step]'));
-    const nextButtons = bookingForm.querySelectorAll('.next-step');
-    const prevButtons = bookingForm.querySelectorAll('.prev-step');
-    const confirmBookingButton = document.getElementById('confirmBooking');
+    const steps = Array.from(bookingForm.querySelectorAll('.form-step'));
+    const nextBtn = document.getElementById('next-btn');
+    const prevBtn = document.getElementById('prev-btn');
+    const submitBtn = document.getElementById('submit-btn');
     const termsCheckbox = document.getElementById('terms');
+    const stepIndicators = document.querySelectorAll('.steps .step');
 
     let currentStep = 0;
+
+    const updateStepIndicator = () => {
+        stepIndicators.forEach((indicator, index) => {
+            indicator.classList.toggle('step-primary', index <= currentStep);
+        });
+    };
+
+    const updateButtons = () => {
+        prevBtn.classList.toggle('hidden', currentStep === 0);
+        nextBtn.classList.toggle('hidden', currentStep >= steps.length - 1);
+        submitBtn.classList.toggle('hidden', currentStep !== steps.length - 1);
+    };
 
     const showStep = (stepIndex) => {
         steps.forEach((step, index) => {
             step.classList.toggle('hidden', index !== stepIndex);
         });
         currentStep = stepIndex;
+        updateButtons();
+        updateStepIndicator();
     };
 
     const validateStep = (stepIndex) => {
@@ -27,51 +89,48 @@ document.addEventListener('DOMContentLoaded', function () {
         inputs.forEach(input => {
             if (!input.value.trim()) {
                 isValid = false;
-                // Basic feedback, can be improved
                 input.classList.add('border-red-500');
             } else {
                 input.classList.remove('border-red-500');
             }
         });
-
         return isValid;
     };
 
-    nextButtons.forEach(button => {
-        button.addEventListener('click', () => {
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
             if (validateStep(currentStep)) {
                 if (currentStep < steps.length - 1) {
                     showStep(currentStep + 1);
                 }
             }
         });
-    });
+    }
 
-    prevButtons.forEach(button => {
-        button.addEventListener('click', () => {
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
             if (currentStep > 0) {
                 showStep(currentStep - 1);
             }
         });
-    });
+    }
 
-    if (termsCheckbox && confirmBookingButton) {
+    if (termsCheckbox && submitBtn) {
         termsCheckbox.addEventListener('change', () => {
-            confirmBookingButton.disabled = !termsCheckbox.checked;
+            submitBtn.disabled = !termsCheckbox.checked;
         });
     }
 
     bookingForm.addEventListener('submit', async function (e) {
         e.preventDefault();
-        if (!termsCheckbox.checked) {
+        if (termsCheckbox && !termsCheckbox.checked) {
             alert('U moet akkoord gaan met de algemene voorwaarden.');
             return;
         }
 
-        const submitButton = confirmBookingButton;
-        const originalButtonText = submitButton.innerHTML;
-        submitButton.disabled = true;
-        submitButton.innerHTML = '<span class="spinner"></span> Verzenden...';
+        const originalButtonText = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="loading loading-spinner"></span> Verzenden...';
 
         const formData = new FormData(bookingForm);
         let formMessages = document.getElementById('form-messages');
@@ -82,14 +141,11 @@ document.addEventListener('DOMContentLoaded', function () {
         }
         formMessages.innerHTML = '';
 
-
         try {
             const response = await fetch('/boeken', {
                 method: 'POST',
                 body: formData,
-                headers: {
-                    'Accept': 'application/json',
-                },
+                headers: { 'Accept': 'application/json' },
             });
 
             const result = await response.json();
@@ -97,7 +153,7 @@ document.addEventListener('DOMContentLoaded', function () {
             if (response.ok) {
                 formMessages.innerHTML = `<div class="p-4 mb-4 text-sm text-green-700 bg-green-100 rounded-lg" role="alert">${result.message}</div>`;
                 bookingForm.reset();
-                showStep(0); // Go back to the first step
+                showStep(0);
             } else {
                 let errorHtml = '<div class="p-4 mb-4 text-sm text-red-700 bg-red-100 rounded-lg" role="alert">';
                 if (result.errors) {
@@ -115,53 +171,17 @@ document.addEventListener('DOMContentLoaded', function () {
         } catch (error) {
             formMessages.innerHTML = `<div class="p-4 mb-4 text-sm text-red-700 bg-red-100 rounded-lg" role="alert">Er is een netwerkfout opgetreden. Probeer het later opnieuw.</div>`;
         } finally {
-            submitButton.disabled = false;
-            submitButton.innerHTML = originalButtonText;
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalButtonText;
             if (termsCheckbox) {
-                submitButton.disabled = !termsCheckbox.checked;
+                submitBtn.disabled = !termsCheckbox.checked;
             }
         }
     });
 
-    // Initialize date picker - using native for simplicity
-    const dateInput = document.getElementById('date');
-    if (dateInput) {
-        // You can add a library like flatpickr here if needed
-    }
-
     // Initial setup
     showStep(0);
-    if (confirmBookingButton) {
-        confirmBookingButton.disabled = true;
-    }
-});
-const bookingModal = document.getElementById('bookingModal');
-const openBookingModalBtn = document.getElementById('openBookingModalBtn');
-const closeBookingModalBtn = document.getElementById('closeBookingModalBtn');
-
-if (openBookingModalBtn && bookingModal) {
-    openBookingModalBtn.addEventListener('click', () => {
-        const serviceName = openBookingModalBtn.dataset.serviceName;
-        const servicePrice = openBookingModalBtn.dataset.servicePrice;
-        const servicePriceDescription = openBookingModalBtn.dataset.servicePriceDescription;
-
-        document.getElementById('serviceName').value = serviceName;
-        document.getElementById('servicePrice').value = servicePrice;
-        document.getElementById('servicePriceDescription').value = servicePriceDescription;
-
-        bookingModal.classList.remove('hidden');
-    });
-}
-
-if (closeBookingModalBtn && bookingModal) {
-    closeBookingModalBtn.addEventListener('click', () => {
-        bookingModal.classList.add('hidden');
-    });
-}
-
-// Close modal if user clicks outside of it
-window.addEventListener('click', (event) => {
-    if (event.target === bookingModal) {
-        bookingModal.classList.add('hidden');
+    if (submitBtn) {
+        submitBtn.disabled = true;
     }
 });

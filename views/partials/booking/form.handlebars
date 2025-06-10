@@ -1,5 +1,6 @@
 <div class="container mx-auto p-4">
-    <ul class="steps w-full mb-8">
+    {{!-- The steps component is now responsive: vertical on mobile, horizontal on larger screens --}}
+    <ul class="steps steps-vertical lg:steps-horizontal w-full mb-8">
         <li class="step step-primary">Afspraaklocatie</li>
         <li class="step">Datum & Tijd</li>
         <li class="step">Details & Foto's</li>
@@ -61,10 +62,11 @@
             </div>
             <div class="form-control mt-4">
                 <span class="label-text">Kies een tijdslot</span>
-                <div class="flex space-x-2 mt-2">
-                    <button type="button" class="btn btn-outline w-1/3">Ochtend (08:00-12:00)</button>
-                    <button type="button" class="btn btn-outline w-1/3">Middag (12:00-16:00)</button>
-                    <button type="button" class="btn btn-outline w-1/3">Avond (16:00-20:00)</button>
+                {{!-- Time slot buttons now stack on mobile for better readability --}}
+                <div class="flex flex-col sm:flex-row gap-2 mt-2">
+                    <button type="button" class="btn btn-outline w-full sm:w-1/3">Ochtend (08:00-12:00)</button>
+                    <button type="button" class="btn btn-outline w-full sm:w-1/3">Middag (12:00-16:00)</button>
+                    <button type="button" class="btn btn-outline w-full sm:w-1/3">Avond (16:00-20:00)</button>
                 </div>
             </div>
         </div>
