@@ -1,107 +1,166 @@
-<!-- Hero Section -->
 <section
-    class="hero-about relative pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-br from-white via-gray-50 to-orange-50/30 overflow-hidden"
-    aria-label="Over Klusbedrijf Henk Oost Introductie">
-
-    <!-- Background decorations -->
-    <div class="absolute inset-0 bg-gradient-to-r from-[#F87516]/5 via-transparent to-[#F87516]/5 opacity-50"></div>
-    <div
-        class="absolute top-10 right-10 w-72 h-72 bg-gradient-to-br from-[#F87516]/10 to-orange-300/10 rounded-full blur-3xl">
-    </div>
-    <div
-        class="absolute bottom-10 left-10 w-96 h-96 bg-gradient-to-tr from-orange-200/20 to-[#F87516]/10 rounded-full blur-3xl">
+    class="hero-service-detail relative min-h-screen flex items-center text-white overflow-hidden pt-24 pb-12 sm:pt-32 sm:pb-20">
+    <!-- Background Image with Enhanced Overlay -->
+    <div class="absolute inset-0 z-0">
+        <img src="/images/hero_bg.mp4" alt="Over Mij achtergrond"
+            class="w-full h-full object-cover scale-105 transition-transform duration-[20s] ease-linear">
+        <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-orange-900/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
     </div>
 
-    <div class="container mx-auto px-4 sm:px-6 relative z-10 text-center">
-        <!-- Badge -->
-        <span
-            class="inline-block bg-gradient-to-r from-[#F87516] to-orange-500 text-white text-xs font-semibold uppercase tracking-wider px-4 py-2 rounded-full mb-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/30 transition-all duration-300 transform hover:scale-105"
-            data-aos="fade-up" data-aos-delay="100">
-            Uw Project, Mijn Expertise
-        </span>
+    <!-- Floating Elements -->
+    <div
+        class="absolute top-20 right-10 w-32 h-32 bg-orange-500/10 rounded-full blur-3xl animate-pulse hidden lg:block">
+    </div>
+    <div class="absolute bottom-20 left-10 w-24 h-24 bg-white/5 rounded-full blur-2xl animate-pulse hidden lg:block">
+    </div>
 
-        <!-- Main Heading -->
-        <h1 class="text-4xl md:text-5xl xl:text-6xl font-black tracking-tight leading-tight text-gray-900 max-w-5xl mx-auto mb-8"
-            data-aos="fade-up" data-aos-delay="200">
-            Over <span class="text-[#F87516]">Henk Oost</span>:
-            <br class="hidden sm:block">
-            Ervaring & <span class="relative">
-                Vakmanschap
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Breadcrumb -->
+        <nav class="mb-8 opacity-90 hidden sm:block">
+            <div class="flex items-center space-x-2 text-sm">
+                <a href="/" class="text-white/70 hover:text-orange-400 transition-colors">Home</a>
+                <span class="text-white/50">/</span>
+                <span class="text-orange-400 font-medium">Over Mij</span>
+            </div>
+        </nav>
+
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+            <!-- Main Content -->
+            <div class="lg:col-span-8 space-y-8">
+                <!-- Service Badge -->
                 <div
-                    class="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-[#F87516] to-orange-500 rounded-full transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500">
+                    class="inline-flex items-center space-x-2 bg-orange-500/20 backdrop-blur-sm border border-orange-400/30 rounded-full px-6 py-3">
+                    <svg class="w-5 h-5 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span class="text-orange-200 font-medium text-sm uppercase tracking-wider">Uw Project, Mijn
+                        Expertise</span>
                 </div>
-            </span>
-        </h1>
 
-        <!-- Subtitle -->
-        <div class="max-w-4xl mx-auto mb-12" data-aos="fade-up" data-aos-delay="300">
-            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed mb-6">
-                Als uw zelfstandige <a href="/diensten/maatwerk-timmerwerk"
-                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">timmerman</a>
-                in de <a href="/werkgebied"
-                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">Kop
-                    van Noord-Holland</a>, sta ik klaar voor al uw <a href="/diensten"
-                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">timmer-</a>,
-                <a href="/diensten/maatwerk-timmerwerk"
-                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">maat-</a>
-                en
-                <a href="/diensten/onderhoud-reparatie"
-                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">onderhoudswerk</a>.
-            </p>
-            <p class="text-base md:text-lg text-gray-600 leading-relaxed">
-                Met meer dan 20 jaar ervaring luister ik naar uw wensen, denk ik met u mee en zorg ik voor
-                een resultaat dat perfect aansluit bij uw stijl en budget. Neem vandaag nog <a href="/contact"
-                    class="text-[#F87516] hover:text-orange-600 font-semibold hover:underline transition-all duration-300">contact
-                    op</a> om uw project te
-                starten.
-            </p>
-        </div>
+                <!-- Main Heading -->
+                <div class="space-y-4">
+                    <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black leading-tight">
+                        <span class="block text-white">Over Henk Oost:</span>
+                        <span
+                            class="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
+                            Ervaring & Vakmanschap
+                        </span>
+                    </h1>
+                    <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full"></div>
+                </div>
 
-        <!-- Feature Tags -->
-        <div class="flex flex-wrap justify-center gap-4 mt-12" data-aos="fade-up" data-aos-delay="400">
-            <div
-                class="feature-tag group flex items-center gap-3 rounded-full bg-white/80 backdrop-blur-sm border border-gray-100 py-3 px-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/20 transition-all duration-300 hover:scale-105 hover:-translate-y-1">
-                <span
-                    class="flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-[#F87516] to-orange-500 text-white shadow-md group-hover:shadow-lg group-hover:scale-110 transition-all duration-300">
-                    <i class="fas fa-medal text-sm"></i>
-                </span>
-                <span
-                    class="text-sm font-bold uppercase tracking-wider text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
-                    <a href="/over-mij" class="hover:underline">20+ jaar ervaring</a>
-                </span>
+                <!-- Enhanced Subtitle -->
+                <div class="space-y-4 max-w-2xl">
+                    <p class="text-xl md:text-2xl font-medium leading-relaxed text-white/90">
+                        Als uw zelfstandige <strong class="text-orange-400">timmerman</strong> in de Kop van
+                        Noord-Holland, sta ik klaar voor al uw <strong class="text-orange-400">timmer-</strong>, <strong
+                            class="text-orange-400">maat-</strong> en <strong
+                            class="text-orange-400">onderhoudswerk</strong>.
+                    </p>
+                    <p class="text-lg text-white/80 leading-relaxed">
+                        Met meer dan 20 jaar ervaring luister ik naar uw wensen, denk ik met u mee en zorg ik voor een
+                        resultaat dat perfect aansluit bij uw stijl en budget.
+                    </p>
+                </div>
+
+                <!-- Service Highlights -->
+                <div class="grid sm:grid-cols-3 gap-4 py-6">
+                    <div
+                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-white text-sm">Vakkundig</div>
+                            <div class="text-white/70 text-xs">Jarenlange ervaring</div>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-white text-sm">Persoonlijk</div>
+                            <div class="text-white/70 text-xs">Maatwerk service</div>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-white text-sm">Kwaliteit</div>
+                            <div class="text-white/70 text-xs">Duurzame materialen</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enhanced CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="/contact"
+                        class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 overflow-hidden">
+                        <span
+                            class="absolute inset-0 bg-white/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+                        <span class="relative flex items-center gap-3">
+                            Neem contact op
+                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </span>
+                    </a>
+
+                    <a href="/diensten"
+                        class="group inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold text-lg rounded-2xl border-2 border-white/30 hover:bg-white/20 hover:border-orange-400/50 hover:text-orange-300 transition-all duration-300">
+                        <span class="flex items-center gap-3">
+                            Bekijk mijn diensten
+                            <svg class="w-5 h-5 group-hover:translate-y-[-2px] transition-transform duration-300"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
             </div>
-            <div
-                class="feature-tag group flex items-center gap-3 rounded-full bg-white/80 backdrop-blur-sm border border-gray-100 py-3 px-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/20 transition-all duration-300 hover:scale-105 hover:-translate-y-1">
-                <span
-                    class="flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-[#F87516] to-orange-500 text-white shadow-md group-hover:shadow-lg group-hover:scale-110 transition-all duration-300">
-                    <i class="fas fa-star text-sm"></i>
-                </span>
-                <span
-                    class="text-sm font-bold uppercase tracking-wider text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
-                    <a href="/over-mij" class="hover:underline">Vakmanschap</a>
-                </span>
-            </div>
-            <div
-                class="feature-tag group flex items-center gap-3 rounded-full bg-white/80 backdrop-blur-sm border border-gray-100 py-3 px-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/20 transition-all duration-300 hover:scale-105 hover:-translate-y-1">
-                <span
-                    class="flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-[#F87516] to-orange-500 text-white shadow-md group-hover:shadow-lg group-hover:scale-110 transition-all duration-300">
-                    <i class="fas fa-shield-alt text-sm"></i>
-                </span>
-                <span
-                    class="text-sm font-bold uppercase tracking-wider text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
-                    <a href="/over-mij" class="hover:underline">Betrouwbaar</a>
-                </span>
-            </div>
-            <div
-                class="feature-tag group flex items-center gap-3 rounded-full bg-white/80 backdrop-blur-sm border border-gray-100 py-3 px-6 shadow-lg hover:shadow-xl hover:shadow-[#F87516]/20 transition-all duration-300 hover:scale-105 hover:-translate-y-1">
-                <span
-                    class="flex-shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-gradient-to-br from-[#F87516] to-orange-500 text-white shadow-md group-hover:shadow-lg group-hover:scale-110 transition-all duration-300">
-                    <i class="fas fa-award text-sm"></i>
-                </span>
-                <span
-                    class="text-sm font-bold uppercase tracking-wider text-gray-900 group-hover:text-[#F87516] transition-colors duration-300">
-                    <a href="/over-mij" class="hover:underline">Garantie</a>
-                </span>
+
+            <!-- Right Side - Stats/Info Card -->
+            <div class="lg:col-span-4">
+                <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
+                    <div class="space-y-6">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-orange-400 mb-2">15+</div>
+                            <div class="text-white/80 text-sm uppercase tracking-wider">Jaren ervaring</div>
+                        </div>
+                        <div class="w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                                <span class="text-white/90 text-sm">Kosteloos advies & offerte</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                                <span class="text-white/90 text-sm">Vakkundig & betrouwbaar</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                                <span class="text-white/90 text-sm">Garantie op al het werk</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>

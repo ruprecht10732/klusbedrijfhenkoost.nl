@@ -1,46 +1,156 @@
 <section
-  class="hero-service-detail relative pt-24 pb-20 md:pt-32 md:pb-28 bg-gradient-to-br from-white via-gray-50 to-warning/10">
-  <div class="container mx-auto px-4 sm:px-6 relative z-10">
-    <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
-      <!-- Content -->
-      <div class="lg:w-1/2 text-center lg:text-left">
+  class="hero-service-detail relative min-h-screen flex items-center text-white overflow-hidden pt-24 pb-12 sm:pt-32 sm:pb-20">
+  <!-- Background Image with Enhanced Overlay -->
+  <div class="absolute inset-0 z-0">
+    <img src="/images/other.png" alt="Tuin en buiten houtwerk achtergrond"
+      class="w-full h-full object-cover scale-105 transition-transform duration-[20s] ease-linear">
+    <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-orange-900/30"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+  </div>
+
+  <!-- Floating Elements -->
+  <div class="absolute top-20 right-10 w-32 h-32 bg-orange-500/10 rounded-full blur-3xl animate-pulse hidden lg:block">
+  </div>
+  <div class="absolute bottom-20 left-10 w-24 h-24 bg-white/5 rounded-full blur-2xl animate-pulse hidden lg:block">
+  </div>
+
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <!-- Breadcrumb -->
+    <nav class="mb-8 opacity-90 hidden sm:block">
+      <div class="flex items-center space-x-2 text-sm">
+        <a href="/" class="text-white/70 hover:text-orange-400 transition-colors">Home</a>
+        <span class="text-white/50">/</span>
+        <a href="/diensten" class="text-white/70 hover:text-orange-400 transition-colors">Diensten</a>
+        <span class="text-white/50">/</span>
+        <span class="text-orange-400 font-medium">Tuin & Buiten Houtwerk</span>
+      </div>
+    </nav>
+
+    <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+      <!-- Main Content -->
+      <div class="lg:col-span-8 space-y-8">
+        <!-- Service Badge -->
+        <div
+          class="inline-flex items-center space-x-2 bg-orange-500/20 backdrop-blur-sm border border-orange-400/30 rounded-full px-6 py-3">
+          <svg class="w-5 h-5 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span class="text-orange-200 font-medium text-sm uppercase tracking-wider">Vakkundige Service</span>
+        </div>
+
         <!-- Main Heading -->
-        <h1 class="text-4xl md:text-6xl font-black tracking-tight leading-tight text-black">
-          Tuin Houtwerk: Schuttingen & Tuinhuizen | Klusbedrijf Henk Oost
-        </h1>
-        <!-- Subtitle -->
-        <p class="mt-6 text-lg md:text-xl font-medium text-gray-700">
-          Vakkundige realisatie van <a href="/diensten/tuin-buiten-houtwerk"
-            class="text-orange-500 hover:underline">houten constructies</a> voor uw tuin en buitenruimte.
-          Van <a href="/diensten/tuin-buiten-houtwerk" class="text-orange-500 hover:underline">schuttingen</a> en <a
-            href="/diensten/tuin-buiten-houtwerk" class="text-orange-500 hover:underline">tuinhekken</a> tot <a
-            href="/diensten/tuin-buiten-houtwerk" class="text-orange-500 hover:underline">tuinhuizen</a> en <a
-            href="/diensten/tuin-buiten-houtwerk" class="text-orange-500 hover:underline">schuren</a>. Duurzaam en <a
-            href="/diensten/maatwerk-timmerwerk" class="text-orange-500 hover:underline">op maat gemaakt</a>.
-        </p>
-        <!-- CTA -->
-        <div class="mt-10 flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+        <div class="space-y-4">
+          <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black leading-tight">
+            <span class="block text-white">Tuin Houtwerk:</span>
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
+              Schuttingen & Tuinhuizen
+            </span>
+          </h1>
+          <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full"></div>
+        </div>
+
+        <!-- Enhanced Subtitle -->
+        <div class="space-y-4 max-w-2xl">
+          <p class="text-xl md:text-2xl font-medium leading-relaxed text-white/90">
+            Vakkundige realisatie van <strong class="text-orange-400">houten constructies</strong> voor uw tuin en
+            buitenruimte.
+          </p>
+          <p class="text-lg text-white/80 leading-relaxed">
+            Van schuttingen en tuinhekken tot tuinhuizen en schuren. Duurzaam en op maat gemaakt.
+          </p>
+        </div>
+
+        <!-- Service Highlights -->
+        <div class="grid sm:grid-cols-3 gap-4 py-6">
+          <div class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+            <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">Vakkundig</div>
+              <div class="text-white/70 text-xs">Jarenlange ervaring</div>
+            </div>
+          </div>
+          <div class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+            <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">Persoonlijk</div>
+              <div class="text-white/70 text-xs">Maatwerk service</div>
+            </div>
+          </div>
+          <div class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+            <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">Kwaliteit</div>
+              <div class="text-white/70 text-xs">Duurzame materialen</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Enhanced CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 pt-4">
           <a href="/offerte-aanvragen"
-            class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
-            Direct Offerte Aanvragen
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
-              stroke="currentColor" class="w-6 h-6">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-            </svg>
+            class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 overflow-hidden">
+            <span
+              class="absolute inset-0 bg-white/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+            <span class="relative flex items-center gap-3">
+              Direct offerte aanvragen
+              <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                  d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </span>
           </a>
-          <a href="#service-details" class="btn btn-lg btn-ghost text-gray-700 hover:bg-gray-100 font-semibold text-lg">
-            Meer informatie over tuin & buiten houtwerk
+
+          <a href="#service-details"
+            class="group inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold text-lg rounded-2xl border-2 border-white/30 hover:bg-white/20 hover:border-orange-400/50 hover:text-orange-300 transition-all duration-300">
+            <span class="flex items-center gap-3">
+              Meer informatie
+              <svg class="w-5 h-5 group-hover:translate-y-[-2px] transition-transform duration-300" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+              </svg>
+            </span>
           </a>
         </div>
       </div>
-      <!-- Image -->
-      <div class="lg:w-1/2">
-        <div class="relative aspect-square max-w-xl mx-auto lg:mr-0">
-          <img src="/images/other.png" alt="Tuin en buiten houtwerk"
-            class="w-full h-full object-cover rounded-2xl shadow-xl border border-gray-200" loading="eager" />
-          <!-- Optional overlay element -->
-          <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-[#F87516]/20 rounded-full blur-xl hidden lg:block"></div>
-          <div class="absolute -top-4 -left-4 w-32 h-32 bg-gray-200/30 rounded-lg blur-lg hidden lg:block"></div>
+
+      <!-- Right Side - Stats/Info Card -->
+      <div class="lg:col-span-4">
+        <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
+          <div class="space-y-6">
+            <div class="text-center">
+              <div class="text-4xl font-bold text-orange-400 mb-2">15+</div>
+              <div class="text-white/80 text-sm uppercase tracking-wider">Jaren ervaring</div>
+            </div>
+            <div class="w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+            <div class="space-y-4">
+              <div class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                <span class="text-white/90 text-sm">Kosteloos advies & offerte</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                <span class="text-white/90 text-sm">Vakkundig & betrouwbaar</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                <span class="text-white/90 text-sm">Garantie op al het werk</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>

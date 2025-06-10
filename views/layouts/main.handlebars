@@ -66,8 +66,9 @@
 <body>
   {{> shared/topbar}}
   {{> shared/navbar}}
-  {{{body}}}
-
+  <main id="main-content">
+    {{{body}}}
+  </main>
   {{> shared/cta}}
   {{> shared/footer}}
   <script src="{{asset 'validator.js'}}" defer></script>

@@ -2,55 +2,82 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileMenuModal = document.getElementById('mobileMenuModal');
   const openMenuButton = document.getElementById('openMobileModalBtn');
   const navbar = document.querySelector('.navbar');
+  const mainContent = document.getElementById('main-content');
   const body = document.body;
-  
   // Setup navbar scroll behavior
-  if (navbar) {
+  if (navbar && mainContent) {
     let lastScrollTop = 0;
     let scrollTimer = null;
     const navbarHeight = navbar.offsetHeight;
-    
-    // Add transition styles to navbar for smooth animations
+
+    // Add transition styles for smooth animations
     navbar.style.transition = 'transform 0.3s ease-in-out, opacity 0.3s ease-in-out';
-    
+    mainContent.style.transition = 'margin-top 0.3s ease-in-out';
+
+    // Function to check if we're on mobile
+    const isMobile = () => window.innerWidth < 1024; // lg breakpoint in Tailwind
+
     // Function to show navbar
     const showNavbar = () => {
       navbar.style.transform = 'translateY(0)';
       navbar.style.opacity = '1';
+      mainContent.style.marginTop = '0';
     };
-    
+
     // Function to hide navbar
     const hideNavbar = () => {
       navbar.style.transform = `translateY(-${navbarHeight}px)`;
       navbar.style.opacity = '0.95';
+      mainContent.style.marginTop = `-${navbarHeight}px`;
     };
-    
+
     // Listen for scroll events
     window.addEventListener('scroll', () => {
       const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-      
-      // Only hide navbar when scrolling down and we're beyond the navbar height
-      if (scrollTop > lastScrollTop && scrollTop > navbarHeight) {
+
+      // On mobile, hide navbar when at the very top
+      if (isMobile() && scrollTop <= 10) {
+        hideNavbar();
+      }
+      // Hide navbar when scrolling down and we're beyond the navbar height
+      else if (scrollTop > lastScrollTop && scrollTop > navbarHeight) {
         hideNavbar();
       } else {
         showNavbar();
       }
-      
+
       lastScrollTop = scrollTop;
-      
+
       // Clear previous timer
       if (scrollTimer) {
         clearTimeout(scrollTimer);
       }
-      
-      // Set timer to show navbar when scrolling stops
+
+      // Set timer to show navbar when scrolling stops (but not at top on mobile)
       scrollTimer = setTimeout(() => {
-        showNavbar();
+        if (!(isMobile() && scrollTop <= 10)) {
+          showNavbar();
+        }
       }, 500);
     });
-    
-    // Make sure navbar is visible when page loads
-    showNavbar();
+
+    // Handle initial state based on scroll position and device type
+    const initialScrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    if (isMobile() && initialScrollTop <= 10) {
+      hideNavbar();
+    } else {
+      showNavbar();
+    }
+
+    // Handle window resize to update navbar state
+    window.addEventListener('resize', () => {
+      const currentScrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      if (isMobile() && currentScrollTop <= 10) {
+        hideNavbar();
+      } else {
+        showNavbar();
+      }
+    });
   }
 
   if (mobileMenuModal && openMenuButton) {

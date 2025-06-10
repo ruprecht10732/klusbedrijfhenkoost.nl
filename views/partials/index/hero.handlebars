@@ -1,122 +1,147 @@
-<section class="hero relative min-h-screen overflow-hidden" aria-label="Introduction">
-  <!-- Video Background -->
-  <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover -z-10"
-    src="/images/hero_bg.mp4">
-    Your browser does not support the video tag.
-  </video>
-
-  <!-- Enhanced overlay with gradient -->
-  <div class="absolute inset-0 bg-gradient-to-br from-black/60 via-black/50 to-black/40 z-0"></div>
-
-  <!-- Decorative elements -->
-  <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#F87516] to-transparent z-10">
+<section
+  class="hero-service-detail relative min-h-screen flex items-center text-white overflow-hidden pt-24 pb-12 sm:pt-32 sm:pb-20">
+  <!-- Background Video with Enhanced Overlay -->
+  <div class="absolute inset-0 z-0">
+    <video src="/images/hero_bg.mp4" autoplay loop muted playsinline
+      class="w-full h-full object-cover scale-105 transition-transform duration-[20s] ease-linear"></video>
+    <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-orange-900/30"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
   </div>
-  <div
-    class="absolute top-20 right-10 w-32 h-32 bg-gradient-to-br from-[#F87516]/10 to-transparent rounded-full blur-2xl">
+
+  <!-- Floating Elements -->
+  <div class="absolute top-20 right-10 w-32 h-32 bg-orange-500/10 rounded-full blur-3xl animate-pulse hidden lg:block">
   </div>
-  <div
-    class="absolute bottom-20 left-10 w-24 h-24 bg-gradient-to-tr from-[#F87516]/15 to-transparent rounded-full blur-xl">
+  <div class="absolute bottom-20 left-10 w-24 h-24 bg-white/5 rounded-full blur-2xl animate-pulse hidden lg:block">
   </div>
 
   <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-    <div class="flex flex-col lg:flex-row items-center justify-center lg:justify-between min-h-screen py-16 md:py-20">
-      <!-- Content Section -->
-      <div class="flex-1 text-center lg:text-left space-y-8 max-w-4xl lg:max-w-3xl">
-        <!-- Badge -->
+    <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+      <!-- Main Content -->
+      <div class="lg:col-span-8 space-y-8">
+        <!-- Service Badge -->
         <div
-          class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 text-sm font-medium text-white animate-fade-in">
-          <span class="w-2 h-2 bg-[#F87516] rounded-full animate-pulse"></span>
-          20+ jaar ervaring in Noord-Holland
+          class="inline-flex items-center space-x-2 bg-orange-500/20 backdrop-blur-sm border border-orange-400/30 rounded-full px-6 py-3">
+          <svg class="w-5 h-5 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span class="text-orange-200 font-medium text-sm uppercase tracking-wider">Uw Partner in Kwaliteit</span>
         </div>
 
-        <!-- Headline -->
-        <h1
-          class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.1] text-white animate-fade-in">
-          <span class="block">Renovatie &</span>
-          <span
-            class="block bg-gradient-to-r from-white via-gray-100 to-white bg-clip-text text-transparent">Onderhoud</span>
-          <span
-            class="block text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#F87516] mt-2">Noord-Holland</span>
-        </h1>
+        <!-- Main Heading -->
+        <div class="space-y-4">
+          <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black leading-tight">
+            <span class="block text-white">Uw Huis Perfect Gerenoveerd</span>
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
+              & Onderhouden
+            </span>
+          </h1>
+          <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full"></div>
+        </div>
 
-        <!-- Subheadline -->
-        <div class="space-y-4 animate-fade-in-delay">
-          <p class="text-xl md:text-2xl font-semibold text-white/90 leading-relaxed">
-            Klusbedrijf Henk Oost
+        <!-- Enhanced Subtitle -->
+        <div class="space-y-4 max-w-2xl">
+          <p class="text-xl md:text-2xl font-medium leading-relaxed text-white/90">
+            Van vakkundig <strong class="text-orange-400">timmerwerk</strong> tot
+            <strong class="text-orange-400">complete renovaties</strong>, wij verhogen uw wooncomfort en de waarde van
+            uw woning.
           </p>
-          <p class="text-lg md:text-xl font-medium text-gray-200 leading-relaxed max-w-3xl mx-auto lg:mx-0">
-            Uw <a href="/over-mij"
-              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">betrouwbare zelfstandige
-              aannemer</a> in de <a href="/werkgebied"
-              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">Kop van Noord-Holland</a>,
-            gespecialiseerd in vakkundig <a href="/diensten/maatwerk-timmerwerk"
-              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">timmerwerk</a>, complete <a
-              href="/diensten"
-              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">woningrenovaties</a> en
-            duurzaam <a href="/diensten/onderhoud-reparatie"
-              class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors">onderhoud en
-              reparaties</a>.
+          <p class="text-lg text-white/80 leading-relaxed">
+            Gegarandeerd.
           </p>
         </div>
 
-        <!-- Features -->
-        <div
-          class="flex flex-wrap justify-center lg:justify-start gap-4 text-sm font-medium text-white/80 animate-fade-in-delay-2">
-          <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
-            <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
-              <path fill-rule="evenodd"
-                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                clip-rule="evenodd"></path>
-            </svg>
-            10 jaar garantie
+        <!-- Service Highlights -->
+        <div class="grid sm:grid-cols-3 gap-4 py-6">
+          <div class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+            <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">10 jaar garantie</div>
+              <div class="text-white/70 text-xs">Op al het werk</div>
+            </div>
           </div>
-          <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
-            <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
-              <path fill-rule="evenodd"
-                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                clip-rule="evenodd"></path>
-            </svg>
-            Gratis offerte
+          <div class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+            <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">Gratis offerte</div>
+              <div class="text-white/70 text-xs">Vrijblijvend & helder</div>
+            </div>
           </div>
-          <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2">
-            <svg class="w-4 h-4 text-[#F87516]" fill="currentColor" viewBox="0 0 20 20">
-              <path fill-rule="evenodd"
-                d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-                clip-rule="evenodd"></path>
-            </svg>
-            Maatwerkoplossingen
+          <div class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+            <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+              <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">Maatwerk</div>
+              <div class="text-white/70 text-xs">Afgestemd op uw wens</div>
+            </div>
           </div>
         </div>
 
-        <!-- Call-to-Action -->
-        <div
-          class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4 animate-fade-in-delay-3">
+        <!-- Enhanced CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 pt-4">
           <a href="/offerte-aanvragen"
-            class="group relative overflow-hidden bg-gradient-to-r from-[#F87516] to-orange-600 hover:from-orange-600 hover:to-[#F87516] text-white font-bold text-lg px-8 py-4 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-[#F87516]/25 flex items-center gap-3">
-            <span class="relative z-10">Vraag een gratis offerte aan</span>
-            <svg xmlns="http://www.w3.org/2000/svg"
-              class="h-5 w-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
-              viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-            </svg>
+            class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 overflow-hidden">
+            <span
+              class="absolute inset-0 bg-white/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+            <span class="relative flex items-center gap-3">
+              Vraag een gratis offerte aan
+              <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                  d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </span>
           </a>
+
           <a href="/diensten"
-            class="group border-2 border-white/30 hover:border-white text-white hover:bg-white hover:text-black font-semibold text-lg px-8 py-4 rounded-full transition-all duration-300 hover:scale-105 backdrop-blur-sm flex items-center gap-3">
-            Ontdek onze diensten
-            <svg xmlns="http://www.w3.org/2000/svg"
-              class="h-5 w-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
-              viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
+            class="group inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold text-lg rounded-2xl border-2 border-white/30 hover:bg-white/20 hover:border-orange-400/50 hover:text-orange-300 transition-all duration-300">
+            <span class="flex items-center gap-3">
+              Ontdek onze diensten
+              <svg class="w-5 h-5 group-hover:translate-y-[-2px] transition-transform duration-300" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+              </svg>
+            </span>
           </a>
         </div>
       </div>
-    </div>
 
-    <!-- Scroll indicator -->
-    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-      <div class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
-        <div class="w-1 h-3 bg-white/50 rounded-full mt-2 animate-pulse"></div>
+      <!-- Right Side - Stats/Info Card -->
+      <div class="lg:col-span-4">
+        <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
+          <div class="space-y-6">
+            <div class="text-center">
+              <div class="text-4xl font-bold text-orange-400 mb-2">20+</div>
+              <div class="text-white/80 text-sm uppercase tracking-wider">Jaren ervaring</div>
+            </div>
+            <div class="w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+            <div class="space-y-4">
+              <div class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                <span class="text-white/90 text-sm">Vakkundig & betrouwbaar</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                <span class="text-white/90 text-sm">Garantie op al het werk</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                <span class="text-white/90 text-sm">Lokale expert in de regio</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
