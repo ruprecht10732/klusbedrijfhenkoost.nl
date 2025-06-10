@@ -45,7 +45,7 @@
                         <span class="block text-white">{{pageData.serviceName}}</span>
                         <span
                             class="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
-                            Vakkundig & Betrouwbaar
+                            {{pageData.hero.subtitle}}
                         </span>
                     </h1>
                     <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full"></div>
@@ -54,52 +54,25 @@
                 <!-- Enhanced Subtitle -->
                 <div class="space-y-4 max-w-2xl">
                     <p class="text-xl md:text-2xl font-medium leading-relaxed text-white/90">
-                        Professionele {{pageData.serviceName}} uitgevoerd door een ervaren vakman.
-                        <strong class="text-orange-400">Vanaf €{{pageData.price}}</strong> inclusief btw.
+                        {{{pageData.hero.description1}}}
                     </p>
                     <p class="text-lg text-white/80 leading-relaxed">
-                        Vakkundig uitgevoerd in Den Helder, Julianadorp en omstreken.
+                        {{{pageData.hero.description2}}}
                     </p>
                 </div> <!-- Service Highlights -->
                 <div class="grid sm:grid-cols-3 gap-4 py-6">
+                    {{#each pageData.hero.highlights}}
                     <div
                         class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
                         <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
-                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                            </svg>
+                            <i class="{{this.icon}} text-white text-xl"></i>
                         </div>
                         <div>
-                            <div class="font-semibold text-white text-sm">Vakkundig</div>
-                            <div class="text-white/70 text-xs">Jarenlange ervaring</div>
+                            <strong class="font-semibold text-white text-sm">{{this.title}}</strong>
+                            <p class="text-white/70 text-xs">{{this.subtitle}}</p>
                         </div>
                     </div>
-                    <div
-                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
-                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
-                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                                <path
-                                    d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z" />
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="font-semibold text-white text-sm">Betrouwbaar</div>
-                            <div class="text-white/70 text-xs">Kwaliteit gegarandeerd</div>
-                        </div>
-                    </div>
-                    <div
-                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
-                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
-                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                                <path
-                                    d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" />
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="font-semibold text-white text-sm">Snel</div>
-                            <div class="text-white/70 text-xs">Efficiënte uitvoering</div>
-                        </div>
-                    </div>
+                    {{/each}}
                 </div> <!-- Enhanced CTA Buttons -->
                 <div class="flex flex-col sm:flex-row gap-4 pt-4">
                     <button id="open-booking-modal"
@@ -137,22 +110,17 @@
                     <div class="space-y-6">
                         <div class="text-center">
                             <div class="text-4xl font-bold text-orange-400 mb-2">€{{pageData.price}}</div>
-                            <div class="text-white/80 text-sm uppercase tracking-wider">Inclusief BTW</div>
+                            <div class="text-white/80 text-sm uppercase tracking-wider">
+                                {{pageData.priceCard.description}}</div>
                         </div>
                         <div class="w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
                         <div class="space-y-4">
+                            {{#each pageData.priceCard.benefits}}
                             <div class="flex items-center space-x-3">
                                 <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
-                                <span class="text-white/90 text-sm">Kosteloos advies</span>
+                                <span class="text-white/90 text-sm">{{this}}</span>
                             </div>
-                            <div class="flex items-center space-x-3">
-                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
-                                <span class="text-white/90 text-sm">Vakkundig & betrouwbaar</span>
-                            </div>
-                            <div class="flex items-center space-x-3">
-                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
-                                <span class="text-white/90 text-sm">Garantie op het werk</span>
-                            </div>
+                            {{/each}}
                         </div>
                     </div>
                 </div>
@@ -355,128 +323,72 @@
     </div>
 </section>
 
-<section id="faq" class="py-16 md:py-24 bg-gray-50">
-    <div class="container mx-auto px-4 sm:px-6 max-w-4xl">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Veelgestelde Vragen</h2>
-            <p class="text-xl text-gray-600">Vind snel antwoord op uw vragen</p>
+<div class="bg-white py-12">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="lg:text-center">
+            <h2 class="text-base text-orange-600 font-semibold tracking-wide uppercase">Veelgestelde Vragen</h2>
+            <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                Alles wat u moet weten
+            </p>
         </div>
-        <div class="space-y-6">
-            {{#each pageData.faq}}
-            <div
-                class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300">
-                <details class="group">
-                    <summary
-                        class="flex justify-between items-center cursor-pointer p-6 hover:bg-gray-50 transition-colors duration-200">
-                        <h3 class="text-lg font-semibold text-gray-900 pr-4">{{this.question}}</h3>
-                        <div class="flex-shrink-0">
-                            <div
-                                class="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center group-open:bg-orange-500 transition-colors duration-200">
-                                <svg class="w-5 h-5 text-orange-600 group-open:text-white transform group-open:rotate-180 transition-all duration-200"
-                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M19 9l-7 7-7-7">
-                                    </path>
-                                </svg>
-                            </div>
+        <div class="mt-10">
+            <dl class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10">
+                {{#each pageData.faq}}
+                <div class="relative">
+                    <dt>
+                        <div
+                            class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-orange-500 text-white">
+                            <i class="{{this.icon}}"></i>
                         </div>
-                    </summary>
-                    <div class="px-6 pb-6 text-gray-700 leading-relaxed border-t border-gray-100">
-                        <div class="pt-6">
-                            <p>{{this.answer}}</p>
-                        </div>
-                    </div>
-                </details>
-            </div>
-            {{/each}}
+                        <p class="ml-16 text-lg leading-6 font-medium text-gray-900">{{this.question}}</p>
+                    </dt>
+                    <dd class="mt-2 ml-16 text-base text-gray-500">
+                        {{{this.answer}}}
+                    </dd>
+                </div>
+                {{/each}}
+            </dl>
         </div>
     </div>
-</section>
+</div>
 
 {{! Text Content Section }}
-<section id="extra-info" class="py-16 md:py-24 bg-white">
+<div id="extra-info" class="py-16 md:py-24 bg-white">
     <div class="container mx-auto px-4 sm:px-6 max-w-4xl">
         <div class="prose prose-lg max-w-none">
             <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 lg:p-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Wat kost het om een kraan te laten
-                    plaatsen of vervangen?</h2>
-                <p class="text-lg text-gray-700 leading-relaxed mb-6">De kosten voor het vervangen of plaatsen van een
-                    kraan variëren gemiddeld van €85 tot €130, gebaseerd op
-                    meer dan 15.000 klussen die via Zoofy geboekt zijn. De prijs is exclusief de aanschafprijs van de
-                    kraan
-                    en afhankelijk van het type kraan en de complexiteit van de installatie. Het plaatsen van een
-                    wastafelkraan is goedkoper dan het plaatsen van een kokendwaterkraan. Maar ook of het een opbouw- of
-                    inbouwkraan is bepaalt de prijs. Via het slimme Zoofy formulier weet je direct wat de exacte prijs
-                    is
-                    voor het plaatsen van een kraan. Er worden geen voorrijkosten in rekening gebracht.</p>
+                {{#each pageData.mainContent}}
+                {{#if (eq type 'h2')}}
+                <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mt-10">{{{text}}}</h2>
+                {{/if}}
 
-                <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">Hoe lang duurt het om een kraan te laten
-                    vervangen?</h3>
-                <p class="text-lg text-gray-700 leading-relaxed mb-6">Gemiddeld duurt het vervangen van een kraan
-                    ongeveer 1 tot 2 uur, afhankelijk van het type kraan dat moet
-                    worden geïnstalleerd en de complexiteit van de klus. Deze tijd is gebaseerd op de ervaring van onze
-                    loodgieters met vergelijkbare klussen. Mocht het nodig zijn om op locatie leidingwerk aan te passen
-                    dan
-                    geeft de vakspecialist een schatting van de tijd die nodig is. Ook is het belangrijk dat de kraan
-                    reeds
-                    op locatie is en de hoofdkraan makkelijk kan worden afgesloten. Dat scheelt allemaal tijd en dus ook
-                    geld.</p>
+                {{#if (eq type 'h3')}}
+                <h3 class="text-2xl font-bold tracking-tight text-gray-900 mt-8">{{{text}}}</h3>
+                {{/if}}
 
-                <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">Wat doet de vakman bij het vervangen van een
-                    kraan?</h3>
-                <p class="text-lg text-gray-700 leading-relaxed mb-4">Een loodgieter voert bij het vervangen van een
-                    kraan de volgende stappen uit:</p>
-                <ul class="space-y-3 mb-6">
-                    <li class="flex items-start">
-                        <svg class="w-6 h-6 text-orange-500 mr-3 mt-1 flex-shrink-0" fill="currentColor"
-                            viewBox="0 0 20 20">
-                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                {{#if (eq type 'p')}}
+                <p class="mt-6 text-xl text-gray-700 leading-8">{{{text}}}</p>
+                {{/if}}
+
+                {{#if (eq type 'ul')}}
+                <ul class="mt-6 space-y-4 text-gray-700">
+                    {{#each items}}
+                    <li class="flex gap-x-3">
+                        <svg class="h-6 w-6 flex-none text-orange-600" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
-                        <div>
-                            <strong class="text-gray-900">Voorbereiding:</strong>
-                            <span class="text-gray-700">water toevoer afsluiten en de oude kraan demonteren.</span>
-                        </div>
+                        <span>{{#if strong}}<strong>{{{strong}}}</strong>{{/if}}{{{text}}}</span>
                     </li>
-                    <li class="flex items-start">
-                        <svg class="w-6 h-6 text-orange-500 mr-3 mt-1 flex-shrink-0" fill="currentColor"
-                            viewBox="0 0 20 20">
-                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        <div>
-                            <strong class="text-gray-900">Installatie:</strong>
-                            <span class="text-gray-700">nieuwe kraan monteren en aansluiten op de waterleidingen.</span>
-                        </div>
-                    </li>
-                    <li class="flex items-start">
-                        <svg class="w-6 h-6 text-orange-500 mr-3 mt-1 flex-shrink-0" fill="currentColor"
-                            viewBox="0 0 20 20">
-                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        <div>
-                            <strong class="text-gray-900">Testen:</strong>
-                            <span class="text-gray-700">controleren op lekken en zorgen voor een goede doorstroming van
-                                het water.</span>
-                        </div>
-                    </li>
-                    <li class="flex items-start">
-                        <svg class="w-6 h-6 text-orange-500 mr-3 mt-1 flex-shrink-0" fill="currentColor"
-                            viewBox="0 0 20 20">
-                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        <div>
-                            <strong class="text-gray-900">Afwerking:</strong>
-                            <span class="text-gray-700">netjes afwerken van de installatie en opruimen van de
-                                werkplek.</span>
-                        </div>
-                    </li>
+                    {{/each}}
                 </ul>
-                <p class="text-lg text-gray-700 leading-relaxed">Je kan de loodgieter altijd op locatie vragen om een
-                    ander klusje te doen. Echter wordt meerwerk altijd
-                    in rekening gebracht via Zoofy o.b.v. een vooraf afgesproken prijs met de loodgieter.</p>
+                {{/if}}
+                {{/each}}
             </div>
         </div>
     </div>
-</section>
+</div>
 
 {{! Related Services Section }}
 <section id="related-services" class="py-16 md:py-24 bg-gray-50">

@@ -31,7 +31,7 @@ const pageData = {
     slug: "houten-kozijnen-plaatsen-renoveren",
     metaDescription: "Houten kozijnen, ramen & deuren in Den Helder laten plaatsen of renoveren. Voor een authentieke uitstraling, perfecte isolatie en een duurzaam resultaat.",
     canonicalPath: "/houten-kozijnen-plaatsen-renoveren",
-    serviceDescription: "Ik zorg voor de vakkundige plaatsing, renovatie en het onderhoud van uw houten kozijnen, ramen en deuren. Voor een resultaat dat niet alleen mooi is, but ook bijdraagt aan de waarde en het comfort van uw woning.",
+    serviceDescription: "Ik zorg voor de vakkundige plaatsing, renovatie en het onderhoud van uw houten kozijnen, ramen en deuren. Voor een resultaat dat niet alleen mooi is, maar ook bijdraagt aan de waarde en het comfort van uw woning.",
     ogImage: '/images/frames_windows.png',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["houten kozijnen Den Helder", "ramen vervangen", "deuren plaatsen", "kozijnrenovatie", "timmerman Den Helder", "Henk Oost"],
@@ -244,35 +244,120 @@ const pageData = {
   },
   klus_pages: {
     'timmerman-per-uur': {
-      pageTitle: "Timmerman per Uur in Den Helder | Klusbedrijf Henk Oost",
-      metaDescription: "Flexibele en vakkundige timmerman per uur in Den Helder voor kleine klussen en reparaties. Snel, efficiënt en betrouwbaar. Neem contact op.",
+      pageTitle: "Timmerman per Uur in Den Helder | Flexibel & Vakkundig",
+      metaDescription: "Heeft u kleine klussen in Den Helder? Huur een vakkundige timmerman per uur. Snel, betrouwbaar en ideaal voor reparaties en montage. Vraag vandaag nog hulp aan!",
       canonicalPath: "/klus/timmerman-per-uur",
       serviceName: "Timmerman per uur",
-      price: "60,- per uur",
-      details: {
-        included: ["Professioneel advies", "Uitvoering van kleine timmerwerkzaamheden", "Gebruik van professioneel gereedschap"],
-        not_included: ["Materiealkosten", "Afvoeren van bouwafval", "Grote constructieve werkzaamheden"]
+      price: "60",
+      hero: {
+        subtitle: "Uw kluslijst eindelijk afgewerkt",
+        description: "Heeft u een lijst met kleine timmerklussen die maar blijven liggen? Ik help u graag in Den Helder en omstreken. Snel, vakkundig en zonder gedoe. Uw klus, mijn zorg.",
+        secondaryDescription: "Beschikbaar in Den Helder, Julianadorp, en de Kop van Noord-Holland.",
+        highlights: [
+          { title: "Kleine Klussen", text: "Ideaal voor reparaties & montage", icon: "fas fa-toolbox" },
+          { title: "Lokale Vakman", text: "Snel ter plaatse in Den Helder", icon: "fas fa-map-marker-alt" },
+          { title: "Eerlijke Prijs", text: "Betaal alleen voor de gewerkte tijd", icon: "fas fa-euro-sign" }
+        ]
       },
-      why: ["Flexibel inzetbaar", "Vakkundig en betrouwbaar", "Transparant uurtarief"],
+      priceCard: {
+        priceDescription: "per uur, incl. BTW",
+        benefits: [
+          "Geen voorrijkosten in Den Helder & Julianadorp",
+          "Betaal per halfuur na het eerste uur",
+          "10 jaar garantie op mijn vakmanschap"
+        ]
+      },
+      details: {
+        included: ["Professioneel advies op locatie", "Uitvoering van kleine timmer- en montagewerkzaamheden", "Gebruik van professioneel gereedschap", "Nette afwerking en opruimen van de werkplek"],
+        not_included: ["Materiaalkosten (deze worden altijd vooraf duidelijk gecommuniceerd)", "Afvoeren van oud materiaal of bouwafval", "Grote projecten waarvoor een offerte nodig is"]
+      },
+      why: ["Krijg eindelijk die vervelende klusjes gedaan", "U betaalt nooit te veel, alleen voor de effectieve werktijd", "Dezelfde hoge kwaliteit en service als bij mijn grote projecten"],
       faq: [
-        { question: "Wat is het minimum aantal uren dat ik kan boeken?", answer: "Het minimum is één volledig uur. Daarna wordt per half uur afgerekend." },
-        { question: "Zijn er voorrijkosten in Den Helder?", answer: "Nee, voor klussen binnen Den Helder en Julianadorp worden geen voorrijkosten gerekend." }
+        { question: "Voor welke klussen is een timmerman per uur perfect?", answer: "Deze service is ideaal voor die kluslijstjes die maar blijven liggen. Denk aan het monteren van planken, het repareren van een klemmende deur, het vervangen van deurbeslag, kleine houtreparaties of het in elkaar zetten van een meubel. Heeft u een groter project? Dan maak ik graag een <a href='/offerte-aanvragen' class='text-orange-600 hover:underline'>offerte op maat</a>.", icon: "fas fa-question-circle" },
+        { question: "Hoe wordt de tijd precies berekend?", answer: "Ik werk transparant. U boekt mij voor een minimum van één uur. Duurt de klus langer? Dan reken ik daarna gewoon per half uur af. Zo betaalt u nooit voor tijd die niet gewerkt is.", icon: "fas fa-question-circle" },
+        { question: "Rekent u voorrijkosten in Den Helder?", answer: "Nee, voor alle klussen in Den Helder en Julianadorp reken ik absoluut geen voorrijkosten. Dat is onderdeel van mijn lokale service.", icon: "fas fa-question-circle" },
+        { question: "Hoe zit het met de benodigde materialen?", answer: "Ik neem altijd een basisvoorraad klein materiaal mee. Als er specifieke materialen nodig zijn voor uw klus, bespreken we dit van tevoren. De kosten hiervan worden transparant en apart op de factuur vermeld, zodat u precies weet waar u aan toe bent.", icon: "fas fa-question-circle" },
+        { question: "Wat kan ik verwachten als u langskomt?", answer: "U kunt rekenen op een vriendelijke vakman die netjes te werk gaat. Ik neem mijn eigen professionele gereedschap mee, dek de werkplek indien nodig af en zorg dat alles na afloop weer netjes is opgeruimd. Uw huis wordt met respect behandeld.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'Wanneer is een Timmerman per Uur de Beste Keus?' },
+        { type: 'p', text: 'Iedereen heeft ze: van die kleine klusjes in huis die net te ingewikkeld zijn om zelf te doen, maar te klein lijken om een groot bouwbedrijf voor te bellen. Een klemmende lade, een plint die loszit, of die ene fotolijst die al maanden wacht om opgehangen te worden. Precies voor die momenten is mijn service "Timmerman per Uur" in Den Helder de ideale oplossing.' },
+        { type: 'p', text: 'U krijgt de expertise van een ervaren vakman, zonder de kosten en het gedoe van een groot project. Het is de meest efficiënte manier om uw huis weer helemaal op orde te krijgen.' },
+        { type: 'h3', text: 'De Voordelen voor U op een Rij' },
+        {
+          type: 'ul', items: [
+            { strong: 'Kostenbesparend:', text: ' U betaalt een vast, helder uurtarief en alleen voor de tijd die daadwerkelijk nodig is. Geen verrassingen, geen ingewikkelde offertes voor kleine klussen.' },
+            { strong: 'Flexibel en Snel:', text: ' Ik kan vaak op korte termijn bij u in Den Helder of Julianadorp langskomen. Uw probleem wordt snel en vakkundig opgelost.' },
+            { strong: 'Vakmanschap Gegarandeerd:', text: ' Ook voor de kleinste klus mag u de hoogste kwaliteit verwachten. Ik sta voor mijn werk en geef u de zekerheid van goed uitgevoerd timmerwerk.' },
+            { strong: 'Persoonlijk Advies:', text: ' Twijfelt u over de beste aanpak? Ik denk graag met u mee en geef ter plekke praktisch advies, zodat we samen tot de beste oplossing komen.' }
+          ]
+        },
+        { type: 'h3', text: 'Voorbeelden van Klussen per Uur' },
+        { type: 'p', text: 'Nog niet zeker of uw klus geschikt is? Hier zijn enkele voorbeelden waarvoor klanten in Den Helder mij regelmatig inschakelen:' },
+        {
+          type: 'ul', items: [
+            { text: 'Afhangen van deuren en ramen' },
+            { text: 'Monteren van planken, schilderijlijsten en spiegels' },
+            { text: 'Vervangen van sloten en deurbeslag' },
+            { text: 'Kleine houtreparaties aan kozijnen of meubels' },
+            { text: 'In elkaar zetten van bouwpakket meubels' },
+            { text: 'Vastzetten van loszittende trapleuningen of plinten' }
+          ]
+        },
+        { type: 'p', text: 'Staat uw klus er niet tussen? Geen zorgen. Neem gerust <a href="/contact" class="text-orange-600 hover:underline">contact</a> op om de mogelijkheden te bespreken. Ik help u graag verder.' }
       ]
     },
     'binnendeur-plaatsen': {
-      pageTitle: "Binnendeur Laten Plaatsen in Den Helder | Klusbedrijf Henk Oost",
-      metaDescription: "Laat uw binnendeuren vakkundig plaatsen in Den Helder. Perfecte afwerking en montage voor elke deur. Vraag vrijblijvend een offerte aan.",
+      pageTitle: "Binnendeur Laten Plaatsen Den Helder | Vakkundige Montage",
+      metaDescription: "Nieuwe binnendeur laten plaatsen in Den Helder? Ik zorg voor een perfecte, klemmvrije montage van uw stompe of opdekdeur. Vaste prijs, 10 jaar garantie. Vraag nu aan!",
       canonicalPath: "/klus/binnendeur-plaatsen",
       serviceName: "Binnendeur plaatsen",
-      price: "85,-",
-      details: {
-        included: ["Inmeten van de deur", "Plaatsen van de deur", "Afstellen van de deur", "Montage van het deurbeslag"],
-        not_included: ["Deur en deurbeslag", "Schilderwerk", "Afvoeren van de oude deur"]
+      price: "85",
+      hero: {
+        subtitle: "Geef uw interieur een upgrade",
+        description: "Een nieuwe, perfect sluitende binnendeur geeft uw kamer direct een verzorgde uitstraling. Zeg vaarwel tegen klemmen, kieren en beschadigingen. Ik zorg voor een vakkundige en nette montage in de regio Den Helder.",
+        secondaryDescription: "Beschikbaar in Den Helder, Julianadorp, en de Kop van Noord-Holland.",
+        highlights: [
+          { title: "Perfecte Pasvorm", text: "Nooit meer een klemmende deur", icon: "fas fa-ruler-combined" },
+          { title: "Alle Deursoorten", text: "Opdek- & stompe deuren", icon: "fas fa-door-open" },
+          { title: "Heldere Prijs", text: "Vaste prijs voor montage", icon: "fas fa-tag" }
+        ]
       },
-      why: ["Nette afwerking", "Snel en vakkundig geplaatst", "Duidelijke en vaste prijs"],
+      priceCard: {
+        priceDescription: "per deur, incl. BTW & montage",
+        benefits: [
+          "Inclusief montage van uw deurbeslag",
+          "Geen voorrijkosten in Den Helder & Julianadorp",
+          "10 jaar garantie op mijn vakmanschap"
+        ]
+      },
+      details: {
+        included: ["Eventueel verwijderen van de oude binnendeur", "Nauwkeurig inmeten en op maat schaven van de nieuwe deur", "Professioneel monteren van scharnieren en slotgat", "Installeren van uw eigen deurbeslag (klink en rozet/schild)", "Perfect afhangen voor een soepele sluiting", "Nette afwerking en opruimen van de werkplek"],
+        not_included: ["De nieuwe deur en het deurbeslag (deze levert u zelf aan)", "Schilderwerk van de deur of het kozijn", "Afvoeren van de oude deur en verpakkingsmateriaal", "Eventuele aanpassingen aan het kozijn zelf"]
+      },
+      why: ["Verhoog direct de uitstraling en waarde van uw interieur", "Geniet van het comfort van een soepel en stil sluitende deur", "Voorkom frustratie en schade door een slecht passende deur"],
       faq: [
-        { question: "Is de prijs inclusief de nieuwe deur?", answer: "Nee, de prijs is voor de montage. U zorgt zelf voor de deur en het beslag, of ik kan u adviseren bij de aankoop." },
-        { question: "Hoe lang duurt het plaatsen van een deur?", answer: "Gemiddeld duurt het plaatsen van een binnendeur 1 tot 2 uur, afhankelijk van de situatie." }
+        { question: "Wat moet ik zelf aanleveren voor de klus?", answer: "U zorgt voor de nieuwe binnendeur en een complete set deurbeslag (deurklink en slot). Zorg ervoor dat u de juiste draairichting en afmetingen heeft. Twijfelt u? Ik geef graag <a href='/contact' class='text-orange-600 hover:underline'>advies</a> voordat u iets koopt.", icon: "fas fa-question-circle" },
+        { question: "Is de prijs van €85 all-in?", answer: "Deze vaste prijs geldt voor de volledige montage van één deur die u zelf aanlevert, inclusief het deurbeslag. De enige kosten die erbij kunnen komen, zijn voor eventuele specifieke materialen die onvoorzien nodig zijn, maar dit wordt altijd vooraf met u besproken.", icon: "fas fa-question-circle" },
+        { question: "Mijn kozijn is niet helemaal recht. Is dat een probleem?", answer: "Dat is vaak geen enkel probleem. Ik kan de deur door schaven perfect passend maken voor een scheluw of niet helemaal haaks kozijn. Mocht het kozijn echt grote aanpassingen nodig hebben, dan bespreken we samen de mogelijkheden en eventuele meerkosten voordat ik begin.", icon: "fas fa-question-circle" },
+        { question: "Plaatst u zowel opdek- als stompe deuren?", answer: "Jazeker. Ik heb ruime ervaring met het afhangen van beide typen deuren. Of u nu een moderne stompe deur of een klassieke opdekdeur heeft, ik zorg voor een naadloze en professionele installatie.", icon: "fas fa-question-circle" },
+        { question: "Hoe lang duurt het plaatsen van een binnendeur?", answer: "Gemiddeld ben ik 1,5 tot 2 uur bezig met het perfect afhangen van een binnendeur. Dit is inclusief het eventueel op maat maken en het monteren van al het beslag.", icon: "fas fa-question-circle" }
+      ],
+      mainContent: [
+        { type: 'h2', text: 'De finishing touch voor elke kamer' },
+        { type: 'p', text: 'Een binnendeur is veel meer dan een praktische afscheiding. Het is een essentieel onderdeel van uw interieur dat sfeer en stijl bepaalt. Een krakende, klemmende of verouderde deur doet afbreuk aan de hele ruimte. Met mijn vakkundige montageservice in Den Helder zorg ik ervoor dat uw nieuwe deuren niet alleen een lust voor het oog zijn, maar ook perfect functioneren.' },
+        { type: 'p', text: 'Ik neem het volledige montageproces uit handen, zodat u verzekerd bent van een professioneel resultaat zonder frustratie.' },
+        { type: 'h3', text: 'Mijn Werkwijze: Van Inmeten tot Perfecte Sluiting' },
+        {
+          type: 'ul', items: [
+            { strong: 'Zorgvuldige Voorbereiding:', text: ' We beginnen met het eventueel verwijderen van de oude deur. Daarna meet ik het kozijn nauwkeurig op.' },
+            { strong: 'Op Maat Gemaakt:', text: ' Elke deur wordt, indien nodig, exact op maat geschaafd voor een perfecte pasvorm, zelfs in oudere huizen waar niets helemaal recht is.' },
+            { strong: 'Professionele Montage:', text: ' Ik frees de scharnier- en slotgaten met professioneel gereedschap voor een strakke afwerking en monteer het door u gekozen deurbeslag.' },
+            { strong: 'Fijne Afstelling:', text: ' De laatste en belangrijkste stap is het afhangen. Ik stel de deur zo af dat deze soepel opent, geruisloos sluit en perfect in het slot valt.' }
+          ]
+        },
+        { type: 'h3', text: 'Geschikt voor Elke Deur' },
+        { type: 'p', text: 'Of u nu gekozen heeft voor een moderne, gladde deur, een klassieke paneeldeur, een stompe of een opdekdeur, ik zorg voor een vlekkeloze installatie. Heeft u meerdere deuren die geplaatst moeten worden? Dan maak ik graag een <a href="/offerte-aanvragen" class="text-orange-600 hover:underline">scherpe offerte op maat</a> voor u.' }
       ]
     },
   },

@@ -48,6 +48,7 @@ Directory Structure
 ================================================================
 config/faqData.js
 config/pageData.js
+public/js/booking-form.js
 public/js/contact-forms.js
 public/js/footer.js
 public/js/mobile-drawer.js
@@ -76,11 +77,15 @@ views/diensten/maatwerk-timmerwerk-den-helder.handlebars
 views/diensten/onderhoud-en-reparatie-houtwerk.handlebars
 views/diensten/tuin-houtwerk-op-maat.handlebars
 views/diensten/woningaanpassingen-den-helder.handlebars
+views/emails/booking-confirmation-customer.handlebars
 views/emails/contact-submission.handlebars
+views/emails/new-booking-admin.handlebars
 views/index.handlebars
+views/klus/service-page.handlebars
 views/layouts/main.handlebars
 views/offerte-aanvragen.handlebars
 views/over-mij.handlebars
+views/partials/booking/form.handlebars
 views/partials/contact/form.handlebars
 views/partials/diensten/benefits.handlebars
 views/partials/diensten/detailed-grid.handlebars
@@ -209,65 +214,6 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 ================
-File: services/emailService.js
-================
-const Brevo = require('@getbrevo/brevo'); // Reverted to standard import
-// Configure API key authorization: api-key
-// Instantiate the correct API instance first
-const apiInstance = new Brevo.TransactionalEmailsApi();
-
-// Configure API key authorization directly on the instance
-const apiKey = apiInstance.authentications['apiKey']; // Use 'apiKey' as per npm example
-apiKey.apiKey = process.env.BREVO_API_KEY;
-
-/**
- * Sends a transactional email using the Brevo API.
- * @param {object} options - Email options.
- * @param {Array<{email: string, name?: string}>} options.to - Recipient(s). Example: [{ email: 'recipient@example.com', name: 'Recipient Name' }]
- * @param {string} options.subject - Email subject.
- * @param {string} options.htmlContent - HTML content of the email.
- * @param {{name: string, email: string}} options.sender - Sender information. Example: { name: 'Henk Oost', email: 'info@klusbedrijfhenkoost.nl' }
- * @param {{name: string, email: string}} [options.replyTo] - Reply-to information (optional). Example: { name: 'Support', email: 'support@klusbedrijfhenkoost.nl' }
- * @param {object} [options.params] - Parameters for personalization (optional). Example: { greeting: 'Hi', name: 'John Doe' }
- * @returns {Promise<object>} - The result from the Brevo API.
- */
-async function sendTransactionalEmail(options) {
-  const { to, subject, htmlContent, sender, replyTo, params } = options;
-
-  if (!to || !subject || !htmlContent || !sender) {
-    throw new Error('Missing required email options: to, subject, htmlContent, sender');
-  }
-
-  const sendSmtpEmail = new Brevo.SendSmtpEmail();
-
-  sendSmtpEmail.subject = subject;
-  sendSmtpEmail.htmlContent = htmlContent;
-  sendSmtpEmail.sender = sender;
-  sendSmtpEmail.to = to;
-  if (replyTo) {
-    sendSmtpEmail.replyTo = replyTo;
-  }
-  if (params) {
-    sendSmtpEmail.params = params;
-  }
-
-  try {
-    const data = await apiInstance.sendTransacEmail(sendSmtpEmail);
-    console.log('Email sent successfully. API called successfully. Returned data: ' + JSON.stringify(data));
-    return data;
-  } catch (error) {
-    // Log the full error object for better diagnostics
-    console.error('Error sending email via Brevo:', error);
-    // Rethrow or handle the error as needed for the application flow
-    throw error;
-  }
-}
-
-module.exports = {
-  sendTransactionalEmail,
-};
-
-================
 File: src/input.css
 ================
 @import "tailwindcss";
@@ -364,6 +310,177 @@ File: views/werkgebied.handlebars
 
 {{!-- Main Content Section Partial --}}
 {{> werkgebied/main-content }}
+
+================
+File: public/js/booking-form.js
+================
+document.addEventListener('DOMContentLoaded', function () {
+    const bookingForm = document.getElementById('bookingForm');
+    if (!bookingForm) {
+        return;
+    }
+
+    const steps = Array.from(bookingForm.querySelectorAll('[data-step]'));
+    const nextButtons = bookingForm.querySelectorAll('.next-step');
+    const prevButtons = bookingForm.querySelectorAll('.prev-step');
+    const confirmBookingButton = document.getElementById('confirmBooking');
+    const termsCheckbox = document.getElementById('terms');
+
+    let currentStep = 0;
+
+    const showStep = (stepIndex) => {
+        steps.forEach((step, index) => {
+            step.classList.toggle('hidden', index !== stepIndex);
+        });
+        currentStep = stepIndex;
+    };
+
+    const validateStep = (stepIndex) => {
+        const currentStepElement = steps[stepIndex];
+        const inputs = currentStepElement.querySelectorAll('input[required], textarea[required], select[required]');
+        let isValid = true;
+
+        inputs.forEach(input => {
+            if (!input.value.trim()) {
+                isValid = false;
+                // Basic feedback, can be improved
+                input.classList.add('border-red-500');
+            } else {
+                input.classList.remove('border-red-500');
+            }
+        });
+
+        return isValid;
+    };
+
+    nextButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            if (validateStep(currentStep)) {
+                if (currentStep < steps.length - 1) {
+                    showStep(currentStep + 1);
+                }
+            }
+        });
+    });
+
+    prevButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            if (currentStep > 0) {
+                showStep(currentStep - 1);
+            }
+        });
+    });
+
+    if (termsCheckbox && confirmBookingButton) {
+        termsCheckbox.addEventListener('change', () => {
+            confirmBookingButton.disabled = !termsCheckbox.checked;
+        });
+    }
+
+    bookingForm.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        if (!termsCheckbox.checked) {
+            alert('U moet akkoord gaan met de algemene voorwaarden.');
+            return;
+        }
+
+        const submitButton = confirmBookingButton;
+        const originalButtonText = submitButton.innerHTML;
+        submitButton.disabled = true;
+        submitButton.innerHTML = '<span class="spinner"></span> Verzenden...';
+
+        const formData = new FormData(bookingForm);
+        let formMessages = document.getElementById('form-messages');
+        if (!formMessages) {
+            formMessages = document.createElement('div');
+            formMessages.id = 'form-messages';
+            bookingForm.appendChild(formMessages);
+        }
+        formMessages.innerHTML = '';
+
+
+        try {
+            const response = await fetch('/boeken', {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json',
+                },
+            });
+
+            const result = await response.json();
+
+            if (response.ok) {
+                formMessages.innerHTML = `<div class="p-4 mb-4 text-sm text-green-700 bg-green-100 rounded-lg" role="alert">${result.message}</div>`;
+                bookingForm.reset();
+                showStep(0); // Go back to the first step
+            } else {
+                let errorHtml = '<div class="p-4 mb-4 text-sm text-red-700 bg-red-100 rounded-lg" role="alert">';
+                if (result.errors) {
+                    errorHtml += '<ul>';
+                    for (const key in result.errors) {
+                        errorHtml += `<li>${result.errors[key]}</li>`;
+                    }
+                    errorHtml += '</ul>';
+                } else {
+                    errorHtml += result.message || 'Er is een onbekende fout opgetreden.';
+                }
+                errorHtml += '</div>';
+                formMessages.innerHTML = errorHtml;
+            }
+        } catch (error) {
+            formMessages.innerHTML = `<div class="p-4 mb-4 text-sm text-red-700 bg-red-100 rounded-lg" role="alert">Er is een netwerkfout opgetreden. Probeer het later opnieuw.</div>`;
+        } finally {
+            submitButton.disabled = false;
+            submitButton.innerHTML = originalButtonText;
+            if (termsCheckbox) {
+                submitButton.disabled = !termsCheckbox.checked;
+            }
+        }
+    });
+
+    // Initialize date picker - using native for simplicity
+    const dateInput = document.getElementById('date');
+    if (dateInput) {
+        // You can add a library like flatpickr here if needed
+    }
+
+    // Initial setup
+    showStep(0);
+    if (confirmBookingButton) {
+        confirmBookingButton.disabled = true;
+    }
+});
+const bookingModal = document.getElementById('bookingModal');
+const openBookingModalBtn = document.getElementById('openBookingModalBtn');
+const closeBookingModalBtn = document.getElementById('closeBookingModalBtn');
+
+if (openBookingModalBtn && bookingModal) {
+    openBookingModalBtn.addEventListener('click', () => {
+        const serviceName = openBookingModalBtn.dataset.serviceName;
+        const servicePrice = openBookingModalBtn.dataset.servicePrice;
+        const servicePriceDescription = openBookingModalBtn.dataset.servicePriceDescription;
+
+        document.getElementById('serviceName').value = serviceName;
+        document.getElementById('servicePrice').value = servicePrice;
+        document.getElementById('servicePriceDescription').value = servicePriceDescription;
+
+        bookingModal.classList.remove('hidden');
+    });
+}
+
+if (closeBookingModalBtn && bookingModal) {
+    closeBookingModalBtn.addEventListener('click', () => {
+        bookingModal.classList.add('hidden');
+    });
+}
+
+// Close modal if user clicks outside of it
+window.addEventListener('click', (event) => {
+    if (event.target === bookingModal) {
+        bookingModal.classList.add('hidden');
+    }
+});
 
 ================
 File: public/js/validator.js
@@ -776,59 +893,75 @@ Allow: /
 Sitemap: https://www.klusbedrijfhenkoost.nl/sitemap.xml
 
 ================
-File: scripts/generate-sitemap.js
+File: services/emailService.js
 ================
-// scripts/generate-sitemap.js
+const Brevo = require('@getbrevo/brevo');
+const fs = require('fs').promises;
 
-// 1. Import necessary modules
-const fs = require('fs');
-const path = require('path');
-const { URL } = require('url'); // For robust URL joining
-const pageDataObject = require('../config/pageData.js');
-const { BASE_URL: SEO_UTILS_BASE_URL } = require('../utils/seoUtils.js'); // As per instruction to acknowledge it
+// Configure API key authorization: api-key
+const apiInstance = new Brevo.TransactionalEmailsApi();
 
-// For sitemap, ensure production BASE_URL
-// Use environment variable if set, otherwise default to the production URL.
-const ACTUAL_BASE_URL = process.env.BASE_URL || 'https://www.klusbedrijfhenkoost.nl';
+// Configure API key authorization directly on the instance
+const apiKey = apiInstance.authentications['apiKey'];
+apiKey.apiKey = process.env.BREVO_API_KEY;
 
-// Convert pageDataObject to an array of pages
-const pages = Object.values(pageDataObject);
+/**
+ * Sends a transactional email using the Brevo API.
+ * @param {object} options - Email options.
+ * @param {Array<{email: string, name?: string}>} options.to - Recipient(s).
+ * @param {string} options.subject - Email subject.
+ * @param {string} options.htmlContent - HTML content of the email.
+ * @param {{name: string, email: string}} options.sender - Sender information.
+ * @param {{name: string, email: string}} [options.replyTo] - Reply-to information.
+ * @param {object} [options.params] - Parameters for personalization.
+ * @param {Array<object>} [options.attachments] - File attachments. Each object should be a multer file object.
+ * @returns {Promise<object>} - The result from the Brevo API.
+ */
+async function sendTransactionalEmail(options) {
+  const { to, subject, htmlContent, sender, replyTo, params, attachments } = options;
 
-console.log("Starting sitemap generation...");
+  if (!to || !subject || !htmlContent || !sender) {
+    throw new Error('Missing required email options: to, subject, htmlContent, sender');
+  }
 
-try {
-    // 2. Filter Pages
-    const sitemapPages = pages.filter(page => page && page.sitemap_include === true);
+  const sendSmtpEmail = new Brevo.SendSmtpEmail();
 
-    // 3. Construct URL Entries
-    const urlEntries = sitemapPages.map(page => {
-        const loc = new URL(page.canonicalPath, ACTUAL_BASE_URL).href;
+  sendSmtpEmail.subject = subject;
+  sendSmtpEmail.htmlContent = htmlContent;
+  sendSmtpEmail.sender = sender;
+  sendSmtpEmail.to = to;
+  if (replyTo) {
+    sendSmtpEmail.replyTo = replyTo;
+  }
+  if (params) {
+    sendSmtpEmail.params = params;
+  }
 
-        return `
-  <url>
-    <loc>${loc}</loc>
-    <lastmod>${page.sitemap_lastmod}</lastmod>
-    <changefreq>${page.sitemap_changefreq}</changefreq>
-    <priority>${page.sitemap_priority}</priority>
-  </url>`;
-    }).join('');
+  if (attachments && attachments.length > 0) {
+    sendSmtpEmail.attachment = await Promise.all(
+      attachments.map(async (file) => {
+        const fileContent = await fs.readFile(file.path);
+        return {
+          name: file.originalname,
+          content: fileContent.toString('base64'),
+        };
+      })
+    );
+  }
 
-    // 4. Generate XML Structure
-    const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urlEntries}
-</urlset>`;
-
-    // 5. Write to File
-    const sitemapPath = path.join(__dirname, '../public/sitemap.xml');
-    fs.writeFileSync(sitemapPath, sitemapXml.trim());
-
-    console.log(`Successfully generated sitemap.xml with ${sitemapPages.length} URLs.`);
-
-} catch (error) {
-    console.error("Error generating sitemap:", error.message);
-    // For debugging, you might want the full error:
-    // console.error(error);
+  try {
+    const data = await apiInstance.sendTransacEmail(sendSmtpEmail);
+    console.log('Email sent successfully. API called successfully. Returned data: ' + JSON.stringify(data));
+    return data;
+  } catch (error) {
+    console.error('Error sending email via Brevo:', error);
+    throw error;
+  }
 }
+
+module.exports = {
+  sendTransactionalEmail,
+};
 
 ================
 File: utils/sanitizeUtils.js
@@ -1076,6 +1209,869 @@ File: views/diensten/woningaanpassingen-den-helder.handlebars
 </main>
 
 ================
+File: views/emails/booking-confirmation-customer.handlebars
+================
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bevestiging van uw Afspraak</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .header {
+            background-color: #f4f4f4;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .content {
+            padding: 20px 0;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 0.9em;
+            text-align: center;
+            color: #777;
+        }
+
+        .booking-details {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .booking-details th,
+        .booking-details td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .booking-details th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Afspraakbevestiging</h2>
+        </div>
+        <div class="content">
+            <p>Beste {{customerName}},</p>
+            <p>Bedankt voor het plannen van een afspraak bij Klusbedrijf Henk Oost. Hieronder vindt u een overzicht van
+                uw afspraakgegevens:</p>
+
+            <table class="booking-details">
+                <tr>
+                    <th>Dienst</th>
+                    <td>{{service}}</td>
+                </tr>
+                <tr>
+                    <th>Adres</th>
+                    <td>{{address}}, {{city}}</td>
+                </tr>
+                <tr>
+                    <th>Datum</th>
+                    <td>{{date}}</td>
+                </tr>
+                <tr>
+                    <th>Tijd</th>
+                    <td>{{time}}</td>
+                </tr>
+            </table>
+
+            <p>We nemen zo spoedig mogelijk contact met u op om de afspraak definitief te bevestigen en eventuele
+                details te bespreken.</p>
+            <p>Mocht u vragen hebben, kunt u reageren op deze e-mail of ons bellen.</p>
+            <p>Met vriendelijke groet,</p>
+            <p><strong>Henk Oost</strong><br>Klusbedrijf Henk Oost</p>
+        </div>
+        <div class="footer">
+            <p>Klusbedrijf Henk Oost | [Uw Adres] | [Uw Telefoonnummer]</p>
+            <p><a href="https://www.klusbedrijfhenkoost.nl">www.klusbedrijfhenkoost.nl</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
+
+================
+File: views/emails/new-booking-admin.handlebars
+================
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nieuwe Afspraak Aanvraag</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .header {
+            background-color: #f4f4f4;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .content {
+            padding: 20px 0;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 0.9em;
+            text-align: center;
+            color: #777;
+        }
+
+        .booking-details {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .booking-details th,
+        .booking-details td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .booking-details th {
+            background-color: #f2f2f2;
+        }
+
+        .comments {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Nieuwe Afspraak Aanvraag</h2>
+        </div>
+        <div class="content">
+            <p>Er is een nieuwe afspraak aangevraagd via de website. Hieronder de details:</p>
+
+            <table class="booking-details">
+                <tr>
+                    <th>Dienst</th>
+                    <td>{{service}}</td>
+                </tr>
+                <tr>
+                    <th>Naam klant</th>
+                    <td>{{customerName}}</td>
+                </tr>
+                <tr>
+                    <th>E-mailadres</th>
+                    <td><a href="mailto:{{email}}">{{email}}</a></td>
+                </tr>
+                <tr>
+                    <th>Telefoonnummer</th>
+                    <td><a href="tel:{{phone}}">{{phone}}</a></td>
+                </tr>
+                <tr>
+                    <th>Adres</th>
+                    <td>{{address}}, {{city}}</td>
+                </tr>
+                <tr>
+                    <th>Gewenste datum</th>
+                    <td>{{date}}</td>
+                </tr>
+                <tr>
+                    <th>Gewenste tijd</th>
+                    <td>{{time}}</td>
+                </tr>
+            </table>
+
+            {{#if comments}}
+            <div class="comments">
+                <h3>Opmerkingen van de klant:</h3>
+                <p>{{comments}}</p>
+            </div>
+            {{/if}}
+
+            <p>De bijlagen die de klant heeft meegestuurd, vind je in deze e-mail.</p>
+        </div>
+        <div class="footer">
+            <p>Dit is een automatische melding van de website.</p>
+        </div>
+    </div>
+</body>
+
+</html>
+
+================
+File: views/klus/service-page.handlebars
+================
+{{! Hero Section }}
+<section
+    class="hero-service-detail relative min-h-screen flex items-center text-white overflow-hidden pt-24 pb-12 sm:pt-32 sm:pb-20">
+    <!-- Background Video/Image with Enhanced Overlay -->
+    <div class="absolute inset-0 z-0">
+        <div class="w-full h-full bg-gradient-to-br from-orange-900 via-orange-800 to-red-900"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-orange-900/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+    </div>
+
+    <!-- Floating Elements -->
+    <div
+        class="absolute top-20 right-10 w-32 h-32 bg-orange-500/10 rounded-full blur-3xl animate-pulse hidden lg:block">
+    </div>
+    <div class="absolute bottom-20 left-10 w-24 h-24 bg-white/5 rounded-full blur-2xl animate-pulse hidden lg:block">
+    </div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Breadcrumb -->
+        <nav class="mb-8 opacity-90 hidden sm:block">
+            <div class="flex items-center space-x-2 text-sm">
+                <a href="/" class="text-white/70 hover:text-orange-400 transition-colors">Home</a>
+                <span class="text-white/50">/</span>
+                <a href="/diensten" class="text-white/70 hover:text-orange-400 transition-colors">Diensten</a>
+                <span class="text-white/50">/</span>
+                <span class="text-orange-400 font-medium">{{pageData.serviceName}}</span>
+            </div>
+        </nav>
+
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+            <!-- Main Content -->
+            <div class="lg:col-span-8 space-y-8"> <!-- Service Badge -->
+                <div
+                    class="inline-flex items-center space-x-2 bg-orange-500/20 backdrop-blur-sm border border-orange-400/30 rounded-full px-6 py-3">
+                    <svg class="w-5 h-5 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span class="text-orange-200 font-medium text-sm uppercase tracking-wider">Professionele
+                        Service</span>
+                </div>
+
+                <!-- Main Heading -->
+                <div class="space-y-4">
+                    <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black leading-tight">
+                        <span class="block text-white">{{pageData.serviceName}}</span>
+                        <span
+                            class="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
+                            Vakkundig & Betrouwbaar
+                        </span>
+                    </h1>
+                    <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full"></div>
+                </div>
+
+                <!-- Enhanced Subtitle -->
+                <div class="space-y-4 max-w-2xl">
+                    <p class="text-xl md:text-2xl font-medium leading-relaxed text-white/90">
+                        Professionele {{pageData.serviceName}} uitgevoerd door een ervaren vakman.
+                        <strong class="text-orange-400">Vanaf €{{pageData.price}}</strong> inclusief btw.
+                    </p>
+                    <p class="text-lg text-white/80 leading-relaxed">
+                        Vakkundig uitgevoerd in Den Helder, Julianadorp en omstreken.
+                    </p>
+                </div> <!-- Service Highlights -->
+                <div class="grid sm:grid-cols-3 gap-4 py-6">
+                    <div
+                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-white text-sm">Vakkundig</div>
+                            <div class="text-white/70 text-xs">Jarenlange ervaring</div>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-white text-sm">Betrouwbaar</div>
+                            <div class="text-white/70 text-xs">Kwaliteit gegarandeerd</div>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-white text-sm">Snel</div>
+                            <div class="text-white/70 text-xs">Efficiënte uitvoering</div>
+                        </div>
+                    </div>
+                </div> <!-- Enhanced CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <button id="open-booking-modal"
+                        class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 overflow-hidden"
+                        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
+                        <span
+                            class="absolute inset-0 bg-white/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+                        <span class="relative flex items-center gap-3">
+                            Boek deze Klus
+                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </span>
+                    </button>
+
+                    <a href="#details"
+                        class="group inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold text-lg rounded-2xl border-2 border-white/30 hover:bg-white/20 hover:border-orange-400/50 hover:text-orange-300 transition-all duration-300">
+                        <span class="flex items-center gap-3">
+                            Lees meer
+                            <svg class="w-5 h-5 group-hover:translate-y-[-2px] transition-transform duration-300"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side - Price Card -->
+            <div class="lg:col-span-4">
+                <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
+                    <div class="space-y-6">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-orange-400 mb-2">€{{pageData.price}}</div>
+                            <div class="text-white/80 text-sm uppercase tracking-wider">Inclusief BTW</div>
+                        </div>
+                        <div class="w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                                <span class="text-white/90 text-sm">Kosteloos advies</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                                <span class="text-white/90 text-sm">Vakkundig & betrouwbaar</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                                <span class="text-white/90 text-sm">Garantie op het werk</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{! Hoe werkt het Section }}
+<section id="hoe-werkt-het" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Hoe werkt het?</h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">In 3 simpele stappen uw klus geregeld.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+            <div class="text-center group">
+                <div class="relative mb-6">
+                    <div
+                        class="flex items-center justify-center w-20 h-20 bg-gradient-to-r from-orange-500 to-orange-600 text-white rounded-full mx-auto mb-4 text-2xl font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
+                        1
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-orange-500/20 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Selecteer je klus</h3>
+                <p class="text-gray-600 leading-relaxed">Kies de dienst die je nodig hebt en vul je gegevens in.</p>
+            </div>
+            <div class="text-center group">
+                <div class="relative mb-6">
+                    <div
+                        class="flex items-center justify-center w-20 h-20 bg-gradient-to-r from-orange-500 to-orange-600 text-white rounded-full mx-auto mb-4 text-2xl font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
+                        2
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-orange-500/20 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Wacht op reactie</h3>
+                <p class="text-gray-600 leading-relaxed">We nemen contact op om de details en afspraak te bevestigen.
+                </p>
+            </div>
+            <div class="text-center group">
+                <div class="relative mb-6">
+                    <div
+                        class="flex items-center justify-center w-20 h-20 bg-gradient-to-r from-orange-500 to-orange-600 text-white rounded-full mx-auto mb-4 text-2xl font-bold shadow-lg group-hover:scale-110 transition-transform duration-300">
+                        3
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-orange-500/20 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Betaal veilig achteraf</h3>
+                <p class="text-gray-600 leading-relaxed">Na afloop van de klus betaal je eenvoudig en veilig via de
+                    factuur.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{! Details Section }}
+<section id="details" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="grid lg:grid-cols-5 gap-12 lg:gap-16">
+            <!-- Main Content -->
+            <div class="lg:col-span-3">
+                <div class="mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Details van de dienst</h2>
+                    <p class="text-lg text-gray-700 mb-6">
+                        Ontdek wat er allemaal inbegrepen is bij deze professionele service van
+                        {{pageData.serviceName}}.
+                    </p>
+                </div> <!-- Included Services -->
+                <div class="mb-12">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <svg class="w-8 h-8 text-green-600 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Inbegrepen in de prijs
+                    </h3>
+                    <div class="bg-white rounded-2xl shadow-sm border border-green-100 p-8">
+                        <ul class="space-y-4">
+                            {{#each pageData.details.included}}
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 11.59l-2.29-2.3a1 1 0 011.41-1.42L9 11.17l3.88-3.88a1 1 0 111.42 1.42L10 13a1 1 0 01-1 .41z" />
+                                </svg>
+                                <span class="text-gray-800 text-lg font-medium">{{this}}</span>
+                            </li>
+                            {{/each}}
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Not Included -->
+                <div class="mb-12 p-6 bg-red-50 border-l-4 border-red-500 rounded-r-lg">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 flex items-center">
+                        <svg class="w-8 h-8 text-red-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                        Niet inbegrepen
+                    </h3>
+                    <ul class="space-y-3">
+                        {{#each pageData.details.not_included}}
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="text-gray-800 text-lg font-medium">{{this}}</span>
+                        </li>
+                        {{/each}}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Sidebar with additional info -->
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 sticky top-8">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Service Overzicht</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Prijs vanaf:</span>
+                            <span class="text-2xl font-bold text-orange-600">€{{pageData.price}}</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Inclusief BTW:</span>
+                            <span class="text-green-700 font-semibold flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Ja
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Garantie:</span>
+                            <span class="text-green-700 font-semibold flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Inbegrepen
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center py-3">
+                            <span class="text-gray-600">Werkgebied:</span>
+                            <span class="text-blue-700 font-semibold flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                                Den Helder e.o.
+                            </span>
+                        </div>
+                    </div>
+                    <button id="open-booking-modal-sidebar"
+                        class="w-full mt-8 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold py-4 px-6 rounded-xl hover:from-orange-600 hover:to-orange-700 transition-all duration-300 transform hover:scale-105 shadow-lg"
+                        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
+                        Boek Nu
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="waarom-henk-oost" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Waarom kiezen voor Henk Oost?</h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Ervaring, kwaliteit en betrouwbaarheid staan centraal</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            {{#each pageData.why}}
+            <div
+                class="group bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 relative overflow-hidden">
+                <!-- Background gradient on hover -->
+                <div
+                    class="absolute inset-0 bg-gradient-to-br from-orange-50 to-orange-100 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl">
+                </div>
+
+                <div class="relative z-10">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <p class="font-semibold text-gray-800 text-lg leading-relaxed">{{this}}</p>
+                </div>
+            </div>
+            {{/each}}
+        </div>
+    </div>
+</section>
+
+<section id="faq" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6 max-w-4xl">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Veelgestelde Vragen</h2>
+            <p class="text-xl text-gray-600">Vind snel antwoord op uw vragen</p>
+        </div>
+        <div class="space-y-6">
+            {{#each pageData.faq}}
+            <div
+                class="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all duration-300">
+                <details class="group">
+                    <summary
+                        class="flex justify-between items-center cursor-pointer p-6 hover:bg-gray-50 transition-colors duration-200">
+                        <h3 class="text-lg font-semibold text-gray-900 pr-4">{{this.question}}</h3>
+                        <div class="flex-shrink-0">
+                            <div
+                                class="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center group-open:bg-orange-500 transition-colors duration-200">
+                                <svg class="w-5 h-5 text-orange-600 group-open:text-white transform group-open:rotate-180 transition-all duration-200"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 9l-7 7-7-7">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-700 leading-relaxed border-t border-gray-100">
+                        <div class="pt-6">
+                            <p>{{this.answer}}</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+            {{/each}}
+        </div>
+    </div>
+</section>
+
+{{! Text Content Section }}
+<section id="extra-info" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 sm:px-6 max-w-4xl">
+        <div class="prose prose-lg max-w-none">
+            <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 lg:p-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Wat kost het om een kraan te laten
+                    plaatsen of vervangen?</h2>
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">De kosten voor het vervangen of plaatsen van een
+                    kraan variëren gemiddeld van €85 tot €130, gebaseerd op
+                    meer dan 15.000 klussen die via Zoofy geboekt zijn. De prijs is exclusief de aanschafprijs van de
+                    kraan
+                    en afhankelijk van het type kraan en de complexiteit van de installatie. Het plaatsen van een
+                    wastafelkraan is goedkoper dan het plaatsen van een kokendwaterkraan. Maar ook of het een opbouw- of
+                    inbouwkraan is bepaalt de prijs. Via het slimme Zoofy formulier weet je direct wat de exacte prijs
+                    is
+                    voor het plaatsen van een kraan. Er worden geen voorrijkosten in rekening gebracht.</p>
+
+                <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">Hoe lang duurt het om een kraan te laten
+                    vervangen?</h3>
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">Gemiddeld duurt het vervangen van een kraan
+                    ongeveer 1 tot 2 uur, afhankelijk van het type kraan dat moet
+                    worden geïnstalleerd en de complexiteit van de klus. Deze tijd is gebaseerd op de ervaring van onze
+                    loodgieters met vergelijkbare klussen. Mocht het nodig zijn om op locatie leidingwerk aan te passen
+                    dan
+                    geeft de vakspecialist een schatting van de tijd die nodig is. Ook is het belangrijk dat de kraan
+                    reeds
+                    op locatie is en de hoofdkraan makkelijk kan worden afgesloten. Dat scheelt allemaal tijd en dus ook
+                    geld.</p>
+
+                <h3 class="text-2xl font-bold text-gray-900 mb-4 mt-8">Wat doet de vakman bij het vervangen van een
+                    kraan?</h3>
+                <p class="text-lg text-gray-700 leading-relaxed mb-4">Een loodgieter voert bij het vervangen van een
+                    kraan de volgende stappen uit:</p>
+                <ul class="space-y-3 mb-6">
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-orange-500 mr-3 mt-1 flex-shrink-0" fill="currentColor"
+                            viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <div>
+                            <strong class="text-gray-900">Voorbereiding:</strong>
+                            <span class="text-gray-700">water toevoer afsluiten en de oude kraan demonteren.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-orange-500 mr-3 mt-1 flex-shrink-0" fill="currentColor"
+                            viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <div>
+                            <strong class="text-gray-900">Installatie:</strong>
+                            <span class="text-gray-700">nieuwe kraan monteren en aansluiten op de waterleidingen.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-orange-500 mr-3 mt-1 flex-shrink-0" fill="currentColor"
+                            viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <div>
+                            <strong class="text-gray-900">Testen:</strong>
+                            <span class="text-gray-700">controleren op lekken en zorgen voor een goede doorstroming van
+                                het water.</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="w-6 h-6 text-orange-500 mr-3 mt-1 flex-shrink-0" fill="currentColor"
+                            viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <div>
+                            <strong class="text-gray-900">Afwerking:</strong>
+                            <span class="text-gray-700">netjes afwerken van de installatie en opruimen van de
+                                werkplek.</span>
+                        </div>
+                    </li>
+                </ul>
+                <p class="text-lg text-gray-700 leading-relaxed">Je kan de loodgieter altijd op locatie vragen om een
+                    ander klusje te doen. Echter wordt meerwerk altijd
+                    in rekening gebracht via Zoofy o.b.v. een vooraf afgesproken prijs met de loodgieter.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{! Related Services Section }}
+<section id="related-services" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Gerelateerde Diensten</h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Bekijk ook onze andere professionele services</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            {{! Placeholder Content with improved styling }}
+            <div
+                class="group bg-white rounded-2xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="p-8 text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Andere Klus 1</h3>
+                    <p class="text-gray-600 text-sm mb-4">Beschrijving van de gerelateerde service die we aanbieden.</p>
+                    <a href="#"
+                        class="inline-flex items-center text-orange-600 hover:text-orange-700 font-semibold transition-colors duration-200">
+                        Meer info
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div
+                class="group bg-white rounded-2xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="p-8 text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2h-2M8 7H6a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2v-2">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Andere Klus 2</h3>
+                    <p class="text-gray-600 text-sm mb-4">Beschrijving van de gerelateerde service die we aanbieden.</p>
+                    <a href="#"
+                        class="inline-flex items-center text-orange-600 hover:text-orange-700 font-semibold transition-colors duration-200">
+                        Meer info
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div
+                class="group bg-white rounded-2xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <div class="p-8 text-center">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-emerald-500 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Andere Klus 3</h3>
+                    <p class="text-gray-600 text-sm mb-4">Beschrijving van de gerelateerde service die we aanbieden.</p>
+                    <a href="#"
+                        class="inline-flex items-center text-orange-600 hover:text-orange-700 font-semibold transition-colors duration-200">
+                        Meer info
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{! Booking Form Modal }}
+<div id="bookingModal"
+    class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div
+        class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full relative max-h-[90vh] overflow-y-auto border border-gray-200">
+        <div class="sticky top-0 bg-white rounded-t-3xl border-b border-gray-200 p-6 flex justify-between items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-gray-900">Boek uw klus</h2>
+                <p class="text-gray-600 mt-1">Vul onderstaand formulier in om uw klus te boeken</p>
+            </div>
+            <button id="closeBookingModalBtn"
+                class="text-gray-500 hover:text-gray-700 p-3 hover:bg-gray-100 rounded-full transition-all duration-200 group">
+                <svg class="w-6 h-6 group-hover:scale-110 transition-transform duration-200" fill="none"
+                    stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
+        </div>
+        <div class="p-6 lg:p-8">
+            <div class="mb-6 p-4 bg-orange-50 border border-orange-200 rounded-2xl">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0">
+                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="font-semibold text-orange-900">Geselecteerde service</div>
+                        <div class="text-orange-700 text-sm" id="selected-service">{{pageData.serviceName}}</div>
+                    </div>
+                </div>
+            </div>
+            {{> booking/form }}
+        </div>
+    </div>
+</div>
+
+<script>
+    // Update modal functionality to work with both buttons
+    document.addEventListener('DOMContentLoaded', function () {
+        const modal = document.getElementById('bookingModal');
+        const openButtons = document.querySelectorAll('#open-booking-modal, #open-booking-modal-sidebar');
+        const closeButton = document.getElementById('closeBookingModalBtn');
+
+        openButtons.forEach(button => {
+            button.addEventListener('click', function () {
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        closeButton.addEventListener('click', function () {
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        });
+
+        // Close modal when clicking outside
+        modal.addEventListener('click', function (e) {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }
+        });
+    });
+</script>
+
+================
 File: views/over-mij.handlebars
 ================
 {{!-- Hero Section Partial --}}
@@ -1085,6 +2081,152 @@ File: views/over-mij.handlebars
 {{> over-mij/main-content }}
 
 {{!-- CTA is now included in the main layout --}}
+
+================
+File: views/partials/booking/form.handlebars
+================
+<div class="container mx-auto p-4">
+    <ul class="steps w-full mb-8">
+        <li class="step step-primary">Afspraaklocatie</li>
+        <li class="step">Datum & Tijd</li>
+        <li class="step">Details & Foto's</li>
+        <li class="step">Bevestiging</li>
+    </ul>
+
+    <form id="booking-form" class="space-y-8">
+
+        <input type="hidden" id="serviceName" name="serviceName" value="">
+        <input type="hidden" id="servicePrice" name="servicePrice" value="">
+        <input type="hidden" id="servicePriceDescription" name="servicePriceDescription" value="">
+
+        <div id="step-1" class="form-step">
+            <h2 class="text-2xl font-bold mb-4">Stap 1: Afspraaklocatie</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="form-control">
+                    <label class="label" for="street">
+                        <span class="label-text">Straatnaam</span>
+                    </label>
+                    <input type="text" id="street" name="street" placeholder="Straatnaam"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="house-number">
+                        <span class="label-text">Huisnummer</span>
+                    </label>
+                    <input type="text" id="house-number" name="houseNumber" placeholder="Huisnummer"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="postal-code">
+                        <span class="label-text">Postcode</span>
+                    </label>
+                    <input type="text" id="postal-code" name="postalCode" placeholder="Postcode"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="city">
+                        <span class="label-text">Woonplaats</span>
+                    </label>
+                    <input type="text" id="city" name="city" placeholder="Woonplaats"
+                        class="input input-bordered w-full" required>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="step-2" class="form-step hidden">
+            <h2 class="text-2xl font-bold mb-4">Stap 2: Datum & Tijd</h2>
+            <div class="form-control">
+                <label class="label" for="date-picker">
+                    <span class="label-text">Kies een datum</span>
+                </label>
+
+                <div id="date-picker-placeholder"
+                    class="input input-bordered w-full h-24 flex items-center justify-center">
+                    <p class="text-gray-500">Date picker component will be here</p>
+                </div>
+            </div>
+            <div class="form-control mt-4">
+                <span class="label-text">Kies een tijdslot</span>
+                <div class="flex space-x-2 mt-2">
+                    <button type="button" class="btn btn-outline w-1/3">Ochtend (08:00-12:00)</button>
+                    <button type="button" class="btn btn-outline w-1/3">Middag (12:00-16:00)</button>
+                    <button type="button" class="btn btn-outline w-1/3">Avond (16:00-20:00)</button>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="step-3" class="form-step hidden">
+            <h2 class="text-2xl font-bold mb-4">Stap 3: Details & Foto's</h2>
+            <div class="form-control">
+                <label class="label" for="details">
+                    <span class="label-text">Aanvullende details</span>
+                </label>
+                <textarea id="details" name="details" class="textarea textarea-bordered h-24"
+                    placeholder="Beschrijf hier de klus of uw wensen..."></textarea>
+            </div>
+            <div class="form-control mt-4">
+                <label class="label" for="photos">
+                    <span class="label-text">Foto's uploaden (optioneel)</span>
+                </label>
+                <input type="file" id="photos" name="photos" class="file-input file-input-bordered w-full" multiple>
+            </div>
+        </div>
+
+
+        <div id="step-4" class="form-step hidden">
+            <h2 class="text-2xl font-bold mb-4">Stap 4: Uw Gegevens & Bevestiging</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="form-control">
+                    <label class="label" for="name">
+                        <span class="label-text">Naam</span>
+                    </label>
+                    <input type="text" id="name" name="name" placeholder="Uw volledige naam"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="email">
+                        <span class="label-text">E-mailadres</span>
+                    </label>
+                    <input type="email" id="email" name="email" placeholder="email@voorbeeld.nl"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="phone">
+                        <span class="label-text">Telefoonnummer</span>
+                    </label>
+                    <input type="tel" id="phone" name="phone" placeholder="0612345678"
+                        class="input input-bordered w-full" required>
+                </div>
+            </div>
+            <div class="mt-6 p-4 border border-gray-200 rounded-lg bg-base-100">
+                <h3 class="text-lg font-bold mb-2">Overzicht van uw aanvraag</h3>
+                <div id="summary-section" class="text-sm space-y-2">
+
+                    <p><strong>Locatie:</strong> <span id="summary-location">Nog niet ingevuld</span></p>
+                    <p><strong>Datum & Tijd:</strong> <span id="summary-datetime">Nog niet gekozen</span></p>
+                    <p><strong>Details:</strong> <span id="summary-details">Geen details opgegeven</span></p>
+                </div>
+            </div>
+            <div class="form-control mt-6">
+                <label class="label cursor-pointer justify-start">
+                    <input type="checkbox" id="terms" name="terms" class="checkbox" required>
+                    <span class="label-text ml-2">Ik ga akkoord met de <a href="/algemene-voorwaarden"
+                            class="link link-primary">algemene voorwaarden</a>.</span>
+                </label>
+            </div>
+        </div>
+
+
+        <div id="form-messages" class="mt-4"></div>
+        <div class="flex justify-between mt-8">
+            <button type="button" id="prev-btn" class="btn btn-secondary hidden">Vorige</button>
+            <button type="button" id="next-btn" class="btn btn-primary">Volgende</button>
+            <button type="submit" id="submit-btn" class="btn btn-success hidden">Versturen</button>
+        </div>
+    </form>
+</div>
 
 ================
 File: views/partials/diensten/houten-kozijnen-details.handlebars
@@ -1944,6 +3086,76 @@ function initServiceContactForms() {
                 }
             });
         });
+}
+
+================
+File: scripts/generate-sitemap.js
+================
+// scripts/generate-sitemap.js
+
+// 1. Import necessary modules
+const fs = require('fs');
+const path = require('path');
+const { URL } = require('url'); // For robust URL joining
+const pageDataObject = require('../config/pageData.js');
+const { BASE_URL: SEO_UTILS_BASE_URL } = require('../utils/seoUtils.js'); // As per instruction to acknowledge it
+
+// For sitemap, ensure production BASE_URL
+// Use environment variable if set, otherwise default to the production URL.
+const ACTUAL_BASE_URL = process.env.BASE_URL || 'https://www.klusbedrijfhenkoost.nl';
+
+// Convert pageDataObject to an array of pages, excluding klus_pages for now
+const mainPages = Object.keys(pageDataObject)
+    .filter(key => key !== 'klus_pages')
+    .map(key => pageDataObject[key]);
+
+// Get klus_pages separately
+const klusPages = Object.values(pageDataObject.klus_pages || {});
+
+console.log("Starting sitemap generation...");
+
+try {
+    // 2. Filter Pages
+    const mainSitemapPages = mainPages.filter(page => page && page.sitemap_include === true);
+
+    // All klus_pages are included by default
+    const klusSitemapPages = klusPages;
+
+    const allSitemapPages = [...mainSitemapPages, ...klusSitemapPages];
+
+    // 3. Construct URL Entries
+    const urlEntries = allSitemapPages.map(page => {
+        const loc = new URL(page.canonicalPath, ACTUAL_BASE_URL).href;
+
+        // For klus_pages, we might not have all sitemap fields, so provide defaults
+        const lastmod = page.sitemap_lastmod || new Date().toISOString().split('T')[0];
+        const changefreq = page.sitemap_changefreq || 'monthly';
+        const priority = page.sitemap_priority || '0.6';
+
+        return `
+  <url>
+    <loc>${loc}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>${changefreq}</changefreq>
+    <priority>${priority}</priority>
+  </url>`;
+    }).join('');
+
+    // 4. Generate XML Structure
+    const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urlEntries}
+</urlset>`;
+
+    // 5. Write to File
+    const sitemapPath = path.join(__dirname, '../public/sitemap.xml');
+    fs.writeFileSync(sitemapPath, sitemapXml.trim());
+
+    console.log(`Successfully generated sitemap.xml with ${allSitemapPages.length} URLs.`);
+
+} catch (error) {
+    console.error("Error generating sitemap:", error.message);
+    // For debugging, you might want the full error:
+    // console.error(error);
 }
 
 ================
@@ -4561,106 +5773,6 @@ File: views/partials/diensten/maatwerk-timmerwerk-styles.handlebars
 </section>
 
 ================
-File: views/partials/diensten/tuin-buiten-houtwerk-styles.handlebars
-================
-<section id="types-styles" class="py-16 md:py-24 bg-white">
-    <div class="container mx-auto px-4 sm:px-6">
-        <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-                Onze specialiteiten
-            </h2>
-            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed">
-                Ontdek ons uitgebreide aanbod aan <a href="/tuin-houtwerk-op-maat"
-                    class="text-orange-500 hover:underline">houten constructies</a> voor uw tuin en buitenruimte.
-            </p>
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Service Example 1 -->
-            <a href="/tuin-houtwerk-op-maat"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van een houten schutting"
-                class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Schuttingen</h3>
-                    <p class="text-sm text-gray-600 mt-1">Vakkundig gemaakte en geplaatste schuttingen voor privacy en
-                        een stijlvolle afscheiding van uw tuin.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 2 -->
-            <a href="/tuin-houtwerk-op-maat"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van een houten tuinhek" class="w-full
-                h-64 object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Tuinhekken & balustrades</h3>
-                    <p class="text-sm text-gray-600 mt-1">Stijlvolle houten hekken en balustrades die veiligheid bieden
-                        zonder afbreuk te doen aan het uiterlijk van uw tuin.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 3 -->
-            <a href="/tuin-houtwerk-op-maat"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van een tuinhuis" class="w-full h-64
-                object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Tuinhuizen & schuren</h3>
-                    <p class="text-sm text-gray-600 mt-1">Op maat gemaakte tuinhuizen en schuren voor extra opbergruimte
-                        of als sfeervolle plek om te ontspannen.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 4 -->
-            <a href="/tuin-houtwerk-op-maat"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van een houten pergola" class="w-full h-64
-                object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Pergola's & priëlen</h3>
-                    <p class="text-sm text-gray-600 mt-1">Sfeervolle pergola's en priëlen die uw tuin een romantische
-                        uitstraling geven en schaduw bieden.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 5 -->
-            <a href="/tuin-houtwerk-op-maat"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van houten plantenbakken" class="w-full h-64
-                object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Plantenbakken & borders</h3>
-                    <p class="text-sm text-gray-600 mt-1">Houten plantenbakken en borders die uw tuin structuur geven en
-                        uw planten optimaal tot hun recht laten komen.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 6 -->
-            <a href="/tuin-houtwerk-op-maat"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van een houten terras" class="w-full h-64
-                object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Houten terrassen & vlonders</h3>
-                    <p class="text-sm text-gray-600 mt-1">Duurzame houten terrassen en vlonders die uw tuin een warme
-                        uitstraling geven en perfect zijn om te ontspannen.</p>
-                </div>
-            </a>
-        </div>
-        <div class="text-center mt-12 md:mt-16">
-            <a href="/offerte-aanvragen"
-                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
-                Vraag een offerte aan voor uw tuin houtwerk
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-            </a>
-        </div>
-    </div>
-</section>
-
-================
 File: views/partials/diensten/woningaanpassingen-den-helder-process.handlebars
 ================
 <section id="process-steps" class="py-16 md:py-24 bg-gradient-to-br from-gray-50 via-white to-gray-50">
@@ -5292,105 +6404,6 @@ File: views/partials/diensten/interieur-montage-process.handlebars
                     </svg>
                 </a>
             </div>
-        </div>
-    </div>
-</section>
-
-================
-File: views/partials/diensten/interieur-montage-styles.handlebars
-================
-<section id="types-styles" class="py-16 md:py-24 bg-white">
-    <div class="container mx-auto px-4 sm:px-6">
-        <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-                Onze specialiteiten
-            </h2>
-            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed">
-                Ontdek ons uitgebreide aanbod aan interieur montage diensten.
-            </p>
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Service Example 1 -->
-            <a href="/interieur-montage-en-afwerking"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van geplaatste wandpanelen"
-                class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Wandpanelen plaatsen</h3>
-                    <p class="text-sm text-gray-600 mt-1">Vakkundige montage van houten of decoratieve wandpanelen voor
-                        een stijlvolle afwerking van uw wanden.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 2 -->
-            <a href="/interieur-montage-en-afwerking"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van gemonteerde gordijnrails" class="w-full h-64
-                object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Gordijnrails monteren</h3>
-                    <p class="text-sm text-gray-600 mt-1">Professionele montage van gordijnrails aan plafond of wand,
-                        stevig en recht voor een optimale werking.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 3 -->
-            <a href="/interieur-montage-en-afwerking"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van opgehangen rolgordijnen" class="w-full h-64
-                object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Rolgordijnen ophangen</h3>
-                    <p class="text-sm text-gray-600 mt-1">Nauwkeurige montage van rolgordijnen voor een strakke
-                        afwerking en optimale functionaliteit.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 4 -->
-            <a href="/interieur-montage-en-afwerking"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van gemonteerde vouwgordijnen" class="w-full h-64 object-cover
-                transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Vouwgordijnen ophangen</h3>
-                    <p class="text-sm text-gray-600 mt-1">Zorgvuldige montage van vouwgordijnen voor een elegante
-                        uitstraling en perfecte werking.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 5 -->
-            <a href="/interieur-montage-en-afwerking"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van geplaatste buitenzonwering" class="w-full h-64
-                object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Zonwering plaatsen</h3>
-                    <p class="text-sm text-gray-600 mt-1">Vakkundige montage van buitenzonwering aan uw gevel voor
-                        optimale bescherming tegen de zon.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 6 -->
-            <a href="/onderhoud-en-reparatie-houtwerk"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                {{picture "/images/other.png" "Voorbeeld van afgestelde kastdeuren" class="w-full h-64
-                object-cover transition-transform duration-300 group-hover:scale-105"}}
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Kastdeuren afstellen</h3>
-                    <p class="text-sm text-gray-600 mt-1">Nauwkeurig afstellen van scheefhangende kastdeuren en planken
-                        voor een strak en functioneel resultaat.</p>
-                </div>
-            </a>
-        </div>
-        <div class="text-center mt-12 md:mt-16">
-            <a href="/offerte-aanvragen"
-                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
-                Vraag een offerte aan voor uw interieurmontage klus
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-            </a>
         </div>
     </div>
 </section>
@@ -6485,120 +7498,6 @@ File: views/partials/diensten/onderhoud-reparatie-process.handlebars
 </section>
 
 ================
-File: views/partials/diensten/onderhoud-reparatie-styles.handlebars
-================
-<section id="types-styles" class="py-16 md:py-24 bg-white">
-    <div class="container mx-auto px-4 sm:px-6">
-        <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
-                Onze onderhoudsdiensten
-            </h2>
-            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed">
-                Compleet aanbod van <a href="/onderhoud-en-reparatie-houtwerk"
-                    class="text-orange-500 hover:underline">onderhoud en reparatie</a> voor al uw houten elementen.
-            </p>
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Service Example 1 -->
-            <a href="/onderhoud-en-reparatie-houtwerk"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                <div
-                    class="flex justify-center items-center h-64 bg-gray-50 text-6xl text-blue-600 group-hover:bg-blue-50 transition-colors">
-                    <i class="fas fa-tools" aria-hidden="true"></i>
-                </div>
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Houtrot reparatie</h3>
-                    <p class="text-sm text-gray-600 mt-1">Vakkundige reparatie van aangetast hout met duurzame epoxyhars
-                        of deelvervanging.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 2 -->
-            <a href="/onderhoud-en-reparatie-houtwerk"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                <div
-                    class="flex justify-center items-center h-64 bg-gray-50 text-6xl text-yellow-600 group-hover:bg-yellow-50 transition-colors">
-                    <i class="fas fa-paint-roller" aria-hidden="true"></i>
-                </div>
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Schilderwerk</h3>
-                    <p class="text-sm text-gray-600 mt-1">Professioneel schuren, gronden en schilderen met hoogwaardige
-                        verfsystemen.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 3 -->
-            <a href="/onderhoud-en-reparatie-houtwerk"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                <div
-                    class="flex justify-center items-center h-64 bg-gray-50 text-6xl text-green-600 group-hover:bg-green-50 transition-colors">
-                    <i class="fas fa-water" aria-hidden="true"></i>
-                </div>
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Kitnaden vervangen</h3>
-                    <p class="text-sm text-gray-600 mt-1">Verwijderen van oude kit en aanbrengen van nieuwe, elastische
-                        kit voor optimale afdichting.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 4 -->
-            <a href="/onderhoud-en-reparatie-houtwerk"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                <div
-                    class="flex justify-center items-center h-64 bg-gray-50 text-6xl text-purple-600 group-hover:bg-purple-50 transition-colors">
-                    <i class="fas fa-door-closed" aria-hidden="true"></i>
-                </div>
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Hang- en sluitwerk</h3>
-                    <p class="text-sm text-gray-600 mt-1">Reparatie of vervanging van scharnieren, sloten en andere
-                        bevestigingsmaterialen.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 5 -->
-            <a href="/onderhoud-en-reparatie-houtwerk"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                <div
-                    class="flex justify-center items-center h-64 bg-gray-50 text-6xl text-cyan-600 group-hover:bg-cyan-50 transition-colors">
-                    <i class="fas fa-window-restore" aria-hidden="true"></i>
-                </div>
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Glasreparatie</h3>
-                    <p class="text-sm text-gray-600 mt-1">Vervanging van gebroken of beslagen glas, inclusief upgrade
-                        naar <a href="/houten-kozijnen-plaatsen-renoveren" class="text-orange-500 hover:underline">HR++
-                            of
-                            triple glas</a>.</p>
-                </div>
-            </a>
-
-            <!-- Service Example 6 -->
-            <a href="/onderhoud-en-reparatie-houtwerk"
-                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
-                <div
-                    class="flex justify-center items-center h-64 bg-gray-50 text-6xl text-pink-600 group-hover:bg-pink-50 transition-colors">
-                    <i class="fas fa-shield-alt" aria-hidden="true"></i>
-                </div>
-                <div class="p-4 bg-white">
-                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Preventief onderhoud</h3>
-                    <p class="text-sm text-gray-600 mt-1">Regelmatige inspectie en klein onderhoud om grotere problemen
-                        te voorkomen.</p>
-                </div>
-            </a>
-        </div>
-        <div class="text-center mt-12 md:mt-16">
-            <a href="/offerte-aanvragen"
-                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
-                Vraag een offerte aan voor onderhoud of reparatie
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-            </a>
-        </div>
-    </div>
-</section>
-
-================
 File: views/partials/diensten/process-steps.handlebars
 ================
 <!-- ============================================ -->
@@ -7237,6 +8136,118 @@ File: views/partials/diensten/tuin-buiten-houtwerk-process.handlebars
                     </svg>
                 </a>
             </div>
+        </div>
+    </div>
+</section>
+
+================
+File: views/partials/diensten/tuin-buiten-houtwerk-styles.handlebars
+================
+<section id="types-styles" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                Onze specialiteiten
+            </h2>
+            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed">
+                Ontdek ons uitgebreide aanbod aan <a href="/tuin-houtwerk-op-maat"
+                    class="text-orange-500 hover:underline">houten constructies</a> voor uw tuin en buitenruimte.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Service Example 1 -->
+            <a href="/tuin-houtwerk-op-maat"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-green-50 transition-colors">
+                    <i class="fas fa-border-all text-6xl text-green-600 group-hover:text-green-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Schuttingen</h3>
+                    <p class="text-sm text-gray-600 mt-1">Vakkundig gemaakte en geplaatste schuttingen voor privacy en
+                        een stijlvolle afscheiding van uw tuin.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 2 -->
+            <a href="/tuin-houtwerk-op-maat"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-green-50 transition-colors">
+                    <i class="fas fa-dungeon text-6xl text-green-600 group-hover:text-green-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Tuinhekken & balustrades</h3>
+                    <p class="text-sm text-gray-600 mt-1">Stijlvolle houten hekken en balustrades die veiligheid bieden
+                        zonder afbreuk te doen aan het uiterlijk van uw tuin.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 3 -->
+            <a href="/tuin-houtwerk-op-maat"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-green-50 transition-colors">
+                    <i class="fas fa-home text-6xl text-green-600 group-hover:text-green-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Tuinhuizen & schuren</h3>
+                    <p class="text-sm text-gray-600 mt-1">Op maat gemaakte tuinhuizen en schuren voor extra opbergruimte
+                        of als sfeervolle plek om te ontspannen.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 4 -->
+            <a href="/tuin-houtwerk-op-maat"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-green-50 transition-colors">
+                    <i class="fas fa-archway text-6xl text-green-600 group-hover:text-green-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Pergola's & priëlen</h3>
+                    <p class="text-sm text-gray-600 mt-1">Sfeervolle pergola's en priëlen die uw tuin een romantische
+                        uitstraling geven en schaduw bieden.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 5 -->
+            <a href="/tuin-houtwerk-op-maat"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-green-50 transition-colors">
+                    <i class="fas fa-leaf text-6xl text-green-600 group-hover:text-green-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Plantenbakken & borders</h3>
+                    <p class="text-sm text-gray-600 mt-1">Houten plantenbakken en borders die uw tuin structuur geven en
+                        uw planten optimaal tot hun recht laten komen.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 6 -->
+            <a href="/tuin-houtwerk-op-maat"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-green-50 transition-colors">
+                    <i class="fas fa-layer-group text-6xl text-green-600 group-hover:text-green-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Houten terrassen & vlonders</h3>
+                    <p class="text-sm text-gray-600 mt-1">Duurzame houten terrassen en vlonders die uw tuin een warme
+                        uitstraling geven en perfect zijn om te ontspannen.</p>
+                </div>
+            </a>
+        </div>
+        <div class="text-center mt-12 md:mt-16">
+            <a href="/offerte-aanvragen"
+                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
+                Vraag een offerte aan voor uw tuin houtwerk
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
         </div>
     </div>
 </section>
@@ -8445,6 +9456,117 @@ File: views/partials/diensten/interieur-montage-hero.handlebars
 </section>
 
 ================
+File: views/partials/diensten/interieur-montage-styles.handlebars
+================
+<section id="types-styles" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                Onze specialiteiten
+            </h2>
+            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed">
+                Ontdek ons uitgebreide aanbod aan interieur montage diensten.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Service Example 1 -->
+            <a href="/interieur-montage-en-afwerking"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-blue-50 transition-colors">
+                    <i class="fas fa-th-large text-6xl text-blue-600 group-hover:text-blue-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Wandpanelen plaatsen</h3>
+                    <p class="text-sm text-gray-600 mt-1">Vakkundige montage van houten of decoratieve wandpanelen voor
+                        een stijlvolle afwerking van uw wanden.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 2 -->
+            <a href="/interieur-montage-en-afwerking"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-blue-50 transition-colors">
+                    <i class="fas fa-grip-lines text-6xl text-blue-600 group-hover:text-blue-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Gordijnrails monteren</h3>
+                    <p class="text-sm text-gray-600 mt-1">Professionele montage van gordijnrails aan plafond of wand,
+                        stevig en recht voor een optimale werking.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 3 -->
+            <a href="/interieur-montage-en-afwerking"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-blue-50 transition-colors">
+                    <i class="fas fa-window-maximize text-6xl text-blue-600 group-hover:text-blue-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Rolgordijnen ophangen</h3>
+                    <p class="text-sm text-gray-600 mt-1">Nauwkeurige montage van rolgordijnen voor een strakke
+                        afwerking en optimale functionaliteit.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 4 -->
+            <a href="/interieur-montage-en-afwerking"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-blue-50 transition-colors">
+                    <i class="fas fa-window-restore text-6xl text-blue-600 group-hover:text-blue-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Vouwgordijnen ophangen</h3>
+                    <p class="text-sm text-gray-600 mt-1">Zorgvuldige montage van vouwgordijnen voor een elegante
+                        uitstraling en perfecte werking.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 5 -->
+            <a href="/interieur-montage-en-afwerking"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-blue-50 transition-colors">
+                    <i class="fas fa-sun text-6xl text-blue-600 group-hover:text-blue-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Zonwering plaatsen</h3>
+                    <p class="text-sm text-gray-600 mt-1">Vakkundige montage van buitenzonwering aan uw gevel voor
+                        optimale bescherming tegen de zon.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 6 -->
+            <a href="/onderhoud-en-reparatie-houtwerk"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-blue-50 transition-colors">
+                    <i class="fas fa-cogs text-6xl text-blue-600 group-hover:text-blue-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Kastdeuren afstellen</h3>
+                    <p class="text-sm text-gray-600 mt-1">Nauwkeurig afstellen van scheefhangende kastdeuren en planken
+                        voor een strak en functioneel resultaat.</p>
+                </div>
+            </a>
+        </div>
+        <div class="text-center mt-12 md:mt-16">
+            <a href="/offerte-aanvragen"
+                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
+                Vraag een offerte aan voor uw interieurmontage klus
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+        </div>
+    </div>
+</section>
+
+================
 File: views/partials/diensten/kozijnen-ramen-deuren-contact-form.handlebars
 ================
 <div id="contact-form-section"
@@ -9486,6 +10608,119 @@ File: views/partials/diensten/onderhoud-reparatie-hero.handlebars
       </div>
     </div>
   </div>
+</section>
+
+================
+File: views/partials/diensten/onderhoud-reparatie-styles.handlebars
+================
+<section id="types-styles" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                Onze onderhoudsdiensten
+            </h2>
+            <p class="text-lg md:text-xl font-medium text-gray-700 leading-relaxed">
+                Compleet aanbod van <a href="/onderhoud-en-reparatie-houtwerk"
+                    class="text-orange-500 hover:underline">onderhoud en reparatie</a> voor al uw houten elementen.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Service Example 1 -->
+            <a href="/onderhoud-en-reparatie-houtwerk"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-blue-50 transition-colors">
+                    <i class="fas fa-tools text-6xl text-blue-600 group-hover:text-blue-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Houtrot reparatie</h3>
+                    <p class="text-sm text-gray-600 mt-1">Vakkundige reparatie van aangetast hout met duurzame epoxyhars
+                        of deelvervanging.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 2 -->
+            <a href="/onderhoud-en-reparatie-houtwerk"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div
+                    class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-yellow-50 transition-colors">
+                    <i class="fas fa-paint-roller text-6xl text-yellow-600 group-hover:text-yellow-700 transition-colors"
+                        aria-hidden="true"></i></div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Schilderwerk</h3>
+                    <p class="text-sm text-gray-600 mt-1">Professioneel schuren, gronden en schilderen met hoogwaardige
+                        verfsystemen.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 3 -->
+            <a href="/onderhoud-en-reparatie-houtwerk"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-green-50 transition-colors">
+                    <i class="fas fa-fill-drip text-6xl text-green-600 group-hover:text-green-700 transition-colors"
+                        aria-hidden="true"></i></div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Kitnaden vervangen</h3>
+                    <p class="text-sm text-gray-600 mt-1">Verwijderen van oude kit en aanbrengen van nieuwe, elastische
+                        kit voor optimale afdichting.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 4 -->
+            <a href="/onderhoud-en-reparatie-houtwerk"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div
+                    class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-purple-50 transition-colors">
+                    <i class="fas fa-key text-6xl text-purple-600 group-hover:text-purple-700 transition-colors"
+                        aria-hidden="true"></i></div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Hang- en sluitwerk</h3>
+                    <p class="text-sm text-gray-600 mt-1">Reparatie of vervanging van scharnieren, sloten en andere
+                        bevestigingsmaterialen.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 5 -->
+            <a href="/onderhoud-en-reparatie-houtwerk"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-cyan-50 transition-colors">
+                    <i class="fas fa-window-restore text-6xl text-cyan-600 group-hover:text-cyan-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Glasreparatie</h3>
+                    <p class="text-sm text-gray-600 mt-1">Vervanging van gebroken of beslagen glas, inclusief upgrade
+                        naar <a href="/houten-kozijnen-plaatsen-renoveren" class="text-orange-500 hover:underline">HR++
+                            of
+                            triple glas</a>.</p>
+                </div>
+            </a>
+
+            <!-- Service Example 6 -->
+            <a href="/onderhoud-en-reparatie-houtwerk"
+                class="group block rounded-lg overflow-hidden shadow-md border border-gray-200 hover:border-orange-300 transition-all duration-300">
+                <div class="flex justify-center items-center h-64 bg-gray-50 group-hover:bg-pink-50 transition-colors">
+                    <i class="fas fa-shield-alt text-6xl text-pink-600 group-hover:text-pink-700 transition-colors"
+                        aria-hidden="true"></i>
+                </div>
+                <div class="p-4 bg-white">
+                    <h3 class="font-semibold text-gray-800 group-hover:text-orange-600">Preventief onderhoud</h3>
+                    <p class="text-sm text-gray-600 mt-1">Regelmatige inspectie en klein onderhoud om grotere problemen
+                        te voorkomen.</p>
+                </div>
+            </a>
+        </div>
+        <div class="text-center mt-12 md:mt-16">
+            <a href="/offerte-aanvragen"
+                class="btn btn-lg bg-[#F87516] text-black hover:bg-black/90 hover:text-[#F87516] hover:scale-105 transition-all duration-300 font-semibold text-lg gap-2">
+                Vraag een offerte aan voor onderhoud of reparatie
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+        </div>
+    </div>
 </section>
 
 ================
@@ -12752,204 +13987,6 @@ File: views/partials/shared/footer.handlebars
 </footer>
 
 ================
-File: public/sitemap.xml
-================
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/diensten</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/houten-kozijnen-plaatsen-renoveren</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/tuin-houtwerk-op-maat</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/interieur-montage-en-afwerking</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/deuren-en-puien-op-maat</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/maatwerk-timmerwerk-den-helder</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/onderhoud-en-reparatie-houtwerk</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/diensten/kunststof-kozijnen-den-helder</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/diensten/woningaanpassingen-den-helder</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/over-mij</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/contact</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/offerte-aanvragen</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/werkgebied</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/privacybeleid</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/algemene-voorwaarden</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.klusbedrijfhenkoost.nl/cookie-beleid</loc>
-    <lastmod>2025-06-10</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-</urlset>
-
-================
-File: views/layouts/main.handlebars
-================
-<!DOCTYPE html>
-<html lang="en" style="color-scheme: light;">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ pageTitle }}</title>
-  <meta name="description" content="{{ metaDescription }}">
-  <link rel="canonical" href="{{ page.url }}">
-
-  <meta name="keywords"
-    content="{{#if metaKeywords}}{{metaKeywords}}{{else}}klusbedrijf, renovatie, onderhoud, Henk Oost, betrouwbaar{{/if}}">
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="{{ ogUrl }}">
-  <meta property="og:title" content="{{ ogTitle }}">
-  <meta property="og:description" content="{{ ogDescription }}">
-  <meta property="og:image" content="{{ ogImage }}">
-  {{#if ogImageDimensions}}
-  <meta property="og:image:width" content="{{ ogImageDimensions.width }}">
-  <meta property="og:image:height" content="{{ ogImageDimensions.height }}">
-  {{/if}}
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="{{ twitterCard }}">
-  <meta property="twitter:url" content="{{ twitterUrl }}">
-  <meta property="twitter:title" content="{{ twitterTitle }}">
-  <meta property="twitter:description" content="{{ twitterDescription }}">
-  <meta property="twitter:image" content="{{ twitterImage }}">
-
-  <!-- JSON-LD Schema Markup -->
-  {{{ jsonLdSchema }}}
-  <!-- Bundled and optimized CSS -->
-  <link rel="stylesheet" href="{{asset 'main.css'}}">
-  <!-- Font Awesome CDN -->
-  <script src="https://kit.fontawesome.com/95f156f15b.js" crossorigin="anonymous"></script>
-</head>
-<!-- Cookie Consent by TermsFeed https://www.TermsFeed.com -->
-<script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
-  charset="UTF-8"></script>
-<script type="text/javascript" charset="UTF-8">
-  document.addEventListener('DOMContentLoaded', function () {
-    cookieconsent.run({ "notice_banner_type": "simple", "consent_type": "express", "palette": "light", "language": "nl", "page_load_consent_levels": ["strictly-necessary"], "notice_banner_reject_button_hide": false, "preferences_center_close_button_hide": false, "page_refresh_confirmation_buttons": false, "website_name": "https://www.klusbedrijfhenkoost.nl" });
-  });
-</script>
-
-<!-- GA -->
-
-<script type="text/plain" data-cookie-consent="targeting" async
-  src="https://www.googletagmanager.com/gtag/js?id=G-XYPRGQP7BK"></script>
-<script type="text/plain" data-cookie-consent="targeting">
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-XYPRGQP7BK');
-</script>
-<!-- end of GA-->
-
-<noscript>Free cookie consent management tool by <a href="https://www.termsfeed.com/">TermsFeed Generator</a></noscript>
-<!-- End Cookie Consent by TermsFeed https://www.TermsFeed.com -->
-
-
-
-
-
-
-
-
-<body>
-  {{> shared/topbar}}
-  {{> shared/navbar}}
-  <main id="main-content">
-    {{{body}}}
-  </main>
-  {{> shared/cta}}
-  {{> shared/footer}}
-  <script src="{{asset 'validator.js'}}" defer></script>
-  <script src="{{asset 'contact-forms.js'}}" defer></script>
-  <script src="{{asset 'navbar.js'}}" defer></script>
-  <script src="{{asset 'footer.js'}}" defer></script>
-  <script src="/js/mobile-drawer.js"></script>
-</body>
-
-</html>
-
-================
 File: views/partials/contact/form.handlebars
 ================
 <section id="contact-form-section"
@@ -14017,6 +15054,217 @@ File: views/partials/over-mij/main-content.handlebars
 </section>
 
 ================
+File: public/sitemap.xml
+================
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/diensten</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/houten-kozijnen-plaatsen-renoveren</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/tuin-houtwerk-op-maat</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/interieur-montage-en-afwerking</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/deuren-en-puien-op-maat</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/maatwerk-timmerwerk-den-helder</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/onderhoud-en-reparatie-houtwerk</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/diensten/kunststof-kozijnen-den-helder</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/diensten/woningaanpassingen-den-helder</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/over-mij</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/contact</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/offerte-aanvragen</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/werkgebied</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/privacybeleid</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/algemene-voorwaarden</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/cookie-beleid</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/klus/timmerman-per-uur</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.klusbedrijfhenkoost.nl/klus/binnendeur-plaatsen</loc>
+    <lastmod>2025-06-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
+
+================
+File: views/layouts/main.handlebars
+================
+<!DOCTYPE html>
+<html lang="en" style="color-scheme: light;">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ metaDescription }}">
+  <link rel="canonical" href="{{ page.url }}">
+
+  <meta name="keywords"
+    content="{{#if metaKeywords}}{{metaKeywords}}{{else}}klusbedrijf, renovatie, onderhoud, Henk Oost, betrouwbaar{{/if}}">
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ ogUrl }}">
+  <meta property="og:title" content="{{ ogTitle }}">
+  <meta property="og:description" content="{{ ogDescription }}">
+  <meta property="og:image" content="{{ ogImage }}">
+  {{#if ogImageDimensions}}
+  <meta property="og:image:width" content="{{ ogImageDimensions.width }}">
+  <meta property="og:image:height" content="{{ ogImageDimensions.height }}">
+  {{/if}}
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="{{ twitterCard }}">
+  <meta property="twitter:url" content="{{ twitterUrl }}">
+  <meta property="twitter:title" content="{{ twitterTitle }}">
+  <meta property="twitter:description" content="{{ twitterDescription }}">
+  <meta property="twitter:image" content="{{ twitterImage }}">
+
+  <!-- JSON-LD Schema Markup -->
+  {{{ jsonLdSchema }}}
+  <!-- Bundled and optimized CSS -->
+  <link rel="stylesheet" href="{{asset 'main.css'}}">
+  <!-- Font Awesome CDN -->
+  <script src="https://kit.fontawesome.com/95f156f15b.js" crossorigin="anonymous"></script>
+</head>
+<!-- Cookie Consent by TermsFeed https://www.TermsFeed.com -->
+<script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
+  charset="UTF-8"></script>
+<script type="text/javascript" charset="UTF-8">
+  document.addEventListener('DOMContentLoaded', function () {
+    cookieconsent.run({ "notice_banner_type": "simple", "consent_type": "express", "palette": "light", "language": "nl", "page_load_consent_levels": ["strictly-necessary"], "notice_banner_reject_button_hide": false, "preferences_center_close_button_hide": false, "page_refresh_confirmation_buttons": false, "website_name": "https://www.klusbedrijfhenkoost.nl" });
+  });
+</script>
+
+<!-- GA -->
+
+<script type="text/plain" data-cookie-consent="targeting" async
+  src="https://www.googletagmanager.com/gtag/js?id=G-XYPRGQP7BK"></script>
+<script type="text/plain" data-cookie-consent="targeting">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-XYPRGQP7BK');
+</script>
+<!-- end of GA-->
+
+<noscript>Free cookie consent management tool by <a href="https://www.termsfeed.com/">TermsFeed Generator</a></noscript>
+<!-- End Cookie Consent by TermsFeed https://www.TermsFeed.com -->
+
+
+
+
+
+
+
+
+<body>
+  {{> shared/topbar}}
+  {{> shared/navbar}}
+  <main id="main-content">
+    {{{body}}}
+  </main>
+  {{> shared/cta}}
+  {{> shared/footer}}
+  <script src="{{asset 'validator.js'}}" defer></script>
+  <script src="{{asset 'contact-forms.js'}}" defer></script>
+  <script src="{{asset 'navbar.js'}}" defer></script>
+  <script src="{{asset 'footer.js'}}" defer></script>
+  <script src="/js/mobile-drawer.js"></script>
+  <script src="/js/booking-form.js" defer></script>
+</body>
+
+</html>
+
+================
 File: views/partials/diensten/detailed-grid.handlebars
 ================
 <section id="uw-dienst-detail"
@@ -14595,6 +15843,40 @@ const pageData = {
     sitemap_changefreq: "yearly",
     sitemap_priority: "0.3"
   },
+  klus_pages: {
+    'timmerman-per-uur': {
+      pageTitle: "Timmerman per Uur in Den Helder | Klusbedrijf Henk Oost",
+      metaDescription: "Flexibele en vakkundige timmerman per uur in Den Helder voor kleine klussen en reparaties. Snel, efficiënt en betrouwbaar. Neem contact op.",
+      canonicalPath: "/klus/timmerman-per-uur",
+      serviceName: "Timmerman per uur",
+      price: "60,- per uur",
+      details: {
+        included: ["Professioneel advies", "Uitvoering van kleine timmerwerkzaamheden", "Gebruik van professioneel gereedschap"],
+        not_included: ["Materiealkosten", "Afvoeren van bouwafval", "Grote constructieve werkzaamheden"]
+      },
+      why: ["Flexibel inzetbaar", "Vakkundig en betrouwbaar", "Transparant uurtarief"],
+      faq: [
+        { question: "Wat is het minimum aantal uren dat ik kan boeken?", answer: "Het minimum is één volledig uur. Daarna wordt per half uur afgerekend." },
+        { question: "Zijn er voorrijkosten in Den Helder?", answer: "Nee, voor klussen binnen Den Helder en Julianadorp worden geen voorrijkosten gerekend." }
+      ]
+    },
+    'binnendeur-plaatsen': {
+      pageTitle: "Binnendeur Laten Plaatsen in Den Helder | Klusbedrijf Henk Oost",
+      metaDescription: "Laat uw binnendeuren vakkundig plaatsen in Den Helder. Perfecte afwerking en montage voor elke deur. Vraag vrijblijvend een offerte aan.",
+      canonicalPath: "/klus/binnendeur-plaatsen",
+      serviceName: "Binnendeur plaatsen",
+      price: "85,-",
+      details: {
+        included: ["Inmeten van de deur", "Plaatsen van de deur", "Afstellen van de deur", "Montage van het deurbeslag"],
+        not_included: ["Deur en deurbeslag", "Schilderwerk", "Afvoeren van de oude deur"]
+      },
+      why: ["Nette afwerking", "Snel en vakkundig geplaatst", "Duidelijke en vaste prijs"],
+      faq: [
+        { question: "Is de prijs inclusief de nieuwe deur?", answer: "Nee, de prijs is voor de montage. U zorgt zelf voor de deur en het beslag, of ik kan u adviseren bij de aankoop." },
+        { question: "Hoe lang duurt het plaatsen van een deur?", answer: "Gemiddeld duurt het plaatsen van een binnendeur 1 tot 2 uur, afhankelijk van de situatie." }
+      ]
+    },
+  },
 };
 
 module.exports = Object.freeze(pageData);
@@ -14612,20 +15894,31 @@ const fs = require("fs"); // Already here, ensure used for template
 const path = require("path"); // Already here, ensure used for template
 const Handlebars = require("handlebars"); // Already here, ensure used for template
 const { sendTransactionalEmail } = require("./services/emailService");
+const multer = require("multer");
 
 const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generateBreadcrumbSchema, generateServiceSchema, generateOrganizationSchema, generateJsonLdScript } = require('./utils/seoUtils');
 const pageDataConfig = require('./config/pageData');
 const { escapeHTML } = require('./utils/sanitizeUtils');
-// Load and compile email template at startup
-let compiledContactTemplate;
+// Load and compile email templates at startup
+let compiledContactTemplate, compiledBookingCustomerTemplate, compiledBookingAdminTemplate;
 try {
-  const templatePath = path.join(__dirname, 'views', 'emails', 'contact-submission.handlebars');
-  const emailTemplate = fs.readFileSync(templatePath, 'utf8');
-  compiledContactTemplate = Handlebars.compile(emailTemplate);
-  console.log("Contact email template compiled successfully."); // Use console for startup info
+  const contactTemplatePath = path.join(__dirname, 'views', 'emails', 'contact-submission.handlebars');
+  const contactEmailTemplate = fs.readFileSync(contactTemplatePath, 'utf8');
+  compiledContactTemplate = Handlebars.compile(contactEmailTemplate);
+  console.log("Contact email template compiled successfully.");
+
+  const bookingCustomerPath = path.join(__dirname, 'views', 'emails', 'booking-confirmation-customer.handlebars');
+  const bookingCustomerTemplate = fs.readFileSync(bookingCustomerPath, 'utf8');
+  compiledBookingCustomerTemplate = Handlebars.compile(bookingCustomerTemplate);
+  console.log("Booking confirmation customer template compiled successfully.");
+
+  const bookingAdminPath = path.join(__dirname, 'views', 'emails', 'new-booking-admin.handlebars');
+  const bookingAdminTemplate = fs.readFileSync(bookingAdminPath, 'utf8');
+  compiledBookingAdminTemplate = Handlebars.compile(bookingAdminTemplate);
+  console.log("New booking admin template compiled successfully.");
 } catch (err) {
-  console.error("FATAL ERROR: Could not load or compile contact email template. Exiting.", err);
-  process.exit(1); // Exit if template cannot be loaded/compiled
+  console.error("FATAL ERROR: Could not load or compile an email template. Exiting.", err);
+  process.exit(1);
 }
 
 const app = express();
@@ -15071,6 +16364,37 @@ app.get('/diensten/woningaanpassingen-den-helder', (req, res) => {
 
   res.render('diensten/woningaanpassingen-den-helder', seoData);
 });
+// Dynamic route for "klus" service pages
+app.get('/klus/:slug', (req, res) => {
+  const slug = req.params.slug;
+  const serviceData = pageDataConfig.klus_pages[slug];
+
+  if (!serviceData) {
+    // If service is not found, render a 404 page or send a 404 status
+    // For now, sending a 404 status as a 404 page is not yet created
+    return res.status(404).send('Pagina niet gevonden');
+  }
+
+  // Generate base SEO data from the found service data
+  const seoData = generateBaseSeoData({
+    pageTitle: serviceData.pageTitle,
+    metaDescription: serviceData.metaDescription,
+    canonicalPath: serviceData.canonicalPath,
+    // Add other SEO fields if they exist in klus_pages objects
+    ogTitle: serviceData.ogTitle,
+    ogDescription: serviceData.ogDescription,
+    metaKeywords: serviceData.metaKeywords,
+  }, req);
+
+  // Pass the specific page data to the view
+  const viewData = {
+    ...seoData, // Includes pageTitle, metaDescription etc.
+    pageData: serviceData // Pass the full service object, aliased as pageData for the template
+  };
+
+  console.log('Passing to template:', viewData.pageData); // Log the data being passed
+  res.render('klus/service-page', viewData);
+});
 
 // Projecten page route (placeholder for future implementation)
 app.get("/projecten", (req, res) => {
@@ -15339,6 +16663,175 @@ app.post("/contact", async (req, res) => {
       return res.status(500).render("contact", seoData); // Send 500 status
     } // Correct closing brace for the 'else' block in catch(error)
   } // Correct closing brace for the main try...catch block
+});
+
+// Multer configuration for file uploads
+const uploadDir = path.join(__dirname, 'uploads');
+if (!fs.existsSync(uploadDir)) {
+  fs.mkdirSync(uploadDir);
+}
+const storage = multer.diskStorage({
+  destination: function (req, file, cb) {
+    cb(null, uploadDir)
+  },
+  filename: function (req, file, cb) {
+    cb(null, Date.now() + '-' + file.originalname)
+  }
+});
+
+const fileFilter = (req, file, cb) => {
+  const allowedTypes = ["image/jpeg", "image/png", "application/pdf"];
+  if (allowedTypes.includes(file.mimetype)) {
+    cb(null, true);
+  } else {
+    cb(new Error("Invalid file type. Only JPG, PNG, and PDF are allowed."), false);
+  }
+};
+
+const upload = multer({
+  storage: storage,
+  fileFilter: fileFilter,
+  limits: {
+    fileSize: 5 * 1024 * 1024, // 5MB
+  },
+});
+
+// POST route for handling booking form submission
+app.post("/boeken", upload.array("photos", 3), async (req, res) => {
+  const wantsJson =
+    req.headers.accept && req.headers.accept.includes("application/json");
+  logger.info(`POST /boeken - Received booking request`);
+
+  try {
+    const {
+      "service-category": serviceCategory,
+      "service-type": serviceType,
+      name,
+      email,
+      phone,
+      address,
+      "postal-code": postalCode,
+      city,
+      date,
+      time,
+      comments,
+    } = req.body;
+
+    // --- Server-side Validation ---
+    const errors = {};
+    if (!name) errors.name = "Naam is verplicht.";
+    if (!email) errors.email = "E-mailadres is verplicht.";
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
+      errors.email = "Voer een geldig e-mailadres in.";
+    if (!phone) errors.phone = "Telefoonnummer is verplicht.";
+    if (!address) errors.address = "Adres is verplicht.";
+    if (!postalCode) errors.postalCode = "Postcode is verplicht.";
+    if (!city) errors.city = "Woonplaats is verplicht.";
+    if (!date) errors.date = "Datum is verplicht.";
+    if (!time) errors.time = "Tijd is verplicht.";
+    if (!serviceCategory) errors.serviceCategory = "Dienst categorie is verplicht.";
+    if (!serviceType) errors.serviceType = "Dienst type is verplicht.";
+
+
+    if (Object.keys(errors).length > 0) {
+      logger.warn(`POST /boeken - Validation failed: ${JSON.stringify(errors)}`);
+      return res.status(400).json({ success: false, errors });
+    }
+
+    // Sanitize all text inputs
+    const sanitizedData = {
+      serviceCategory: escapeHTML(serviceCategory),
+      serviceType: escapeHTML(serviceType),
+      name: escapeHTML(name),
+      email: email, // Email is validated, not escaped
+      phone: escapeHTML(phone),
+      address: escapeHTML(address),
+      postalCode: escapeHTML(postalCode),
+      city: escapeHTML(city),
+      date: escapeHTML(date),
+      time: escapeHTML(time),
+      comments: escapeHTML(comments || ''),
+    };
+
+    const files = req.files;
+    logger.info(`POST /boeken - Valid submission from: ${sanitizedData.name} (${sanitizedData.email}). Files uploaded: ${files.length}`);
+
+    try {
+      // 1. Send confirmation email to customer
+      const customerHtmlContent = compiledBookingCustomerTemplate({
+        customerName: sanitizedData.name,
+        service: `${sanitizedData.serviceCategory} - ${sanitizedData.serviceType}`,
+        address: sanitizedData.address,
+        city: sanitizedData.city,
+        date: sanitizedData.date,
+        time: sanitizedData.time,
+      });
+
+      await sendTransactionalEmail({
+        to: [{ email: sanitizedData.email, name: sanitizedData.name }],
+        subject: 'Bevestiging van uw afspraak aanvraag',
+        htmlContent: customerHtmlContent,
+        sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+        replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+      });
+
+      // 2. Send notification email to admin
+      const adminHtmlContent = compiledBookingAdminTemplate({
+        customerName: sanitizedData.name,
+        email: sanitizedData.email,
+        phone: sanitizedData.phone,
+        address: sanitizedData.address,
+        city: sanitizedData.city,
+        service: `${sanitizedData.serviceCategory} - ${sanitizedData.serviceType}`,
+        date: sanitizedData.date,
+        time: sanitizedData.time,
+        comments: sanitizedData.comments,
+      });
+
+      await sendTransactionalEmail({
+        to: [{ email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }],
+        subject: `Nieuwe boeking: ${sanitizedData.serviceType} voor ${sanitizedData.name}`,
+        htmlContent: adminHtmlContent,
+        sender: { name: 'Website Notificatie', email: 'noreply@klusbedrijfhenkoost.nl' },
+        replyTo: { name: sanitizedData.name, email: sanitizedData.email },
+        attachments: files,
+      });
+
+      logger.info(`Emails for booking by ${sanitizedData.name} sent successfully.`);
+
+      res.status(200).json({
+        success: true,
+        message: "Bedankt voor uw aanvraag! U ontvangt een bevestiging per e-mail. We nemen zo spoedig mogelijk contact met u op.",
+      });
+
+    } catch (emailError) {
+      logger.error(`POST /boeken - Failed to send emails: ${emailError.message}`, { error: emailError });
+      res.status(500).json({
+        success: false,
+        message: "Uw aanvraag is ontvangen, maar er is een fout opgetreden bij het verzenden van de bevestigingsmails. We nemen handmatig contact met u op."
+      });
+    } finally {
+      // 3. Clean up uploaded files
+      for (const file of files) {
+        try {
+          await fs.promises.unlink(file.path);
+          logger.info(`Successfully deleted temporary file: ${file.path}`);
+        } catch (cleanupError) {
+          logger.error(`Failed to delete temporary file: ${file.path}`, { error: cleanupError });
+        }
+      }
+    }
+
+  } catch (error) {
+    logger.error(`POST /boeken - Error processing submission: ${error.message}`, { error });
+    if (error instanceof multer.MulterError) {
+      return res.status(400).json({ success: false, message: `File upload error: ${error.message}` });
+    }
+    res.status(500).json({
+      success: false,
+      message: "Er is een onverwachte fout opgetreden bij het verwerken van uw aanvraag. Probeer het later opnieuw.",
+    });
+  }
 });
 
 // GET route for the thank-you page

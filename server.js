@@ -188,6 +188,9 @@ const handlebars = exphbs.create({
       }
       return arr;
     },
+    eq: function (a, b) {
+      return a === b;
+    },
   },
 });
 
