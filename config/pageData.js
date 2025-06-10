@@ -1631,7 +1631,10 @@ const pageData = {
           title: 'Gaten Laten Boren',
           description: 'Hulp nodig met boren in een harde muur of plafond?'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'klemmend-raam-laten-maken': {
       pageTitle: "Klemmend Raam Laten Maken in Den Helder | Soepel & Tochtvrij",
@@ -1684,7 +1687,10 @@ const pageData = {
           title: 'Tochtstrips Laten Plaatsen',
           description: 'Bespaar energie en verhoog uw comfort met tochtstrips.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'opdekdeur-laten-afhangen': {
       pageTitle: "Opdekdeur Laten Afhangen in Den Helder | Perfect Passend",
@@ -1737,7 +1743,10 @@ const pageData = {
           title: 'Deur Laten Inkorten',
           description: 'Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'koof-laten-maken': {
       pageTitle: "Koof Laten Maken in Den Helder | Leidingen & Spots Wegwerken",
@@ -1790,7 +1799,10 @@ const pageData = {
           title: 'Lamp Laten Ophangen',
           description: 'Veilige en vakkundige montage van uw nieuwe lamp.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'dakraam-laten-plaatsen': {
       pageTitle: "Dakraam Laten Plaatsen in Den Helder | Meer Licht op Zolder",
@@ -1843,7 +1855,10 @@ const pageData = {
           title: 'Inmeetservice',
           description: 'Voorkom meetfouten en bestel met zekerheid.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'stompe-deur-laten-afhangen': {
       pageTitle: "Stompe Deur Laten Afhangen in Den Helder | Vakkundig & Precies",
@@ -1896,7 +1911,10 @@ const pageData = {
           title: 'Deurkozijn Laten Plaatsen',
           description: 'De perfecte basis voor uw nieuwe binnendeur.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     }
   },
 };
