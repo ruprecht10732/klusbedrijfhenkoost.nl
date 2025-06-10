@@ -10,7 +10,7 @@ const Handlebars = require("handlebars"); // Already here, ensure used for templ
 const { sendTransactionalEmail } = require("./services/emailService");
 const multer = require("multer");
 
-const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generateBreadcrumbSchema, generateServiceSchema, generateOrganizationSchema, generateJsonLdScript } = require('./utils/seoUtils');
+const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generateBreadcrumbSchema, generateServiceSchema, generateOrganizationSchema, generateJsonLdScript, generateArticleSchema } = require('./utils/seoUtils');
 const pageDataConfig = require('./config/pageData');
 const { escapeHTML } = require('./utils/sanitizeUtils');
 // Load and compile email templates at startup
@@ -696,17 +696,19 @@ app.get('/klus/:slug', (req, res) => {
   // 3. Generate all individual schemas
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
   const faqSchema = serviceData.faq ? generateFaqSchema(serviceData.faq) : null;
+
   const serviceSchema = generateServiceSchema({
     serviceType: serviceData.serviceName,
     description: serviceData.metaDescription,
     price: serviceData.price,
     pageUrl: serviceData.canonicalPath,
-    image: serviceData.image, // Pass the image object
+    image: serviceData.image,
   });
 
-  // 4. Combine all schemas into a graph for the JSON-LD script
-  // .filter(Boolean) safely removes any null schemas (e.g., if a page has no FAQs)
-  const allSchemas = [breadcrumbSchema, serviceSchema, faqSchema].filter(Boolean);
+  const articleSchema = serviceData.mainContent ? generateArticleSchema(serviceData) : null;
+
+  // 4. Combine all schemas into a graph
+  const allSchemas = [breadcrumbSchema, serviceSchema, faqSchema, articleSchema].filter(Boolean);
   seoData.jsonLdSchema = generateJsonLdScript(allSchemas);
 
   // 5. Prepare the final data object for the view
