@@ -402,88 +402,267 @@ app.get("/diensten", (req, res) => {
 });
 // Dynamic route for all service pages
 app.get('/deuren-en-puien-op-maat', (req, res) => {
-  const seoData = generateBaseSeoData({
-    pageTitle: 'Houten Deuren & Schuifpuien op Maat | Klusbedrijf Henk Oost',
-    metaDescription: 'Op zoek naar houten deuren of een schuifpui op maat in de regio Den Helder? Klusbedrijf Henk Oost levert vakmanschap voor een duurzaam en stijlvol resultaat.',
-    canonicalPath: '/deuren-en-puien-op-maat'
-  }, req);
-  res.render('diensten/deuren-en-puien-op-maat', seoData);
+  const pageConfig = pageDataConfig.deurenEnPuienOpMaat;
+  const faqDataModule = require('./config/faqData');
+  const pageFaqs = faqDataModule.deurenPuien || [];
+
+  const seoData = generateBaseSeoData(pageConfig, req);
+
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: pageConfig.serviceName },
+  ];
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const faqSchema = generateFaqSchema(pageFaqs);
+  const serviceSchema = generateServiceSchema({
+    serviceType: pageConfig.serviceName,
+    description: pageConfig.serviceDescription,
+    pageUrl: pageConfig.canonicalPath,
+    image: pageConfig.ogImage ? { path: pageConfig.ogImage } : null,
+  });
+
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
+
+  const viewData = {
+    ...seoData,
+    breadcrumbs: breadcrumbsData,
+    faqs: pageFaqs,
+  };
+
+  res.render('diensten/deuren-en-puien-op-maat', viewData);
 });
 
 app.get('/interieur-montage-en-afwerking', (req, res) => {
-  const seoData = generateBaseSeoData({
-    pageTitle: 'Interieur Montage & Timmerwerk | Klusbedrijf Henk Oost',
-    metaDescription: 'Van inbouwkasten tot complete wandbetimmering. Henk Oost verzorgt professionele interieur montage en timmerwerk op maat in de Kop van Noord-Holland.',
-    canonicalPath: '/interieur-montage-en-afwerking'
-  }, req);
-  res.render('diensten/interieur-montage-en-afwerking', seoData);
+  const pageConfig = pageDataConfig.interieurMontageEnAfwerking;
+  const faqDataModule = require('./config/faqData');
+  const pageFaqs = faqDataModule.interieurMontage || [];
+
+  const seoData = generateBaseSeoData(pageConfig, req);
+
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: pageConfig.serviceName },
+  ];
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const faqSchema = generateFaqSchema(pageFaqs);
+  const serviceSchema = generateServiceSchema({
+    serviceType: pageConfig.serviceName,
+    description: pageConfig.serviceDescription,
+    pageUrl: pageConfig.canonicalPath,
+    image: pageConfig.ogImage ? { path: pageConfig.ogImage } : null,
+  });
+
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
+
+  const viewData = {
+    ...seoData,
+    breadcrumbs: breadcrumbsData,
+    faqs: pageFaqs,
+  };
+
+  res.render('diensten/interieur-montage-en-afwerking', viewData);
 });
 
 app.get('/houten-kozijnen-plaatsen-renoveren', (req, res) => {
   const pageConfig = pageDataConfig.houtenKozijnenPlaatsenRenoveren;
-  const seoData = generateBaseSeoData({
-    pageTitle: pageConfig.pageTitle,
-    metaDescription: pageConfig.metaDescription,
-    canonicalPath: pageConfig.canonicalPath
-  }, req);
-  res.render('diensten/houten-kozijnen-plaatsen-renoveren', seoData);
+  const faqDataModule = require('./config/faqData');
+  const pageFaqs = faqDataModule.houtenKozijnen || [];
+
+  const seoData = generateBaseSeoData(pageConfig, req);
+
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: pageConfig.serviceName },
+  ];
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const faqSchema = generateFaqSchema(pageFaqs);
+  const serviceSchema = generateServiceSchema({
+    serviceType: pageConfig.serviceName,
+    description: pageConfig.serviceDescription,
+    pageUrl: pageConfig.canonicalPath,
+    image: pageConfig.ogImage ? { path: pageConfig.ogImage } : null,
+  });
+
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
+
+  const viewData = {
+    ...seoData,
+    breadcrumbs: breadcrumbsData,
+    faqs: pageFaqs,
+  };
+
+  res.render('diensten/houten-kozijnen-plaatsen-renoveren', viewData);
 });
 
 app.get('/diensten/kunststof-kozijnen-den-helder', (req, res) => {
-  const seoData = generateBaseSeoData({
-    pageTitle: 'Kunststof Kozijnen Den Helder | Klusbedrijf Henk Oost',
-    metaDescription: 'Kies voor duurzame en onderhoudsarme kunststof kozijnen in Den Helder. Klusbedrijf Henk Oost adviseert en plaatst vakkundig. Vraag nu een offerte aan.',
-    canonicalPath: '/kunststof-kozijnen-den-helder'
-  }, req);
-  res.render('diensten/kunststof-kozijnen-den-helder', seoData);
+  const pageConfig = pageDataConfig.kunststofKozijnenDenHelder;
+  const faqDataModule = require('./config/faqData');
+  const pageFaqs = faqDataModule.kunststofKozijnen || [];
+
+  const seoData = generateBaseSeoData(pageConfig, req);
+
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: pageConfig.serviceName },
+  ];
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const faqSchema = generateFaqSchema(pageFaqs);
+  const serviceSchema = generateServiceSchema({
+    serviceType: pageConfig.serviceName,
+    description: pageConfig.serviceDescription,
+    pageUrl: pageConfig.canonicalPath,
+    image: pageConfig.ogImage ? { path: pageConfig.ogImage } : null,
+  });
+
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
+
+  const viewData = {
+    ...seoData,
+    breadcrumbs: breadcrumbsData,
+    faqs: pageFaqs,
+  };
+
+  res.render('diensten/kunststof-kozijnen-den-helder', viewData);
 });
 
 app.get('/maatwerk-timmerwerk-den-helder', (req, res) => {
-  const seoData = generateBaseSeoData({
-    pageTitle: 'Maatwerk Timmerwerk | Klusbedrijf Henk Oost',
-    metaDescription: 'Voor al uw maatwerk timmerwerk in en rond het huis. Van meubels tot complete aanbouwen, Henk Oost levert vakwerk op maat in Noord-Holland.',
-    canonicalPath: '/maatwerk-timmerwerk-den-helder'
-  }, req);
-  res.render('diensten/maatwerk-timmerwerk-den-helder', seoData);
+  const pageConfig = pageDataConfig.maatwerkTimmerwerkDenHelder;
+  const faqDataModule = require('./config/faqData');
+  const pageFaqs = faqDataModule.maatwerkTimmerwerk || [];
+
+  const seoData = generateBaseSeoData(pageConfig, req);
+
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: pageConfig.serviceName },
+  ];
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const faqSchema = generateFaqSchema(pageFaqs);
+  const serviceSchema = generateServiceSchema({
+    serviceType: pageConfig.serviceName,
+    description: pageConfig.serviceDescription,
+    pageUrl: pageConfig.canonicalPath,
+    image: pageConfig.ogImage ? { path: pageConfig.ogImage } : null,
+  });
+
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
+
+  const viewData = {
+    ...seoData,
+    breadcrumbs: breadcrumbsData,
+    faqs: pageFaqs,
+  };
+
+  res.render('diensten/maatwerk-timmerwerk-den-helder', viewData);
 });
 
 app.get('/onderhoud-en-reparatie-houtwerk', (req, res) => {
-  const seoData = generateBaseSeoData({
-    pageTitle: 'Onderhoud & Reparatie Timmerwerk | Klusbedrijf Henk Oost',
-    metaDescription: 'Houtrot reparatie, onderhoud van kozijnen of andere reparaties? Klusbedrijf Henk Oost zorgt voor een duurzaam herstel van uw timmerwerk.',
-    canonicalPath: '/onderhoud-en-reparatie-houtwerk'
-  }, req);
-  res.render('diensten/onderhoud-en-reparatie-houtwerk', seoData);
+  const pageConfig = pageDataConfig.onderhoudEnReparatieHoutwerk;
+  const faqDataModule = require('./config/faqData');
+  const pageFaqs = faqDataModule.onderhoudReparatie || [];
+
+  const seoData = generateBaseSeoData(pageConfig, req);
+
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: pageConfig.serviceName },
+  ];
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const faqSchema = generateFaqSchema(pageFaqs);
+  const serviceSchema = generateServiceSchema({
+    serviceType: pageConfig.serviceName,
+    description: pageConfig.serviceDescription,
+    pageUrl: pageConfig.canonicalPath,
+    image: pageConfig.ogImage ? { path: pageConfig.ogImage } : null,
+  });
+
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
+
+  const viewData = {
+    ...seoData,
+    breadcrumbs: breadcrumbsData,
+    faqs: pageFaqs,
+  };
+
+  res.render('diensten/onderhoud-en-reparatie-houtwerk', viewData);
 });
 
 app.get('/tuin-houtwerk-op-maat', (req, res) => {
-  const seoData = generateBaseSeoData({
-    pageTitle: 'Tuin & Buiten Houtwerk | Klusbedrijf Henk Oost',
-    metaDescription: 'Van schuttingen en vlonders tot overkappingen en tuinhuizen. Klusbedrijf Henk Oost realiseert uw droomtuin met duurzaam houtwerk.',
-    canonicalPath: '/tuin-houtwerk-op-maat'
-  }, req);
-  res.render('diensten/tuin-houtwerk-op-maat', seoData);
+  const pageConfig = pageDataConfig.tuinHoutwerkOpMaat;
+  const faqDataModule = require('./config/faqData');
+  const pageFaqs = faqDataModule.tuinBuitenHoutwerk || [];
+
+  const seoData = generateBaseSeoData(pageConfig, req);
+
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: pageConfig.serviceName },
+  ];
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const faqSchema = generateFaqSchema(pageFaqs);
+  const serviceSchema = generateServiceSchema({
+    serviceType: pageConfig.serviceName,
+    description: pageConfig.serviceDescription,
+    pageUrl: pageConfig.canonicalPath,
+    image: pageConfig.ogImage ? { path: pageConfig.ogImage } : null,
+  });
+
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
+
+  const viewData = {
+    ...seoData,
+    breadcrumbs: breadcrumbsData,
+    faqs: pageFaqs,
+  };
+
+  res.render('diensten/tuin-houtwerk-op-maat', viewData);
 });
 
 app.get('/diensten/woningaanpassingen-den-helder', (req, res) => {
   const pageConfig = pageDataConfig.woningaanpassingenDenHelder;
   const faqDataModule = require('./config/faqData');
-  const woningaanpassingenFaqs = faqDataModule.woningaanpassingen || [];
+  const pageFaqs = faqDataModule.woningaanpassingen || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Diensten", url: "/diensten" },
+    { label: pageConfig.serviceName },
+  ];
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+  const faqSchema = generateFaqSchema(pageFaqs);
   const serviceSchema = generateServiceSchema({
-    serviceType: "Woningaanpassingen voor ouderen en minder validen",
+    serviceType: pageConfig.serviceName,
     description: pageConfig.serviceDescription,
     pageUrl: pageConfig.canonicalPath,
+    image: pageConfig.ogImage ? { path: pageConfig.ogImage } : null,
   });
 
-  const faqSchema = generateFaqSchema(woningaanpassingenFaqs);
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
 
-  seoData.jsonLdSchema = generateJsonLdScript([serviceSchema, faqSchema]);
-  seoData.faqs = woningaanpassingenFaqs;
+  const viewData = {
+    ...seoData,
+    breadcrumbs: breadcrumbsData,
+    faqs: pageFaqs,
+  };
 
-  res.render('diensten/woningaanpassingen-den-helder', seoData);
+  res.render('diensten/woningaanpassingen-den-helder', viewData);
 });
 // Dynamic route for "klus" service pages
 app.get('/klus/:slug', (req, res) => {

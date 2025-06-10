@@ -1,7 +1,7 @@
 <div class="w-full lg:w-1/2">
     <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Veelgestelde Vragen</h2>
     <div class="space-y-4">
-        {{!-- FAQ Item 1 --}}
+        {{#each faqs}}
         <div
             class="group bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden">
             <div class="collapse collapse-plus">
@@ -12,102 +12,19 @@
                         <div
                             class="w-2 h-8 bg-gradient-to-b from-[#F87516] to-orange-500 rounded-full opacity-0 peer-checked:opacity-100 transition-all duration-300">
                         </div>
-                        <span>Wat kan ik met een onhandige hoek in huis?</span>
+                        <span>{{question}}</span>
                     </div>
                 </div>
                 <div
                     class="collapse-content bg-gradient-to-r from-orange-50 to-white peer-checked:border-t peer-checked:border-orange-100">
                     <div class="py-6 px-6">
                         <p class="text-base text-gray-600 leading-relaxed">
-                            Hier maakt maatwerk het verschil. Ik kan een perfect passende inbouwkast, boekenplank of
-                            knus zitje creëren dat de ruimte functioneel maakt. We meten alles nauwkeurig op en
-                            bespreken de beste manier om de ruimte om te toveren tot een waardevol onderdeel van uw
-                            interieur.
+                            {{{answer}}}
                         </p>
                     </div>
                 </div>
             </div>
         </div>
-
-        {{!-- FAQ Item 2 --}}
-        <div
-            class="group bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden">
-            <div class="collapse collapse-plus">
-                <input type="checkbox" class="peer" />
-                <div
-                    class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gradient-to-r peer-checked:from-orange-50 peer-checked:to-white hover:bg-gray-50 transition-all duration-300 py-6">
-                    <div class="flex items-center gap-3">
-                        <div
-                            class="w-2 h-8 bg-gradient-to-b from-[#F87516] to-orange-500 rounded-full opacity-0 peer-checked:opacity-100 transition-all duration-300">
-                        </div>
-                        <span>Is een dakraam plaatsen een grote verbouwing?</span>
-                    </div>
-                </div>
-                <div
-                    class="collapse-content bg-gradient-to-r from-orange-50 to-white peer-checked:border-t peer-checked:border-orange-100">
-                    <div class="py-6 px-6">
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            Dat valt mee. Het plaatsen van een dakraam is een kleine ingreep met een groots effect. Ik
-                            zorg voor een vakkundige en waterdichte installatie met minimale overlast, meestal binnen
-                            een dag geklaard.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        {{!-- FAQ Item 3 --}}
-        <div
-            class="group bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden">
-            <div class="collapse collapse-plus">
-                <input type="checkbox" class="peer" />
-                <div
-                    class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gradient-to-r peer-checked:from-orange-50 peer-checked:to-white hover:bg-gray-50 transition-all duration-300 py-6">
-                    <div class="flex items-center gap-3">
-                        <div
-                            class="w-2 h-8 bg-gradient-to-b from-[#F87516] to-orange-500 rounded-full opacity-0 peer-checked:opacity-100 transition-all duration-300">
-                        </div>
-                        <span>Wat kost maatwerk timmerwerk?</span>
-                    </div>
-                </div>
-                <div
-                    class="collapse-content bg-gradient-to-r from-orange-50 to-white peer-checked:border-t peer-checked:border-orange-100">
-                    <div class="py-6 px-6">
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            De kosten zijn afhankelijk van het project, de materialen en de arbeidsuren. Na een
-                            persoonlijk gesprek en het inmeten van de situatie, ontvangt u van mij altijd een
-                            gedetailleerde en transparante offerte.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        {{!-- FAQ Item 4 --}}
-        <div
-            class="group bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden">
-            <div class="collapse collapse-plus">
-                <input type="checkbox" class="peer" />
-                <div
-                    class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gradient-to-r peer-checked:from-orange-50 peer-checked:to-white hover:bg-gray-50 transition-all duration-300 py-6">
-                    <div class="flex items-center gap-3">
-                        <div
-                            class="w-2 h-8 bg-gradient-to-b from-[#F87516] to-orange-500 rounded-full opacity-0 peer-checked:opacity-100 transition-all duration-300">
-                        </div>
-                        <span>Kan ik mijn eigen ideeën laten namaken?</span>
-                    </div>
-                </div>
-                <div
-                    class="collapse-content bg-gradient-to-r from-orange-50 to-white peer-checked:border-t peer-checked:border-orange-100">
-                    <div class="py-6 px-6">
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            Absoluut! Heeft u een foto, een schets of een duidelijk beeld van wat u wilt? Dan is dat ons
-                            startpunt. Ik denk met u mee over de technische haalbaarheid, materiaalkeuze en afwerking om
-                            samen tot een perfect eindresultaat te komen.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
+        {{/each}}
     </div>
 </div>

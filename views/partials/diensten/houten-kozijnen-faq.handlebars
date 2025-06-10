@@ -1,46 +1,17 @@
 <div class="w-full lg:w-1/2">
     <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Veelgestelde vragen over kozijnen</h2>
     <div class="space-y-2">
-        {{!-- FAQ Item 1 --}}
+        {{#each faqs}}
         <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
             <input type="checkbox" class="peer" />
-            <div class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Hoe lang gaan houten kozijnen mee?
+            <div
+                class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
+                {{question}}
             </div>
             <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">Met goed onderhoud (regelmatig schilderen) en het gebruik van kwalitatief hout kunnen houten kozijnen gemakkelijk 50 tot 75 jaar meegaan, soms zelfs langer.</p>
+                <p class="text-base text-gray-600 pt-2">{{{answer}}}</p>
             </div>
         </div>
-        {{!-- FAQ Item 2 --}}
-         <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
-            <input type="checkbox" class="peer" />
-            <div class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Welk onderhoud is nodig?
-            </div>
-            <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">Het belangrijkste onderhoud is het schilderwerk. Afhankelijk van de verfkwaliteit en de weersinvloeden is dit doorgaans elke 5 tot 10 jaar nodig. Regelmatig schoonmaken helpt ook de levensduur te verlengen.</p>
-            </div>
-        </div>
-         {{!-- FAQ Item 3 --}}
-         <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
-            <input type="checkbox" class="peer" />
-            <div class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Zijn houten kozijnen duurder dan kunststof?
-            </div>
-            <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">De initiële aanschaf van houten kozijnen kan iets hoger zijn dan kunststof, maar door de lange levensduur, repareerbaarheid en de waardeverhoging van uw woning, is het op de lange termijn vaak een zeer goede investering. De prijs is ook afhankelijk van de gekozen houtsoort.</p>
-            </div>
-        </div>
-         {{!-- FAQ Item 4 --}}
-          <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
-            <input type="checkbox" class="peer" />
-            <div class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Welke houtsoorten gebruiken jullie?
-            </div>
-            <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">Wij werken met diverse hoogwaardige houtsoorten, zoals Meranti, Mahonie, Eiken en het zeer duurzame Accoya®. De keuze hangt af van uw budget, gewenste uitstraling en specifieke eisen.</p>
-            </div>
-        </div>
-        {{!-- Add more relevant FAQs --}}
+        {{/each}}
     </div>
 </div>

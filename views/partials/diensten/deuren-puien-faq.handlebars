@@ -1,72 +1,19 @@
 <div class="w-full lg:w-1/2">
     <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Veelgestelde Vragen</h2>
     <div class="space-y-4">
-        <!-- FAQ Item 1 -->
+        {{#each faqs}}
         <div class="collapse collapse-plus bg-white border border-gray-200 rounded-lg shadow-sm">
-            <input type="radio" name="deuren-faq" checked="checked" />
+            <input type="radio" name="deuren-faq" {{#if @first}}checked="checked" {{/if}} />
             <div class="collapse-title text-lg font-semibold text-gray-900">
-                Wat kost een nieuwe deur of pui?
+                {{question}}
             </div>
             <div class="collapse-content bg-white">
                 <p class="text-base text-gray-700 pt-3 leading-relaxed">
-                    De prijs hangt af van materiaal, afmeting en glastype. Voor een exacte prijsopgave op maat kom ik
-                    graag bij u langs in de regio Den Helder voor een <a href="/contact"
-                        class="text-orange-500 hover:underline font-semibold">gratis adviesgesprek</a>.
+                    {{{answer}}}
                 </p>
             </div>
         </div>
-        <!-- FAQ Item 2 -->
-        <div class="collapse collapse-plus bg-white border border-gray-200 rounded-lg shadow-sm">
-            <input type="radio" name="deuren-faq" />
-            <div class="collapse-title text-lg font-semibold text-gray-900">
-                Beste materiaal voor een buitendeur?
-            </div>
-            <div class="collapse-content bg-white">
-                <p class="text-base text-gray-700 pt-3 leading-relaxed">
-                    Afhankelijk van uw wensen. Hout is klassiek, kunststof is onderhoudsarm en aluminium is modern. Ik
-                    adviseer u graag over de beste keuze voor uw situatie in Den Helder.
-                </p>
-            </div>
-        </div>
-        <!-- FAQ Item 3 -->
-        <div class="collapse collapse-plus bg-white border border-gray-200 rounded-lg shadow-sm">
-            <input type="radio" name="deuren-faq" />
-            <div class="collapse-title text-lg font-semibold text-gray-900">
-                Hoe veilig zijn de deuren?
-            </div>
-            <div class="collapse-content bg-white">
-                <p class="text-base text-gray-700 pt-3 leading-relaxed">
-                    Veiligheid is prioriteit. Alle deuren krijgen inbraakwerend hang- en sluitwerk (PKVW), inclusief
-                    meerpuntssluitingen en veiligheidscilinders.
-                </p>
-            </div>
-        </div>
-        <!-- FAQ Item 4 -->
-        <div class="collapse collapse-plus bg-white border border-gray-200 rounded-lg shadow-sm">
-            <input type="radio" name="deuren-faq" />
-            <div class="collapse-title text-lg font-semibold text-gray-900">
-                Hoe lang duurt de installatie?
-            </div>
-            <div class="collapse-content bg-white">
-                <p class="text-base text-gray-700 pt-3 leading-relaxed">
-                    Een voordeur vervangen duurt meestal minder dan een dag, een schuifpui één tot twee dagen. Ik werk
-                    efficiënt en netjes.
-                </p>
-            </div>
-        </div>
-        <!-- FAQ Item 5 -->
-        <div class="collapse collapse-plus bg-white border border-gray-200 rounded-lg shadow-sm">
-            <input type="radio" name="deuren-faq" />
-            <div class="collapse-title text-lg font-semibold text-gray-900">
-                Krijg ik garantie?
-            </div>
-            <div class="collapse-content bg-white">
-                <p class="text-base text-gray-700 pt-3 leading-relaxed">
-                    Jazeker. U krijgt 10 jaar garantie op de montage en profiteert van de fabrieksgaranties op
-                    materialen.
-                </p>
-            </div>
-        </div>
+        {{/each}}
     </div>
     <div class="mt-8 pt-6 border-t border-gray-200">
         <p class="text-base text-gray-700">

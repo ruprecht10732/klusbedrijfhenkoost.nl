@@ -1,7 +1,7 @@
 <div class="w-full lg:w-1/2">
     <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Veelgestelde Vragen</h2>
     <div class="space-y-4">
-        {{!-- FAQ Item 1 --}}
+        {{#each faqs}}
         <div
             class="group bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden">
             <div class="collapse collapse-plus">
@@ -12,100 +12,19 @@
                         <div
                             class="w-2 h-8 bg-gradient-to-b from-[#F87516] to-orange-500 rounded-full opacity-0 peer-checked:opacity-100 transition-all duration-300">
                         </div>
-                        <span>Mijn tuin heeft weinig privacy, wat nu?</span>
+                        <span>{{question}}</span>
                     </div>
                 </div>
                 <div
                     class="collapse-content bg-gradient-to-r from-orange-50 to-white peer-checked:border-t peer-checked:border-orange-100">
                     <div class="py-6 px-6">
                         <p class="text-base text-gray-600 leading-relaxed">
-                            Een op maat gemaakte houten schutting is de meest effectieve manier om direct privacy te
-                            creëren. We kunnen de hoogte, stijl en houtsoort perfect afstemmen op uw wensen en omgeving.
-                            Ik zorg voor een solide en stormvaste constructie, zodat u jarenlang ongestoord van uw tuin
-                            kunt genieten.
+                            {{{answer}}}
                         </p>
                     </div>
                 </div>
             </div>
         </div>
-
-        {{!-- FAQ Item 2 --}}
-        <div
-            class="group bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden">
-            <div class="collapse collapse-plus">
-                <input type="checkbox" class="peer" />
-                <div
-                    class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gradient-to-r peer-checked:from-orange-50 peer-checked:to-white hover:bg-gray-50 transition-all duration-300 py-6">
-                    <div class="flex items-center gap-3">
-                        <div
-                            class="w-2 h-8 bg-gradient-to-b from-[#F87516] to-orange-500 rounded-full opacity-0 peer-checked:opacity-100 transition-all duration-300">
-                        </div>
-                        <span>Beste hout voor een schutting of vlonder?</span>
-                    </div>
-                </div>
-                <div
-                    class="collapse-content bg-gradient-to-r from-orange-50 to-white peer-checked:border-t peer-checked:border-orange-100">
-                    <div class="py-6 px-6">
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            De keuze van het juiste hout is cruciaal. Ik werk met duurzame en weerbestendige houtsoorten
-                            zoals Douglas, Lariks of geïmpregneerd Vuren, die goed bestand zijn tegen vocht en wind. Ik
-                            adviseer u graag over de beste houtsoort voor uw wensen en budget.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        {{!-- FAQ Item 3 --}}
-        <div
-            class="group bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden">
-            <div class="collapse collapse-plus">
-                <input type="checkbox" class="peer" />
-                <div
-                    class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gradient-to-r peer-checked:from-orange-50 peer-checked:to-white hover:bg-gray-50 transition-all duration-300 py-6">
-                    <div class="flex items-center gap-3">
-                        <div
-                            class="w-2 h-8 bg-gradient-to-b from-[#F87516] to-orange-500 rounded-full opacity-0 peer-checked:opacity-100 transition-all duration-300">
-                        </div>
-                        <span>Overkapping in een niet-standaard tuin?</span>
-                    </div>
-                </div>
-                <div
-                    class="collapse-content bg-gradient-to-r from-orange-50 to-white peer-checked:border-t peer-checked:border-orange-100">
-                    <div class="py-6 px-6">
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            Juist dan is maatwerk de perfecte oplossing. Ik ontwerp en bouw een overkapping die precies
-                            is afgestemd op de afmetingen en vormen van uw tuin, zodat de ruimte optimaal wordt benut.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        {{!-- FAQ Item 4 --}}
-        <div
-            class="group bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden">
-            <div class="collapse collapse-plus">
-                <input type="checkbox" class="peer" />
-                <div
-                    class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gradient-to-r peer-checked:from-orange-50 peer-checked:to-white hover:bg-gray-50 transition-all duration-300 py-6">
-                    <div class="flex items-center gap-3">
-                        <div
-                            class="w-2 h-8 bg-gradient-to-b from-[#F87516] to-orange-500 rounded-full opacity-0 peer-checked:opacity-100 transition-all duration-300">
-                        </div>
-                        <span>Vergunning nodig voor een tuinhuis?</span>
-                    </div>
-                </div>
-                <div
-                    class="collapse-content bg-gradient-to-r from-orange-50 to-white peer-checked:border-t peer-checked:border-orange-100">
-                    <div class="py-6 px-6">
-                        <p class="text-base text-gray-600 leading-relaxed">
-                            Dat hangt af van de grootte en locatie. Voor veel tuinhuizen en schuren is geen vergunning
-                            nodig, mits ze aan bepaalde voorwaarden voldoen. Ik ben op de hoogte van de lokale
-                            regelgeving en kan u hierover vrijblijvend adviseren.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
+        {{/each}}
     </div>
 </div>

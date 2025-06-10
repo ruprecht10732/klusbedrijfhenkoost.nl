@@ -1,84 +1,17 @@
 <div class="w-full lg:w-1/2">
     <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-900">Veelgestelde Vragen</h2>
     <div class="space-y-2">
-        {{!-- FAQ Item 1 --}}
+        {{#each faqs}}
         <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
             <input type="checkbox" class="peer" />
             <div
                 class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Wat kost een inbouwkast op maat?
+                {{question}}
             </div>
             <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">De kosten hangen af van afmetingen, materiaal, indeling en
-                    afwerking. Voor een nauwkeurige prijs kom ik graag vrijblijvend langs in de regio Den Helder om uw
-                    wensen te bespreken en de ruimte op te meten voor een gedetailleerde offerte.</p>
+                <p class="text-base text-gray-600 pt-2">{{{answer}}}</p>
             </div>
         </div>
-        {{!-- FAQ Item 2 --}}
-        <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
-            <input type="checkbox" class="peer" />
-            <div
-                class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Hoe lang duurt het maken en plaatsen?
-            </div>
-            <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">Het proces duurt gemiddeld enkele weken, afhankelijk van de
-                    complexiteit en levertijd van materialen. De montage zelf duurt meestal 1 tot 3 dagen, waarbij ik
-                    streef naar minimale overlast.</p>
-            </div>
-        </div>
-        {{!-- FAQ Item 3 --}}
-        <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
-            <input type="checkbox" class="peer" />
-            <div
-                class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Werkt u ook buiten Den Helder?
-            </div>
-            <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">Mijn werkgebied omvat de Kop van Noord-Holland, inclusief Den
-                    Helder, Julianadorp en Schagen. Neem contact op voor de mogelijkheden in uw woonplaats.</p>
-            </div>
-        </div>
-        {{!-- FAQ Item 4 --}}
-        <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
-            <input type="checkbox" class="peer" />
-            <div
-                class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Doet u ook kleinere klussen?
-            </div>
-            <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">Jazeker. Naast maatwerkprojecten voer ik ook kleinere
-                    montagewerkzaamheden uit, zoals het ophangen van gordijnrails, monteren van binnenzonwering,
-                    plaatsen van vensterbanken of afhangen van een deur.</p>
-            </div>
-        </div>
-        {{!-- FAQ Item 5 --}}
-        <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
-            <input type="checkbox" class="peer" />
-            <div
-                class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Welke materialen gebruikt u voor maatwerk?
-            </div>
-            <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">Ik werk met een breed scala aan hoogwaardige materialen,
-                    afgestemd
-                    op uw wensen en budget. Veelgebruikte materialen voor inbouwkasten en meubels zijn vochtwerend MDF,
-                    berken multiplex en diverse soorten massief hout. Ik adviseer u graag over de voor- en nadelen van
-                    elk
-                    materiaal voor uw specifieke project.</p>
-            </div>
-        </div>
-        {{!-- FAQ Item 6 --}}
-        <div class="collapse collapse-plus bg-white border border-base-300 rounded-lg shadow-sm">
-            <input type="checkbox" class="peer" />
-            <div
-                class="collapse-title text-lg font-semibold text-gray-900 peer-checked:text-[#F87516] peer-checked:bg-gray-50">
-                Krijg ik garantie op het maatwerk?
-            </div>
-            <div class="collapse-content bg-white peer-checked:bg-gray-50">
-                <p class="text-base text-gray-600 pt-2">Absoluut. U krijgt standaard garantie op de constructie en
-                    montage van al het maatwerk. Mocht er iets niet in orde zijn, dan los ik dat voor u op.</p>
-            </div>
-        </div>
+        {{/each}}
     </div>
 </div>
