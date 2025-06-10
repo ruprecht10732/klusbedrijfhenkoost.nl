@@ -37,7 +37,7 @@ Notes:
 ------
 - Some files may have been excluded based on .gitignore rules and Repomix's configuration
 - Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
-- Only files matching these patterns are included: views, utils, uploads, src, services, scripts, public, config, server.js
+- Only files matching these patterns are included: config, public, scripts, services, src, uploads, utils, views, server.js
 - Files matching patterns in .gitignore are excluded
 - Files matching default ignore patterns are excluded
 - Files are sorted by Git change count (files with more changes are at the bottom)
@@ -317,177 +317,6 @@ File: views/werkgebied.handlebars
 
 {{!-- Main Content Section Partial --}}
 {{> werkgebied/main-content }}
-
-================
-File: public/js/booking-form.js
-================
-document.addEventListener('DOMContentLoaded', function () {
-    const bookingForm = document.getElementById('bookingForm');
-    if (!bookingForm) {
-        return;
-    }
-
-    const steps = Array.from(bookingForm.querySelectorAll('[data-step]'));
-    const nextButtons = bookingForm.querySelectorAll('.next-step');
-    const prevButtons = bookingForm.querySelectorAll('.prev-step');
-    const confirmBookingButton = document.getElementById('confirmBooking');
-    const termsCheckbox = document.getElementById('terms');
-
-    let currentStep = 0;
-
-    const showStep = (stepIndex) => {
-        steps.forEach((step, index) => {
-            step.classList.toggle('hidden', index !== stepIndex);
-        });
-        currentStep = stepIndex;
-    };
-
-    const validateStep = (stepIndex) => {
-        const currentStepElement = steps[stepIndex];
-        const inputs = currentStepElement.querySelectorAll('input[required], textarea[required], select[required]');
-        let isValid = true;
-
-        inputs.forEach(input => {
-            if (!input.value.trim()) {
-                isValid = false;
-                // Basic feedback, can be improved
-                input.classList.add('border-red-500');
-            } else {
-                input.classList.remove('border-red-500');
-            }
-        });
-
-        return isValid;
-    };
-
-    nextButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            if (validateStep(currentStep)) {
-                if (currentStep < steps.length - 1) {
-                    showStep(currentStep + 1);
-                }
-            }
-        });
-    });
-
-    prevButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            if (currentStep > 0) {
-                showStep(currentStep - 1);
-            }
-        });
-    });
-
-    if (termsCheckbox && confirmBookingButton) {
-        termsCheckbox.addEventListener('change', () => {
-            confirmBookingButton.disabled = !termsCheckbox.checked;
-        });
-    }
-
-    bookingForm.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        if (!termsCheckbox.checked) {
-            alert('U moet akkoord gaan met de algemene voorwaarden.');
-            return;
-        }
-
-        const submitButton = confirmBookingButton;
-        const originalButtonText = submitButton.innerHTML;
-        submitButton.disabled = true;
-        submitButton.innerHTML = '<span class="spinner"></span> Verzenden...';
-
-        const formData = new FormData(bookingForm);
-        let formMessages = document.getElementById('form-messages');
-        if (!formMessages) {
-            formMessages = document.createElement('div');
-            formMessages.id = 'form-messages';
-            bookingForm.appendChild(formMessages);
-        }
-        formMessages.innerHTML = '';
-
-
-        try {
-            const response = await fetch('/boeken', {
-                method: 'POST',
-                body: formData,
-                headers: {
-                    'Accept': 'application/json',
-                },
-            });
-
-            const result = await response.json();
-
-            if (response.ok) {
-                formMessages.innerHTML = `<div class="p-4 mb-4 text-sm text-green-700 bg-green-100 rounded-lg" role="alert">${result.message}</div>`;
-                bookingForm.reset();
-                showStep(0); // Go back to the first step
-            } else {
-                let errorHtml = '<div class="p-4 mb-4 text-sm text-red-700 bg-red-100 rounded-lg" role="alert">';
-                if (result.errors) {
-                    errorHtml += '<ul>';
-                    for (const key in result.errors) {
-                        errorHtml += `<li>${result.errors[key]}</li>`;
-                    }
-                    errorHtml += '</ul>';
-                } else {
-                    errorHtml += result.message || 'Er is een onbekende fout opgetreden.';
-                }
-                errorHtml += '</div>';
-                formMessages.innerHTML = errorHtml;
-            }
-        } catch (error) {
-            formMessages.innerHTML = `<div class="p-4 mb-4 text-sm text-red-700 bg-red-100 rounded-lg" role="alert">Er is een netwerkfout opgetreden. Probeer het later opnieuw.</div>`;
-        } finally {
-            submitButton.disabled = false;
-            submitButton.innerHTML = originalButtonText;
-            if (termsCheckbox) {
-                submitButton.disabled = !termsCheckbox.checked;
-            }
-        }
-    });
-
-    // Initialize date picker - using native for simplicity
-    const dateInput = document.getElementById('date');
-    if (dateInput) {
-        // You can add a library like flatpickr here if needed
-    }
-
-    // Initial setup
-    showStep(0);
-    if (confirmBookingButton) {
-        confirmBookingButton.disabled = true;
-    }
-});
-const bookingModal = document.getElementById('bookingModal');
-const openBookingModalBtn = document.getElementById('openBookingModalBtn');
-const closeBookingModalBtn = document.getElementById('closeBookingModalBtn');
-
-if (openBookingModalBtn && bookingModal) {
-    openBookingModalBtn.addEventListener('click', () => {
-        const serviceName = openBookingModalBtn.dataset.serviceName;
-        const servicePrice = openBookingModalBtn.dataset.servicePrice;
-        const servicePriceDescription = openBookingModalBtn.dataset.servicePriceDescription;
-
-        document.getElementById('serviceName').value = serviceName;
-        document.getElementById('servicePrice').value = servicePrice;
-        document.getElementById('servicePriceDescription').value = servicePriceDescription;
-
-        bookingModal.classList.remove('hidden');
-    });
-}
-
-if (closeBookingModalBtn && bookingModal) {
-    closeBookingModalBtn.addEventListener('click', () => {
-        bookingModal.classList.add('hidden');
-    });
-}
-
-// Close modal if user clicks outside of it
-window.addEventListener('click', (event) => {
-    if (event.target === bookingModal) {
-        bookingModal.classList.add('hidden');
-    }
-});
 
 ================
 File: public/js/validator.js
@@ -1452,152 +1281,6 @@ File: views/over-mij.handlebars
 {{!-- CTA is now included in the main layout --}}
 
 ================
-File: views/partials/booking/form.handlebars
-================
-<div class="container mx-auto p-4">
-    <ul class="steps w-full mb-8">
-        <li class="step step-primary">Afspraaklocatie</li>
-        <li class="step">Datum & Tijd</li>
-        <li class="step">Details & Foto's</li>
-        <li class="step">Bevestiging</li>
-    </ul>
-
-    <form id="booking-form" class="space-y-8">
-
-        <input type="hidden" id="serviceName" name="serviceName" value="">
-        <input type="hidden" id="servicePrice" name="servicePrice" value="">
-        <input type="hidden" id="servicePriceDescription" name="servicePriceDescription" value="">
-
-        <div id="step-1" class="form-step">
-            <h2 class="text-2xl font-bold mb-4">Stap 1: Afspraaklocatie</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="form-control">
-                    <label class="label" for="street">
-                        <span class="label-text">Straatnaam</span>
-                    </label>
-                    <input type="text" id="street" name="street" placeholder="Straatnaam"
-                        class="input input-bordered w-full" required>
-                </div>
-                <div class="form-control">
-                    <label class="label" for="house-number">
-                        <span class="label-text">Huisnummer</span>
-                    </label>
-                    <input type="text" id="house-number" name="houseNumber" placeholder="Huisnummer"
-                        class="input input-bordered w-full" required>
-                </div>
-                <div class="form-control">
-                    <label class="label" for="postal-code">
-                        <span class="label-text">Postcode</span>
-                    </label>
-                    <input type="text" id="postal-code" name="postalCode" placeholder="Postcode"
-                        class="input input-bordered w-full" required>
-                </div>
-                <div class="form-control">
-                    <label class="label" for="city">
-                        <span class="label-text">Woonplaats</span>
-                    </label>
-                    <input type="text" id="city" name="city" placeholder="Woonplaats"
-                        class="input input-bordered w-full" required>
-                </div>
-            </div>
-        </div>
-
-
-        <div id="step-2" class="form-step hidden">
-            <h2 class="text-2xl font-bold mb-4">Stap 2: Datum & Tijd</h2>
-            <div class="form-control">
-                <label class="label" for="date-picker">
-                    <span class="label-text">Kies een datum</span>
-                </label>
-
-                <div id="date-picker-placeholder"
-                    class="input input-bordered w-full h-24 flex items-center justify-center">
-                    <p class="text-gray-500">Date picker component will be here</p>
-                </div>
-            </div>
-            <div class="form-control mt-4">
-                <span class="label-text">Kies een tijdslot</span>
-                <div class="flex space-x-2 mt-2">
-                    <button type="button" class="btn btn-outline w-1/3">Ochtend (08:00-12:00)</button>
-                    <button type="button" class="btn btn-outline w-1/3">Middag (12:00-16:00)</button>
-                    <button type="button" class="btn btn-outline w-1/3">Avond (16:00-20:00)</button>
-                </div>
-            </div>
-        </div>
-
-
-        <div id="step-3" class="form-step hidden">
-            <h2 class="text-2xl font-bold mb-4">Stap 3: Details & Foto's</h2>
-            <div class="form-control">
-                <label class="label" for="details">
-                    <span class="label-text">Aanvullende details</span>
-                </label>
-                <textarea id="details" name="details" class="textarea textarea-bordered h-24"
-                    placeholder="Beschrijf hier de klus of uw wensen..."></textarea>
-            </div>
-            <div class="form-control mt-4">
-                <label class="label" for="photos">
-                    <span class="label-text">Foto's uploaden (optioneel)</span>
-                </label>
-                <input type="file" id="photos" name="photos" class="file-input file-input-bordered w-full" multiple>
-            </div>
-        </div>
-
-
-        <div id="step-4" class="form-step hidden">
-            <h2 class="text-2xl font-bold mb-4">Stap 4: Uw Gegevens & Bevestiging</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="form-control">
-                    <label class="label" for="name">
-                        <span class="label-text">Naam</span>
-                    </label>
-                    <input type="text" id="name" name="name" placeholder="Uw volledige naam"
-                        class="input input-bordered w-full" required>
-                </div>
-                <div class="form-control">
-                    <label class="label" for="email">
-                        <span class="label-text">E-mailadres</span>
-                    </label>
-                    <input type="email" id="email" name="email" placeholder="email@voorbeeld.nl"
-                        class="input input-bordered w-full" required>
-                </div>
-                <div class="form-control">
-                    <label class="label" for="phone">
-                        <span class="label-text">Telefoonnummer</span>
-                    </label>
-                    <input type="tel" id="phone" name="phone" placeholder="0612345678"
-                        class="input input-bordered w-full" required>
-                </div>
-            </div>
-            <div class="mt-6 p-4 border border-gray-200 rounded-lg bg-base-100">
-                <h3 class="text-lg font-bold mb-2">Overzicht van uw aanvraag</h3>
-                <div id="summary-section" class="text-sm space-y-2">
-
-                    <p><strong>Locatie:</strong> <span id="summary-location">Nog niet ingevuld</span></p>
-                    <p><strong>Datum & Tijd:</strong> <span id="summary-datetime">Nog niet gekozen</span></p>
-                    <p><strong>Details:</strong> <span id="summary-details">Geen details opgegeven</span></p>
-                </div>
-            </div>
-            <div class="form-control mt-6">
-                <label class="label cursor-pointer justify-start">
-                    <input type="checkbox" id="terms" name="terms" class="checkbox" required>
-                    <span class="label-text ml-2">Ik ga akkoord met de <a href="/algemene-voorwaarden"
-                            class="link link-primary">algemene voorwaarden</a>.</span>
-                </label>
-            </div>
-        </div>
-
-
-        <div id="form-messages" class="mt-4"></div>
-        <div class="flex justify-between mt-8">
-            <button type="button" id="prev-btn" class="btn btn-secondary hidden">Vorige</button>
-            <button type="button" id="next-btn" class="btn btn-primary">Volgende</button>
-            <button type="submit" id="submit-btn" class="btn btn-success hidden">Versturen</button>
-        </div>
-    </form>
-</div>
-
-================
 File: views/partials/diensten/houten-kozijnen-faq.handlebars
 ================
 <div class="w-full lg:w-1/2">
@@ -2230,6 +1913,197 @@ File: views/thank-you.handlebars
         </div>
     </div>
 </section>
+
+================
+File: public/js/booking-form.js
+================
+document.addEventListener('DOMContentLoaded', function () {
+    const bookingModal = document.getElementById('bookingModal');
+    if (!bookingModal) return;
+
+    // --- Modal Opening/Closing Logic ---
+    const openBookingModalBtns = document.querySelectorAll('#open-booking-modal, #open-booking-modal-sidebar, #open-booking-modal-process, #floatingBookingBtn button');
+    const closeBookingModalBtn = document.getElementById('closeBookingModalBtn');
+
+    const openModal = (btn) => {
+        const serviceName = btn.dataset.serviceName;
+        const servicePrice = btn.dataset.servicePrice;
+        const servicePriceDescription = btn.dataset.servicePriceDescription;
+
+        const serviceNameInput = document.getElementById('serviceName');
+        if (serviceNameInput) serviceNameInput.value = serviceName || '';
+
+        const servicePriceInput = document.getElementById('servicePrice');
+        if (servicePriceInput) servicePriceInput.value = servicePrice || '';
+
+        const servicePriceDescriptionInput = document.getElementById('servicePriceDescription');
+        if (servicePriceDescriptionInput) servicePriceDescriptionInput.value = servicePriceDescription || '';
+
+        bookingModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+    };
+
+    const closeModal = () => {
+        bookingModal.classList.add('hidden');
+        document.body.style.overflow = 'auto';
+    };
+
+    openBookingModalBtns.forEach(btn => {
+        btn.addEventListener('click', () => openModal(btn));
+    });
+
+    if (closeBookingModalBtn) {
+        closeBookingModalBtn.addEventListener('click', closeModal);
+    }
+
+    bookingModal.addEventListener('click', (event) => {
+        if (event.target === bookingModal) {
+            closeModal();
+        }
+    });
+
+
+    // --- Multi-Step Form Logic ---
+    const bookingForm = document.getElementById('booking-form');
+    if (!bookingForm) {
+        console.warn('Booking form with ID "booking-form" not found.');
+        return;
+    }
+
+    const steps = Array.from(bookingForm.querySelectorAll('.form-step'));
+    const nextBtn = document.getElementById('next-btn');
+    const prevBtn = document.getElementById('prev-btn');
+    const submitBtn = document.getElementById('submit-btn');
+    const termsCheckbox = document.getElementById('terms');
+    const stepIndicators = document.querySelectorAll('.steps .step');
+
+    let currentStep = 0;
+
+    const updateStepIndicator = () => {
+        stepIndicators.forEach((indicator, index) => {
+            indicator.classList.toggle('step-primary', index <= currentStep);
+        });
+    };
+
+    const updateButtons = () => {
+        prevBtn.classList.toggle('hidden', currentStep === 0);
+        nextBtn.classList.toggle('hidden', currentStep >= steps.length - 1);
+        submitBtn.classList.toggle('hidden', currentStep !== steps.length - 1);
+    };
+
+    const showStep = (stepIndex) => {
+        steps.forEach((step, index) => {
+            step.classList.toggle('hidden', index !== stepIndex);
+        });
+        currentStep = stepIndex;
+        updateButtons();
+        updateStepIndicator();
+    };
+
+    const validateStep = (stepIndex) => {
+        const currentStepElement = steps[stepIndex];
+        const inputs = currentStepElement.querySelectorAll('input[required], textarea[required], select[required]');
+        let isValid = true;
+
+        inputs.forEach(input => {
+            if (!input.value.trim()) {
+                isValid = false;
+                input.classList.add('border-red-500');
+            } else {
+                input.classList.remove('border-red-500');
+            }
+        });
+        return isValid;
+    };
+
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            if (validateStep(currentStep)) {
+                if (currentStep < steps.length - 1) {
+                    showStep(currentStep + 1);
+                }
+            }
+        });
+    }
+
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            if (currentStep > 0) {
+                showStep(currentStep - 1);
+            }
+        });
+    }
+
+    if (termsCheckbox && submitBtn) {
+        termsCheckbox.addEventListener('change', () => {
+            submitBtn.disabled = !termsCheckbox.checked;
+        });
+    }
+
+    bookingForm.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        if (termsCheckbox && !termsCheckbox.checked) {
+            alert('U moet akkoord gaan met de algemene voorwaarden.');
+            return;
+        }
+
+        const originalButtonText = submitBtn.innerHTML;
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="loading loading-spinner"></span> Verzenden...';
+
+        const formData = new FormData(bookingForm);
+        let formMessages = document.getElementById('form-messages');
+        if (!formMessages) {
+            formMessages = document.createElement('div');
+            formMessages.id = 'form-messages';
+            bookingForm.appendChild(formMessages);
+        }
+        formMessages.innerHTML = '';
+
+        try {
+            const response = await fetch('/boeken', {
+                method: 'POST',
+                body: formData,
+                headers: { 'Accept': 'application/json' },
+            });
+
+            const result = await response.json();
+
+            if (response.ok) {
+                formMessages.innerHTML = `<div class="p-4 mb-4 text-sm text-green-700 bg-green-100 rounded-lg" role="alert">${result.message}</div>`;
+                bookingForm.reset();
+                showStep(0);
+            } else {
+                let errorHtml = '<div class="p-4 mb-4 text-sm text-red-700 bg-red-100 rounded-lg" role="alert">';
+                if (result.errors) {
+                    errorHtml += '<ul>';
+                    for (const key in result.errors) {
+                        errorHtml += `<li>${result.errors[key]}</li>`;
+                    }
+                    errorHtml += '</ul>';
+                } else {
+                    errorHtml += result.message || 'Er is een onbekende fout opgetreden.';
+                }
+                errorHtml += '</div>';
+                formMessages.innerHTML = errorHtml;
+            }
+        } catch (error) {
+            formMessages.innerHTML = `<div class="p-4 mb-4 text-sm text-red-700 bg-red-100 rounded-lg" role="alert">Er is een netwerkfout opgetreden. Probeer het later opnieuw.</div>`;
+        } finally {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalButtonText;
+            if (termsCheckbox) {
+                submitBtn.disabled = !termsCheckbox.checked;
+            }
+        }
+    });
+
+    // Initial setup
+    showStep(0);
+    if (submitBtn) {
+        submitBtn.disabled = true;
+    }
+});
 
 ================
 File: public/js/contact-forms.js
@@ -4497,6 +4371,497 @@ File: views/algemene-voorwaarden.handlebars
 
     </div>
 </div>
+
+================
+File: views/partials/booking/form.handlebars
+================
+<div class="container mx-auto p-4 max-w-4xl">
+    {{!-- Enhanced responsive steps component --}}
+    <ul class="steps steps-vertical sm:steps-horizontal w-full mb-8" id="form-steps">
+        <li class="step step-primary text-xs sm:text-sm" data-step="1">Afspraaklocatie</li>
+        <li class="step text-xs sm:text-sm" data-step="2">Datum & Tijd</li>
+        <li class="step text-xs sm:text-sm" data-step="3">Details & Foto's</li>
+        <li class="step text-xs sm:text-sm" data-step="4">Bevestiging</li>
+    </ul>
+
+    <form id="booking-form" class="space-y-6 sm:space-y-8" novalidate>
+        <input type="hidden" id="serviceName" name="serviceName" value="">
+        <input type="hidden" id="servicePrice" name="servicePrice" value="">
+        <input type="hidden" id="servicePriceDescription" name="servicePriceDescription" value="">
+
+        {{!-- Step 1: Location --}}
+        <div id="step-1" class="form-step transition-all duration-300">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 1: Afspraaklocatie</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                <div class="form-control">
+                    <label class="label" for="street">
+                        <span class="label-text font-medium">Straatnaam *</span>
+                    </label>
+                    <input type="text" id="street" name="street" placeholder="Bijv. Hoofdstraat"
+                        class="input input-bordered w-full focus:input-primary transition-colors" required>
+                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="house-number">
+                        <span class="label-text font-medium">Huisnummer *</span>
+                    </label>
+                    <input type="text" id="house-number" name="houseNumber" placeholder="Bijv. 123A"
+                        class="input input-bordered w-full focus:input-primary transition-colors" required>
+                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="postal-code">
+                        <span class="label-text font-medium">Postcode *</span>
+                    </label>
+                    <input type="text" id="postal-code" name="postalCode" placeholder="1234 AB"
+                        class="input input-bordered w-full focus:input-primary transition-colors" required
+                        pattern="[0-9]{4}\s?[A-Za-z]{2}">
+                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="city">
+                        <span class="label-text font-medium">Woonplaats *</span>
+                    </label>
+                    <input type="text" id="city" name="city" placeholder="Bijv. Amsterdam"
+                        class="input input-bordered w-full focus:input-primary transition-colors" required>
+                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                </div>
+            </div>
+        </div>
+
+        {{!-- Step 2: Date & Time --}}
+        <div id="step-2" class="form-step hidden transition-all duration-300">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 2: Datum & Tijd</h2>
+            <div class="form-control mb-4 sm:mb-6">
+                <label class="label" for="date-input">
+                    <span class="label-text font-medium">Kies een datum *</span>
+                </label>
+                <input type="date" id="date-input" name="appointmentDate"
+                    class="input input-bordered w-full focus:input-primary transition-colors" required>
+                <div class="error-message text-error text-sm mt-1 hidden"></div>
+            </div>
+            <div class="form-control">
+                <label class="label">
+                    <span class="label-text font-medium">Kies een tijdslot *</span>
+                </label>
+                <div class="flex flex-col sm:flex-row gap-2 sm:gap-3 mt-2" id="time-slots">
+                    <button type="button"
+                        class="btn btn-outline time-slot-btn flex-1 hover:btn-primary transition-all text-sm sm:text-base"
+                        data-time="morning">
+                        <div class="text-center">
+                            <div class="font-semibold">Ochtend</div>
+                            <div class="text-xs sm:text-sm opacity-70">08:00 - 12:00</div>
+                        </div>
+                    </button>
+                    <button type="button"
+                        class="btn btn-outline time-slot-btn flex-1 hover:btn-primary transition-all text-sm sm:text-base"
+                        data-time="afternoon">
+                        <div class="text-center">
+                            <div class="font-semibold">Middag</div>
+                            <div class="text-xs sm:text-sm opacity-70">12:00 - 16:00</div>
+                        </div>
+                    </button>
+                    <button type="button"
+                        class="btn btn-outline time-slot-btn flex-1 hover:btn-primary transition-all text-sm sm:text-base"
+                        data-time="evening">
+                        <div class="text-center">
+                            <div class="font-semibold">Avond</div>
+                            <div class="text-xs sm:text-sm opacity-70">16:00 - 20:00</div>
+                        </div>
+                    </button>
+                </div>
+                <input type="hidden" id="selected-time" name="appointmentTime" required>
+                <div class="error-message text-error text-sm mt-1 hidden"></div>
+            </div>
+        </div>
+
+        {{!-- Step 3: Details & Photos --}}
+        <div id="step-3" class="form-step hidden transition-all duration-300">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 3: Details & Foto's</h2>
+
+            <div class="form-control mb-4 sm:mb-6">
+                <label class="label" for="details">
+                    <span class="label-text font-medium">Aanvullende details</span>
+                </label>
+                <textarea id="details" name="details"
+                    class="textarea textarea-bordered h-24 sm:h-32 focus:textarea-primary transition-colors w-full resize-none"
+                    placeholder="Beschrijf hier de klus of uw specifieke wensen. Hoe meer details, hoe beter we u kunnen helpen!"></textarea>
+                <label class="label">
+                    <span class="label-text-alt text-gray-500 text-xs sm:text-sm">Optioneel - maar wel handig voor een
+                        betere offerte</span>
+                </label>
+            </div>
+
+            <div class="form-control">
+                <label class="label" for="photos">
+                    <span class="label-text font-medium">Foto's uploaden</span>
+                </label>
+                <input type="file" id="photos" name="photos"
+                    class="file-input file-input-bordered w-full focus:file-input-primary transition-colors text-sm"
+                    multiple accept="image/*">
+                <label class="label">
+                    <span class="label-text-alt text-gray-500 text-xs sm:text-sm">Optioneel - maximaal 5 foto's van elk
+                        max. 5MB</span>
+                </label>
+                <div id="photo-preview" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 mt-4"></div>
+            </div>
+        </div>
+
+        {{!-- Step 4: Contact & Confirmation --}}
+        <div id="step-4" class="form-step hidden transition-all duration-300">
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 4: Uw Gegevens & Bevestiging</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-6 sm:mb-8">
+                <div class="form-control">
+                    <label class="label" for="name">
+                        <span class="label-text font-medium">Volledige naam *</span>
+                    </label>
+                    <input type="text" id="name" name="name" placeholder="Voor- en achternaam"
+                        class="input input-bordered w-full focus:input-primary transition-colors" required>
+                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="email">
+                        <span class="label-text font-medium">E-mailadres *</span>
+                    </label>
+                    <input type="email" id="email" name="email" placeholder="email@voorbeeld.nl"
+                        class="input input-bordered w-full focus:input-primary transition-colors" required>
+                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                </div>
+                <div class="form-control md:col-span-2">
+                    <label class="label" for="phone">
+                        <span class="label-text font-medium">Telefoonnummer *</span>
+                    </label>
+                    <input type="tel" id="phone" name="phone" placeholder="06-12345678"
+                        class="input input-bordered w-full focus:input-primary transition-colors" required>
+                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                </div>
+            </div>
+
+            {{!-- Enhanced Summary Section --}}
+            <div
+                class="bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 rounded-xl p-4 sm:p-6 mb-4 sm:mb-6">
+                <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-gray-800 flex items-center">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-2 text-blue-600 flex-shrink-0" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                        </path>
+                    </svg>
+                    <span class="text-sm sm:text-lg">Overzicht van uw aanvraag</span>
+                </h3>
+                <div id="summary-section" class="space-y-2 sm:space-y-3">
+                    <div
+                        class="flex flex-col sm:flex-row sm:justify-between sm:items-center py-2 border-b border-blue-100 gap-1 sm:gap-0">
+                        <span class="font-medium text-gray-700 text-sm sm:text-base">Service:</span>
+                        <span id="summary-service" class="text-gray-900 text-sm sm:text-base break-words">Nog niet
+                            geselecteerd</span>
+                    </div>
+                    <div
+                        class="flex flex-col sm:flex-row sm:justify-between sm:items-center py-2 border-b border-blue-100 gap-1 sm:gap-0">
+                        <span class="font-medium text-gray-700 text-sm sm:text-base">Locatie:</span>
+                        <span id="summary-location" class="text-gray-900 text-sm sm:text-base break-words">Nog niet
+                            ingevuld</span>
+                    </div>
+                    <div
+                        class="flex flex-col sm:flex-row sm:justify-between sm:items-center py-2 border-b border-blue-100 gap-1 sm:gap-0">
+                        <span class="font-medium text-gray-700 text-sm sm:text-base">Datum & Tijd:</span>
+                        <span id="summary-datetime" class="text-gray-900 text-sm sm:text-base break-words">Nog niet
+                            gekozen</span>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start py-2 gap-1 sm:gap-0">
+                        <span class="font-medium text-gray-700 text-sm sm:text-base flex-shrink-0">Details:</span>
+                        <span id="summary-details"
+                            class="text-gray-900 text-sm sm:text-base break-words sm:text-right sm:max-w-xs">Geen
+                            details opgegeven</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-control">
+                <label class="label cursor-pointer justify-start">
+                    <input type="checkbox" id="terms" name="terms" class="checkbox checkbox-primary flex-shrink-0"
+                        required>
+                    <span class="label-text ml-3 text-sm sm:text-base">Ik ga akkoord met de
+                        <a href="/algemene-voorwaarden" class="link link-primary font-medium" target="_blank">
+                            algemene voorwaarden
+                        </a> en
+                        <a href="/privacy-policy" class="link link-primary font-medium" target="_blank">
+                            privacyverklaring
+                        </a>
+                    </span>
+                </label>
+                <div class="error-message text-error text-sm mt-1 hidden"></div>
+            </div>
+        </div>
+
+        {{!-- Form Messages --}}
+        <div id="form-messages" class="mt-6"></div>
+
+        {{!-- Navigation Buttons --}}
+        <div
+            class="flex flex-col sm:flex-row sm:justify-between sm:items-center mt-6 sm:mt-8 pt-4 sm:pt-6 border-t border-gray-200 gap-4 sm:gap-0">
+            <button type="button" id="prev-btn"
+                class="btn btn-outline btn-secondary hidden transition-all hover:scale-105 w-full sm:w-auto order-2 sm:order-1">
+                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+                Vorige
+            </button>
+
+            <div class="flex flex-col sm:flex-row gap-3 w-full sm:w-auto order-1 sm:order-2">
+                <button type="button" id="next-btn"
+                    class="btn btn-primary transition-all hover:scale-105 w-full sm:w-auto">
+                    Volgende
+                    <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+                <button type="submit" id="submit-btn"
+                    class="btn btn-success hidden transition-all hover:scale-105 w-full sm:w-auto">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                    </svg>
+                    Aanvraag Versturen
+                </button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const form = document.getElementById('booking-form');
+        const steps = document.querySelectorAll('.form-step');
+        const stepIndicators = document.querySelectorAll('#form-steps .step');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const submitBtn = document.getElementById('submit-btn');
+        const messagesDiv = document.getElementById('form-messages');
+
+        let currentStep = 1;
+        const totalSteps = steps.length;
+
+        // Initialize form
+        updateStepVisibility();
+        updateButtons();
+        setMinDate();
+
+        // Set minimum date to today
+        function setMinDate() {
+            const today = new Date().toISOString().split('T')[0];
+            document.getElementById('date-input').setAttribute('min', today);
+        }
+
+        // Step navigation
+        function showStep(stepNumber) {
+            steps.forEach((step, index) => {
+                step.classList.toggle('hidden', index + 1 !== stepNumber);
+            });
+
+            stepIndicators.forEach((indicator, index) => {
+                indicator.classList.toggle('step-primary', index + 1 <= stepNumber);
+            });
+
+            currentStep = stepNumber;
+            updateButtons();
+            updateSummary();
+        }
+
+        function updateStepVisibility() {
+            showStep(currentStep);
+        }
+
+        function updateButtons() {
+            prevBtn.classList.toggle('hidden', currentStep === 1);
+            nextBtn.classList.toggle('hidden', currentStep === totalSteps);
+            submitBtn.classList.toggle('hidden', currentStep !== totalSteps);
+        }
+
+        // Form validation
+        function validateStep(stepNumber) {
+            const currentStepElement = document.getElementById(`step-${stepNumber}`);
+            const requiredFields = currentStepElement.querySelectorAll('[required]');
+            let isValid = true;
+
+            // Clear previous errors
+            currentStepElement.querySelectorAll('.error-message').forEach(error => {
+                error.classList.add('hidden');
+                error.textContent = '';
+            });
+
+            requiredFields.forEach(field => {
+                if (!field.value.trim()) {
+                    showFieldError(field, 'Dit veld is verplicht');
+                    isValid = false;
+                } else if (field.type === 'email' && !isValidEmail(field.value)) {
+                    showFieldError(field, 'Voer een geldig e-mailadres in');
+                    isValid = false;
+                } else if (field.id === 'postal-code' && !isValidPostalCode(field.value)) {
+                    showFieldError(field, 'Voer een geldige postcode in (1234 AB)');
+                    isValid = false;
+                }
+            });
+
+            // Special validation for step 2 (time slot)
+            if (stepNumber === 2) {
+                const selectedTime = document.getElementById('selected-time');
+                if (!selectedTime.value) {
+                    showMessage('Selecteer een tijdslot', 'error');
+                    isValid = false;
+                }
+            }
+
+            return isValid;
+        }
+
+        function showFieldError(field, message) {
+            const errorDiv = field.parentNode.querySelector('.error-message');
+            if (errorDiv) {
+                errorDiv.textContent = message;
+                errorDiv.classList.remove('hidden');
+            }
+            field.classList.add('input-error');
+        }
+
+        function isValidEmail(email) {
+            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        }
+
+        function isValidPostalCode(postalCode) {
+            return /^[0-9]{4}\s?[A-Za-z]{2}$/i.test(postalCode);
+        }
+
+        // Time slot selection
+        document.querySelectorAll('.time-slot-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.time-slot-btn').forEach(b => {
+                    b.classList.remove('btn-primary');
+                    b.classList.add('btn-outline');
+                });
+
+                this.classList.remove('btn-outline');
+                this.classList.add('btn-primary');
+
+                document.getElementById('selected-time').value = this.dataset.time;
+            });
+        });
+
+        // Photo preview
+        document.getElementById('photos').addEventListener('change', function (e) {
+            const preview = document.getElementById('photo-preview');
+            preview.innerHTML = '';
+
+            Array.from(e.target.files).slice(0, 5).forEach((file, index) => {
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+                    reader.onload = function (e) {
+                        const div = document.createElement('div');
+                        div.className = 'relative group';
+                        div.innerHTML = `
+                        <img src="${e.target.result}" class="w-full h-24 object-cover rounded-lg border">
+                        <button type="button" class="absolute top-1 right-1 bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs opacity-0 group-hover:opacity-100 transition-opacity" onclick="this.parentNode.remove()">×</button>
+                    `;
+                        preview.appendChild(div);
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+        });
+
+        // Update summary
+        function updateSummary() {
+            if (currentStep >= 4) {
+                // Service
+                const serviceName = document.getElementById('serviceName').value;
+                document.getElementById('summary-service').textContent = serviceName || 'Nog niet geselecteerd';
+
+                // Location
+                const street = document.getElementById('street').value;
+                const houseNumber = document.getElementById('house-number').value;
+                const city = document.getElementById('city').value;
+                const location = [street, houseNumber, city].filter(Boolean).join(' ');
+                document.getElementById('summary-location').textContent = location || 'Nog niet ingevuld';
+
+                // Date & Time
+                const date = document.getElementById('date-input').value;
+                const time = document.getElementById('selected-time').value;
+                const timeLabels = {
+                    morning: 'Ochtend (08:00-12:00)',
+                    afternoon: 'Middag (12:00-16:00)',
+                    evening: 'Avond (16:00-20:00)'
+                };
+                const datetime = date && time ? `${new Date(date).toLocaleDateString('nl-NL')} - ${timeLabels[time]}` : 'Nog niet gekozen';
+                document.getElementById('summary-datetime').textContent = datetime;
+
+                // Details
+                const details = document.getElementById('details').value;
+                document.getElementById('summary-details').textContent = details || 'Geen details opgegeven';
+            }
+        }
+
+        // Event listeners
+        nextBtn.addEventListener('click', function () {
+            if (validateStep(currentStep)) {
+                if (currentStep < totalSteps) {
+                    showStep(currentStep + 1);
+                }
+            }
+        });
+
+        prevBtn.addEventListener('click', function () {
+            if (currentStep > 1) {
+                showStep(currentStep - 1);
+            }
+        });
+
+        // Form submission
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            if (validateStep(currentStep)) {
+                showMessage('Uw aanvraag wordt verstuurd...', 'info');
+
+                const formData = new FormData(form);
+
+                // Simulate form submission
+                setTimeout(() => {
+                    showMessage('Uw aanvraag is succesvol verstuurd! We nemen binnen 24 uur contact met u op.', 'success');
+                    submitBtn.disabled = true;
+                    submitBtn.textContent = 'Aanvraag Verstuurd';
+                }, 2000);
+            }
+        });
+
+        // Clear field errors on input
+        form.addEventListener('input', function (e) {
+            if (e.target.classList.contains('input-error')) {
+                e.target.classList.remove('input-error');
+                const errorDiv = e.target.parentNode.querySelector('.error-message');
+                if errorDiv) {
+                    errorDiv.classList.add('hidden');
+                }
+            }
+        });
+
+        function showMessage(message, type) {
+            const alertClass = {
+                success: 'alert-success',
+                error: 'alert-error',
+                info: 'alert-info'
+            }[type] || 'alert-info';
+
+            messagesDiv.innerHTML = `
+            <div class="alert ${alertClass} rounded-lg">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <span>${message}</span>
+            </div>
+        `;
+        }
+    });
+</script>
 
 ================
 File: views/partials/diensten/deuren-puien-contact-form.handlebars
@@ -7534,6 +7899,110 @@ File: views/partials/index/contact-faq.handlebars
 </section>
 
 ================
+File: views/partials/shared/topbar.handlebars
+================
+{{! Topbar with Breadcrumbs, Rating and Contact }}
+<div class="hidden sm:block bg-gradient-to-r from-gray-50 to-gray-100 border-b border-gray-200 py-2 shadow-sm">
+  <div class="container mx-auto px-4 sm:px-6">
+    <div class="flex justify-between items-center">
+      {{! Left: Breadcrumbs }}
+      <div class="flex-1">
+        {{#if breadcrumbs}}
+        <nav aria-label="Breadcrumb" class="text-sm">
+          <ol class="list-none p-0 inline-flex flex-wrap items-center">
+            {{#each breadcrumbs}}
+            <li class="flex items-center">
+              {{#if this.url}}
+              <a href="{{this.url}}"
+                class="text-gray-600 hover:text-[#F87516] transition-all duration-300 font-medium hover:bg-[#F87516]/10 px-2 py-1 rounded-md">{{this.label}}</a>
+              <svg class="w-4 h-4 mx-2 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd"
+                  d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                  clip-rule="evenodd"></path>
+              </svg>
+              {{else}}
+              <span class="text-gray-800 font-semibold bg-[#F87516]/10 px-2 py-1 rounded-md">{{this.label}}</span>
+              {{/if}}
+            </li>
+            {{/each}}
+          </ol>
+        </nav>
+        {{/if}}
+      </div>
+
+      {{! Middle: 5-Star Rating }}
+      <div class="flex-1 flex justify-center">
+        <div class="flex items-center bg-white px-3 py-1.5 rounded-full shadow-sm border border-gray-200">
+          <span class="text-sm text-gray-700 mr-2 font-medium">Beoordeeld:</span>
+          <div class="flex items-center">
+            {{#each (range 5)}}
+            <svg class="w-4 h-4 text-[#F87516] drop-shadow-sm" fill="currentColor" viewBox="0 0 20 20">
+              <path
+                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+              </path>
+              {{/each}}
+              <span class="ml-2 text-sm font-semibold text-gray-800">5.0</span>
+          </div>
+        </div>
+      </div>
+
+      {{! Right: Phone Number }}
+      <div class="flex-1 flex justify-end">
+        <a href="tel:+31629397687"
+          class="text-sm text-gray-700 hover:text-[#F87516] transition-all duration-300 font-medium flex items-center bg-white hover:bg-[#F87516]/10 px-3 py-1.5 rounded-full shadow-sm border border-gray-200 hover:border-[#F87516]/30 group">
+          <svg class="w-4 h-4 mr-2 group-hover:scale-110 transition-transform duration-300" fill="currentColor"
+            viewBox="0 0 20 20">
+            <path
+              d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+            </path>
+          </svg>
+          +31 629 397 687
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{{! Mobile Bottom Navigation }}
+<nav
+  class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-gray-200 shadow-2xl z-50 sm:hidden">
+  <div class="grid grid-cols-3 h-16">
+    <a href="tel:+31629397687"
+      class="flex flex-col items-center justify-center text-gray-600 hover:text-[#F87516] hover:bg-[#F87516]/10 transition-all duration-300 group">
+      <svg class="w-6 h-6 mb-1 group-hover:scale-110 transition-transform duration-300" fill="currentColor"
+        viewBox="0 0 20 20">
+        <path
+          d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
+        </path>
+      </svg>
+      <span class="text-xs font-medium">Bellen</span>
+    </a>
+
+    <a href="https://wa.me/31629397687"
+      class="flex flex-col items-center justify-center text-gray-600 hover:text-green-600 hover:bg-green-50 transition-all duration-300 group">
+      <svg class="w-6 h-6 mb-1 group-hover:scale-110 transition-transform duration-300" fill="currentColor"
+        viewBox="0 0 24 24">
+        <path
+          d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+      </svg>
+      <span class="text-xs font-medium">WhatsApp</span>
+    </a>
+
+    <a href="/offerte-aanvragen"
+      class="flex flex-col items-center justify-center text-gray-600 hover:text-[#F87516] hover:bg-[#F87516]/10 transition-all duration-300 group">
+      <svg class="w-6 h-6 mb-1 group-hover:scale-110 transition-transform duration-300" fill="currentColor"
+        viewBox="0 0 20 20">
+        <path fill-rule="evenodd"
+          d="M4 4a2 2 0 00-2 2v8a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2H4zm0 2v.01h12V6H4zm0 2v6h12V8H4z"
+          clip-rule="evenodd" />
+        <path d="M6 10h8v2H6v-2z" />
+      </svg>
+      <span class="text-xs font-medium">Offerte</span>
+    </a>
+  </div>
+</nav>
+
+================
 File: views/partials/werkgebied/main-content.handlebars
 ================
 <!-- Main Content Section -->
@@ -10441,110 +10910,6 @@ File: views/partials/index/trust-elements.handlebars
 </section>
 
 ================
-File: views/partials/shared/topbar.handlebars
-================
-{{! Topbar with Breadcrumbs, Rating and Contact }}
-<div class="hidden sm:block bg-gradient-to-r from-gray-50 to-gray-100 border-b border-gray-200 py-2 shadow-sm">
-  <div class="container mx-auto px-4 sm:px-6">
-    <div class="flex justify-between items-center">
-      {{! Left: Breadcrumbs }}
-      <div class="flex-1">
-        {{#if breadcrumbs}}
-        <nav aria-label="Breadcrumb" class="text-sm">
-          <ol class="list-none p-0 inline-flex flex-wrap items-center">
-            {{#each breadcrumbs}}
-            <li class="flex items-center">
-              {{#if this.url}}
-              <a href="{{this.url}}"
-                class="text-gray-600 hover:text-[#F87516] transition-all duration-300 font-medium hover:bg-[#F87516]/10 px-2 py-1 rounded-md">{{this.label}}</a>
-              <svg class="w-4 h-4 mx-2 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd"
-                  d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
-                  clip-rule="evenodd"></path>
-              </svg>
-              {{else}}
-              <span class="text-gray-800 font-semibold bg-[#F87516]/10 px-2 py-1 rounded-md">{{this.label}}</span>
-              {{/if}}
-            </li>
-            {{/each}}
-          </ol>
-        </nav>
-        {{/if}}
-      </div>
-
-      {{! Middle: 5-Star Rating }}
-      <div class="flex-1 flex justify-center">
-        <div class="flex items-center bg-white px-3 py-1.5 rounded-full shadow-sm border border-gray-200">
-          <span class="text-sm text-gray-700 mr-2 font-medium">Beoordeeld:</span>
-          <div class="flex items-center">
-            {{#each (range 5)}}
-            <svg class="w-4 h-4 text-[#F87516] drop-shadow-sm" fill="currentColor" viewBox="0 0 20 20">
-              <path
-                d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
-              </path>
-              {{/each}}
-              <span class="ml-2 text-sm font-semibold text-gray-800">5.0</span>
-          </div>
-        </div>
-      </div>
-
-      {{! Right: Phone Number }}
-      <div class="flex-1 flex justify-end">
-        <a href="tel:+31629397687"
-          class="text-sm text-gray-700 hover:text-[#F87516] transition-all duration-300 font-medium flex items-center bg-white hover:bg-[#F87516]/10 px-3 py-1.5 rounded-full shadow-sm border border-gray-200 hover:border-[#F87516]/30 group">
-          <svg class="w-4 h-4 mr-2 group-hover:scale-110 transition-transform duration-300" fill="currentColor"
-            viewBox="0 0 20 20">
-            <path
-              d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
-            </path>
-          </svg>
-          +31 629 397 687
-        </a>
-      </div>
-    </div>
-  </div>
-</div>
-
-{{! Mobile Bottom Navigation }}
-<nav
-  class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-gray-200 shadow-2xl z-50 sm:hidden">
-  <div class="grid grid-cols-3 h-16">
-    <a href="tel:+31629397687"
-      class="flex flex-col items-center justify-center text-gray-600 hover:text-[#F87516] hover:bg-[#F87516]/10 transition-all duration-300 group">
-      <svg class="w-6 h-6 mb-1 group-hover:scale-110 transition-transform duration-300" fill="currentColor"
-        viewBox="0 0 20 20">
-        <path
-          d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z">
-        </path>
-      </svg>
-      <span class="text-xs font-medium">Bellen</span>
-    </a>
-
-    <a href="https://wa.me/31629397687"
-      class="flex flex-col items-center justify-center text-gray-600 hover:text-green-600 hover:bg-green-50 transition-all duration-300 group">
-      <svg class="w-6 h-6 mb-1 group-hover:scale-110 transition-transform duration-300" fill="currentColor"
-        viewBox="0 0 24 24">
-        <path
-          d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
-      </svg>
-      <span class="text-xs font-medium">WhatsApp</span>
-    </a>
-
-    <a href="/offerte-aanvragen"
-      class="flex flex-col items-center justify-center text-gray-600 hover:text-[#F87516] hover:bg-[#F87516]/10 transition-all duration-300 group">
-      <svg class="w-6 h-6 mb-1 group-hover:scale-110 transition-transform duration-300" fill="currentColor"
-        viewBox="0 0 20 20">
-        <path fill-rule="evenodd"
-          d="M4 4a2 2 0 00-2 2v8a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2H4zm0 2v.01h12V6H4zm0 2v6h12V8H4z"
-          clip-rule="evenodd" />
-        <path d="M6 10h8v2H6v-2z" />
-      </svg>
-      <span class="text-xs font-medium">Offerte</span>
-    </a>
-  </div>
-</nav>
-
-================
 File: config/faqData.js
 ================
 const faqData = {
@@ -10851,847 +11216,6 @@ File: views/cookie-beleid.handlebars
 
     </div>
 </div>
-
-================
-File: views/klus/service-page.handlebars
-================
-{{! Hero Section }}
-<section
-    class="hero-service-detail relative min-h-screen flex items-center text-white overflow-hidden pt-24 pb-12 sm:pt-32 sm:pb-20">
-    <!-- Background Video/Image with Enhanced Overlay -->
-    <div class="absolute inset-0 z-0">
-        <div class="w-full h-full bg-gradient-to-br from-orange-900 via-orange-800 to-red-900"></div>
-        <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-orange-900/30"></div>
-        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-    </div>
-
-    <!-- Floating Elements -->
-    <div
-        class="absolute top-20 right-10 w-32 h-32 bg-orange-500/10 rounded-full blur-3xl animate-pulse hidden lg:block">
-    </div>
-    <div class="absolute bottom-20 left-10 w-24 h-24 bg-white/5 rounded-full blur-2xl animate-pulse hidden lg:block">
-    </div>
-
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <!-- Breadcrumb -->
-        <nav class="mb-8 opacity-90 hidden sm:block">
-            <div class="flex items-center space-x-2 text-sm">
-                <a href="/" class="text-white/70 hover:text-orange-400 transition-colors">Home</a>
-                <span class="text-white/50">/</span>
-                <a href="/diensten" class="text-white/70 hover:text-orange-400 transition-colors">Diensten</a>
-                <span class="text-white/50">/</span>
-                <span class="text-orange-400 font-medium">{{pageData.serviceName}}</span>
-            </div>
-        </nav>
-
-        <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-center">
-            <!-- Main Content -->
-            <div class="lg:col-span-8 space-y-8"> <!-- Service Badge -->
-                <div
-                    class="inline-flex items-center space-x-2 bg-orange-500/20 backdrop-blur-sm border border-orange-400/30 rounded-full px-6 py-3">
-                    <svg class="w-5 h-5 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                    <span class="text-orange-200 font-medium text-sm uppercase tracking-wider">Professionele
-                        Service</span>
-                </div>
-
-                <!-- Main Heading -->
-                <div class="space-y-4">
-                    <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black leading-tight">
-                        <span class="block text-white">{{pageData.serviceName}}</span>
-                        <span
-                            class="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
-                            {{pageData.hero.subtitle}}
-                        </span>
-                    </h1>
-                    <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full"></div>
-                </div>
-
-                <!-- Enhanced Subtitle -->
-                <div class="space-y-4 max-w-2xl">
-                    <p class="text-xl md:text-2xl font-medium leading-relaxed text-white/90">
-                        {{pageData.hero.description1}}
-                    </p>
-                    <p class="text-lg text-white/80 leading-relaxed">
-                        {{pageData.hero.description2}}
-                    </p>
-                </div> <!-- Service Highlights -->
-                <div class="grid sm:grid-cols-3 gap-4 py-6">
-                    {{#each pageData.hero.highlights}}
-                    <div
-                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
-                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
-                            <i class="{{this.icon}} text-white text-xl"></i>
-                        </div>
-                        <div>
-                            <strong class="font-semibold text-white text-sm">{{this.title}}</strong>
-                            <p class="text-white/70 text-xs">{{this.subtitle}}</p>
-                        </div>
-                    </div>
-                    {{/each}}
-                </div> <!-- Enhanced CTA Buttons -->
-                <div class="flex flex-col sm:flex-row gap-4 pt-4">
-                    <button id="open-booking-modal"
-                        class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 overflow-hidden"
-                        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
-                        <span
-                            class="absolute inset-0 bg-white/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
-                        <span class="relative flex items-center gap-3">
-                            Boek deze Klus
-                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
-                                stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                            </svg>
-                        </span>
-                    </button>
-
-                    <a href="#details"
-                        class="group inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold text-lg rounded-2xl border-2 border-white/30 hover:bg-white/20 hover:border-orange-400/50 hover:text-orange-300 transition-all duration-300">
-                        <span class="flex items-center gap-3">
-                            Lees meer
-                            <svg class="w-5 h-5 group-hover:translate-y-[-2px] transition-transform duration-300"
-                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-                            </svg>
-                        </span>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Right Side - Price Card -->
-            <div class="lg:col-span-4">
-                <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
-                    <div class="space-y-6">
-                        <div class="text-center">
-                            <div class="text-4xl font-bold text-orange-400 mb-2">€{{pageData.price}}</div>
-                            <div class="text-white/80 text-sm uppercase tracking-wider">
-                                {{pageData.priceCard.description}}</div>
-                        </div>
-                        <div class="w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
-                        <div class="space-y-4">
-                            {{#each pageData.priceCard.benefits}}
-                            <div class="flex items-center space-x-3">
-                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
-                                <span class="text-white/90 text-sm">{{this}}</span>
-                            </div>
-                            {{/each}}
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-{{! Hoe werkt het Section }}
-<section id="hoe-werkt-het"
-    class="py-20 md:py-32 bg-gradient-to-br from-gray-50 via-white to-orange-50 relative overflow-hidden">
-    <!-- Background decoration -->
-    <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=" 60" height="60" viewBox="0 0 60 60"
-        xmlns="http://www.w3.org/2000/svg" %3E%3Cg fill="none" fill-rule="evenodd" %3E%3Cg fill="%23f97316"
-        fill-opacity="0.03" %3E%3Ccircle cx="30" cy="30" r="2" /%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-40"></div>
-
-    <div class="container mx-auto px-4 sm:px-6 relative">
-        <div class="text-center mb-20">
-            <div
-                class="inline-flex items-center px-6 py-3 bg-orange-100 text-orange-800 rounded-full text-sm font-semibold uppercase tracking-wider mb-6">
-                <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-                Eenvoudig proces
-            </div>
-            <h2 class="text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight">
-                Hoe werkt het?
-            </h2>
-            <p class="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-                In slechts <span class="font-bold text-orange-600">3 eenvoudige stappen</span> uw klus professioneel
-                geregeld
-            </p>
-        </div>
-
-        <div class="grid md:grid-cols-3 gap-12 lg:gap-16 max-w-6xl mx-auto relative">
-            <!-- Connection lines for desktop -->
-            <div class="hidden md:block absolute top-16 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
-                <div class="flex items-center space-x-8 lg:space-x-16">
-                    <div class="w-32 lg:w-48 h-0.5 bg-gradient-to-r from-orange-400 to-orange-500 relative">
-                        <div class="absolute right-0 top-1/2 transform -translate-y-1/2">
-                            <svg class="w-3 h-3 text-orange-500" fill="currentColor" viewBox="0 0 20 20">
-                                <path
-                                    d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" />
-                            </svg>
-                        </div>
-                    </div>
-                    <div class="w-32 lg:w-48 h-0.5 bg-gradient-to-r from-orange-400 to-orange-500 relative">
-                        <div class="absolute right-0 top-1/2 transform -translate-y-1/2">
-                            <svg class="w-3 h-3 text-orange-500" fill="currentColor" viewBox="0 0 20 20">
-                                <path
-                                    d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" />
-                            </svg>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Step 1 -->
-            <div class="text-center group relative">
-                <div class="relative mb-8">
-                    <!-- Glow effect -->
-                    <div
-                        class="absolute inset-0 bg-orange-500/20 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 scale-150">
-                    </div>
-
-                    <!-- Main circle -->
-                    <div
-                        class="relative flex items-center justify-center w-24 h-24 lg:w-28 lg:h-28 bg-gradient-to-r from-orange-500 to-orange-600 text-white rounded-full mx-auto shadow-2xl group-hover:scale-110 group-hover:shadow-3xl transition-all duration-500 border-4 border-white">
-                        <div
-                            class="absolute inset-0 bg-gradient-to-r from-orange-400 to-orange-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        </div>
-                        <svg class="w-10 h-10 lg:w-12 lg:h-12 relative z-10" fill="none" stroke="currentColor"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                                d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
-                        </svg>
-                    </div>
-
-                    <!-- Step number badge -->
-                    <div
-                        class="absolute -top-2 -right-2 w-8 h-8 bg-white border-3 border-orange-500 rounded-full flex items-center justify-center">
-                        <span class="text-orange-600 font-bold text-sm">1</span>
-                    </div>
-                </div>
-
-                <div class="space-y-4">
-                    <h3
-                        class="text-2xl lg:text-3xl font-bold text-gray-900 group-hover:text-orange-600 transition-colors duration-300">
-                        Selecteer uw klus
-                    </h3>
-                    <p class="text-gray-600 text-lg leading-relaxed max-w-xs mx-auto">
-                        Kies de gewenste dienst en vul eenvoudig uw contactgegevens in via ons formulier
-                    </p>
-                </div>
-
-                <!-- Feature badges -->
-                <div class="flex justify-center mt-6">
-                    <span
-                        class="inline-flex items-center px-3 py-1 bg-green-100 text-green-800 text-xs font-medium rounded-full">
-                        <svg class="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
-                            <path
-                                d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 11.59l-2.29-2.3a1 1 0 011.41-1.42L9 11.17l3.88-3.88a1 1 0 111.42 1.42L10 13a1 1 0 01-1 .41z" />
-                        </svg>
-                        Gratis
-                    </span>
-                </div>
-            </div>
-
-            <!-- Step 2 -->
-            <div class="text-center group relative">
-                <div class="relative mb-8">
-                    <!-- Glow effect -->
-                    <div
-                        class="absolute inset-0 bg-blue-500/20 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 scale-150">
-                    </div>
-
-                    <!-- Main circle -->
-                    <div
-                        class="relative flex items-center justify-center w-24 h-24 lg:w-28 lg:h-28 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-full mx-auto shadow-2xl group-hover:scale-110 group-hover:shadow-3xl transition-all duration-500 border-4 border-white">
-                        <div
-                            class="absolute inset-0 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        </div>
-                        <svg class="w-10 h-10 lg:w-12 lg:h-12 relative z-10" fill="none" stroke="currentColor"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                                d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
-                        </svg>
-                    </div>
-
-                    <!-- Step number badge -->
-                    <div
-                        class="absolute -top-2 -right-2 w-8 h-8 bg-white border-3 border-blue-500 rounded-full flex items-center justify-center">
-                        <span class="text-blue-600 font-bold text-sm">2</span>
-                    </div>
-                </div>
-
-                <div class="space-y-4">
-                    <h3
-                        class="text-2xl lg:text-3xl font-bold text-gray-900 group-hover:text-blue-600 transition-colors duration-300">
-                        Wij nemen contact op
-                    </h3>
-                    <p class="text-gray-600 text-lg leading-relaxed max-w-xs mx-auto">
-                        Binnen 24 uur nemen wij contact op om de details door te spreken en een afspraak in te plannen
-                    </p>
-                </div>
-
-                <!-- Feature badges -->
-                <div class="flex justify-center mt-6">
-                    <span
-                        class="inline-flex items-center px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">
-                        <svg class="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M10 2L3 7v11a2 2 0 002 2h10a2 2 0 002-2V7l-7-5z" />
-                        </svg>
-                        Binnen 24u
-                    </span>
-                </div>
-            </div>
-
-            <!-- Step 3 -->
-            <div class="text-center group relative">
-                <div class="relative mb-8">
-                    <!-- Glow effect -->
-                    <div
-                        class="absolute inset-0 bg-green-500/20 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 scale-150">
-                    </div>
-
-                    <!-- Main circle -->
-                    <div
-                        class="relative flex items-center justify-center w-24 h-24 lg:w-28 lg:h-28 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-full mx-auto shadow-2xl group-hover:scale-110 group-hover:shadow-3xl transition-all duration-500 border-4 border-white">
-                        <div
-                            class="absolute inset-0 bg-gradient-to-r from-green-400 to-green-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        </div>
-                        <svg class="w-10 h-10 lg:w-12 lg:h-12 relative z-10" fill="none" stroke="currentColor"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                    </div>
-
-                    <!-- Step number badge -->
-                    <div
-                        class="absolute -top-2 -right-2 w-8 h-8 bg-white border-3 border-green-500 rounded-full flex items-center justify-center">
-                        <span class="text-green-600 font-bold text-sm">3</span>
-                    </div>
-                </div>
-
-                <div class="space-y-4">
-                    <h3
-                        class="text-2xl lg:text-3xl font-bold text-gray-900 group-hover:text-green-600 transition-colors duration-300">
-                        Betaal veilig achteraf
-                    </h3>
-                    <p class="text-gray-600 text-lg leading-relaxed max-w-xs mx-auto">
-                        Na voltooiing van uw klus ontvangt u een factuur die u eenvoudig en veilig kunt betalen
-                    </p>
-                </div>
-
-                <!-- Feature badges -->
-                <div class="flex justify-center mt-6">
-                    <span
-                        class="inline-flex items-center px-3 py-1 bg-green-100 text-green-800 text-xs font-medium rounded-full">
-                        <svg class="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd"
-                                d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z"
-                                clip-rule="evenodd" />
-                        </svg>
-                        100% Veilig
-                    </span>
-                </div>
-            </div>
-        </div>
-
-        <!-- Bottom CTA -->
-        <div class="text-center mt-16">
-            <div class="inline-flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
-                <button id="open-booking-modal-process"
-                    class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300"
-                    data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
-                    <span class="flex items-center gap-3">
-                        Start nu met stap 1
-                        <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
-                            stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                                d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                        </svg>
-                    </span>
-                </button>
-                <div class="text-sm text-gray-500 flex items-center gap-2">
-                    <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                    Geen verplichtingen • Gratis advies
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-{{! Details Section }}
-<section id="details" class="py-16 md:py-24 bg-gray-50">
-    <div class="container mx-auto px-4 sm:px-6">
-        <div class="grid lg:grid-cols-5 gap-12 lg:gap-16">
-            <!-- Main Content -->
-            <div class="lg:col-span-3">
-                <div class="mb-12">
-                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Details van de dienst</h2>
-                    <p class="text-lg text-gray-700 mb-6">
-                        Ontdek wat er allemaal inbegrepen is bij deze professionele service van
-                        {{pageData.serviceName}}.
-                    </p>
-                </div> <!-- Included Services -->
-                <div class="mb-12">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
-                        <svg class="w-8 h-8 text-green-600 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        Inbegrepen in de prijs
-                    </h3>
-                    <div class="bg-white rounded-2xl shadow-sm border border-green-100 p-8">
-                        <ul class="space-y-4">
-                            {{#each pageData.details.included}}
-                            <li class="flex items-start">
-                                <svg class="w-6 h-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="currentColor"
-                                    viewBox="0 0 20 20">
-                                    <path
-                                        d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 11.59l-2.29-2.3a1 1 0 011.41-1.42L9 11.17l3.88-3.88a1 1 0 111.42 1.42L10 13a1 1 0 01-1 .41z" />
-                                </svg>
-                                <span class="text-gray-800 text-lg font-medium">{{this}}</span>
-                            </li>
-                            {{/each}}
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Not Included -->
-                <div class="mb-12 p-6 bg-red-50 border-l-4 border-red-500 rounded-r-lg">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-3 flex items-center">
-                        <svg class="w-8 h-8 text-red-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M6 18L18 6M6 6l12 12"></path>
-                        </svg>
-                        Niet inbegrepen
-                    </h3>
-                    <ul class="space-y-3">
-                        {{#each pageData.details.not_included}}
-                        <li class="flex items-start">
-                            <svg class="w-6 h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor"
-                                viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M6 18L18 6M6 6l12 12"></path>
-                            </svg>
-                            <span class="text-gray-800 text-lg font-medium">{{this}}</span>
-                        </li>
-                        {{/each}}
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Sidebar with additional info -->
-            <div class="lg:col-span-2">
-                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 sticky top-8">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Service Overzicht</h3>
-                    <div class="space-y-6">
-                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
-                            <span class="text-gray-600">Prijs vanaf:</span>
-                            <span class="text-2xl font-bold text-orange-600">€{{pageData.price}}</span>
-                        </div>
-                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
-                            <span class="text-gray-600">Inclusief BTW:</span>
-                            <span class="text-green-700 font-semibold flex items-center">
-                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
-                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                </svg>
-                                Ja
-                            </span>
-                        </div>
-                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
-                            <span class="text-gray-600">Garantie:</span>
-                            <span class="text-green-700 font-semibold flex items-center">
-                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
-                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                                </svg>
-                                Inbegrepen
-                            </span>
-                        </div>
-                        <div class="flex justify-between items-center py-3">
-                            <span class="text-gray-600">Werkgebied:</span>
-                            <span class="text-blue-700 font-semibold flex items-center">
-                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
-                                    <path fill-rule="evenodd"
-                                        d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
-                                        clip-rule="evenodd" />
-                                </svg>
-                                Den Helder e.o.
-                            </span>
-                        </div>
-                    </div>
-                    <button id="open-booking-modal-sidebar"
-                        class="w-full mt-8 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold py-4 px-6 rounded-xl hover:from-orange-600 hover:to-orange-700 transition-all duration-300 transform hover:scale-105 shadow-lg"
-                        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
-                        Boek Nu
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<section id="waarom-henk-oost" class="py-16 md:py-24 bg-white">
-    <div class="container mx-auto px-4 sm:px-6">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Waarom kiezen voor Henk Oost?</h2>
-            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Ervaring, kwaliteit en betrouwbaarheid staan centraal</p>
-        </div>
-        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-            {{#each pageData.why}}
-            <div
-                class="group bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 relative overflow-hidden">
-                <!-- Background gradient on hover -->
-                <div
-                    class="absolute inset-0 bg-gradient-to-br from-orange-50 to-orange-100 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl">
-                </div>
-
-                <div class="relative z-10">
-                    <div
-                        class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                        </svg>
-                    </div>
-                    <p class="font-semibold text-gray-800 text-lg leading-relaxed">{{this}}</p>
-                </div>
-            </div>
-            {{/each}}
-        </div>
-    </div>
-</section>
-
-<div class="bg-white py-12">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="lg:text-center">
-            <h2 class="text-base text-orange-600 font-semibold tracking-wide uppercase">Veelgestelde Vragen</h2>
-            <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                Alles wat u moet weten
-            </p>
-        </div>
-        <div class="mt-10 max-w-4xl mx-auto">
-            <div class="space-y-4">
-                {{#each pageData.faq}}
-                <div
-                    class="faq-item bg-white border border-gray-200 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300">
-                    <button
-                        class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 rounded-2xl group">
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center">
-                                <div
-                                    class="flex items-center justify-center h-10 w-10 rounded-lg bg-orange-500 text-white mr-4 flex-shrink-0">
-                                    <i class="{{this.icon}}"></i>
-                                </div>
-                                <h3
-                                    class="text-lg font-semibold text-gray-900 group-hover:text-orange-600 transition-colors duration-200">
-                                    {{this.question}}
-                                </h3>
-                            </div>
-                            <div class="ml-4">
-                                <svg class="faq-icon w-6 h-6 text-orange-500 transform transition-transform duration-300"
-                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M19 9l-7 7-7-7"></path>
-                                </svg>
-                            </div>
-                        </div>
-                    </button>
-                    <div class="faq-answer overflow-hidden transition-all duration-300 max-h-0">
-                        <div class="px-6 pb-6">
-                            <div class="ml-14 text-gray-600 leading-relaxed">
-                                {{{this.answer}}}
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                {{/each}}
-            </div>
-        </div>
-    </div>
-</div>
-
-{{! Text Content Section }}
-<div id="extra-info" class="py-16 md:py-24 bg-white">
-    <div class="container mx-auto px-4 sm:px-6 max-w-4xl">
-        <div class="prose prose-lg max-w-none">
-            <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 lg:p-12">
-                {{#each pageData.mainContent}}
-                {{#if (eq type 'h2')}}
-                <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mt-10">{{{text}}}</h2>
-                {{/if}}
-
-                {{#if (eq type 'h3')}}
-                <h3 class="text-2xl font-bold tracking-tight text-gray-900 mt-8">{{{text}}}</h3>
-                {{/if}}
-
-                {{#if (eq type 'p')}}
-                <p class="mt-6 text-xl text-gray-700 leading-8">{{{text}}}</p>
-                {{/if}}
-
-                {{#if (eq type 'ul')}}
-                <ul class="mt-6 space-y-4 text-gray-700">
-                    {{#each items}}
-                    <li class="flex gap-x-3">
-                        <svg class="h-6 w-6 flex-none text-orange-600" xmlns="http://www.w3.org/2000/svg" fill="none"
-                            viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round"
-                                d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                        <span>{{#if strong}}<strong>{{{strong}}}</strong>{{/if}}{{{text}}}</span>
-                    </li>
-                    {{/each}}
-                </ul>
-                {{/if}}
-                {{/each}}
-            </div>
-        </div>
-    </div>
-</div>
-
-{{! Related Services Section }}
-{{#if pageData.relatedServices}}
-<section id="related-services" class="py-16 md:py-24 bg-gray-50">
-    <div class="container mx-auto px-4 sm:px-6">
-        <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Gerelateerde Diensten</h2>
-            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Bekijk ook onze andere professionele services</p>
-        </div>
-
-        <!-- Dynamic grid that adapts to 2 or 3 services -->
-        <div
-            class="grid gap-8 max-w-5xl mx-auto {{#if (eq pageData.relatedServices.length 2)}}md:grid-cols-2{{else}}md:grid-cols-1 lg:grid-cols-3{{/if}}">
-            {{#each pageData.relatedServices}}
-            <div
-                class="group bg-white rounded-3xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
-                <a href="{{this.url}}" class="block">
-                    <!-- Header with icon and price -->
-                    <div class="relative p-8 pb-6 bg-gradient-to-br from-gray-50 to-white">
-                        <div class="flex items-start justify-between mb-6">
-                            <div
-                                class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                                <i class="{{this.icon}} text-white text-2xl"></i>
-                            </div>
-                            {{#if this.price}}
-                            <div class="text-right">
-                                <div class="text-2xl font-bold text-orange-600">€{{this.price}}</div>
-                                <div class="text-xs text-gray-500 uppercase tracking-wide">Vanaf</div>
-                            </div>
-                            {{/if}}
-                        </div>
-
-                        <h3
-                            class="text-xl font-bold text-gray-900 mb-3 group-hover:text-orange-600 transition-colors duration-200">
-                            {{this.title}}
-                        </h3>
-                        <p class="text-gray-600 leading-relaxed">{{this.description}}</p>
-                    </div>
-
-                    <!-- Service highlights -->
-                    {{#if this.highlights}}
-                    <div class="px-8 pb-6">
-                        <div class="space-y-3">
-                            {{#each this.highlights}}
-                            <div class="flex items-center text-sm text-gray-700">
-                                <svg class="w-4 h-4 text-green-500 mr-3 flex-shrink-0" fill="currentColor"
-                                    viewBox="0 0 20 20">
-                                    <path
-                                        d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 11.59l-2.29-2.3a1 1 0 011.41-1.42L9 11.17l3.88-3.88a1 1 0 111.42 1.42L10 13a1 1 0 01-1 .41z" />
-                                </svg>
-                                <span>{{this}}</span>
-                            </div>
-                            {{/each}}
-                        </div>
-                    </div>
-                    {{/if}}
-
-                    <!-- CTA Footer -->
-                    <div class="px-8 pb-8">
-                        <div class="pt-4 border-t border-gray-100">
-                            <span
-                                class="inline-flex items-center text-orange-600 hover:text-orange-700 font-semibold transition-colors duration-200 group-hover:gap-3 gap-2">
-                                Bekijk service
-                                <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200"
-                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
-                                </svg>
-                            </span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            {{/each}}
-        </div>
-
-        <!-- Call to action for all services -->
-        <div class="text-center mt-12">
-            <a href="/diensten"
-                class="inline-flex items-center px-8 py-4 bg-white text-orange-600 font-semibold rounded-2xl border-2 border-orange-200 hover:bg-orange-50 hover:border-orange-300 transition-all duration-300 shadow-sm hover:shadow-md">
-                <span>Bekijk alle diensten</span>
-                <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
-                </svg>
-            </a>
-        </div>
-    </div>
-</section>
-{{/if}}
-
-{{! Booking Form Modal }}
-<div id="bookingModal"
-    class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
-    <div
-        class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full relative max-h-[90vh] overflow-y-auto border border-gray-200">
-        <div class="sticky top-0 bg-white rounded-t-3xl border-b border-gray-200 p-6 flex justify-between items-center">
-            <div>
-                <h2 class="text-3xl font-bold text-gray-900">Boek uw klus</h2>
-                <p class="text-gray-600 mt-1">Vul onderstaand formulier in om uw klus te boeken</p>
-            </div>
-            <button id="closeBookingModalBtn"
-                class="text-gray-500 hover:text-gray-700 p-3 hover:bg-gray-100 rounded-full transition-all duration-200 group">
-                <svg class="w-6 h-6 group-hover:scale-110 transition-transform duration-200" fill="none"
-                    stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
-                    </path>
-                </svg>
-            </button>
-        </div>
-        <div class="p-6 lg:p-8">
-            <div class="mb-6 p-4 bg-orange-50 border border-orange-200 rounded-2xl">
-                <div class="flex items-center space-x-3">
-                    <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0">
-                        <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
-                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                    </div>
-                    <div>
-                        <div class="font-semibold text-orange-900">Geselecteerde service</div>
-                        <div class="text-orange-700 text-sm" id="selected-service">{{pageData.serviceName}}</div>
-                    </div>
-                </div>
-            </div>
-            {{> booking/form }}
-        </div>
-    </div>
-</div>
-
-{{! Floating Booking Button }}
-<div id="floatingBookingBtn"
-    class="fixed bottom-6 left-1/2 transform -translate-x-1/2 z-40 opacity-0 translate-y-16 transition-all duration-300 pointer-events-none">
-    <button
-        class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 shadow-lg border-2 border-white"
-        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
-        <span class="flex items-center gap-3">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
-                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-            </svg>
-            Boek Deze Klus
-            <span class="text-sm font-normal bg-white/20 px-2 py-1 rounded-full">€{{pageData.price}}</span>
-        </span>
-    </button>
-</div>
-
-<script>
-    // Update modal functionality to work with all buttons
-    document.addEventListener('DOMContentLoaded', function () {
-        const modal = document.getElementById('bookingModal');
-        const openButtons = document.querySelectorAll('#open-booking-modal, #open-booking-modal-sidebar, #open-booking-modal-process');
-        const closeButton = document.getElementById('closeBookingModalBtn');
-        const floatingBtn = document.getElementById('floatingBookingBtn');
-        const mainBookingBtn = document.getElementById('open-booking-modal');
-
-        // Add floating button to the list of booking buttons
-        const floatingBookingBtn = floatingBtn.querySelector('button');
-
-        // Function to open modal
-        function openBookingModal() {
-            modal.classList.remove('hidden');
-            document.body.style.overflow = 'hidden';
-        }
-
-        // Add event listeners to all booking buttons including floating button
-        [...openButtons, floatingBookingBtn].forEach(button => {
-            button.addEventListener('click', openBookingModal);
-        });
-
-        closeButton.addEventListener('click', function () {
-            modal.classList.add('hidden');
-            document.body.style.overflow = 'auto';
-        });
-
-        // Close modal when clicking outside
-        modal.addEventListener('click', function (e) {
-            if (e.target === modal) {
-                modal.classList.add('hidden');
-                document.body.style.overflow = 'auto';
-            }
-        });
-
-        // Floating button scroll detection
-        function handleFloatingButton() {
-            if (!mainBookingBtn) return;
-
-            const mainBtnRect = mainBookingBtn.getBoundingClientRect();
-            const isMainBtnVisible = mainBtnRect.bottom > 0 && mainBtnRect.top < window.innerHeight;
-
-            if (!isMainBtnVisible && window.scrollY > 200) {
-                // Show floating button
-                floatingBtn.classList.remove('opacity-0', 'translate-y-16', 'pointer-events-none');
-                floatingBtn.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
-            } else {
-                // Hide floating button
-                floatingBtn.classList.add('opacity-0', 'translate-y-16', 'pointer-events-none');
-                floatingBtn.classList.remove('opacity-100', 'translate-y-0', 'pointer-events-auto');
-            }
-        }
-
-        // Throttle scroll events for better performance
-        let ticking = false;
-        function onScroll() {
-            if (!ticking) {
-                requestAnimationFrame(() => {
-                    handleFloatingButton();
-                    ticking = false;
-                });
-                ticking = true;
-            }
-        }
-
-        window.addEventListener('scroll', onScroll);
-
-        // Initial check
-        handleFloatingButton();
-
-        // FAQ Accordion functionality
-        const faqButtons = document.querySelectorAll('.faq-question');
-
-        faqButtons.forEach(button => {
-            button.addEventListener('click', function () {
-                const faqItem = this.closest('.faq-item');
-                const answer = faqItem.querySelector('.faq-answer');
-                const icon = this.querySelector('.faq-icon');
-                const isOpen = faqItem.classList.contains('active');
-
-                // Close all other FAQ items
-                document.querySelectorAll('.faq-item').forEach(item => {
-                    if (item !== faqItem) {
-                        item.classList.remove('active');
-                        item.querySelector('.faq-answer').style.maxHeight = '0px';
-                        item.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
-                    }
-                });
-
-                // Toggle current FAQ item
-                if (isOpen) {
-                    faqItem.classList.remove('active');
-                    answer.style.maxHeight = '0px';
-                    icon.style.transform = 'rotate(0deg)';
-                } else {
-                    faqItem.classList.add('active');
-                    answer.style.maxHeight = answer.scrollHeight + 'px';
-                    icon.style.transform = 'rotate(180deg)';
-                }
-            });
-        });
-    });
-</script>
 
 ================
 File: views/partials/diensten/benefits.handlebars
@@ -13362,6 +12886,864 @@ File: views/privacybeleid.handlebars
 
     </div>
 </div>
+
+================
+File: views/klus/service-page.handlebars
+================
+{{! Hero Section }}
+<section
+    class="hero-service-detail relative min-h-screen flex items-center text-white overflow-hidden pt-24 pb-12 sm:pt-32 sm:pb-20">
+    <!-- Background Video/Image with Enhanced Overlay -->
+    <div class="absolute inset-0 z-0">
+        <div class="w-full h-full bg-gradient-to-br from-orange-900 via-orange-800 to-red-900"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-orange-900/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+    </div>
+
+    <!-- Floating Elements -->
+    <div
+        class="absolute top-20 right-10 w-32 h-32 bg-orange-500/10 rounded-full blur-3xl animate-pulse hidden lg:block">
+    </div>
+    <div class="absolute bottom-20 left-10 w-24 h-24 bg-white/5 rounded-full blur-2xl animate-pulse hidden lg:block">
+    </div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Breadcrumb -->
+        <nav class="mb-8 opacity-90 hidden sm:block">
+            <div class="flex items-center space-x-2 text-sm">
+                <a href="/" class="text-white/70 hover:text-orange-400 transition-colors">Home</a>
+                <span class="text-white/50">/</span>
+                <a href="/diensten" class="text-white/70 hover:text-orange-400 transition-colors">Diensten</a>
+                <span class="text-white/50">/</span>
+                <span class="text-orange-400 font-medium">{{pageData.serviceName}}</span>
+            </div>
+        </nav>
+
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+            <!-- Main Content -->
+            <div class="lg:col-span-8 space-y-8"> <!-- Service Badge -->
+                <div
+                    class="inline-flex items-center space-x-2 bg-orange-500/20 backdrop-blur-sm border border-orange-400/30 rounded-full px-6 py-3">
+                    <svg class="w-5 h-5 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span class="text-orange-200 font-medium text-sm uppercase tracking-wider">Professionele
+                        Service</span>
+                </div>
+
+                <!-- Main Heading -->
+                <div class="space-y-4">
+                    <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black leading-tight">
+                        <span class="block text-white">{{pageData.serviceName}}</span>
+                        <span
+                            class="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
+                            {{pageData.hero.subtitle}}
+                        </span>
+                    </h1>
+                    <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full"></div>
+                </div>
+
+                <!-- Enhanced Subtitle -->
+                <div class="space-y-4 max-w-2xl">
+                    <p class="text-xl md:text-2xl font-medium leading-relaxed text-white/90">
+                        {{pageData.hero.description1}}
+                    </p>
+                    <p class="text-lg text-white/80 leading-relaxed">
+                        {{pageData.hero.description2}}
+                    </p>
+                </div> <!-- Service Highlights -->
+                <div class="grid sm:grid-cols-3 gap-4 py-6">
+                    {{#each pageData.hero.highlights}}
+                    <div
+                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="{{this.icon}} text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <strong class="font-semibold text-white text-sm">{{this.title}}</strong>
+                            <p class="text-white/70 text-xs">{{this.subtitle}}</p>
+                        </div>
+                    </div>
+                    {{/each}}
+                </div> <!-- Enhanced CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <button id="open-booking-modal"
+                        class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 overflow-hidden"
+                        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
+                        <span
+                            class="absolute inset-0 bg-white/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+                        <span class="relative flex items-center gap-3">
+                            Boek deze Klus
+                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </span>
+                    </button>
+
+                    <a href="#details"
+                        class="group inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold text-lg rounded-2xl border-2 border-white/30 hover:bg-white/20 hover:border-orange-400/50 hover:text-orange-300 transition-all duration-300">
+                        <span class="flex items-center gap-3">
+                            Lees meer
+                            <svg class="w-5 h-5 group-hover:translate-y-[-2px] transition-transform duration-300"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side - Price Card -->
+            <div class="lg:col-span-4">
+                <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
+                    <div class="space-y-6">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-orange-400 mb-2">€{{pageData.price}}</div>
+                            <div class="text-white/80 text-sm uppercase tracking-wider">
+                                {{pageData.priceCard.description}}</div>
+                        </div>
+                        <div class="w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+                        <div class="space-y-4">
+                            {{#each pageData.priceCard.benefits}}
+                            <div class="flex items-center space-x-3">
+                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                                <span class="text-white/90 text-sm">{{this}}</span>
+                            </div>
+                            {{/each}}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{! Hoe werkt het Section }}
+<section id="hoe-werkt-het"
+    class="py-20 md:py-32 bg-gradient-to-br from-gray-50 via-white to-orange-50 relative overflow-hidden">
+    <!-- Background decoration -->
+    <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=" 60" height="60" viewBox="0 0 60 60"
+        xmlns="http://www.w3.org/2000/svg" %3E%3Cg fill="none" fill-rule="evenodd" %3E%3Cg fill="%23f97316"
+        fill-opacity="0.03" %3E%3Ccircle cx="30" cy="30" r="2" /%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-40"></div>
+
+    <div class="container mx-auto px-4 sm:px-6 relative">
+        <div class="text-center mb-20">
+            <div
+                class="inline-flex items-center px-6 py-3 bg-orange-100 text-orange-800 rounded-full text-sm font-semibold uppercase tracking-wider mb-6">
+                <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                Eenvoudig proces
+            </div>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight">
+                Hoe werkt het?
+            </h2>
+            <p class="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                In slechts <span class="font-bold text-orange-600">3 eenvoudige stappen</span> uw klus professioneel
+                geregeld
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-12 lg:gap-16 max-w-6xl mx-auto relative">
+            <!-- Connection lines for desktop -->
+            <div class="hidden md:block absolute top-16 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                <div class="flex items-center space-x-8 lg:space-x-16">
+                    <div class="w-32 lg:w-48 h-0.5 bg-gradient-to-r from-orange-400 to-orange-500 relative">
+                        <div class="absolute right-0 top-1/2 transform -translate-y-1/2">
+                            <svg class="w-3 h-3 text-orange-500" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="w-32 lg:w-48 h-0.5 bg-gradient-to-r from-orange-400 to-orange-500 relative">
+                        <div class="absolute right-0 top-1/2 transform -translate-y-1/2">
+                            <svg class="w-3 h-3 text-orange-500" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="text-center group relative">
+                <div class="relative mb-8">
+                    <!-- Glow effect -->
+                    <div
+                        class="absolute inset-0 bg-orange-500/20 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 scale-150">
+                    </div>
+
+                    <!-- Main circle -->
+                    <div
+                        class="relative flex items-center justify-center w-24 h-24 lg:w-28 lg:h-28 bg-gradient-to-r from-orange-500 to-orange-600 text-white rounded-full mx-auto shadow-2xl group-hover:scale-110 group-hover:shadow-3xl transition-all duration-500 border-4 border-white">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-orange-400 to-orange-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                        <svg class="w-10 h-10 lg:w-12 lg:h-12 relative z-10" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
+                        </svg>
+                    </div>
+
+                    <!-- Step number badge -->
+                    <div
+                        class="absolute -top-2 -right-2 w-8 h-8 bg-white border-3 border-orange-500 rounded-full flex items-center justify-center">
+                        <span class="text-orange-600 font-bold text-sm">1</span>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h3
+                        class="text-2xl lg:text-3xl font-bold text-gray-900 group-hover:text-orange-600 transition-colors duration-300">
+                        Selecteer uw klus
+                    </h3>
+                    <p class="text-gray-600 text-lg leading-relaxed max-w-xs mx-auto">
+                        Kies de gewenste dienst en vul eenvoudig uw contactgegevens in via ons formulier
+                    </p>
+                </div>
+
+                <!-- Feature badges -->
+                <div class="flex justify-center mt-6">
+                    <span
+                        class="inline-flex items-center px-3 py-1 bg-green-100 text-green-800 text-xs font-medium rounded-full">
+                        <svg class="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                            <path
+                                d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 11.59l-2.29-2.3a1 1 0 011.41-1.42L9 11.17l3.88-3.88a1 1 0 111.42 1.42L10 13a1 1 0 01-1 .41z" />
+                        </svg>
+                        Gratis
+                    </span>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="text-center group relative">
+                <div class="relative mb-8">
+                    <!-- Glow effect -->
+                    <div
+                        class="absolute inset-0 bg-blue-500/20 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 scale-150">
+                    </div>
+
+                    <!-- Main circle -->
+                    <div
+                        class="relative flex items-center justify-center w-24 h-24 lg:w-28 lg:h-28 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-full mx-auto shadow-2xl group-hover:scale-110 group-hover:shadow-3xl transition-all duration-500 border-4 border-white">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-blue-400 to-blue-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                        <svg class="w-10 h-10 lg:w-12 lg:h-12 relative z-10" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                        </svg>
+                    </div>
+
+                    <!-- Step number badge -->
+                    <div
+                        class="absolute -top-2 -right-2 w-8 h-8 bg-white border-3 border-blue-500 rounded-full flex items-center justify-center">
+                        <span class="text-blue-600 font-bold text-sm">2</span>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h3
+                        class="text-2xl lg:text-3xl font-bold text-gray-900 group-hover:text-blue-600 transition-colors duration-300">
+                        Wij nemen contact op
+                    </h3>
+                    <p class="text-gray-600 text-lg leading-relaxed max-w-xs mx-auto">
+                        Binnen 24 uur nemen wij contact op om de details door te spreken en een afspraak in te plannen
+                    </p>
+                </div>
+
+                <!-- Feature badges -->
+                <div class="flex justify-center mt-6">
+                    <span
+                        class="inline-flex items-center px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">
+                        <svg class="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 2L3 7v11a2 2 0 002 2h10a2 2 0 002-2V7l-7-5z" />
+                        </svg>
+                        Binnen 24u
+                    </span>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="text-center group relative">
+                <div class="relative mb-8">
+                    <!-- Glow effect -->
+                    <div
+                        class="absolute inset-0 bg-green-500/20 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 scale-150">
+                    </div>
+
+                    <!-- Main circle -->
+                    <div
+                        class="relative flex items-center justify-center w-24 h-24 lg:w-28 lg:h-28 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-full mx-auto shadow-2xl group-hover:scale-110 group-hover:shadow-3xl transition-all duration-500 border-4 border-white">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-green-400 to-green-500 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                        <svg class="w-10 h-10 lg:w-12 lg:h-12 relative z-10" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+
+                    <!-- Step number badge -->
+                    <div
+                        class="absolute -top-2 -right-2 w-8 h-8 bg-white border-3 border-green-500 rounded-full flex items-center justify-center">
+                        <span class="text-green-600 font-bold text-sm">3</span>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <h3
+                        class="text-2xl lg:text-3xl font-bold text-gray-900 group-hover:text-green-600 transition-colors duration-300">
+                        Betaal veilig achteraf
+                    </h3>
+                    <p class="text-gray-600 text-lg leading-relaxed max-w-xs mx-auto">
+                        Na voltooiing van uw klus ontvangt u een factuur die u eenvoudig en veilig kunt betalen
+                    </p>
+                </div>
+
+                <!-- Feature badges -->
+                <div class="flex justify-center mt-6">
+                    <span
+                        class="inline-flex items-center px-3 py-1 bg-green-100 text-green-800 text-xs font-medium rounded-full">
+                        <svg class="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z"
+                                clip-rule="evenodd" />
+                        </svg>
+                        100% Veilig
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="text-center mt-16">
+            <div class="inline-flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
+                <button id="open-booking-modal-process"
+                    class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300"
+                    data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
+                    <span class="flex items-center gap-3">
+                        Start nu met stap 1
+                        <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                        </svg>
+                    </span>
+                </button>
+                <div class="text-sm text-gray-500 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    Geen verplichtingen • Gratis advies
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{! Details Section }}
+<section id="details" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="grid lg:grid-cols-5 gap-12 lg:gap-16">
+            <!-- Main Content -->
+            <div class="lg:col-span-3">
+                <div class="mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Details van de dienst</h2>
+                    <p class="text-lg text-gray-700 mb-6">
+                        Ontdek wat er allemaal inbegrepen is bij deze professionele service van
+                        {{pageData.serviceName}}.
+                    </p>
+                </div> <!-- Included Services -->
+                <div class="mb-12">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <svg class="w-8 h-8 text-green-600 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Inbegrepen in de prijs
+                    </h3>
+                    <div class="bg-white rounded-2xl shadow-sm border border-green-100 p-8">
+                        <ul class="space-y-4">
+                            {{#each pageData.details.included}}
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 11.59l-2.29-2.3a1 1 0 011.41-1.42L9 11.17l3.88-3.88a1 1 0 111.42 1.42L10 13a1 1 0 01-1 .41z" />
+                                </svg>
+                                <span class="text-gray-800 text-lg font-medium">{{this}}</span>
+                            </li>
+                            {{/each}}
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Not Included -->
+                <div class="mb-12 p-6 bg-red-50 border-l-4 border-red-500 rounded-r-lg">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 flex items-center">
+                        <svg class="w-8 h-8 text-red-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                        Niet inbegrepen
+                    </h3>
+                    <ul class="space-y-3">
+                        {{#each pageData.details.not_included}}
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="text-gray-800 text-lg font-medium">{{this}}</span>
+                        </li>
+                        {{/each}}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Sidebar with additional info -->
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 sticky top-8">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Service Overzicht</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Prijs vanaf:</span>
+                            <span class="text-2xl font-bold text-orange-600">€{{pageData.price}}</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Inclusief BTW:</span>
+                            <span class="text-green-700 font-semibold flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Ja
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Garantie:</span>
+                            <span class="text-green-700 font-semibold flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Inbegrepen
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center py-3">
+                            <span class="text-gray-600">Werkgebied:</span>
+                            <span class="text-blue-700 font-semibold flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                                Den Helder e.o.
+                            </span>
+                        </div>
+                    </div>
+                    <button id="open-booking-modal-sidebar"
+                        class="w-full mt-8 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold py-4 px-6 rounded-xl hover:from-orange-600 hover:to-orange-700 transition-all duration-300 transform hover:scale-105 shadow-lg"
+                        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
+                        Boek Nu
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="waarom-henk-oost" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Waarom kiezen voor Henk Oost?</h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Ervaring, kwaliteit en betrouwbaarheid staan centraal</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            {{#each pageData.why}}
+            <div
+                class="group bg-white rounded-2xl shadow-lg p-8 text-center hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 relative overflow-hidden">
+                <!-- Background gradient on hover -->
+                <div
+                    class="absolute inset-0 bg-gradient-to-br from-orange-50 to-orange-100 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl">
+                </div>
+
+                <div class="relative z-10">
+                    <div
+                        class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <p class="font-semibold text-gray-800 text-lg leading-relaxed">{{this}}</p>
+                </div>
+            </div>
+            {{/each}}
+        </div>
+    </div>
+</section>
+
+<div class="bg-white py-12">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="lg:text-center">
+            <h2 class="text-base text-orange-600 font-semibold tracking-wide uppercase">Veelgestelde Vragen</h2>
+            <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                Alles wat u moet weten
+            </p>
+        </div>
+        <div class="mt-10 max-w-4xl mx-auto">
+            <div class="space-y-4">
+                {{#each pageData.faq}}
+                <div
+                    class="faq-item bg-white border border-gray-200 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300">
+                    <button
+                        class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 rounded-2xl group">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div
+                                    class="flex items-center justify-center h-10 w-10 rounded-lg bg-orange-500 text-white mr-4 flex-shrink-0">
+                                    <i class="{{this.icon}}"></i>
+                                </div>
+                                <h3
+                                    class="text-lg font-semibold text-gray-900 group-hover:text-orange-600 transition-colors duration-200">
+                                    {{this.question}}
+                                </h3>
+                            </div>
+                            <div class="ml-4">
+                                <svg class="faq-icon w-6 h-6 text-orange-500 transform transition-transform duration-300"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </div>
+                    </button>
+                    <div class="faq-answer overflow-hidden transition-all duration-300 max-h-0">
+                        <div class="px-6 pb-6">
+                            <div class="ml-14 text-gray-600 leading-relaxed">
+                                {{{this.answer}}}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {{/each}}
+            </div>
+        </div>
+    </div>
+</div>
+
+{{! Text Content Section }}
+<div id="extra-info" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4 sm:px-6 max-w-4xl">
+        <div class="prose prose-lg max-w-none">
+            <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 lg:p-12">
+                {{#each pageData.mainContent}}
+                {{#if (eq type 'h2')}}
+                <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mt-10">{{{text}}}</h2>
+                {{/if}}
+
+                {{#if (eq type 'h3')}}
+                <h3 class="text-2xl font-bold tracking-tight text-gray-900 mt-8">{{{text}}}</h3>
+                {{/if}}
+
+                {{#if (eq type 'p')}}
+                <p class="mt-6 text-xl text-gray-700 leading-8">{{{text}}}</p>
+                {{/if}}
+
+                {{#if (eq type 'ul')}}
+                <ul class="mt-6 space-y-4 text-gray-700">
+                    {{#each items}}
+                    <li class="flex gap-x-3">
+                        <svg class="h-6 w-6 flex-none text-orange-600" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <span>{{#if strong}}<strong>{{{strong}}}</strong>{{/if}}{{{text}}}</span>
+                    </li>
+                    {{/each}}
+                </ul>
+                {{/if}}
+                {{/each}}
+            </div>
+        </div>
+    </div>
+</div>
+
+{{! Related Services Section }}
+{{#if pageData.relatedServices}}
+<section id="related-services" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Gerelateerde Diensten</h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Bekijk ook onze andere professionele services</p>
+        </div>
+
+        <!-- Dynamic grid that adapts to 2 or 3 services -->
+        <div
+            class="grid gap-8 max-w-5xl mx-auto {{#if (eq pageData.relatedServices.length 2)}}md:grid-cols-2{{else}}md:grid-cols-1 lg:grid-cols-3{{/if}}">
+            {{#each pageData.relatedServices}}
+            <div
+                class="group bg-white rounded-3xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                <a href="{{this.url}}" class="block">
+                    <!-- Header with icon and price -->
+                    <div class="relative p-8 pb-6 bg-gradient-to-br from-gray-50 to-white">
+                        <div class="flex items-start justify-between mb-6">
+                            <div
+                                class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                                <i class="{{this.icon}} text-white text-2xl"></i>
+                            </div>
+                            {{#if this.price}}
+                            <div class="text-right">
+                                <div class="text-2xl font-bold text-orange-600">€{{this.price}}</div>
+                                <div class="text-xs text-gray-500 uppercase tracking-wide">Vanaf</div>
+                            </div>
+                            {{/if}}
+                        </div>
+
+                        <h3
+                            class="text-xl font-bold text-gray-900 mb-3 group-hover:text-orange-600 transition-colors duration-200">
+                            {{this.title}}
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">{{this.description}}</p>
+                    </div>
+
+                    <!-- Service highlights -->
+                    {{#if this.highlights}}
+                    <div class="px-8 pb-6">
+                        <div class="space-y-3">
+                            {{#each this.highlights}}
+                            <div class="flex items-center text-sm text-gray-700">
+                                <svg class="w-4 h-4 text-green-500 mr-3 flex-shrink-0" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 11.59l-2.29-2.3a1 1 0 011.41-1.42L9 11.17l3.88-3.88a1 1 0 111.42 1.42L10 13a1 1 0 01-1 .41z" />
+                                </svg>
+                                <span>{{this}}</span>
+                            </div>
+                            {{/each}}
+                        </div>
+                    </div>
+                    {{/if}}
+
+                    <!-- CTA Footer -->
+                    <div class="px-8 pb-8">
+                        <div class="pt-4 border-t border-gray-100">
+                            <span
+                                class="inline-flex items-center text-orange-600 hover:text-orange-700 font-semibold transition-colors duration-200 group-hover:gap-3 gap-2">
+                                Bekijk service
+                                <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200"
+                                    fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            {{/each}}
+        </div>
+
+        <!-- Call to action for all services -->
+        <div class="text-center mt-12">
+            <a href="/diensten"
+                class="inline-flex items-center px-8 py-4 bg-white text-orange-600 font-semibold rounded-2xl border-2 border-orange-200 hover:bg-orange-50 hover:border-orange-300 transition-all duration-300 shadow-sm hover:shadow-md">
+                <span>Bekijk alle diensten</span>
+                <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+                </svg>
+            </a>
+        </div>
+    </div>
+</section>
+{{/if}}
+
+{{! Booking Form Modal }}
+<div id="bookingModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden">
+    <!-- Mobile: fullscreen, Desktop: centered -->
+    <div class="h-full w-full md:flex md:items-center md:justify-center md:p-4">
+        <div
+            class="bg-white h-full w-full md:h-auto md:max-h-[90vh] md:rounded-3xl md:shadow-2xl md:max-w-2xl md:w-full relative overflow-y-auto border-0 md:border md:border-gray-200">
+            <div
+                class="sticky top-0 bg-white md:rounded-t-3xl border-b border-gray-200 p-4 sm:p-6 flex justify-between items-center">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-gray-900">Boek uw klus</h2>
+                    <p class="text-gray-600 mt-1 text-sm sm:text-base">Vul onderstaand formulier in om uw klus te boeken
+                    </p>
+                </div>
+                <button id="closeBookingModalBtn"
+                    class="text-gray-500 hover:text-gray-700 p-2 sm:p-3 hover:bg-gray-100 rounded-full transition-all duration-200 group flex-shrink-0">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6 group-hover:scale-110 transition-transform duration-200"
+                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+            <div class="p-4 sm:p-6 lg:p-8 pb-safe">
+                <div class="mb-6 p-4 bg-orange-50 border border-orange-200 rounded-2xl">
+                    <div class="flex items-center space-x-3">
+                        <div
+                            class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-orange-900">Geselecteerde service</div>
+                            <div class="text-orange-700 text-sm" id="selected-service">{{pageData.serviceName}}</div>
+                        </div>
+                    </div>
+                </div>
+                {{> booking/form }}
+            </div>
+        </div>
+    </div>
+</div>
+
+{{! Floating Booking Button }}
+<div id="floatingBookingBtn"
+    class="fixed bottom-6 left-1/2 transform -translate-x-1/2 z-40 opacity-0 translate-y-16 transition-all duration-300 pointer-events-none">
+    <button
+        class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 shadow-lg border-2 border-white"
+        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
+        <span class="flex items-center gap-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                    d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            Boek Deze Klus
+            <span class="text-sm font-normal bg-white/20 px-2 py-1 rounded-full">€{{pageData.price}}</span>
+        </span>
+    </button>
+</div>
+
+<script>
+    // Update modal functionality to work with all buttons
+    document.addEventListener('DOMContentLoaded', function () {
+        const modal = document.getElementById('bookingModal');
+        const openButtons = document.querySelectorAll('#open-booking-modal, #open-booking-modal-sidebar, #open-booking-modal-process');
+        const closeButton = document.getElementById('closeBookingModalBtn');
+        const floatingBtn = document.getElementById('floatingBookingBtn');
+        const mainBookingBtn = document.getElementById('open-booking-modal');
+
+        // Add floating button to the list of booking buttons
+        const floatingBookingBtn = floatingBtn.querySelector('button');
+
+        // Function to open modal
+        function openBookingModal() {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Function to close modal
+        function closeBookingModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Add event listeners to all booking buttons including floating button
+        [...openButtons, floatingBookingBtn].forEach(button => {
+            button.addEventListener('click', openBookingModal);
+        });
+
+        closeButton.addEventListener('click', closeBookingModal);
+
+        // Close modal when clicking outside (only on desktop)
+        modal.addEventListener('click', function (e) {
+            // Only close on backdrop click for desktop (when modal has centering)
+            if (e.target === modal && window.innerWidth >= 768) {
+                closeBookingModal();
+            }
+        });
+
+        // Handle escape key
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeBookingModal();
+            }
+        });
+
+        // Floating button scroll detection
+        function handleFloatingButton() {
+            if (!mainBookingBtn) return;
+
+            const mainBtnRect = mainBookingBtn.getBoundingClientRect();
+            const isMainBtnVisible = mainBtnRect.bottom > 0 && mainBtnRect.top < window.innerHeight;
+
+            if (!isMainBtnVisible && window.scrollY > 200) {
+                // Show floating button
+                floatingBtn.classList.remove('opacity-0', 'translate-y-16', 'pointer-events-none');
+                floatingBtn.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
+            } else {
+                // Hide floating button
+                floatingBtn.classList.add('opacity-0', 'translate-y-16', 'pointer-events-none');
+                floatingBtn.classList.remove('opacity-100', 'translate-y-0', 'pointer-events-auto');
+            }
+        }
+
+        // Throttle scroll events for better performance
+        let ticking = false;
+        function onScroll() {
+            if (!ticking) {
+                requestAnimationFrame(() => {
+                    handleFloatingButton();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }
+
+        window.addEventListener('scroll', onScroll);
+
+        // Initial check
+        handleFloatingButton();
+
+        // FAQ Accordion functionality
+        const faqButtons = document.querySelectorAll('.faq-question');
+
+        faqButtons.forEach(button => {
+            button.addEventListener('click', function () {
+                const faqItem = this.closest('.faq-item');
+                const answer = faqItem.querySelector('.faq-answer');
+                const icon = this.querySelector('.faq-icon');
+                const isOpen = faqItem.classList.contains('active');
+
+                // Close all other FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    if (item !== faqItem) {
+                        item.classList.remove('active');
+                        item.querySelector('.faq-answer').style.maxHeight = '0px';
+                        item.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
+                    }
+                });
+
+                // Toggle current FAQ item
+                if (isOpen) {
+                    faqItem.classList.remove('active');
+                    answer.style.maxHeight = '0px';
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    faqItem.classList.add('active');
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+    });
+</script>
 
 ================
 File: views/offerte-aanvragen.handlebars

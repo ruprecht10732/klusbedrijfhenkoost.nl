@@ -202,6 +202,8 @@ const scriptSrcDirectives = [
   "https://kit.fontawesome.com", // Allow Font Awesome script
   "https://www.googletagmanager.com", // Allow Google Tag Manager script
   "https://www.termsfeed.com", // Allow TermsFeed cookie consent script
+  "https://cdn.jsdelivr.net",
+  "https://unpkg.com", // Added to handle redirects from npmcdn.com
   "'unsafe-inline'", // Allow inline scripts (temporary for initial fix)
   "'unsafe-eval'",   // Allow eval (temporary for navbar.js and webpack dev)
 ];
@@ -212,12 +214,14 @@ app.use(
     directives: {
       defaultSrc: ["'self'"],
       scriptSrc: scriptSrcDirectives,
+      scriptSrcElem: scriptSrcDirectives, // Explicitly set for modern browsers
       scriptSrcAttr: ["'unsafe-inline'"], // Allow inline event handlers (temporary)
       styleSrc: [
         "'self'",
         "'unsafe-inline'",
         "https://kit.fontawesome.com",
         "https://fonts.googleapis.com", // For Google Fonts if used
+        "https://cdn.jsdelivr.net",
       ],
       connectSrc: [
         "'self'",

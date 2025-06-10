@@ -22,10 +22,11 @@
   </button>
 
   <div class="container mx-auto px-4 sm:px-6 relative z-10">
-    <!-- Top Row: Company Info + Links + Werkgebied -->
-    <div class="flex flex-wrap -mx-6 mb-16">
-      <!-- Company Info -->
-      <div class="w-full md:w-1/2 lg:w-1/3 px-6 mb-12 lg:mb-0">
+    <!-- Improved layout with better responsive grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 mb-16">
+
+      <!-- Company Info - Takes more space on larger screens -->
+      <div class="lg:col-span-4 space-y-6">
         <div class="space-y-6">
           <h2
             class="text-2xl md:text-3xl font-bold text-white mb-6 bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
@@ -81,20 +82,21 @@
             </div>
           </div>
 
-          <!-- CTA Buttons -->
-          <div class="flex flex-col sm:flex-row gap-4 pt-4">
+          <!-- Enhanced CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-3 pt-6">
             <a href="/contact"
-              class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-transparent border-2 border-[#F87516] text-[#F87516] hover:bg-[#F87516] hover:text-black font-semibold rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-[#F87516]/25">
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
-                stroke="currentColor">
+              class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-transparent border-2 border-[#F87516] text-[#F87516] hover:bg-[#F87516] hover:text-black font-semibold rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-[#F87516]/25 group">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 group-hover:scale-110 transition-transform"
+                fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                   d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
               Neem contact op
             </a>
             <a href="https://wa.me/31629397687" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-green-600/25">
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+              class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-green-600/25 group">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 group-hover:scale-110 transition-transform"
+                fill="currentColor" viewBox="0 0 24 24">
                 <path
                   d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
               </svg>
@@ -104,8 +106,8 @@
         </div>
       </div>
 
-      <!-- Quick Links -->
-      <div class="w-full md:w-1/4 lg:w-1/6 px-6 mb-12 md:mb-0">
+      <!-- Navigation Links - Better organized -->
+      <div class="lg:col-span-2">
         <h3 class="text-xl font-bold mb-6 text-white">Snelle links</h3>
         <ul class="space-y-3">
           <li><a href="/"
@@ -123,49 +125,56 @@
           <li><a href="/werkgebied"
               class="text-gray-300 hover:text-[#F87516] hover:translate-x-1 transition-all duration-200 inline-block">Werkgebied</a>
           </li>
+        </ul>
+
+        <h4 class="text-lg font-semibold mt-8 mb-4 text-white">Specialisaties</h4>
+        <ul class="space-y-2">
           <li><a href="/diensten/kunststof-kozijnen-den-helder"
-              class="text-gray-300 hover:text-[#F87516] hover:translate-x-1 transition-all duration-200 inline-block">Kunststof
+              class="text-gray-300 hover:text-[#F87516] hover:translate-x-1 transition-all duration-200 inline-block text-sm">Kunststof
               Kozijnen</a></li>
           <li><a href="/diensten/woningaanpassingen-den-helder"
-              class="text-gray-300 hover:text-[#F87516] hover:translate-x-1 transition-all duration-200 inline-block">Woningaanpassingen</a>
+              class="text-gray-300 hover:text-[#F87516] hover:translate-x-1 transition-all duration-200 inline-block text-sm">Woningaanpassingen</a>
           </li>
         </ul>
       </div>
-      <!-- Populaire Klussen -->
-      <div class="w-full md:w-1/4 lg:w-1/6 px-6 mb-12 md:mb-0">
+
+      <!-- Populaire Klussen - Single section with better styling -->
+      <div class="lg:col-span-2">
         <h3 class="text-xl font-bold mb-6 text-white">Populaire Klussen</h3>
         <ul class="space-y-3">
-          <li><a href="/klus/houtrot-laten-repareren" class="text-gray-300 hover:text-[#F87516] transition-all">Houtrot
+          <li><a href="/klus/houtrot-laten-repareren"
+              class="text-gray-300 hover:text-[#F87516] hover:translate-x-1 transition-all duration-200 inline-block">Houtrot
               Repareren</a></li>
-          <li><a href="/klus/deur-laten-inkorten" class="text-gray-300 hover:text-[#F87516] transition-all">Deur
+          <li><a href="/klus/deur-laten-inkorten"
+              class="text-gray-300 hover:text-[#F87516] hover:translate-x-1 transition-all duration-200 inline-block">Deur
               Inkorten</a></li>
-          <li><a href="/klus/dakraam-laten-plaatsen" class="text-gray-300 hover:text-[#F87516] transition-all">Dakraam
+          <li><a href="/klus/dakraam-laten-plaatsen"
+              class="text-gray-300 hover:text-[#F87516] hover:translate-x-1 transition-all duration-200 inline-block">Dakraam
               Plaatsen</a></li>
           <li><a href="/klus/traphekje-laten-plaatsen"
-              class="text-gray-300 hover:text-[#F87516] transition-all">Traphekje Plaatsen</a></li>
-        </ul>
-      </div>
-
-      <div class="w-full md:w-1/4 lg:w-1/6 px-6 mb-12 md:mb-0">
-        <h3 class="text-xl font-bold mb-6 text-white">Populaire Klussen</h3>
-        <ul class="space-y-3">
-          <li><a href="/klus/houtrot-laten-repareren" class="text-gray-300 hover:text-[#F87516] transition-all">Houtrot
-              Repareren</a></li>
-          <li><a href="/klus/deur-laten-inkorten" class="text-gray-300 hover:text-[#F87516] transition-all">Deur
-              Inkorten</a></li>
-          <li><a href="/klus/dakraam-laten-plaatsen" class="text-gray-300 hover:text-[#F87516] transition-all">Dakraam
+              class="text-gray-300 hover:text-[#F87516] hover:translate-x-1 transition-all duration-200 inline-block">Traphekje
               Plaatsen</a></li>
-          <li><a href="/klus/traphekje-laten-plaatsen"
-              class="text-gray-300 hover:text-[#F87516] transition-all">Traphekje Plaatsen</a></li>
         </ul>
+
+        <div class="mt-8 p-4 bg-gradient-to-br from-[#F87516]/10 to-orange-600/5 rounded-lg border border-[#F87516]/20">
+          <h4 class="text-sm font-semibold text-white mb-2">Direct een offerte?</h4>
+          <p class="text-xs text-gray-300 mb-3">Krijg binnen 24 uur een prijsindicatie</p>
+          <a href="/contact"
+            class="inline-flex items-center text-xs text-[#F87516] hover:text-orange-400 font-medium transition-colors">
+            Vraag offerte aan
+            <svg class="w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
       </div>
 
-      <!-- Werkgebied Detailed -->
-      <div class="w-full lg:w-1/2 px-6">
+      <!-- Werkgebied - Improved responsive layout -->
+      <div class="lg:col-span-4">
         <h3 class="text-xl font-bold mb-6 text-white">
           <a href="/werkgebied" class="hover:text-[#F87516] transition-colors duration-200">Ons Werkgebied</a>
         </h3>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
           <!-- Column 1 -->
           <div>
             <h4 class="font-semibold text-gray-200 mb-2">Kop van Noord-Holland</h4>
@@ -253,10 +262,19 @@
       </div>
     </div>
 
-    <!-- Divider -->
-    <div class="border-t border-gradient-to-r from-transparent via-gray-700 to-transparent mb-12"></div>
+    <!-- Enhanced Divider -->
+    <div class="relative mb-12">
+      <div class="absolute inset-0 flex items-center">
+        <div class="w-full border-t border-gray-700"></div>
+      </div>
+      <div class="relative flex justify-center">
+        <div class="bg-gradient-to-r from-gray-900 via-black to-gray-900 px-6">
+          <div class="w-2 h-2 bg-[#F87516] rounded-full"></div>
+        </div>
+      </div>
+    </div>
 
-    <!-- Legal Links -->
+    <!-- Enhanced Legal Links -->
     <div class="text-center mb-8">
       <ul class="flex flex-wrap justify-center gap-x-8 gap-y-3">
         <li><a href="/privacybeleid"
@@ -274,8 +292,8 @@
       </ul>
     </div>
 
-    <!-- Copyright -->
-    <div class="text-center text-gray-400 space-y-2">
+    <!-- Enhanced Copyright -->
+    <div class="text-center text-gray-400 space-y-3 pt-8 border-t border-gray-800">
       <p class="text-sm">Copyright © {{year}} Klusbedrijf Henk Oost - Alle rechten voorbehouden.</p>
       <p class="text-xs">Website door <a href="#"
           class="text-[#F87516] hover:text-orange-400 hover:underline transition-colors duration-200 font-medium">MadebyRobin.nl</a>

@@ -1,10 +1,10 @@
 <div class="container mx-auto p-4 max-w-4xl">
     {{!-- Enhanced responsive steps component --}}
     <ul class="steps steps-vertical sm:steps-horizontal w-full mb-8" id="form-steps">
-        <li class="step step-primary text-xs sm:text-sm" data-step="1">Afspraaklocatie</li>
-        <li class="step text-xs sm:text-sm" data-step="2">Datum & Tijd</li>
-        <li class="step text-xs sm:text-sm" data-step="3">Details & Foto's</li>
-        <li class="step text-xs sm:text-sm" data-step="4">Bevestiging</li>
+        <li class="step step-primary text-xs sm:text-sm" data-step-id="1">Afspraaklocatie</li>
+        <li class="step text-xs sm:text-sm" data-step-id="2">Datum & Tijd</li>
+        <li class="step text-xs sm:text-sm" data-step-id="3">Details & Foto's</li>
+        <li class="step text-xs sm:text-sm" data-step-id="4">Bevestiging</li>
     </ul>
 
     <form id="booking-form" class="space-y-6 sm:space-y-8" novalidate>
@@ -13,475 +13,130 @@
         <input type="hidden" id="servicePriceDescription" name="servicePriceDescription" value="">
 
         {{!-- Step 1: Location --}}
-        <div id="step-1" class="form-step transition-all duration-300">
+        <div data-step="1" class="form-step transition-all duration-300">
             <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 1: Afspraaklocatie</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                 <div class="form-control">
-                    <label class="label" for="street">
-                        <span class="label-text font-medium">Straatnaam *</span>
-                    </label>
-                    <input type="text" id="street" name="street" placeholder="Bijv. Hoofdstraat"
+                    <label class="label" for="street"><span class="label-text font-medium">Straatnaam *</span></label>
+                    <input type="text" id="street" name="address" placeholder="Bijv. Hoofdstraat"
                         class="input input-bordered w-full focus:input-primary transition-colors" required>
-                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                    <div class="error-message text-error text-sm mt-1"></div>
                 </div>
                 <div class="form-control">
-                    <label class="label" for="house-number">
-                        <span class="label-text font-medium">Huisnummer *</span>
-                    </label>
-                    <input type="text" id="house-number" name="houseNumber" placeholder="Bijv. 123A"
-                        class="input input-bordered w-full focus:input-primary transition-colors" required>
-                    <div class="error-message text-error text-sm mt-1 hidden"></div>
-                </div>
-                <div class="form-control">
-                    <label class="label" for="postal-code">
-                        <span class="label-text font-medium">Postcode *</span>
-                    </label>
+                    <label class="label" for="postal-code"><span class="label-text font-medium">Postcode
+                            *</span></label>
                     <input type="text" id="postal-code" name="postalCode" placeholder="1234 AB"
                         class="input input-bordered w-full focus:input-primary transition-colors" required
                         pattern="[0-9]{4}\s?[A-Za-z]{2}">
-                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                    <div class="error-message text-error text-sm mt-1"></div>
                 </div>
-                <div class="form-control">
-                    <label class="label" for="city">
-                        <span class="label-text font-medium">Woonplaats *</span>
-                    </label>
-                    <input type="text" id="city" name="city" placeholder="Bijv. Amsterdam"
+                <div class="form-control sm:col-span-2">
+                    <label class="label" for="city"><span class="label-text font-medium">Woonplaats *</span></label>
+                    <input type="text" id="city" name="city" placeholder="Bijv. Den Helder"
                         class="input input-bordered w-full focus:input-primary transition-colors" required>
-                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                    <div class="error-message text-error text-sm mt-1"></div>
                 </div>
             </div>
         </div>
 
         {{!-- Step 2: Date & Time --}}
-        <div id="step-2" class="form-step hidden transition-all duration-300">
+        <div data-step="2" class="form-step hidden transition-all duration-300">
             <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 2: Datum & Tijd</h2>
             <div class="form-control mb-4 sm:mb-6">
-                <label class="label" for="date-input">
-                    <span class="label-text font-medium">Kies een datum *</span>
-                </label>
-                <input type="date" id="date-input" name="appointmentDate"
+                <label class="label" for="date-picker"><span class="label-text font-medium">Kies een datum
+                        *</span></label>
+                <input type="text" id="date-picker" name="date" placeholder="Selecteer een datum..."
                     class="input input-bordered w-full focus:input-primary transition-colors" required>
-                <div class="error-message text-error text-sm mt-1 hidden"></div>
+                <div class="error-message text-error text-sm mt-1"></div>
             </div>
             <div class="form-control">
-                <label class="label">
-                    <span class="label-text font-medium">Kies een tijdslot *</span>
-                </label>
+                <label class="label"><span class="label-text font-medium">Kies een tijdslot *</span></label>
                 <div class="flex flex-col sm:flex-row gap-2 sm:gap-3 mt-2" id="time-slots">
                     <button type="button"
                         class="btn btn-outline time-slot-btn flex-1 hover:btn-primary transition-all text-sm sm:text-base"
-                        data-time="morning">
-                        <div class="text-center">
-                            <div class="font-semibold">Ochtend</div>
-                            <div class="text-xs sm:text-sm opacity-70">08:00 - 12:00</div>
-                        </div>
-                    </button>
+                        data-time="Ochtend (08:00-12:00)">Ochtend</button>
                     <button type="button"
                         class="btn btn-outline time-slot-btn flex-1 hover:btn-primary transition-all text-sm sm:text-base"
-                        data-time="afternoon">
-                        <div class="text-center">
-                            <div class="font-semibold">Middag</div>
-                            <div class="text-xs sm:text-sm opacity-70">12:00 - 16:00</div>
-                        </div>
-                    </button>
+                        data-time="Middag (12:00-16:00)">Middag</button>
                     <button type="button"
                         class="btn btn-outline time-slot-btn flex-1 hover:btn-primary transition-all text-sm sm:text-base"
-                        data-time="evening">
-                        <div class="text-center">
-                            <div class="font-semibold">Avond</div>
-                            <div class="text-xs sm:text-sm opacity-70">16:00 - 20:00</div>
-                        </div>
-                    </button>
+                        data-time="Avond (16:00-20:00)">Avond</button>
                 </div>
-                <input type="hidden" id="selected-time" name="appointmentTime" required>
-                <div class="error-message text-error text-sm mt-1 hidden"></div>
+                <input type="hidden" id="selected-time" name="time" required>
+                <div class="error-message text-error text-sm mt-1"></div>
             </div>
         </div>
 
         {{!-- Step 3: Details & Photos --}}
-        <div id="step-3" class="form-step hidden transition-all duration-300">
+        <div data-step="3" class="form-step hidden transition-all duration-300">
             <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 3: Details & Foto's</h2>
-
             <div class="form-control mb-4 sm:mb-6">
-                <label class="label" for="details">
-                    <span class="label-text font-medium">Aanvullende details</span>
-                </label>
-                <textarea id="details" name="details"
+                <label class="label" for="details"><span class="label-text font-medium">Aanvullende
+                        details</span></label>
+                <textarea id="details" name="comments"
                     class="textarea textarea-bordered h-24 sm:h-32 focus:textarea-primary transition-colors w-full resize-none"
-                    placeholder="Beschrijf hier de klus of uw specifieke wensen. Hoe meer details, hoe beter we u kunnen helpen!"></textarea>
-                <label class="label">
-                    <span class="label-text-alt text-gray-500 text-xs sm:text-sm">Optioneel - maar wel handig voor een
-                        betere offerte</span>
-                </label>
+                    placeholder="Beschrijf hier de klus of uw specifieke wensen..."></textarea>
             </div>
-
             <div class="form-control">
-                <label class="label" for="photos">
-                    <span class="label-text font-medium">Foto's uploaden</span>
-                </label>
+                <label class="label" for="photos"><span class="label-text font-medium">Foto's uploaden</span></label>
                 <input type="file" id="photos" name="photos"
                     class="file-input file-input-bordered w-full focus:file-input-primary transition-colors text-sm"
-                    multiple accept="image/*">
-                <label class="label">
-                    <span class="label-text-alt text-gray-500 text-xs sm:text-sm">Optioneel - maximaal 5 foto's van elk
-                        max. 5MB</span>
-                </label>
-                <div id="photo-preview" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 mt-4"></div>
+                    multiple accept="image/jpeg,image/png,application/pdf">
+                <label class="label"><span class="label-text-alt text-gray-500 text-xs sm:text-sm">Optioneel - max. 3
+                        bestanden (JPG, PNG, PDF)</span></label>
+                <div id="photo-preview" class="grid grid-cols-2 sm:grid-cols-3 gap-2 mt-4"></div>
             </div>
         </div>
 
         {{!-- Step 4: Contact & Confirmation --}}
-        <div id="step-4" class="form-step hidden transition-all duration-300">
+        <div data-step="4" class="form-step hidden transition-all duration-300">
             <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 4: Uw Gegevens & Bevestiging</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-6 sm:mb-8">
                 <div class="form-control">
-                    <label class="label" for="name">
-                        <span class="label-text font-medium">Volledige naam *</span>
-                    </label>
+                    <label class="label" for="name"><span class="label-text font-medium">Volledige naam *</span></label>
                     <input type="text" id="name" name="name" placeholder="Voor- en achternaam"
                         class="input input-bordered w-full focus:input-primary transition-colors" required>
-                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                    <div class="error-message text-error text-sm mt-1"></div>
                 </div>
                 <div class="form-control">
-                    <label class="label" for="email">
-                        <span class="label-text font-medium">E-mailadres *</span>
-                    </label>
+                    <label class="label" for="email"><span class="label-text font-medium">E-mailadres *</span></label>
                     <input type="email" id="email" name="email" placeholder="email@voorbeeld.nl"
                         class="input input-bordered w-full focus:input-primary transition-colors" required>
-                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                    <div class="error-message text-error text-sm mt-1"></div>
                 </div>
-                <div class="form-control md:col-span-2">
-                    <label class="label" for="phone">
-                        <span class="label-text font-medium">Telefoonnummer *</span>
-                    </label>
+                <div class="form-control sm:col-span-2">
+                    <label class="label" for="phone"><span class="label-text font-medium">Telefoonnummer
+                            *</span></label>
                     <input type="tel" id="phone" name="phone" placeholder="06-12345678"
                         class="input input-bordered w-full focus:input-primary transition-colors" required>
-                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                    <div class="error-message text-error text-sm mt-1"></div>
                 </div>
             </div>
-
-            {{!-- Enhanced Summary Section --}}
-            <div
-                class="bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 rounded-xl p-4 sm:p-6 mb-4 sm:mb-6">
-                <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4 text-gray-800 flex items-center">
-                    <svg class="w-4 h-4 sm:w-5 sm:h-5 mr-2 text-blue-600 flex-shrink-0" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
-                        </path>
-                    </svg>
-                    <span class="text-sm sm:text-lg">Overzicht van uw aanvraag</span>
-                </h3>
-                <div id="summary-section" class="space-y-2 sm:space-y-3">
-                    <div
-                        class="flex flex-col sm:flex-row sm:justify-between sm:items-center py-2 border-b border-blue-100 gap-1 sm:gap-0">
-                        <span class="font-medium text-gray-700 text-sm sm:text-base">Service:</span>
-                        <span id="summary-service" class="text-gray-900 text-sm sm:text-base break-words">Nog niet
-                            geselecteerd</span>
-                    </div>
-                    <div
-                        class="flex flex-col sm:flex-row sm:justify-between sm:items-center py-2 border-b border-blue-100 gap-1 sm:gap-0">
-                        <span class="font-medium text-gray-700 text-sm sm:text-base">Locatie:</span>
-                        <span id="summary-location" class="text-gray-900 text-sm sm:text-base break-words">Nog niet
-                            ingevuld</span>
-                    </div>
-                    <div
-                        class="flex flex-col sm:flex-row sm:justify-between sm:items-center py-2 border-b border-blue-100 gap-1 sm:gap-0">
-                        <span class="font-medium text-gray-700 text-sm sm:text-base">Datum & Tijd:</span>
-                        <span id="summary-datetime" class="text-gray-900 text-sm sm:text-base break-words">Nog niet
-                            gekozen</span>
-                    </div>
-                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start py-2 gap-1 sm:gap-0">
-                        <span class="font-medium text-gray-700 text-sm sm:text-base flex-shrink-0">Details:</span>
-                        <span id="summary-details"
-                            class="text-gray-900 text-sm sm:text-base break-words sm:text-right sm:max-w-xs">Geen
-                            details opgegeven</span>
-                    </div>
-                </div>
-            </div>
-
             <div class="form-control">
                 <label class="label cursor-pointer justify-start">
                     <input type="checkbox" id="terms" name="terms" class="checkbox checkbox-primary flex-shrink-0"
                         required>
-                    <span class="label-text ml-3 text-sm sm:text-base">Ik ga akkoord met de
-                        <a href="/algemene-voorwaarden" class="link link-primary font-medium" target="_blank">
-                            algemene voorwaarden
-                        </a> en
-                        <a href="/privacy-policy" class="link link-primary font-medium" target="_blank">
-                            privacyverklaring
-                        </a>
-                    </span>
+                    <span class="label-text ml-3 text-sm sm:text-base">Ik ga akkoord met de <a
+                            href="/algemene-voorwaarden" class="link link-primary font-medium" target="_blank">algemene
+                            voorwaarden</a>.</span>
                 </label>
-                <div class="error-message text-error text-sm mt-1 hidden"></div>
+                <div class="error-message text-error text-sm mt-1"></div>
             </div>
         </div>
 
-        {{!-- Form Messages --}}
+        {{!-- Form Messages & Navigation --}}
         <div id="form-messages" class="mt-6"></div>
-
-        {{!-- Navigation Buttons --}}
         <div
             class="flex flex-col sm:flex-row sm:justify-between sm:items-center mt-6 sm:mt-8 pt-4 sm:pt-6 border-t border-gray-200 gap-4 sm:gap-0">
             <button type="button" id="prev-btn"
-                class="btn btn-outline btn-secondary hidden transition-all hover:scale-105 w-full sm:w-auto order-2 sm:order-1">
-                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
-                </svg>
-                Vorige
-            </button>
-
+                class="btn btn-outline btn-secondary hidden transition-all hover:scale-105 w-full sm:w-auto order-2 sm:order-1">Vorige</button>
             <div class="flex flex-col sm:flex-row gap-3 w-full sm:w-auto order-1 sm:order-2">
                 <button type="button" id="next-btn"
-                    class="btn btn-primary transition-all hover:scale-105 w-full sm:w-auto">
-                    Volgende
-                    <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                </button>
+                    class="btn btn-primary transition-all hover:scale-105 w-full sm:w-auto">Volgende</button>
                 <button type="submit" id="submit-btn"
-                    class="btn btn-success hidden transition-all hover:scale-105 w-full sm:w-auto">
-                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
-                    </svg>
-                    Aanvraag Versturen
-                </button>
+                    class="btn btn-success hidden transition-all hover:scale-105 w-full sm:w-auto">Aanvraag
+                    Versturen</button>
             </div>
         </div>
     </form>
 </div>
-
-<script>
-    document.addEventListener('DOMContentLoaded', function () {
-        const form = document.getElementById('booking-form');
-        const steps = document.querySelectorAll('.form-step');
-        const stepIndicators = document.querySelectorAll('#form-steps .step');
-        const prevBtn = document.getElementById('prev-btn');
-        const nextBtn = document.getElementById('next-btn');
-        const submitBtn = document.getElementById('submit-btn');
-        const messagesDiv = document.getElementById('form-messages');
-
-        let currentStep = 1;
-        const totalSteps = steps.length;
-
-        // Initialize form
-        updateStepVisibility();
-        updateButtons();
-        setMinDate();
-
-        // Set minimum date to today
-        function setMinDate() {
-            const today = new Date().toISOString().split('T')[0];
-            document.getElementById('date-input').setAttribute('min', today);
-        }
-
-        // Step navigation
-        function showStep(stepNumber) {
-            steps.forEach((step, index) => {
-                step.classList.toggle('hidden', index + 1 !== stepNumber);
-            });
-
-            stepIndicators.forEach((indicator, index) => {
-                indicator.classList.toggle('step-primary', index + 1 <= stepNumber);
-            });
-
-            currentStep = stepNumber;
-            updateButtons();
-            updateSummary();
-        }
-
-        function updateStepVisibility() {
-            showStep(currentStep);
-        }
-
-        function updateButtons() {
-            prevBtn.classList.toggle('hidden', currentStep === 1);
-            nextBtn.classList.toggle('hidden', currentStep === totalSteps);
-            submitBtn.classList.toggle('hidden', currentStep !== totalSteps);
-        }
-
-        // Form validation
-        function validateStep(stepNumber) {
-            const currentStepElement = document.getElementById(`step-${stepNumber}`);
-            const requiredFields = currentStepElement.querySelectorAll('[required]');
-            let isValid = true;
-
-            // Clear previous errors
-            currentStepElement.querySelectorAll('.error-message').forEach(error => {
-                error.classList.add('hidden');
-                error.textContent = '';
-            });
-
-            requiredFields.forEach(field => {
-                if (!field.value.trim()) {
-                    showFieldError(field, 'Dit veld is verplicht');
-                    isValid = false;
-                } else if (field.type === 'email' && !isValidEmail(field.value)) {
-                    showFieldError(field, 'Voer een geldig e-mailadres in');
-                    isValid = false;
-                } else if (field.id === 'postal-code' && !isValidPostalCode(field.value)) {
-                    showFieldError(field, 'Voer een geldige postcode in (1234 AB)');
-                    isValid = false;
-                }
-            });
-
-            // Special validation for step 2 (time slot)
-            if (stepNumber === 2) {
-                const selectedTime = document.getElementById('selected-time');
-                if (!selectedTime.value) {
-                    showMessage('Selecteer een tijdslot', 'error');
-                    isValid = false;
-                }
-            }
-
-            return isValid;
-        }
-
-        function showFieldError(field, message) {
-            const errorDiv = field.parentNode.querySelector('.error-message');
-            if (errorDiv) {
-                errorDiv.textContent = message;
-                errorDiv.classList.remove('hidden');
-            }
-            field.classList.add('input-error');
-        }
-
-        function isValidEmail(email) {
-            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-        }
-
-        function isValidPostalCode(postalCode) {
-            return /^[0-9]{4}\s?[A-Za-z]{2}$/i.test(postalCode);
-        }
-
-        // Time slot selection
-        document.querySelectorAll('.time-slot-btn').forEach(btn => {
-            btn.addEventListener('click', function () {
-                document.querySelectorAll('.time-slot-btn').forEach(b => {
-                    b.classList.remove('btn-primary');
-                    b.classList.add('btn-outline');
-                });
-
-                this.classList.remove('btn-outline');
-                this.classList.add('btn-primary');
-
-                document.getElementById('selected-time').value = this.dataset.time;
-            });
-        });
-
-        // Photo preview
-        document.getElementById('photos').addEventListener('change', function (e) {
-            const preview = document.getElementById('photo-preview');
-            preview.innerHTML = '';
-
-            Array.from(e.target.files).slice(0, 5).forEach((file, index) => {
-                if (file.type.startsWith('image/')) {
-                    const reader = new FileReader();
-                    reader.onload = function (e) {
-                        const div = document.createElement('div');
-                        div.className = 'relative group';
-                        div.innerHTML = `
-                        <img src="${e.target.result}" class="w-full h-24 object-cover rounded-lg border">
-                        <button type="button" class="absolute top-1 right-1 bg-red-500 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs opacity-0 group-hover:opacity-100 transition-opacity" onclick="this.parentNode.remove()">×</button>
-                    `;
-                        preview.appendChild(div);
-                    };
-                    reader.readAsDataURL(file);
-                }
-            });
-        });
-
-        // Update summary
-        function updateSummary() {
-            if (currentStep >= 4) {
-                // Service
-                const serviceName = document.getElementById('serviceName').value;
-                document.getElementById('summary-service').textContent = serviceName || 'Nog niet geselecteerd';
-
-                // Location
-                const street = document.getElementById('street').value;
-                const houseNumber = document.getElementById('house-number').value;
-                const city = document.getElementById('city').value;
-                const location = [street, houseNumber, city].filter(Boolean).join(' ');
-                document.getElementById('summary-location').textContent = location || 'Nog niet ingevuld';
-
-                // Date & Time
-                const date = document.getElementById('date-input').value;
-                const time = document.getElementById('selected-time').value;
-                const timeLabels = {
-                    morning: 'Ochtend (08:00-12:00)',
-                    afternoon: 'Middag (12:00-16:00)',
-                    evening: 'Avond (16:00-20:00)'
-                };
-                const datetime = date && time ? `${new Date(date).toLocaleDateString('nl-NL')} - ${timeLabels[time]}` : 'Nog niet gekozen';
-                document.getElementById('summary-datetime').textContent = datetime;
-
-                // Details
-                const details = document.getElementById('details').value;
-                document.getElementById('summary-details').textContent = details || 'Geen details opgegeven';
-            }
-        }
-
-        // Event listeners
-        nextBtn.addEventListener('click', function () {
-            if (validateStep(currentStep)) {
-                if (currentStep < totalSteps) {
-                    showStep(currentStep + 1);
-                }
-            }
-        });
-
-        prevBtn.addEventListener('click', function () {
-            if (currentStep > 1) {
-                showStep(currentStep - 1);
-            }
-        });
-
-        // Form submission
-        form.addEventListener('submit', function (e) {
-            e.preventDefault();
-
-            if (validateStep(currentStep)) {
-                showMessage('Uw aanvraag wordt verstuurd...', 'info');
-
-                const formData = new FormData(form);
-
-                // Simulate form submission
-                setTimeout(() => {
-                    showMessage('Uw aanvraag is succesvol verstuurd! We nemen binnen 24 uur contact met u op.', 'success');
-                    submitBtn.disabled = true;
-                    submitBtn.textContent = 'Aanvraag Verstuurd';
-                }, 2000);
-            }
-        });
-
-        // Clear field errors on input
-        form.addEventListener('input', function (e) {
-            if (e.target.classList.contains('input-error')) {
-                e.target.classList.remove('input-error');
-                const errorDiv = e.target.parentNode.querySelector('.error-message');
-                if errorDiv) {
-                    errorDiv.classList.add('hidden');
-                }
-            }
-        });
-
-        function showMessage(message, type) {
-            const alertClass = {
-                success: 'alert-success',
-                error: 'alert-error',
-                info: 'alert-info'
-            }[type] || 'alert-info';
-
-            messagesDiv.innerHTML = `
-            <div class="alert ${alertClass} rounded-lg">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                </svg>
-                <span>${message}</span>
-            </div>
-        `;
-        }
-    });
-</script>
