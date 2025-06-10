@@ -1,0 +1,142 @@
+<div class="container mx-auto p-4">
+    <ul class="steps w-full mb-8">
+        <li class="step step-primary">Afspraaklocatie</li>
+        <li class="step">Datum & Tijd</li>
+        <li class="step">Details & Foto's</li>
+        <li class="step">Bevestiging</li>
+    </ul>
+
+    <form id="booking-form" class="space-y-8">
+
+        <input type="hidden" id="serviceName" name="serviceName" value="">
+        <input type="hidden" id="servicePrice" name="servicePrice" value="">
+        <input type="hidden" id="servicePriceDescription" name="servicePriceDescription" value="">
+
+        <div id="step-1" class="form-step">
+            <h2 class="text-2xl font-bold mb-4">Stap 1: Afspraaklocatie</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="form-control">
+                    <label class="label" for="street">
+                        <span class="label-text">Straatnaam</span>
+                    </label>
+                    <input type="text" id="street" name="street" placeholder="Straatnaam"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="house-number">
+                        <span class="label-text">Huisnummer</span>
+                    </label>
+                    <input type="text" id="house-number" name="houseNumber" placeholder="Huisnummer"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="postal-code">
+                        <span class="label-text">Postcode</span>
+                    </label>
+                    <input type="text" id="postal-code" name="postalCode" placeholder="Postcode"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="city">
+                        <span class="label-text">Woonplaats</span>
+                    </label>
+                    <input type="text" id="city" name="city" placeholder="Woonplaats"
+                        class="input input-bordered w-full" required>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="step-2" class="form-step hidden">
+            <h2 class="text-2xl font-bold mb-4">Stap 2: Datum & Tijd</h2>
+            <div class="form-control">
+                <label class="label" for="date-picker">
+                    <span class="label-text">Kies een datum</span>
+                </label>
+
+                <div id="date-picker-placeholder"
+                    class="input input-bordered w-full h-24 flex items-center justify-center">
+                    <p class="text-gray-500">Date picker component will be here</p>
+                </div>
+            </div>
+            <div class="form-control mt-4">
+                <span class="label-text">Kies een tijdslot</span>
+                <div class="flex space-x-2 mt-2">
+                    <button type="button" class="btn btn-outline w-1/3">Ochtend (08:00-12:00)</button>
+                    <button type="button" class="btn btn-outline w-1/3">Middag (12:00-16:00)</button>
+                    <button type="button" class="btn btn-outline w-1/3">Avond (16:00-20:00)</button>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="step-3" class="form-step hidden">
+            <h2 class="text-2xl font-bold mb-4">Stap 3: Details & Foto's</h2>
+            <div class="form-control">
+                <label class="label" for="details">
+                    <span class="label-text">Aanvullende details</span>
+                </label>
+                <textarea id="details" name="details" class="textarea textarea-bordered h-24"
+                    placeholder="Beschrijf hier de klus of uw wensen..."></textarea>
+            </div>
+            <div class="form-control mt-4">
+                <label class="label" for="photos">
+                    <span class="label-text">Foto's uploaden (optioneel)</span>
+                </label>
+                <input type="file" id="photos" name="photos" class="file-input file-input-bordered w-full" multiple>
+            </div>
+        </div>
+
+
+        <div id="step-4" class="form-step hidden">
+            <h2 class="text-2xl font-bold mb-4">Stap 4: Uw Gegevens & Bevestiging</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="form-control">
+                    <label class="label" for="name">
+                        <span class="label-text">Naam</span>
+                    </label>
+                    <input type="text" id="name" name="name" placeholder="Uw volledige naam"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="email">
+                        <span class="label-text">E-mailadres</span>
+                    </label>
+                    <input type="email" id="email" name="email" placeholder="email@voorbeeld.nl"
+                        class="input input-bordered w-full" required>
+                </div>
+                <div class="form-control">
+                    <label class="label" for="phone">
+                        <span class="label-text">Telefoonnummer</span>
+                    </label>
+                    <input type="tel" id="phone" name="phone" placeholder="0612345678"
+                        class="input input-bordered w-full" required>
+                </div>
+            </div>
+            <div class="mt-6 p-4 border border-gray-200 rounded-lg bg-base-100">
+                <h3 class="text-lg font-bold mb-2">Overzicht van uw aanvraag</h3>
+                <div id="summary-section" class="text-sm space-y-2">
+
+                    <p><strong>Locatie:</strong> <span id="summary-location">Nog niet ingevuld</span></p>
+                    <p><strong>Datum & Tijd:</strong> <span id="summary-datetime">Nog niet gekozen</span></p>
+                    <p><strong>Details:</strong> <span id="summary-details">Geen details opgegeven</span></p>
+                </div>
+            </div>
+            <div class="form-control mt-6">
+                <label class="label cursor-pointer justify-start">
+                    <input type="checkbox" id="terms" name="terms" class="checkbox" required>
+                    <span class="label-text ml-2">Ik ga akkoord met de <a href="/algemene-voorwaarden"
+                            class="link link-primary">algemene voorwaarden</a>.</span>
+                </label>
+            </div>
+        </div>
+
+
+        <div id="form-messages" class="mt-4"></div>
+        <div class="flex justify-between mt-8">
+            <button type="button" id="prev-btn" class="btn btn-secondary hidden">Vorige</button>
+            <button type="button" id="next-btn" class="btn btn-primary">Volgende</button>
+            <button type="submit" id="submit-btn" class="btn btn-success hidden">Versturen</button>
+        </div>
+    </form>
+</div>

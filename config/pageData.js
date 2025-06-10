@@ -242,6 +242,40 @@ const pageData = {
     sitemap_changefreq: "yearly",
     sitemap_priority: "0.3"
   },
+  klus_pages: {
+    'timmerman-per-uur': {
+      pageTitle: "Timmerman per Uur in Den Helder | Klusbedrijf Henk Oost",
+      metaDescription: "Flexibele en vakkundige timmerman per uur in Den Helder voor kleine klussen en reparaties. Snel, efficiënt en betrouwbaar. Neem contact op.",
+      canonicalPath: "/klus/timmerman-per-uur",
+      serviceName: "Timmerman per uur",
+      price: "60,- per uur",
+      details: {
+        included: ["Professioneel advies", "Uitvoering van kleine timmerwerkzaamheden", "Gebruik van professioneel gereedschap"],
+        not_included: ["Materiealkosten", "Afvoeren van bouwafval", "Grote constructieve werkzaamheden"]
+      },
+      why: ["Flexibel inzetbaar", "Vakkundig en betrouwbaar", "Transparant uurtarief"],
+      faq: [
+        { question: "Wat is het minimum aantal uren dat ik kan boeken?", answer: "Het minimum is één volledig uur. Daarna wordt per half uur afgerekend." },
+        { question: "Zijn er voorrijkosten in Den Helder?", answer: "Nee, voor klussen binnen Den Helder en Julianadorp worden geen voorrijkosten gerekend." }
+      ]
+    },
+    'binnendeur-plaatsen': {
+      pageTitle: "Binnendeur Laten Plaatsen in Den Helder | Klusbedrijf Henk Oost",
+      metaDescription: "Laat uw binnendeuren vakkundig plaatsen in Den Helder. Perfecte afwerking en montage voor elke deur. Vraag vrijblijvend een offerte aan.",
+      canonicalPath: "/klus/binnendeur-plaatsen",
+      serviceName: "Binnendeur plaatsen",
+      price: "85,-",
+      details: {
+        included: ["Inmeten van de deur", "Plaatsen van de deur", "Afstellen van de deur", "Montage van het deurbeslag"],
+        not_included: ["Deur en deurbeslag", "Schilderwerk", "Afvoeren van de oude deur"]
+      },
+      why: ["Nette afwerking", "Snel en vakkundig geplaatst", "Duidelijke en vaste prijs"],
+      faq: [
+        { question: "Is de prijs inclusief de nieuwe deur?", answer: "Nee, de prijs is voor de montage. U zorgt zelf voor de deur en het beslag, of ik kan u adviseren bij de aankoop." },
+        { question: "Hoe lang duurt het plaatsen van een deur?", answer: "Gemiddeld duurt het plaatsen van een binnendeur 1 tot 2 uur, afhankelijk van de situatie." }
+      ]
+    },
+  },
 };
 
 module.exports = Object.freeze(pageData);

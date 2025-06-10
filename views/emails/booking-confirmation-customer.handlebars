@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bevestiging van uw Afspraak</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .header {
+            background-color: #f4f4f4;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .content {
+            padding: 20px 0;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 0.9em;
+            text-align: center;
+            color: #777;
+        }
+
+        .booking-details {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .booking-details th,
+        .booking-details td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .booking-details th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Afspraakbevestiging</h2>
+        </div>
+        <div class="content">
+            <p>Beste {{customerName}},</p>
+            <p>Bedankt voor het plannen van een afspraak bij Klusbedrijf Henk Oost. Hieronder vindt u een overzicht van
+                uw afspraakgegevens:</p>
+
+            <table class="booking-details">
+                <tr>
+                    <th>Dienst</th>
+                    <td>{{service}}</td>
+                </tr>
+                <tr>
+                    <th>Adres</th>
+                    <td>{{address}}, {{city}}</td>
+                </tr>
+                <tr>
+                    <th>Datum</th>
+                    <td>{{date}}</td>
+                </tr>
+                <tr>
+                    <th>Tijd</th>
+                    <td>{{time}}</td>
+                </tr>
+            </table>
+
+            <p>We nemen zo spoedig mogelijk contact met u op om de afspraak definitief te bevestigen en eventuele
+                details te bespreken.</p>
+            <p>Mocht u vragen hebben, kunt u reageren op deze e-mail of ons bellen.</p>
+            <p>Met vriendelijke groet,</p>
+            <p><strong>Henk Oost</strong><br>Klusbedrijf Henk Oost</p>
+        </div>
+        <div class="footer">
+            <p>Klusbedrijf Henk Oost | [Uw Adres] | [Uw Telefoonnummer]</p>
+            <p><a href="https://www.klusbedrijfhenkoost.nl">www.klusbedrijfhenkoost.nl</a></p>
+        </div>
+    </div>
+</body>
+
+</html>
