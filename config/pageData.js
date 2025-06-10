@@ -1351,7 +1351,10 @@ const pageData = {
           title: 'Deur Laten Inkorten',
           description: 'Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'deur-laten-inkorten': {
       pageTitle: "Deur Laten Inkorten in Den Helder | Precies & Splintervrij",
@@ -1404,7 +1407,10 @@ const pageData = {
           title: 'Opdekdeur Laten Afhangen',
           description: 'Een snelle en perfecte montage van uw nieuwe opdekdeur.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'schutting-laten-plaatsen': {
       pageTitle: "Schutting Laten Plaatsen in Den Helder | Stevig & Recht",
@@ -1457,7 +1463,10 @@ const pageData = {
           title: 'Tuin Houtwerk op Maat',
           description: 'Van vlonders tot overkappingen, perfect op maat gemaakt.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'houtrot-laten-repareren': {
       pageTitle: "Houtrot Laten Repareren in Den Helder | Vakkundig Herstel",
@@ -1510,7 +1519,10 @@ const pageData = {
           title: 'Houten Kozijnen Renoveren',
           description: 'Complete renovatie van uw houten kozijnen.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'deurkozijn-laten-plaatsen': {
       pageTitle: "Deurkozijn Laten Plaatsen in Den Helder | Binnendeurkozijn",
@@ -1563,7 +1575,10 @@ const pageData = {
           title: 'Stompe Deur Laten Afhangen',
           description: 'Laat uw stompe deur perfect op maat afhangen.'
         }
-      ]
+      ],
+      sitemap_lastmod: "2023-10-26",
+      sitemap_changefreq: "monthly",
+      sitemap_priority: "0.7"
     },
     'buiten-zonnescherm-laten-plaatsen': {
       pageTitle: "Buiten Zonnescherm Laten Plaatsen in Den Helder | Veilig & Stevig",
