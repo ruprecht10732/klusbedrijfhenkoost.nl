@@ -423,6 +423,30 @@ const pageData = {
             { strong: 'Afwerking:', text: 'Kitranden vernieuwen, plinten plaatsen, kleine schilderklusjes.' },
             { strong: 'Ophangwerk:', text: 'Schilderijen, spiegels, rookmelders, wanddecoratie.' }
           ]
+        },
+        {
+          type: 'p',
+          text: "Deze service is onderdeel van ons uitgebreide aanbod aan <a href='/diensten' class='text-[#F87516] hover:underline'>diensten</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/gaten-laten-boren',
+          icon: 'fas fa-tools',
+          title: 'Gaten Laten Boren',
+          description: 'Hulp nodig met boren in een harde muur of plafond?'
+        },
+        {
+          url: '/klus/lamp-laten-ophangen',
+          icon: 'fas fa-lightbulb',
+          title: 'Lamp Laten Ophangen',
+          description: 'Veilige en vakkundige montage van uw nieuwe lamp.'
+        },
+        {
+          url: '/klus/stellingkast-laten-monteren',
+          icon: 'fas fa-wrench',
+          title: 'Stellingkast Laten Monteren',
+          description: 'Snel en stevig uw stellingkast gemonteerd.'
         }
       ]
     },
@@ -503,6 +527,30 @@ const pageData = {
             { strong: 'Aansluiting:', text: 'Ik sluit de bedrading veilig aan en werk alles netjes weg.' },
             { strong: 'Controle:', text: 'We testen samen of de lamp naar wens functioneert.' }
           ]
+        },
+        {
+          type: 'p',
+          text: "Een lamp ophangen is een precies werk dat valt onder onze <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a> diensten."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/gaten-laten-boren',
+          icon: 'fas fa-tools',
+          title: 'Gaten Laten Boren',
+          description: 'Hulp nodig met boren in een harde muur of plafond?'
+        },
+        {
+          url: '/klus/gordijnrail-laten-monteren',
+          icon: 'fas fa-ruler-horizontal',
+          title: 'Gordijnrail Laten Monteren',
+          description: 'Laat uw gordijnrail strak en waterpas monteren.'
+        },
+        {
+          url: '/klus/koof-laten-maken',
+          icon: 'fas fa-lightbulb',
+          title: 'Koof Laten Maken',
+          description: 'Een strakke koof voor het wegwerken van leidingen of spotjes.'
         }
       ]
     },
@@ -581,6 +629,30 @@ const pageData = {
             { strong: 'Kunststof (PVC) deuren:', text: 'Vereist zorgvuldigheid om de structuur van de deur niet te beschadigen.' },
             { strong: 'Muren:', text: 'Ideaal als een deur geen optie is, vereist een tunnelstuk voor de doorgang.' }
           ]
+        },
+        {
+          type: 'p',
+          text: "Het plaatsen van een kattenluik is een van de specialistische klussen die wij uitvoeren voor <a href='/deuren-en-puien-op-maat' class='text-[#F87516] hover:underline'>deuren en puien op maat</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/deur-laten-inkorten',
+          icon: 'fas fa-ruler',
+          title: 'Deur Laten Inkorten',
+          description: 'Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.'
+        },
+        {
+          url: '/klus/binnendeur-plaatsen',
+          icon: 'fas fa-door-open',
+          title: 'Binnendeur Plaatsen',
+          description: 'Vakkundige montage van uw nieuwe binnendeur.'
+        },
+        {
+          url: '/klus/tochtstrips-laten-plaatsen',
+          icon: 'fas fa-leaf',
+          title: 'Tochtstrips Laten Plaatsen',
+          description: 'Bespaar energie en verhoog uw comfort met tochtstrips.'
         }
       ]
     },
@@ -661,6 +733,30 @@ const pageData = {
             { strong: 'Monteren:', text: 'De steunen worden waterpas en stevig verankerd.' },
             { strong: 'Afwerking:', text: 'De rail wordt geplaatst en de laatste details worden afgewerkt.' }
           ]
+        },
+        {
+          type: 'p',
+          text: "Een perfect gemonteerde rail is essentieel en valt onder onze <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a> expertise."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/gordijn-laten-ophangen',
+          icon: 'fas fa-swatchbook',
+          title: 'Gordijn Laten Ophangen',
+          description: 'Bespaar uzelf de moeite van het inhaken en ophangen.'
+        },
+        {
+          url: '/klus/rolgordijn-laten-ophangen',
+          icon: 'fas fa-ruler-horizontal',
+          title: 'Rolgordijn Laten Ophangen',
+          description: 'Laat uw rolgordijn strak en recht monteren.'
+        },
+        {
+          url: '/klus/vouwgordijn-laten-ophangen',
+          icon: 'fas fa-ruler-combined',
+          title: 'Vouwgordijn Laten Ophangen',
+          description: 'Voor een luxe en sfeervolle uitstraling.'
         }
       ]
     },
@@ -696,7 +792,31 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Klein onderhoud, groot verschil' },
-        { type: 'p', text: 'Het onderhoud van uw woning is een doorlopend proces. Door kleine problemen direct aan te pakken, houdt u uw huis in perfecte staat en voorkomt u dat kleine irritaties uitgroeien tot serieuze en kostbare schadeposten. Ik help u hier graag bij met vakkundig advies en een snelle service.' }
+        { type: 'p', text: 'Het onderhoud van uw woning is een doorlopend proces. Door kleine problemen direct aan te pakken, houdt u uw huis in perfecte staat en voorkomt u dat kleine irritaties uitgroeien tot serieuze en kostbare schadeposten. Ik help u hier graag bij met vakkundig advies en een snelle service.' },
+        {
+          type: 'p',
+          text: "Deze service is een belangrijk onderdeel van ons aanbod in <a href='/onderhoud-en-reparatie-houtwerk' class='text-[#F87516] hover:underline'>onderhoud en reparatie van houtwerk</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/houtrot-laten-repareren',
+          icon: 'fas fa-hammer',
+          title: 'Houtrot Laten Repareren',
+          description: 'Vakkundig herstel van houtrot in kozijnen en deuren.'
+        },
+        {
+          url: '/klus/klemmend-raam-laten-maken',
+          icon: 'fas fa-wind',
+          title: 'Klemmend Raam Laten Maken',
+          description: 'Laat uw klemmende raam weer soepel sluiten.'
+        },
+        {
+          url: '/klus/deur-laten-inkorten',
+          icon: 'fas fa-ruler',
+          title: 'Deur Laten Inkorten',
+          description: 'Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.'
+        }
       ]
     },
     'rolgordijn-laten-ophangen': {
@@ -731,7 +851,31 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Precisiewerk voor een strak resultaat' },
-        { type: 'p', text: 'De montage van een rolgordijn bepaalt het uiteindelijke uiterlijk. Ik zorg ervoor dat de beugels exact op dezelfde hoogte en waterpas worden gemonteerd, zodat het gordijn perfect recht hangt en soepel op- en afrolt. Of het nu in of op het kozijn is, ik gebruik de juiste bevestigingsmaterialen voor een solide montage.' }
+        { type: 'p', text: 'De montage van een rolgordijn bepaalt het uiteindelijke uiterlijk. Ik zorg ervoor dat de beugels exact op dezelfde hoogte en waterpas worden gemonteerd, zodat het gordijn perfect recht hangt en soepel op- en afrolt. Of het nu in of op het kozijn is, ik gebruik de juiste bevestigingsmaterialen voor een solide montage.' },
+        {
+          type: 'p',
+          text: "Het ophangen van rolgordijnen is een van de vele klussen die vallen onder onze service voor <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/gordijnrail-laten-monteren',
+          icon: 'fas fa-ruler-horizontal',
+          title: 'Gordijnrail Laten Monteren',
+          description: 'Laat uw gordijnrail strak en waterpas monteren.'
+        },
+        {
+          url: '/klus/vouwgordijn-laten-ophangen',
+          icon: 'fas fa-ruler-combined',
+          title: 'Vouwgordijn Laten Ophangen',
+          description: 'Voor een luxe en sfeervolle uitstraling.'
+        },
+        {
+          url: '/klus/inmeetservice',
+          icon: 'fas fa-ruler',
+          title: 'Inmeetservice',
+          description: 'Voorkom meetfouten en bestel met zekerheid.'
+        }
       ]
     },
     'vouwgordijn-laten-ophangen': {
@@ -766,7 +910,31 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Luxe uitstraling door perfecte montage' },
-        { type: 'p', text: 'De schoonheid van een vouwgordijn zit in de manier waarop de stof zich opvouwt. Dit effect wordt alleen bereikt als het ophangsysteem 100% waterpas en stevig is gemonteerd. Ik besteed hier de grootste zorg aan, zodat u kunt genieten van een sfeervol en perfect functionerend vouwgordijn.' }
+        { type: 'p', text: 'De schoonheid van een vouwgordijn zit in de manier waarop de stof zich opvouwt. Dit effect wordt alleen bereikt als het ophangsysteem 100% waterpas en stevig is gemonteerd. Ik besteed hier de grootste zorg aan, zodat u kunt genieten van een sfeervol en perfect functionerend vouwgordijn.' },
+        {
+          type: 'p',
+          text: "Deze precieze montage is een kernonderdeel van mijn diensten in <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/rolgordijn-laten-ophangen',
+          icon: 'fas fa-ruler-horizontal',
+          title: 'Rolgordijn Laten Ophangen',
+          description: 'Laat uw rolgordijn strak en recht monteren.'
+        },
+        {
+          url: '/klus/gordijn-laten-ophangen',
+          icon: 'fas fa-swatchbook',
+          title: 'Gordijn Laten Ophangen',
+          description: 'Bespaar uzelf de moeite van het inhaken en ophangen.'
+        },
+        {
+          url: '/klus/inmeetservice',
+          icon: 'fas fa-ruler',
+          title: 'Inmeetservice',
+          description: 'Voorkom meetfouten en bestel met zekerheid.'
+        }
       ]
     },
     'gordijn-laten-ophangen': {
@@ -801,7 +969,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Het zit hem in de details' },
-        { type: 'p', text: 'De manier waarop een gordijn is ingehaakt, bepaalt de uiteindelijke look. Een gelijkmatige verdeling van de haken zorgt voor een consistente, rijke plooival. Dit is een precies en vaak tijdrovend werkje. Ik neem deze zorgvuldige taak graag van u over, zodat u verzekerd bent van een professioneel en sfeervol eindresultaat.' }
+        { type: 'p', text: 'De manier waarop een gordijn is ingehaakt, bepaalt de uiteindelijke look. Een gelijkmatige verdeling van de haken zorgt voor een consistente, rijke plooival. Dit is een precies en vaak tijdrovend werkje. Ik neem deze zorgvuldige taak graag van u over, zodat u verzekerd bent van een professioneel en sfeervol eindresultaat.' },
+        {
+          type: 'p',
+          text: "Het ophangen van gordijnen is de finishing touch en onderdeel van mijn expertise in <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/gordijnrail-laten-monteren',
+          icon: 'fas fa-ruler-horizontal',
+          title: 'Gordijnrail Laten Monteren',
+          description: 'De basis voor perfect hangende gordijnen.'
+        },
+        {
+          url: '/klus/deur-laten-inkorten',
+          icon: 'fas fa-ruler',
+          title: 'Deur Laten Inkorten',
+          description: 'Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.'
+        }
       ]
     },
     'stellingkast-laten-monteren': {
@@ -836,7 +1022,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Een stevige basis voor uw opslag' },
-        { type: 'p', text: 'Metalen stellingkasten lijken eenvoudig, maar de klik- of schroefsystemen kunnen lastig zijn. Een verkeerde montage leidt tot een instabiele kast die een veiligheidsrisico vormt. Ik zorg voor een snelle en correcte assemblage, waarbij alle onderdelen op de juiste manier worden bevestigd. Zo creëert u een veilige en duurzame opslagplek.' }
+        { type: 'p', text: 'Metalen stellingkasten lijken eenvoudig, maar de klik- of schroefsystemen kunnen lastig zijn. Een verkeerde montage leidt tot een instabiele kast die een veiligheidsrisico vormt. Ik zorg voor een snelle en correcte assemblage, waarbij alle onderdelen op de juiste manier worden bevestigd. Zo creëert u een veilige en duurzame opslagplek.' },
+        {
+          type: 'p',
+          text: "Deze service is een vorm van <a href='/maatwerk-timmerwerk-den-helder' class='text-[#F87516] hover:underline'>maatwerk timmerwerk</a>, gericht op het creëren van functionele oplossingen."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/klusjesman-per-uur-boeken',
+          icon: 'fas fa-tools',
+          title: 'Klusjesman per Uur',
+          description: 'Voor diverse kleine montage- en reparatieklussen.'
+        },
+        {
+          url: '/klus/gaten-laten-boren',
+          icon: 'fas fa-tools',
+          title: 'Gaten Laten Boren',
+          description: 'Hulp nodig met boren in een harde muur of plafond?'
+        }
       ]
     },
     'tochtstrips-laten-plaatsen': {
@@ -871,7 +1075,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Een simpele oplossing met groots effect' },
-        { type: 'p', text: 'Tochtwering is een van de meest effectieve manieren om uw huis energiezuiniger en comfortabeler te maken. De juiste tochtstrip op de juiste plek zorgt voor een perfecte afdichting zonder dat de deur of het raam gaat klemmen. Ik zorg voor een professionele aanpak, van het kiezen van het materiaal tot de nauwkeurige plaatsing.' }
+        { type: 'p', text: 'Tochtwering is een van de meest effectieve manieren om uw huis energiezuiniger en comfortabeler te maken. De juiste tochtstrip op de juiste plek zorgt voor een perfecte afdichting zonder dat de deur of het raam gaat klemmen. Ik zorg voor een professionele aanpak, van het kiezen van het materiaal tot de nauwkeurige plaatsing.' },
+        {
+          type: 'p',
+          text: "Goed sluitende ramen en deuren zijn een belangrijk onderdeel van het <a href='/onderhoud-en-reparatie-houtwerk' class='text-[#F87516] hover:underline'>onderhoud aan uw houtwerk</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/klemmend-raam-laten-maken',
+          icon: 'fas fa-wind',
+          title: 'Klemmend Raam Laten Maken',
+          description: 'Laat uw klemmende raam weer soepel sluiten.'
+        },
+        {
+          url: '/houten-kozijnen-plaatsen-renoveren',
+          icon: 'fas fa-hammer',
+          title: 'Houten Kozijnen Renoveren',
+          description: 'Zorg voor perfect sluitende en geïsoleerde kozijnen.'
+        }
       ]
     },
     'wandpaneel-laten-plaatsen': {
@@ -906,7 +1128,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Precisiewerk voor een design-look' },
-        { type: 'p', text: 'Moderne wandpanelen, zoals de populaire akupanels, danken hun uitstraling aan een vlekkeloze montage. De lijnen moeten perfect doorlopen en de panelen moeten naadloos op elkaar aansluiten. Ik gebruik professioneel gereedschap en technieken om dit te garanderen, zodat uw accentmuur de luxe uitstraling krijgt die het verdient.' }
+        { type: 'p', text: 'Moderne wandpanelen, zoals de populaire akupanels, danken hun uitstraling aan een vlekkeloze montage. De lijnen moeten perfect doorlopen en de panelen moeten naadloos op elkaar aansluiten. Ik gebruik professioneel gereedschap en technieken om dit te garanderen, zodat uw accentmuur de luxe uitstraling krijgt die het verdient.' },
+        {
+          type: 'p',
+          text: "Het plaatsen van wandpanelen is een vorm van <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a> die uw woning direct een upgrade geeft."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/koof-laten-maken',
+          icon: 'fas fa-lightbulb',
+          title: 'Koof Laten Maken',
+          description: 'Een strakke koof voor het wegwerken van leidingen of spotjes.'
+        },
+        {
+          url: '/klus/klusjesman-per-uur-boeken',
+          icon: 'fas fa-tools',
+          title: 'Klusjesman per Uur',
+          description: 'Voor diverse kleine montage- en afwerkklussen.'
+        }
       ]
     },
     'inmeetservice': {
@@ -941,7 +1181,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'De basis voor elk succesvol project' },
-        { type: 'p', text: 'Een correcte maatvoering is het fundament van elk maatwerk project. Ik gebruik gekalibreerd meetgereedschap en heb oog voor detail. Ik meet niet alleen de standaardmaten, maar kijk ook naar de situatie eromheen. Is de vloer waterpas? Loopt de muur recht? Dit zijn zaken die van invloed zijn op de uiteindelijke pasvorm van uw product. Met mijn inmeetservice bent u verzekerd van een perfecte start.' }
+        { type: 'p', text: 'Een correcte maatvoering is het fundament van elk maatwerk project. Ik gebruik gekalibreerd meetgereedschap en heb oog voor detail. Ik meet niet alleen de standaardmaten, maar kijk ook naar de situatie eromheen. Is de vloer waterpas? Loopt de muur recht? Dit zijn zaken die van invloed zijn op de uiteindelijke pasvorm van uw product. Met mijn inmeetservice bent u verzekerd van een perfecte start.' },
+        {
+          type: 'p',
+          text: "De inmeetservice is de eerste stap naar veel van onze <a href='/diensten' class='text-[#F87516] hover:underline'>diensten</a>, van kozijnen tot deuren."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/deurkozijn-laten-plaatsen',
+          icon: 'fas fa-hammer',
+          title: 'Deurkozijn Laten Plaatsen',
+          description: 'De perfecte basis voor uw nieuwe binnendeur.'
+        },
+        {
+          url: '/houten-kozijnen-plaatsen-renoveren',
+          icon: 'fas fa-hammer',
+          title: 'Houten Kozijnen Plaatsen',
+          description: 'Zorg voor perfect passende kozijnen door vooraf in te meten.'
+        }
       ]
     },
     'gaten-laten-boren': {
@@ -976,7 +1234,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'De kracht van professioneel gereedschap' },
-        { type: 'p', text: 'Voor het boren in harde materialen zoals (gewapend) beton is een standaard klopboor vaak niet voldoende. Een professionele boorhamer is dan essentieel. Ik beschik over het juiste gereedschap om snel, efficiënt en met minimale overlast de gaten te boren die u nodig heeft. Zo kunt u eindelijk die zware spiegel of dat boekenplankje ophangen.' }
+        { type: 'p', text: 'Voor het boren in harde materialen zoals (gewapend) beton is een standaard klopboor vaak niet voldoende. Een professionele boorhamer is dan essentieel. Ik beschik over het juiste gereedschap om snel, efficiënt en met minimale overlast de gaten te boren die u nodig heeft. Zo kunt u eindelijk die zware spiegel of dat boekenplankje ophangen.' },
+        {
+          type: 'p',
+          text: "Deze klus is een typisch voorbeeld van werk dat u kunt boeken via de <a href='/klus/klusjesman-per-uur-boeken' class='text-[#F87516] hover:underline'>Klusjesman per Uur</a> service."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/lamp-laten-ophangen',
+          icon: 'fas fa-lightbulb',
+          title: 'Lamp Laten Ophangen',
+          description: 'Veilige en vakkundige montage van uw nieuwe lamp.'
+        },
+        {
+          url: '/klus/stellingkast-laten-monteren',
+          icon: 'fas fa-wrench',
+          title: 'Stellingkast Laten Monteren',
+          description: 'Snel en stevig uw stellingkast gemonteerd.'
+        }
       ]
     },
     'traphekje-laten-plaatsen': {
@@ -1011,7 +1287,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Veiligheid zonder compromis' },
-        { type: 'p', text: 'Een traphekje moet bestand zijn tegen duwen, trekken en rammelen. De montage is daarom van het grootste belang. Ik volg niet alleen de handleiding van de fabrikant, maar gebruik ook mijn ervaring om de meest solide bevestigingsmethode voor uw specifieke situatie te kiezen. Of het nu op een houten trappost of een stenen muur is, ik zorg voor een montage waarop u kunt vertrouwen.' }
+        { type: 'p', text: 'Een traphekje moet bestand zijn tegen duwen, trekken en rammelen. De montage is daarom van het grootste belang. Ik volg niet alleen de handleiding van de fabrikant, maar gebruik ook mijn ervaring om de meest solide bevestigingsmethode voor uw specifieke situatie te kiezen. Of het nu op een houten trappost of een stenen muur is, ik zorg voor een montage waarop u kunt vertrouwen.' },
+        {
+          type: 'p',
+          text: "Het plaatsen van een traphekje is een van de <a href='/woningaanpassingen-den-helder' class='text-[#F87516] hover:underline'>woningaanpassingen</a> die ik uitvoer om uw huis veiliger te maken."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/klusjesman-per-uur-boeken',
+          icon: 'fas fa-tools',
+          title: 'Klusjesman per Uur',
+          description: 'Voor diverse kleine montage- en veiligheidsklussen.'
+        },
+        {
+          url: '/klus/deur-laten-inkorten',
+          icon: 'fas fa-ruler',
+          title: 'Deur Laten Inkorten',
+          description: 'Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.'
+        }
       ]
     },
     'deur-laten-inkorten': {
@@ -1031,41 +1325,6 @@ const pageData = {
           { title: "Alle Soorten Deuren", subtitle: "Opdek- en stompe deuren", icon: "fas fa-check-circle" }
         ]
       },
-      'inmeetservice': {
-        pageTitle: "Inmeetservice in Den Helder | Zekerheid Vooraf",
-        metaDescription: "Voorkom meetfouten. Maak gebruik van de professionele inmeetservice in Den Helder voor uw kozijnen, deuren of maatwerk project. Zekerheid voor u bestelt.",
-        canonicalPath: "/klus/inmeetservice",
-        serviceName: "Inmeetservice",
-        price: "50",
-        image: { path: "/images/inmeetservice.jpg", alt: "Vakman die nauwkeurig een deurkozijn inmeet in een woning in Den Helder." },
-        hero: {
-          subtitle: "Twee keer meten, één keer bestellen",
-          description1: "Staat u op het punt een dure deur, een nieuw kozijn of maatwerk raamdecoratie te bestellen? <strong>Een kleine meetfout kan desastreuze gevolgen hebben</strong> en veel geld kosten.",
-          description2: "Met mijn inmeetservice in de regio Den Helder heeft u de garantie dat de maten 100% correct zijn, voordat u de bestelling plaatst.",
-          highlights: [
-            { title: "Voorkom Fouten", subtitle: "Geen dure miskopen", icon: "fas fa-times-circle" },
-            { title: "100% Zekerheid", subtitle: "Professioneel opgemeten", icon: "fas fa-ruler" },
-            { title: "Inclusief Advies", subtitle: "Tips voor de montage", icon: "fas fa-check-circle" }
-          ]
-        },
-        priceCard: {
-          description: "per project/woning, incl. BTW",
-          benefits: ["Nauwkeurig opmeten van de maten", "Duidelijk meetrapport voor uw leverancier", "Korting op de montage achteraf"]
-        },
-        details: {
-          included: ["Opmeten van de benodigde maten (hoogte, breedte, diepte)", "Controleren op haaksheid en eventuele obstakels", "Aanleveren van een overzichtelijk meetrapport"],
-          not_included: ["Het plaatsen van de bestelling bij de leverancier", "Verantwoordelijkheid voor de toleranties van de fabrikant"]
-        },
-        why: ["De kleine kosten van inmeten wegen niet op tegen de kosten van een verkeerd besteld product.", "Krijg zekerheid en gemoedsrust voordat u een grote uitgave doet.", "Profiteer van mijn praktijkervaring; ik zie vaak details die een leek over het hoofd ziet."],
-        faq: [
-          { question: "Voor wat voor producten is dit bedoeld?", answer: "Voornamelijk voor producten waarbij de maat cruciaal is, zoals binnendeuren, buitendeuren, kozijnen, raamdecoratie (rolgordijnen, vouwgordijnen) en maatwerk kasten.", icon: "fas fa-question-circle" },
-          { question: "Krijg ik de kosten van de inmeetservice terug?", answer: "Ja, als u besluit de montage van het ingemeten product ook door mij te laten uitvoeren, wordt de helft van de kosten voor de inmeetservice in mindering gebracht op de factuur voor de montage.", icon: "fas fa-question-circle" }
-        ],
-        mainContent: [
-          { type: 'h2', text: 'De basis voor elk succesvol project' },
-          { type: 'p', text: 'Een correcte maatvoering is het fundament van elk maatwerk project. Ik gebruik gekalibreerd meetgereedschap en heb oog voor detail. Ik meet niet alleen de standaardmaten, maar kijk ook naar de situatie eromheen. Is de vloer waterpas? Loopt de muur recht? Dit zijn zaken die van invloed zijn op de uiteindelijke pasvorm van uw product. Met mijn inmeetservice bent u verzekerd van een perfecte start.' }
-        ]
-      },
       priceCard: {
         description: "per deur, incl. BTW",
         benefits: ["Inclusief aftekenen en zagen", "Geschikt voor binnen- en buitendeuren", "Minimale overlast"]
@@ -1081,7 +1340,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Millimeterwerk voor een perfecte passing' },
-        { type: 'p', text: 'Het inkorten van een deur vereist precisie. Een paar millimeter te veel eraf en u heeft een lelijke kier, een paar millimeter te weinig en de deur klemt nog steeds. Ik neem de tijd om de deur perfect af te tekenen en gebruik een geleiderail voor een 100% rechte zaagsnede. Het resultaat is een deur die weer perfect vrijloopt boven uw nieuwe vloer.' }
+        { type: 'p', text: 'Het inkorten van een deur vereist precisie. Een paar millimeter te veel eraf en u heeft een lelijke kier, een paar millimeter te weinig en de deur klemt nog steeds. Ik neem de tijd om de deur perfect af te tekenen en gebruik een geleiderail voor een 100% rechte zaagsnede. Het resultaat is een deur die weer perfect vrijloopt boven uw nieuwe vloer.' },
+        {
+          type: 'p',
+          text: "Deze klus is vaak nodig bij het plaatsen van nieuwe vloeren en is een essentieel onderdeel van het onderhoud aan <a href='/deuren-en-puien-op-maat' class='text-[#F87516] hover:underline'>deuren en puien</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/binnendeur-plaatsen',
+          icon: 'fas fa-door-open',
+          title: 'Binnendeur Plaatsen',
+          description: 'Vakkundige montage van uw nieuwe binnendeur.'
+        },
+        {
+          url: '/klus/opdekdeur-laten-afhangen',
+          icon: 'fas fa-door-open',
+          title: 'Opdekdeur Laten Afhangen',
+          description: 'Een snelle en perfecte montage van uw nieuwe opdekdeur.'
+        }
       ]
     },
     'schutting-laten-plaatsen': {
@@ -1116,7 +1393,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Het fundament van uw tuinafscheiding' },
-        { type: 'p', text: 'Het geheim van een goede schutting zit onder de grond. De manier waarop de palen geplaatst en verankerd zijn, bepaalt de stevigheid en levensduur. Ik zorg ervoor dat de palen op de juiste diepte, op gelijke afstand en perfect in lijn worden geplaatst. Dit vormt de solide basis voor een schutting waar u tientallen jaren plezier van heeft.' }
+        { type: 'p', text: 'Het geheim van een goede schutting zit onder de grond. De manier waarop de palen geplaatst en verankerd zijn, bepaalt de stevigheid en levensduur. Ik zorg ervoor dat de palen op de juiste diepte, op gelijke afstand en perfect in lijn worden geplaatst. Dit vormt de solide basis voor een schutting waar u tientallen jaren plezier van heeft.' },
+        {
+          type: 'p',
+          text: "Een stevige schutting is een belangrijk onderdeel van <a href='/tuin-houtwerk-op-maat' class='text-[#F87516] hover:underline'>duurzaam tuin houtwerk</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/reparatie-en-onderhoud-service',
+          icon: 'fas fa-hammer',
+          title: 'Reparatie en Onderhoud',
+          description: 'Houd uw houtwerk in topconditie.'
+        },
+        {
+          url: '/tuin-houtwerk-op-maat',
+          icon: 'fas fa-tree',
+          title: 'Tuin Houtwerk op Maat',
+          description: 'Van vlonders tot overkappingen, perfect op maat gemaakt.'
+        }
       ]
     },
     'houtrot-laten-repareren': {
@@ -1151,7 +1446,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Meer dan alleen een cosmetische reparatie' },
-        { type: 'p', text: 'Houtrot repareren is een specialistische klus. Het is cruciaal dat al het aangetaste, zachte hout volledig wordt verwijderd. Gebeurt dit niet, dan woekert de rot onder de reparatielaag gewoon verder. Ik zorg voor een grondige aanpak, waarbij ik het hout tot op de gezonde vezels saneer en vervolgens opbouw met de beste materialen voor een langdurig en onzichtbaar herstel.' }
+        { type: 'p', text: 'Houtrot repareren is een specialistische klus. Het is cruciaal dat al het aangetaste, zachte hout volledig wordt verwijderd. Gebeurt dit niet, dan woekert de rot onder de reparatielaag gewoon verder. Ik zorg voor een grondige aanpak, waarbij ik het hout tot op de gezonde vezels saneer en vervolgens opbouw met de beste materialen voor een langdurig en onzichtbaar herstel.' },
+        {
+          type: 'p',
+          text: "Deze service is een belangrijk onderdeel van ons aanbod in <a href='/onderhoud-en-reparatie-houtwerk' class='text-[#F87516] hover:underline'>onderhoud en reparatie van houtwerk</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/klemmend-raam-laten-maken',
+          icon: 'fas fa-wind',
+          title: 'Klemmend Raam Laten Maken',
+          description: 'Laat uw klemmende raam weer soepel sluiten.'
+        },
+        {
+          url: '/houten-kozijnen-plaatsen-renoveren',
+          icon: 'fas fa-hammer',
+          title: 'Houten Kozijnen Renoveren',
+          description: 'Complete renovatie van uw houten kozijnen.'
+        }
       ]
     },
     'deurkozijn-laten-plaatsen': {
@@ -1186,7 +1499,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Het fundament voor iedere deur' },
-        { type: 'p', text: 'De montage van een deurkozijn is een klus die uiterste precisie vereist. Het kozijn moet niet alleen op het oog, maar ook met de waterpas perfect recht staan, zowel horizontaal als verticaal. Ik gebruik wiggen en stelplaten om het kozijn perfect te positioneren voordat ik het definitief veranker. Dit garandeert een solide basis waar elke deur perfect in kan worden afgehangen.' }
+        { type: 'p', text: 'De montage van een deurkozijn is een klus die uiterste precisie vereist. Het kozijn moet niet alleen op het oog, maar ook met de waterpas perfect recht staan, zowel horizontaal als verticaal. Ik gebruik wiggen en stelplaten om het kozijn perfect te positioneren voordat ik het definitief veranker. Dit garandeert een solide basis waar elke deur perfect in kan worden afgehangen.' },
+        {
+          type: 'p',
+          text: "Een stevig kozijn is de basis voor elke deur en een kernonderdeel van het <a href='/houten-kozijnen-plaatsen-renoveren' class='text-[#F87516] hover:underline'>plaatsen of renoveren van houten kozijnen</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/binnendeur-plaatsen',
+          icon: 'fas fa-door-open',
+          title: 'Binnendeur Plaatsen',
+          description: 'Vakkundige montage van uw nieuwe binnendeur.'
+        },
+        {
+          url: '/klus/stompe-deur-laten-afhangen',
+          icon: 'fas fa-hammer',
+          title: 'Stompe Deur Laten Afhangen',
+          description: 'Laat uw stompe deur perfect op maat afhangen.'
+        }
       ]
     },
     'buiten-zonnescherm-laten-plaatsen': {
@@ -1221,7 +1552,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Veiligheid boven alles' },
-        { type: 'p', text: 'De krachten die op een uitgerold zonnescherm komen te staan tijdens een windvlaag zijn enorm. Een standaard plug is absoluut onvoldoende en gevaarlijk. Ik werk uitsluitend met hoogwaardige chemische ankers om een verbinding te creëren die de zwaarste weersomstandigheden kan doorstaan. Ik zorg niet alleen voor een veilige montage, maar stel het scherm ook perfect af, zodat het soepel loopt en correct sluit.' }
+        { type: 'p', text: 'De krachten die op een uitgerold zonnescherm komen te staan tijdens een windvlaag zijn enorm. Een standaard plug is absoluut onvoldoende en gevaarlijk. Ik werk uitsluitend met hoogwaardige chemische ankers om een verbinding te creëren die de zwaarste weersomstandigheden kan doorstaan. Ik zorg niet alleen voor een veilige montage, maar stel het scherm ook perfect af, zodat het soepel loopt en correct sluit.' },
+        {
+          type: 'p',
+          text: "Een zonnescherm is een prachtige toevoeging aan uw woning en valt onder het <a href='/tuin-houtwerk-op-maat' class='text-[#F87516] hover:underline'>tuin houtwerk op maat</a> dat ik lever."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/reparatie-en-onderhoud-service',
+          icon: 'fas fa-hammer',
+          title: 'Reparatie en Onderhoud',
+          description: 'Houd uw houtwerk in topconditie.'
+        },
+        {
+          url: '/klus/gaten-laten-boren',
+          icon: 'fas fa-tools',
+          title: 'Gaten Laten Boren',
+          description: 'Hulp nodig met boren in een harde muur of plafond?'
+        }
       ]
     },
     'klemmend-raam-laten-maken': {
@@ -1256,7 +1605,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'De oorzaak van het probleem aanpakken' },
-        { type: 'p', text: 'Een klemmend raam kan verschillende oorzaken hebben: verzakte scharnieren, uitgezet hout of een kozijn dat zich in de loop der jaren gezet heeft. Ik kijk verder dan alleen het wegschaven van een stukje hout. Door het probleem correct te analyseren, zorg ik voor een duurzame oplossing. Vaak is het opnieuw afstellen van de scharnieren al voldoende om het raam weer perfect in het kozijn te laten vallen.' }
+        { type: 'p', text: 'Een klemmend raam kan verschillende oorzaken hebben: verzakte scharnieren, uitgezet hout of een kozijn dat zich in de loop der jaren gezet heeft. Ik kijk verder dan alleen het wegschaven van een stukje hout. Door het probleem correct te analyseren, zorg ik voor een duurzame oplossing. Vaak is het opnieuw afstellen van de scharnieren al voldoende om het raam weer perfect in het kozijn te laten vallen.' },
+        {
+          type: 'p',
+          text: "Goed sluitende ramen zijn essentieel en vallen onder de expertise van <a href='/onderhoud-en-reparatie-houtwerk' class='text-[#F87516] hover:underline'>onderhoud en reparatie van houtwerk</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/houtrot-laten-repareren',
+          icon: 'fas fa-hammer',
+          title: 'Houtrot Laten Repareren',
+          description: 'Vakkundig herstel van houtrot in kozijnen en deuren.'
+        },
+        {
+          url: '/klus/tochtstrips-laten-plaatsen',
+          icon: 'fas fa-leaf',
+          title: 'Tochtstrips Laten Plaatsen',
+          description: 'Bespaar energie en verhoog uw comfort met tochtstrips.'
+        }
       ]
     },
     'opdekdeur-laten-afhangen': {
@@ -1291,7 +1658,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Eenvoudig en toch precies' },
-        { type: 'p', text: 'Het afhangen van een opdekdeur is sneller dan bij een stompe deur, maar de precisie is net zo belangrijk. De positie van de paumelle scharnieren bepaalt hoe de deur in het kozijn valt. Ik zorg voor een nauwkeurige montage, zodat de naad tussen de deur en het kozijn overal gelijk is en de deur soepel en stil sluit.' }
+        { type: 'p', text: 'Het afhangen van een opdekdeur is sneller dan bij een stompe deur, maar de precisie is net zo belangrijk. De positie van de paumelle scharnieren bepaalt hoe de deur in het kozijn valt. Ik zorg voor een nauwkeurige montage, zodat de naad tussen de deur en het kozijn overal gelijk is en de deur soepel en stil sluit.' },
+        {
+          type: 'p',
+          text: "Een perfect afgehangen opdekdeur is een belangrijk onderdeel van de service <a href='/deuren-en-puien-op-maat' class='text-[#F87516] hover:underline'>deuren en puien op maat</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/stompe-deur-laten-afhangen',
+          icon: 'fas fa-hammer',
+          title: 'Stompe Deur Laten Afhangen',
+          description: 'Laat uw stompe deur perfect op maat afhangen.'
+        },
+        {
+          url: '/klus/deur-laten-inkorten',
+          icon: 'fas fa-ruler',
+          title: 'Deur Laten Inkorten',
+          description: 'Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.'
+        }
       ]
     },
     'koof-laten-maken': {
@@ -1326,7 +1711,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Functioneel en esthetisch' },
-        { type: 'p', text: 'Een koof is de ideale combinatie van functie en design. Het lost een praktisch probleem op (het wegwerken van lelijke elementen) en voegt tegelijkertijd een architectonisch detail toe aan uw interieur. Ik zorg voor een solide constructie die perfect haaks en recht is, zodat de stucadoor of schilder een perfecte basis heeft voor de eindafwerking.' }
+        { type: 'p', text: 'Een koof is de ideale combinatie van functie en design. Het lost een praktisch probleem op (het wegwerken van lelijke elementen) en voegt tegelijkertijd een architectonisch detail toe aan uw interieur. Ik zorg voor een solide constructie die perfect haaks en recht is, zodat de stucadoor of schilder een perfecte basis heeft voor de eindafwerking.' },
+        {
+          type: 'p',
+          text: "Een koof is een perfect voorbeeld van <a href='/maatwerk-timmerwerk-den-helder' class='text-[#F87516] hover:underline'>maatwerk timmerwerk</a> om uw woning te verbeteren."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/wandpaneel-laten-plaatsen',
+          icon: 'fas fa-layer-group',
+          title: 'Wandpaneel Laten Plaatsen',
+          description: 'Creëer een stijlvolle accentmuur met (akoestische) panelen.'
+        },
+        {
+          url: '/klus/lamp-laten-ophangen',
+          icon: 'fas fa-lightbulb',
+          title: 'Lamp Laten Ophangen',
+          description: 'Veilige en vakkundige montage van uw nieuwe lamp.'
+        }
       ]
     },
     'dakraam-laten-plaatsen': {
@@ -1361,7 +1764,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Een specialistische klus voor licht en lucht' },
-        { type: 'p', text: 'De installatie van een dakraam is meer dan een gat in het dak zagen. Het vereist kennis van dakconstructies en een uiterst nauwkeurige werkwijze om lekkages nu en in de toekomst te voorkomen. Ik werk volgens de voorschriften van de fabrikant en gebruik de juiste materialen om een naadloze en waterdichte aansluiting op uw dak te garanderen. De binnenzijde wordt netjes afgetimmerd, klaar voor de eindafwerking.' }
+        { type: 'p', text: 'De installatie van een dakraam is meer dan een gat in het dak zagen. Het vereist kennis van dakconstructies en een uiterst nauwkeurige werkwijze om lekkages nu en in de toekomst te voorkomen. Ik werk volgens de voorschriften van de fabrikant en gebruik de juiste materialen om een naadloze en waterdichte aansluiting op uw dak te garanderen. De binnenzijde wordt netjes afgetimmerd, klaar voor de eindafwerking.' },
+        {
+          type: 'p',
+          text: "Een dakraam plaatsen is een waardevolle toevoeging en een vorm van <a href='/maatwerk-timmerwerk-den-helder' class='text-[#F87516] hover:underline'>maatwerk timmerwerk</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/reparatie-en-onderhoud-service',
+          icon: 'fas fa-hammer',
+          title: 'Reparatie en Onderhoud',
+          description: 'Houd uw houtwerk in topconditie.'
+        },
+        {
+          url: '/klus/inmeetservice',
+          icon: 'fas fa-ruler',
+          title: 'Inmeetservice',
+          description: 'Voorkom meetfouten en bestel met zekerheid.'
+        }
       ]
     },
     'stompe-deur-laten-afhangen': {
@@ -1396,7 +1817,25 @@ const pageData = {
       ],
       mainContent: [
         { type: 'h2', text: 'Vakmanschap tot op de millimeter' },
-        { type: 'p', text: 'Waar een opdekdeur kleine imperfecties kan verbergen, moet een stompe deur perfect passend gemaakt worden. Ik zorg voor een gelijkmatige naad van ongeveer 2mm rondom de hele deur. Met professionele frees-mallen maak ik de uitsparingen voor de scharnieren, zodat deze perfect vlak in de deur en het kozijn liggen. Dit garandeert niet alleen een prachtige uitstraling, maar ook een soepele en duurzame werking.' }
+        { type: 'p', text: 'Waar een opdekdeur kleine imperfecties kan verbergen, moet een stompe deur perfect passend gemaakt worden. Ik zorg voor een gelijkmatige naad van ongeveer 2mm rondom de hele deur. Met professionele frees-mallen maak ik de uitsparingen voor de scharnieren, zodat deze perfect vlak in de deur en het kozijn liggen. Dit garandeert niet alleen een prachtige uitstraling, maar ook een soepele en duurzame werking.' },
+        {
+          type: 'p',
+          text: "Het afhangen van een stompe deur is klassiek vakmanschap en een kernservice binnen <a href='/deuren-en-puien-op-maat' class='text-[#F87516] hover:underline'>deuren en puien op maat</a>."
+        }
+      ],
+      relatedServices: [
+        {
+          url: '/klus/opdekdeur-laten-afhangen',
+          icon: 'fas fa-door-open',
+          title: 'Opdekdeur Laten Afhangen',
+          description: 'Een snelle en perfecte montage van uw nieuwe opdekdeur.'
+        },
+        {
+          url: '/klus/deurkozijn-laten-plaatsen',
+          icon: 'fas fa-hammer',
+          title: 'Deurkozijn Laten Plaatsen',
+          description: 'De perfecte basis voor uw nieuwe binnendeur.'
+        }
       ]
     }
   },
