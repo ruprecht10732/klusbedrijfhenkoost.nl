@@ -3,7 +3,7 @@
 const pageData = {
   home: {
     pageTitle: "Uw Vakman in Den Helder & omstreken | Klusbedrijf Henk Oost",
-    metaDescription: "Betrouwbare timmerman in Den Helder voor renovatie, onderhoud & maatwerk. Al 20+ jaar ervaring en 10 jaar garantie. Vraag gratis een offerte aan.",
+    metaDescription: "Betrouwbare timmerman in Den Helder voor renovatie, onderhoud & maatwerk. Al 25+ jaar ervaring en 10 jaar garantie. Vraag gratis een offerte aan.",
     canonicalPath: "/",
     ogTitle: "Henk Oost: Uw Persoonlijke Partner in Timmerwerk & Renovatie",
     ogDescription: "Voor al uw timmerwerk, van houten kozijnen tot complete renovaties in de regio Den Helder. Vertrouw op het vakmanschap en de persoonlijke service van Henk Oost.",
@@ -149,7 +149,7 @@ const pageData = {
   },
   overOns: {
     pageTitle: "Over Mij: Henk Oost, Uw Timmerman in Den Helder",
-    metaDescription: "Henk Oost, timmerman in Den Helder met 20+ jaar ervaring. Ik sta voor vakmanschap, duidelijke communicatie en een persoonlijke aanpak.",
+    metaDescription: "Henk Oost, timmerman in Den Helder met 25+ jaar ervaring. Ik sta voor vakmanschap, duidelijke communicatie en een persoonlijke aanpak.",
     canonicalPath: "/over-mij",
     ogTitle: "Henk Oost: Passie voor Timmerwerk en Kwaliteit",
     ogDescription: "Lees meer over mijn achtergrond, mijn werkwijze en waarom ik de juiste vakman ben voor uw project.",
