@@ -203,32 +203,38 @@ const handlebars = exphbs.create({
 
 app.engine("handlebars", handlebars.engine);
 app.set("view engine", "handlebars");
-// Define base script sources
-const scriptSrcDirectives = [
-  "'self'",
-  "https://kit.fontawesome.com", // Allow Font Awesome script
-  "https://www.googletagmanager.com", // Allow Google Tag Manager script
-  "https://www.termsfeed.com", // Allow TermsFeed cookie consent script
-  "https://cdn.jsdelivr.net",
-  "https://unpkg.com", // Added to handle redirects from npmcdn.com
-  "'unsafe-inline'", // Allow inline scripts (temporary for initial fix)
-  "'unsafe-eval'",   // Allow eval (temporary for navbar.js and webpack dev)
-];
-
 app.use(helmet.referrerPolicy({ policy: "strict-origin-when-cross-origin" }));
 app.use(
   helmet.contentSecurityPolicy({
     directives: {
       defaultSrc: ["'self'"],
-      scriptSrc: scriptSrcDirectives,
-      scriptSrcElem: scriptSrcDirectives, // Explicitly set for modern browsers
-      scriptSrcAttr: ["'unsafe-inline'"], // Allow inline event handlers (temporary)
+      scriptSrc: [ // 'unsafe-eval' is removed from here
+        "'self'",
+        "https://kit.fontawesome.com",
+        "https://www.googletagmanager.com",
+        "https://www.termsfeed.com",
+        "https://cdn.jsdelivr.net",
+        "https://unpkg.com",
+        "'unsafe-inline'",
+      ],
+      scriptSrcElem: [ // 'unsafe-eval' is added here
+        "'self'",
+        "https://kit.fontawesome.com",
+        "https://www.googletagmanager.com",
+        "https://www.termsfeed.com",
+        "https://cdn.jsdelivr.net",
+        "https://unpkg.com",
+        "'unsafe-inline'",
+        "'unsafe-eval'", // <-- FIX #2: Moved here to resolve console warning
+      ],
+      scriptSrcAttr: ["'unsafe-inline'"],
       styleSrc: [
         "'self'",
         "'unsafe-inline'",
         "https://kit.fontawesome.com",
-        "https://fonts.googleapis.com", // For Google Fonts if used
+        "https://fonts.googleapis.com",
         "https://cdn.jsdelivr.net",
+        "https://cdnjs.cloudflare.com", // <-- FIX #1: Added to allow Font Awesome styles
       ],
       connectSrc: [
         "'self'",
@@ -244,17 +250,18 @@ app.use(
         "https://via.placeholder.com",
         "https://*.google-analytics.com",
         "https://*.googletagmanager.com",
-        "https://www.gstatic.com", // For reCAPTCHA etc.
+        "https://www.gstatic.com",
       ],
-      fontSrc: [ // Corrected formatting for fontSrc
+      fontSrc: [
         "'self'",
         "https://ka-f.fontawesome.com",
-        "https://fonts.gstatic.com", // For Google Fonts
+        "https://fonts.gstatic.com",
+        "https://cdnjs.cloudflare.com", // It's good practice to also add the font source here
       ],
       frameSrc: [
         "'self'",
         "https://snazzymaps.com",
-        "https://www.googletagmanager.com", // For GTM debug/preview
+        "https://www.googletagmanager.com",
       ],
     },
   })
@@ -294,6 +301,8 @@ if (!isProduction) {
   app.use("/images", express.static(path.join(__dirname, "public/images")));
 }
 
+// Handle favicon requests
+app.get('/favicon.ico', (req, res) => res.status(204).send());
 
 app.use((req, res, next) => {
   res.locals.year = new Date().getFullYear();
