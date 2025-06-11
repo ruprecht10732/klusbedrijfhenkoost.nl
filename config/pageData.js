@@ -351,7 +351,7 @@ const pageData = {
           ]
         },
         { type: 'h3', text: 'Geschikt voor Elke Deur' },
-        { type: 'p', text: 'Of u nu gekozen heeft voor een moderne, gladde deur, een klassieke paneeldeur, een stompe of een opdekdeur, ik zorg voor een vlekkeloze installatie. Heeft u meerdere deuren die geplaatst moeten worden? Dan maak ik graag een <a href="/offerte-aanvragen" class="text-orange-600 hover:underline">scherpe offerte op maat</a> voor u.' }
+        { type: 'p', text: 'Of u nu gekozen heeft voor een moderne, gladde deur, een klassieke paneeldeur, een stompe of een opdekdeur, ik zorg voor een vlekkeloze installatie. Heeft u meerdere deuren die geplaatst moeten worden? Dan maak ik graag een <a href="https://www.klusbedrijfhenkoost.nl/offerte-aanvragen" class="text-orange-600 hover:underline">scherpe offerte op maat</a> voor u.' }
       ],
       sitemap_lastmod: "2023-10-26",
       sitemap_changefreq: "monthly",
