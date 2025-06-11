@@ -27,7 +27,8 @@ const DEFAULT_TELEPHONE = "+31629397687";
  */
 function generateBaseSeoData(config, req) {
   // Construct the full URL using request properties
-  const canonicalUrl = `${req.protocol}://${req.get('host')}${req.originalUrl}`;
+  const protocol = req.headers['x-forwarded-proto'] || req.protocol;
+  const canonicalUrl = `${protocol}://${req.get('host')}${req.originalUrl}`;
   const ogImage = config.ogImage ? `${BASE_URL}${config.ogImage}` : DEFAULT_LOGO;
 
   return {
