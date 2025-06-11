@@ -1168,7 +1168,7 @@ app.post("/boeken", upload.array("photos", 3), async (req, res) => {
         to: [{ email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }],
         subject: `Nieuwe boeking: ${sanitizedData.serviceType} voor ${sanitizedData.name}`,
         htmlContent: adminHtmlContent,
-        sender: { name: 'Website Notificatie', email: 'noreply@klusbedrijfhenkoost.nl' },
+        sender: { name: 'Website Notificatie', email: 'info@klusbedrijfhenkoost.nl' },
         replyTo: { name: sanitizedData.name, email: sanitizedData.email },
         attachments: files,
       });
