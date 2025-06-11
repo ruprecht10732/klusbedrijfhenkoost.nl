@@ -303,6 +303,10 @@ const pageData = {
       canonicalPath: "/klus/binnendeur-plaatsen",
       serviceName: "Binnendeur plaatsen",
       price: "85",
+      image: {
+        path: "/images/doors.png",
+        alt: "Vakkundige montage van een nieuwe binnendeur in Den Helder."
+      },
       hero: {
         subtitle: "Geef uw interieur een upgrade",
         description: "Een nieuwe, perfect sluitende binnendeur geeft uw kamer direct een verzorgde uitstraling. Zeg vaarwel tegen klemmen, kieren en beschadigingen. Ik zorg voor een vakkundige en nette montage in de regio Den Helder.",
