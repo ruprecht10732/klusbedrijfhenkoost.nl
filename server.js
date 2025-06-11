@@ -319,7 +319,6 @@ const redirects = {
   '/diensten/onderhoud-reparatie': '/onderhoud-en-reparatie-houtwerk',
   '/diensten/interieur-montage': '/interieur-montage-en-afwerking',
   '/diensten/tuin-buiten-houtwerk': '/tuin-houtwerk-op-maat',
-  '/woningaanpassingen-den-helder': '/diensten/woningaanpassingen-den-helder'
 };
 
 for (const [oldPath, newPath] of Object.entries(redirects)) {
@@ -691,7 +690,7 @@ app.get('/tuin-houtwerk-op-maat', (req, res) => {
   res.render('diensten/tuin-houtwerk-op-maat', viewData);
 });
 
-app.get('/diensten/woningaanpassingen-den-helder', (req, res) => {
+app.get('/woningaanpassingen-den-helder', (req, res) => {
   const pageConfig = pageDataConfig.woningaanpassingenDenHelder;
   const faqDataModule = require('./config/faqData');
   const pageFaqs = faqDataModule.woningaanpassingen || [];

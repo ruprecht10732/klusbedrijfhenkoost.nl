@@ -136,7 +136,7 @@ const pageData = {
     serviceName: "Woningaanpassingen",
     slug: "woningaanpassingen",
     metaDescription: "Maak uw huis in Den Helder veiliger en comfortabeler met slimme woningaanpassingen. Ik help met drempels verwijderen en beugels plaatsen. Vraag advies.",
-    canonicalPath: "/diensten/woningaanpassingen-den-helder",
+    canonicalPath: "/woningaanpassingen-den-helder",
     serviceDescription: "Samen zorgen we ervoor dat u zo lang mogelijk veilig en comfortabel in uw eigen huis kunt blijven wonen. Ik denk met u mee over praktische aanpassingen die het dagelijks leven makkelijker maken.",
     ogTitle: "Veilig en Zelfstandig Wonen in Den Helder | Henk Oost",
     ogDescription: "Met de juiste woningaanpassingen blijft u comfortabel en veilig in uw vertrouwde omgeving wonen. Ik help u graag met persoonlijk advies en vakkundige uitvoering.",
