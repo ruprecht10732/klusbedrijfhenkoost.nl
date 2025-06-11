@@ -191,6 +191,13 @@ const handlebars = exphbs.create({
     eq: function (a, b) {
       return a === b;
     },
+    // Math helpers
+    add: function (a, b) {
+      return a + b;
+    },
+    multiply: function (a, b) {
+      return a * b;
+    },
   },
 });
 
@@ -314,6 +321,42 @@ app.get("/", (req, res) => {
   const faqDataModule = require('./config/faqData');
   const homeFaqs = faqDataModule.home || []; // Get 'home' FAQs, default to empty array if not found
 
+  // Aggregate all services for the homepage
+  const dienstenKeys = [
+    'houtenKozijnenPlaatsenRenoveren',
+    'tuinHoutwerkOpMaat',
+    'interieurMontageEnAfwerking',
+    'deurenEnPuienOpMaat',
+    'maatwerkTimmerwerkDenHelder',
+    'onderhoudEnReparatieHoutwerk',
+    'kunststofKozijnenDenHelder',
+    'woningaanpassingenDenHelder'
+  ];
+
+  const mainServices = dienstenKeys.map(key => {
+    const service = pageDataConfig[key];
+    return {
+      title: service.serviceName,
+      description: service.serviceDescription,
+      url: service.canonicalPath,
+      imageUrl: service.ogImage || '/images/other.png',
+      icon: 'fa-solid fa-toolbox'
+    };
+  });
+
+  const klusServices = Object.values(pageDataConfig.klus_pages).map(service => {
+    return {
+      title: service.serviceName,
+      description: service.metaDescription,
+      url: service.canonicalPath,
+      imageUrl: service.image ? service.image.path : '/images/other.png',
+      icon: 'fa-solid fa-wrench'
+    };
+  });
+
+  const allServices = [...mainServices, ...klusServices];
+
+
   // Generate schemas
   const businessSchema = generateBusinessSchema();
   const faqSchema = generateFaqSchema(homeFaqs);
@@ -334,6 +377,9 @@ app.get("/", (req, res) => {
   // Add JSON-LD script and raw FAQ data to SEO data
   seoData.jsonLdSchema = generateJsonLdScript([businessSchema, faqSchema]);
   seoData.faqs = homeFaqs; // Pass 'home' specific FAQs for Handlebars rendering
+  seoData.allServices = allServices;
+  seoData.showLoadMoreButton = allServices.length > 4;
+
   res.render("index", seoData); // Pass all data to the template
 });
 

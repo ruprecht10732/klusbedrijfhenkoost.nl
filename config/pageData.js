@@ -32,7 +32,7 @@ const pageData = {
     metaDescription: "Houten kozijnen, ramen & deuren in Den Helder laten plaatsen of renoveren. Voor een authentieke uitstraling, perfecte isolatie en een duurzaam resultaat.",
     canonicalPath: "/houten-kozijnen-plaatsen-renoveren",
     serviceDescription: "Ik zorg voor de vakkundige plaatsing, renovatie en het onderhoud van uw houten kozijnen, ramen en deuren. Voor een resultaat dat niet alleen mooi is, maar ook bijdraagt aan de waarde en het comfort van uw woning.",
-    ogImage: '/images/frames_windows.png',
+    ogImage: '/images/houten-kozijnen-ramen-en-deuren-plaatsen.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["houten kozijnen Den Helder", "ramen vervangen", "deuren plaatsen", "kozijnrenovatie", "timmerman Den Helder", "Henk Oost"],
     sitemap_include: true,
@@ -47,7 +47,7 @@ const pageData = {
     metaDescription: "Droomtuin met duurzaam houtwerk? Ik maak en plaats schuttingen, tuinhuizen en vlonders in Den Helder. Robuust, stijlvol en op maat. Vraag advies.",
     canonicalPath: "/tuin-houtwerk-op-maat",
     serviceDescription: "Ik help u graag met het realiseren van uw ideale buitenruimte. Denk aan een stevige nieuwe schutting, een praktisch tuinhuis of een sfeervolle overkapping. Alles op maat en naar uw wens.",
-    ogImage: '/images/other.png',
+    ogImage: '/images/duurzaam-tuin-houtwerk-plaatsen.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["tuin houtwerk Den Helder", "schutting plaatsen", "tuinhuis op maat", "vlonder aanleggen", "overkapping", "timmerman Den Helder", "Henk Oost"],
     sitemap_include: true,
@@ -62,7 +62,7 @@ const pageData = {
     metaDescription: "Voor de perfecte afwerking van uw interieur in Den Helder. Ik monteer o.a. wandpanelen, plinten en zonwering. Nauwkeurig en netjes. Neem contact op.",
     canonicalPath: "/interieur-montage-en-afwerking",
     serviceDescription: "Een nieuw interieur is pas af met de juiste details. Ik zorg voor een vakkundige en precieze montage van bijvoorbeeld wandafwerking, kasten en raambekleding, zodat alles perfect op zijn plek valt.",
-    ogImage: '/images/other.png',
+    ogImage: '/images/interieur-montage-en-afwerkingen.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["interieurmontage Den Helder", "afwerking", "montage service", "timmerman", "klusbedrijf Den Helder", "Henk Oost"],
     sitemap_include: true,
@@ -77,7 +77,7 @@ const pageData = {
     metaDescription: "Nieuwe voordeur, binnendeuren of houten schuifpui in Den Helder? Vakkundige plaatsing en afwerking. Stijlvol, veilig en op maat. Vraag een offerte aan.",
     canonicalPath: "/deuren-en-puien-op-maat",
     serviceDescription: "Ik installeer stijlvolle en veilige houten deuren en puien die perfect passen bij uw woning. Of u nu een klassieke of moderne uitstraling wenst, ik denk met u mee voor de beste oplossing.",
-    ogImage: '/images/doors.png',
+    ogImage: '/images/houten-deuren-en-schuifpuien-plaatsen.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["houten deuren Den Helder", "schuifpui plaatsen", "voordeur vervangen", "binnendeuren op maat", "timmerman Den Helder", "Henk Oost"],
     sitemap_include: true,
@@ -92,7 +92,7 @@ const pageData = {
     metaDescription: "Specifieke wens? Ik realiseer uw ideeën met maatwerk timmerwerk in Den Helder. Van inbouwkasten tot unieke meubels. Precies zoals u het wilt.",
     canonicalPath: "/maatwerk-timmerwerk-den-helder",
     serviceDescription: "Uw wensen staan centraal bij mijn maatwerk. Ik vertaal uw ideeën naar een praktisch en mooi eindresultaat, of het nu gaat om een slimme opbergoplossing, een nieuw dakraam of een complete zolderverbouwing.",
-    ogImage: '/images/other.png',
+    ogImage: '/images/maatwerk-timmerwerk.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["maatwerk timmerwerk Den Helder", "inbouwkast op maat", "meubelmaker", "zolderverbouwing", "timmerman Den Helder", "Henk Oost"],
     sitemap_include: true,
@@ -124,7 +124,7 @@ const pageData = {
     serviceDescription: "Ik help u de juiste keuze te maken voor kunststof kozijnen in Den Helder. U kunt rekenen op persoonlijk advies, topkwaliteit materialen en een perfecte montage voor een duurzaam en zorgeloos resultaat.",
     ogTitle: "Laat uw Kunststof Kozijnen in Den Helder Plaatsen door Henk Oost",
     ogDescription: "Kies voor het gemak en de kwaliteit van kunststof kozijnen. Vakkundig geïnstalleerd, energiezuinig en duurzaam. Vraag direct uw persoonlijke offerte aan!",
-    ogImage: '/images/hero_bg_kozijnen.mp4',
+    ogImage: '/images/kunststof-kozijnen-plaatsen.jpeg',
     metaKeywords: ["kunststof kozijnen Den Helder", "kunststof kozijnen installatie", "klusbedrijf Henk Oost", "kozijnen vervangen Den Helder", "isolatie kozijnen", "onderhoudsarme kozijnen", "houtlook kunststof kozijnen", "offerte kunststof kozijnen"],
     sitemap_include: true,
     sitemap_lastmod: "2025-06-10",
@@ -140,7 +140,7 @@ const pageData = {
     serviceDescription: "Samen zorgen we ervoor dat u zo lang mogelijk veilig en comfortabel in uw eigen huis kunt blijven wonen. Ik denk met u mee over praktische aanpassingen die het dagelijks leven makkelijker maken.",
     ogTitle: "Veilig en Zelfstandig Wonen in Den Helder | Henk Oost",
     ogDescription: "Met de juiste woningaanpassingen blijft u comfortabel en veilig in uw vertrouwde omgeving wonen. Ik help u graag met persoonlijk advies en vakkundige uitvoering.",
-    ogImage: '/images/grab_bar.mp4',
+    ogImage: '/images/woningaanpassingen-laten-doen.jpeg',
     metaKeywords: ["woningaanpassingen Den Helder", "levensloopbestendig wonen", "WMO aanpassingen", "badkamer aanpassen ouderen", "drempels verwijderen", "seniorenwoning aanpassen", "Henk Oost", "offerte woningaanpassing"],
     sitemap_include: true,
     sitemap_lastmod: "2025-06-10",
@@ -250,7 +250,7 @@ const pageData = {
       serviceName: "Timmerman per uur",
       price: "60",
       image: {
-        path: "/images/other.png",
+        path: "/images/timmerman-per-uur.jpeg",
         alt: "Vakkundige timmerman in Den Helder aan het werk met gereedschap"
       },
       hero: {
@@ -304,7 +304,7 @@ const pageData = {
       serviceName: "Binnendeur plaatsen",
       price: "85",
       image: {
-        path: "/images/doors.png",
+        path: "/images/binnendeur-laten-plaatsen.jpeg",
         alt: "Vakkundige montage van een nieuwe binnendeur in Den Helder."
       },
       hero: {
@@ -1534,7 +1534,7 @@ const pageData = {
       canonicalPath: "/klus/deurkozijn-laten-plaatsen",
       serviceName: "Deurkozijn laten plaatsen",
       price: "175",
-      image: { path: "/images/deurkozijn-plaatsen.jpg", alt: "Nieuw, wit afgelakt binnendeurkozijn, perfect waterpas geplaatst in een woning in Den Helder." },
+      image: { path: "/images/deur-kozijn-laten-plaatsen.jpeg", alt: "Nieuw, wit afgelakt binnendeurkozijn, perfect waterpas geplaatst in een woning in Den Helder." },
       hero: {
         subtitle: "De perfecte basis voor uw nieuwe binnendeur",
         description1: "Een nieuw deurkozijn plaatsen is de basis voor een mooi afgewerkte doorgang. Een <strong>perfect waterpasse en haakse montage</strong> is essentieel om een deur later goed te kunnen afhangen.",
@@ -1590,7 +1590,10 @@ const pageData = {
       canonicalPath: "/klus/buiten-zonnescherm-laten-plaatsen",
       serviceName: "Buiten zonnescherm laten plaatsen",
       price: "250",
-      image: { path: "/images/zonnescherm-plaatsen.jpg", alt: "Groot, modern zonnescherm, veilig gemonteerd aan de gevel van een huis in Den Helder." },
+      image: {
+        path: "/images/buiten-zonnescherm-laten-plaatsen.jpg",
+        alt: "Groot, modern zonnescherm, veilig gemonteerd aan de gevel van een huis in Den Helder."
+      },
       hero: {
         subtitle: "Geniet van de zomer, in de schaduw",
         description1: "Een zonnescherm is een zware constructie die enorme krachten van de wind moet kunnen weerstaan. Een <strong>oersterke en veilige montage</strong> is van levensbelang.",

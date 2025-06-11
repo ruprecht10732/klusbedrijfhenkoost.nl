@@ -31,9 +31,11 @@
         </div>
 
         <!-- Enhanced Services Grid -->
-        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-8 xl:gap-6 max-w-8xl mx-auto mb-16"
+        <ul id="services-grid"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-8 xl:gap-6 max-w-8xl mx-auto mb-16"
             role="list">
-            <li class="group" data-aos="fade-up" data-aos-delay="100">
+            {{#each allServices}}
+            <li class="group service-card" data-aos="fade-up" data-aos-delay="{{add (multiply @index 100) 100}}">
                 <div
                     class="relative bg-white rounded-3xl p-8 shadow-2xl border border-gray-100/50 overflow-hidden hover:shadow-3xl transition-all duration-500 hover:border-[#F87516]/20 hover:-translate-y-2 h-full flex flex-col">
                     <div
@@ -42,7 +44,7 @@
 
                     <div class="cs-image-group aspect-4/3 mb-6 relative rounded-2xl overflow-hidden">
                         <picture class="cs-picture block w-full h-full">
-                            {{picture "/images/frames_windows.png" "Voorbeeld van geplaatste houten kozijnen en ramen"
+                            {{picture this.imageUrl this.title
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                             loading="lazy"}}
                         </picture>
@@ -52,21 +54,17 @@
                     </div>
 
                     <div class="flex flex-col flex-grow relative">
-                        <div
-                            class="flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#F87516]/10 to-orange-100/50 rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
-                            <i class="fas fa-window-maximize text-2xl text-[#F87516]"></i>
-                        </div>
                         <h3
-                            class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-[#F87516] transition-colors duration-300">
-                            Houten Kozijnen & Ramen
+                            class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-[#F87516] transition-colors duration-300 flex items-center">
+                            <i class="{{this.icon}} text-2xl text-[#F87516] mr-4"></i>
+                            <span>{{this.title}}</span>
                         </h3>
                         <p class="text-gray-600 leading-relaxed mb-6 flex-grow">
-                            Nieuwe houten kozijnen verbeteren de uitstraling en isolatie van uw woning in Den Helder. Ik
-                            zorg voor een vakkundige plaatsing voor een duurzaam en mooi resultaat.
+                            {{this.description}}
                         </p>
-                        <a href="/houten-kozijnen-plaatsen-renoveren"
+                        <a href="{{this.url}}"
                             class="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-gray-100 to-gray-50 text-gray-700 rounded-xl hover:from-[#F87516] hover:to-orange-500 hover:text-white transition-all duration-300 font-semibold group/link"
-                            aria-label="Meer informatie over houten kozijnen en ramen">
+                            aria-label="Meer informatie over {{this.title}}">
                             <span>Meer informatie</span>
                             <svg xmlns="http://www.w3.org/2000/svg"
                                 class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
@@ -78,209 +76,27 @@
                     </div>
                 </div>
             </li>
-
-            <li class="group" data-aos="fade-up" data-aos-delay="200">
-                <div
-                    class="relative bg-white rounded-3xl p-8 shadow-2xl border border-gray-100/50 overflow-hidden hover:shadow-3xl transition-all duration-500 hover:border-[#F87516]/20 hover:-translate-y-2 h-full flex flex-col">
-                    <div
-                        class="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-[#F87516]/5 to-transparent rounded-full blur-xl">
-                    </div>
-
-                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-2xl overflow-hidden">
-                        <picture class="cs-picture block w-full h-full">
-                            {{picture "/images/doors.png" "Voorbeeld van geïnstalleerde houten deuren en puien"
-                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                            loading="lazy"}}
-                        </picture>
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                        </div>
-                    </div>
-
-                    <div class="flex flex-col flex-grow relative">
-                        <div
-                            class="flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#F87516]/10 to-orange-100/50 rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
-                            <i class="fas fa-door-open text-2xl text-[#F87516]"></i>
-                        </div>
-                        <h3
-                            class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-[#F87516] transition-colors duration-300">
-                            Deuren & puien
-                        </h3>
-                        <p class="text-gray-600 leading-relaxed mb-6 flex-grow">
-                            Een nieuwe voor- of achterdeur verbetert niet alleen de uitstraling van uw huis, maar ook de
-                            veiligheid en isolatie. Ik help u de juiste keuze te maken en zorg voor een naadloze
-                            installatie.
-                        </p>
-                        <a href="/deuren-en-puien-op-maat"
-                            class="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-gray-100 to-gray-50 text-gray-700 rounded-xl hover:from-[#F87516] hover:to-orange-500 hover:text-white transition-all duration-300 font-semibold group/link"
-                            aria-label="Meer informatie over houten deuren en puien">
-                            <span>Meer informatie</span>
-                            <svg xmlns="http://www.w3.org/2000/svg"
-                                class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
-                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </li>
-
-            <li class="group" data-aos="fade-up" data-aos-delay="300">
-                <div
-                    class="relative bg-white rounded-3xl p-8 shadow-2xl border border-gray-100/50 overflow-hidden hover:shadow-3xl transition-all duration-500 hover:border-[#F87516]/20 hover:-translate-y-2 h-full flex flex-col">
-                    <div
-                        class="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-[#F87516]/5 to-transparent rounded-full blur-xl">
-                    </div>
-
-                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-2xl overflow-hidden">
-                        <picture class="cs-picture block w-full h-full">
-                            {{picture "/images/other.png" "Voorbeeld van divers maatwerk timmerwerk zoals dakramen en
-                            schuttingen" class="w-full h-full object-cover transition-transform duration-700
-                            group-hover:scale-110" loading="lazy"}}
-                        </picture>
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                        </div>
-                    </div>
-
-                    <div class="flex flex-col flex-grow relative">
-                        <div
-                            class="flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#F87516]/10 to-orange-100/50 rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
-                            <i class="fas fa-hammer text-2xl text-[#F87516]"></i>
-                        </div>
-                        <h3
-                            class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-[#F87516] transition-colors duration-300">
-                            Overig timmerwerk
-                        </h3>
-                        <p class="text-gray-600 leading-relaxed mb-6 flex-grow">
-                            Creëer slimme opbergruimte met een inbouwkast op maat, of geef uw tuin een prachtige,
-                            duurzame schutting. Ik denk met u mee om elke ruimte in en om het huis optimaal te benutten.
-                        </p>
-                        <a href="/maatwerk-timmerwerk-den-helder"
-                            class="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-gray-100 to-gray-50 text-gray-700 rounded-xl hover:from-[#F87516] hover:to-orange-500 hover:text-white transition-all duration-300 font-semibold group/link"
-                            aria-label="Meer informatie over maatwerk timmerwerk">
-                            <span>Meer informatie</span>
-                            <svg xmlns="http://www.w3.org/2000/svg"
-                                class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
-                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </li>
-
-            <li class="group" data-aos="fade-up" data-aos-delay="400">
-                <div
-                    class="relative bg-white rounded-3xl p-8 shadow-2xl border border-gray-100/50 overflow-hidden hover:shadow-3xl transition-all duration-500 hover:border-[#F87516]/20 hover:-translate-y-2 h-full flex flex-col">
-                    <div
-                        class="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-[#F87516]/5 to-transparent rounded-full blur-xl">
-                    </div>
-
-                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-2xl overflow-hidden">
-                        <picture class="cs-picture block w-full h-full">
-                            {{picture "/images/frames_windows.png" "Voorbeeld van kunststof kozijnen geplaatst in Den
-                            Helder" class="w-full h-full object-cover transition-transform duration-700
-                            group-hover:scale-110" loading="lazy"}}
-                        </picture>
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                        </div>
-                    </div>
-
-                    <div class="flex flex-col flex-grow relative">
-                        <div
-                            class="flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#F87516]/10 to-orange-100/50 rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
-                            <i class="fas fa-home text-2xl text-[#F87516]"></i>
-                        </div>
-                        <h3
-                            class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-[#F87516] transition-colors duration-300">
-                            Kunststof Kozijnen
-                        </h3>
-                        <p class="text-gray-600 leading-relaxed mb-6 flex-grow">
-                            Kies voor het gemak van kunststof kozijnen: nooit meer schilderen. Ik zorg voor een
-                            professionele installatie, zodat u profiteert van uitstekende isolatie en een strakke,
-                            moderne uitstraling.
-                        </p>
-                        <a href="/diensten/kunststof-kozijnen-den-helder"
-                            class="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-gray-100 to-gray-50 text-gray-700 rounded-xl hover:from-[#F87516] hover:to-orange-500 hover:text-white transition-all duration-300 font-semibold group/link"
-                            aria-label="Meer informatie over Kunststof Kozijnen in Den Helder">
-                            <span>Meer informatie</span>
-                            <svg xmlns="http://www.w3.org/2000/svg"
-                                class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
-                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </li>
+            {{/each}}
         </ul>
 
-        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-8 xl:gap-6 max-w-8xl mx-auto mb-16"
-            role="list">
-            <li class="group" data-aos="fade-up" data-aos-delay="100">
-                <div
-                    class="relative bg-white rounded-3xl p-8 shadow-2xl border border-gray-100/50 overflow-hidden hover:shadow-3xl transition-all duration-500 hover:border-[#F87516]/20 hover:-translate-y-2 h-full flex flex-col">
-                    <div
-                        class="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-[#F87516]/5 to-transparent rounded-full blur-xl">
-                    </div>
-
-                    <div class="cs-image-group aspect-4/3 mb-6 relative rounded-2xl overflow-hidden">
-                        <picture class="cs-picture block w-full h-full">
-                            {{picture "/images/image_aanbouw_uitbouw.png" "Voorbeeld van woningaanpassing"
-                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                            loading="lazy"}}
-                        </picture>
-                        <div
-                            class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                        </div>
-                    </div>
-
-                    <div class="flex flex-col flex-grow relative">
-                        <div
-                            class="flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#F87516]/10 to-orange-100/50 rounded-2xl mb-6 group-hover:scale-110 transition-transform duration-300">
-                            <i class="fas fa-wheelchair text-2xl text-[#F87516]"></i>
-                        </div>
-                        <h3
-                            class="text-2xl font-bold text-gray-900 mb-4 group-hover:text-[#F87516] transition-colors duration-300">
-                            Woningaanpassingen & Toegankelijkheid
-                        </h3>
-                        <p class="text-gray-600 mb-4">Regelmatig onderhoud, van <a href="/klus/houtrot-laten-repareren"
-                                class="text-[#F87516] hover:underline">houtrot repareren</a> tot het verhelpen van een
-                            <a href="/klus/klemmend-raam-laten-maken" class="text-[#F87516] hover:underline">klemmend
-                                raam</a>, is essentieel voor het behoud van uw woning.
-                        </p>
-                        <a href="/diensten/woningaanpassingen-den-helder"
-                            class="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-gray-100 to-gray-50 text-gray-700 rounded-xl hover:from-[#F87516] hover:to-orange-500 hover:text-white transition-all duration-300 font-semibold group/link"
-                            aria-label="Bekijk Woningaanpassingen">
-                            <span>Bekijk Woningaanpassingen</span>
-                            <svg xmlns="http://www.w3.org/2000/svg"
-                                class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
-                                fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </li>
-        </ul>
-
-        <!-- Enhanced CTA Section -->
+        <!-- "Load More" Button and CTA -->
         <div class="text-center" data-aos="fade-up" data-aos-delay="500">
+            {{#if @root.showLoadMoreButton}}
+            <button id="load-more-services-btn"
+                class="group inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-[#F87516] to-orange-500 text-white rounded-2xl transition-all duration-300 font-bold text-lg shadow-2xl hover:shadow-3xl hover:scale-105 gap-3 mb-8">
+                <i class="fa-solid fa-plus mr-2"></i>Laad meer diensten
+            </button>
+            {{/if}}
+
             <a href="/diensten"
-                class="group inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-[#F87516] to-orange-500 text-white rounded-2xl transition-all duration-300 font-bold text-lg shadow-2xl hover:shadow-3xl hover:scale-105 gap-3"
+                class="group inline-flex items-center justify-center px-10 py-5 bg-gradient-to-r from-gray-800 to-gray-900 text-white rounded-2xl transition-all duration-300 font-bold text-lg shadow-lg hover:shadow-xl hover:scale-105 gap-3"
                 aria-label="Bekijk al mijn diensten">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 group-hover:scale-110 transition-transform"
                     fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                         d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
                 </svg>
-                Bekijk al onze timmer- en renovatiediensten
+                Bekijk Alle Diensten
             </a>
         </div>
     </div>
