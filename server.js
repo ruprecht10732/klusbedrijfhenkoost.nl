@@ -318,7 +318,8 @@ const redirects = {
   '/diensten/maatwerk-timmerwerk': '/maatwerk-timmerwerk-den-helder',
   '/diensten/onderhoud-reparatie': '/onderhoud-en-reparatie-houtwerk',
   '/diensten/interieur-montage': '/interieur-montage-en-afwerking',
-  '/diensten/tuin-buiten-houtwerk': '/tuin-houtwerk-op-maat'
+  '/diensten/tuin-buiten-houtwerk': '/tuin-houtwerk-op-maat',
+  '/woningaanpassingen-den-helder': '/diensten/woningaanpassingen-den-helder'
 };
 
 for (const [oldPath, newPath] of Object.entries(redirects)) {
