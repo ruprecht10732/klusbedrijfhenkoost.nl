@@ -16,9 +16,9 @@ const faqData = {
         "U kunt het makkelijkst een <a href=\"/offerte-aanvragen\" class=\"text-orange-500 hover:underline\">offerte aanvragen</a> via het formulier op de website. Omschrijf uw wensen zo duidelijk mogelijk, dan neem ik persoonlijk contact met u op om alles door te spreken en een heldere offerte op te stellen. Bellen mag natuurlijk ook altijd!",
     },
     {
-      question: "In welke regio bent u werkzaam?",
+      question: "Wat is uw werkgebied rondom Den Helder?",
       answer:
-        "Ik werk voornamelijk in <a href=\"/werkgebied\" class=\"text-orange-500 hover:underline\">Den Helder en de Kop van Noord-Holland</a>. Woont u daarbuiten? Neem dan toch even <a href=\"/contact\" class=\"text-orange-500 hover:underline\">contact</a> op, dan kijken we samen wat er mogelijk is.",
+        "Ik werk voornamelijk in <a href=\"/werkgebied\" class=\"text-orange-500 hover:underline\">Den Helder en de Kop van Noord-Holland</a>, inclusief Julianadorp en Schagen. Voor grotere projecten is in overleg meer mogelijk. Neem gerust <a href=\"/contact\" class=\"text-orange-500 hover:underline\">contact</a> op om de mogelijkheden te bespreken.",
     },
   ],
   kunststofKozijnen: [
