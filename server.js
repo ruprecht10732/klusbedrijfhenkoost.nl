@@ -156,6 +156,9 @@ const handlebars = exphbs.create({
       const processedImagePath = originalImagePath.replace('/images/', '/processed_images/images/');
       const webpPath = processedImagePath.replace(/\.(jpg|jpeg|png)$/i, '.webp');
 
+      // Ensure altText is a string and provide a fallback.
+      const safeAltText = (typeof altText === 'string' ? altText : 'Klusbedrijf Henk Oost logo').trim();
+
       const classAttr = options.hash.class ? ` class="${options.hash.class}"` : "";
       const widthAttr = options.hash.width ? ` width="${options.hash.width}"` : "";
       const heightAttr = options.hash.height ? ` height="${options.hash.height}"` : "";
@@ -165,7 +168,7 @@ const handlebars = exphbs.create({
       const pictureHtml =
         `<picture>\n` +
         `  <source srcset="${webpPath}" type="image/webp">\n` +
-        `  <img src="${processedImagePath}" alt="${altText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}${decodingAttr}>\n` +
+        `  <img src="${processedImagePath}" alt="${safeAltText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}${decodingAttr}>\n` +
         `</picture>`;
 
       return new Handlebars.SafeString(pictureHtml);
