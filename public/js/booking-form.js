@@ -18,6 +18,11 @@ document.addEventListener('DOMContentLoaded', function () {
         bookingModal.classList.remove('hidden');
         bookingModal.classList.add('flex');
         document.body.style.overflow = 'hidden';
+
+        // GA4 Event
+        if (typeof gtag_event === 'function') {
+            gtag_event('begin_booking');
+        }
     };
 
     const closeModal = () => {
@@ -125,6 +130,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
     nextBtn.addEventListener('click', () => {
         if (validateStep(currentStep)) {
+            // GA4 Event
+            if (typeof gtag_event === 'function') {
+                gtag_event('booking_progress', {
+                    step: currentStep
+                });
+            }
             showStep(currentStep + 1);
         }
     });
@@ -173,6 +184,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
             if (response.ok) {
                 messagesDiv.innerHTML = `<div class="alert alert-success">${result.message}</div>`;
+
+                // GA4 Event
+                if (typeof gtag_event === 'function') {
+                    gtag_event('generate_lead');
+                }
+
                 bookingForm.reset();
                 document.getElementById('photo-preview').innerHTML = '';
                 setTimeout(() => {

@@ -24,6 +24,8 @@ class FormValidator {
         this.fields = {};
         this.fieldConfigs = config.fields || {};
 
+        this.formStarted = false;
+
         this.initialize();
     }
 
@@ -65,6 +67,14 @@ class FormValidator {
 
             // Add input event listener for real-time validation
             element.addEventListener('input', () => {
+                if (!this.formStarted) {
+                    this.formStarted = true;
+                    if (typeof gtag_event === 'function') {
+                        gtag_event('form_start', {
+                            form_id: this.config.formId,
+                        });
+                    }
+                }
                 this.validateField(fieldId);
             });
 
@@ -240,6 +250,13 @@ class FormValidator {
                 this.showLoadingState(false);
 
                 if (data.success) {
+                    if (typeof gtag_event === 'function') {
+                        gtag_event('generate_lead', {
+                            form_id: this.config.formId,
+                            value: 1,
+                            currency: 'EUR'
+                        });
+                    }
                     this.showSuccessState();
                 } else {
                     this.showAlert('error', data.message || 'Er is een fout opgetreden bij het verzenden van het formulier.');
