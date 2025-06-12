@@ -150,26 +150,77 @@ const handlebars = exphbs.create({
           return `/images/${originalPath}`;
         }
       }
-    },
-    // Helper to generate <picture> elements using the manifest
+    },    // Enhanced picture helper with dual system support and better error handling
     picture: function (originalImagePath, altText, options) {
-      const processedImagePath = originalImagePath.replace('/images/', '/processed_images/images/');
-      const webpPath = processedImagePath.replace(/\.(jpg|jpeg|png)$/i, '.webp');
+      // Input validation and sanitization
+      if (!originalImagePath || typeof originalImagePath !== 'string') {
+        console.warn('[picture helper] Invalid originalImagePath provided:', originalImagePath);
+        return '<!-- Invalid image path -->';
+      }
 
-      // Ensure altText is a string and provide a fallback.
-      const safeAltText = (typeof altText === 'string' ? altText : 'Klusbedrijf Henk Oost logo').trim();
+      const safeAltText = escapeHTML(altText || 'Image');
+      const classAttr = options.hash.class ? ` class="${escapeHTML(options.hash.class)}"` : "";
+      const widthAttr = options.hash.width ? ` width="${escapeHTML(options.hash.width)}"` : "";
+      const heightAttr = options.hash.height ? ` height="${escapeHTML(options.hash.height)}"` : "";
+      const loadingAttr = options.hash.loading ? ` loading="${escapeHTML(options.hash.loading)}"` : ' loading="lazy"';
+      const decodingAttr = options.hash.decoding ? ` decoding="${escapeHTML(options.hash.decoding)}"` : ' decoding="async"';
 
-      const classAttr = options.hash.class ? ` class="${options.hash.class}"` : "";
-      const widthAttr = options.hash.width ? ` width="${options.hash.width}"` : "";
-      const heightAttr = options.hash.height ? ` height="${options.hash.height}"` : "";
-      const loadingAttr = options.hash.loading ? ` loading="${options.hash.loading}"` : ' loading="lazy"';
-      const decodingAttr = options.hash.decoding ? ` decoding="${options.hash.decoding}"` : ' decoding="async"';
+      // Development mode: serve directly (consistent behavior)
+      if (!isProduction) {
+        const devPath = originalImagePath.startsWith('/') ? originalImagePath : `/${originalImagePath}`;
+        return new Handlebars.SafeString(
+          `<img src="${devPath}" alt="${safeAltText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}${decodingAttr}>`
+        );
+      }
 
-      const pictureHtml =
-        `<picture>\n` +
-        `  <source srcset="${webpPath}" type="image/webp">\n` +
-        `  <img src="${processedImagePath}" alt="${safeAltText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}${decodingAttr}>\n` +
-        `</picture>`;
+      // Production mode: use manifest with multiple fallback strategies
+      const manifest = app.locals.manifest;
+      if (!manifest) {
+        console.error('[picture helper] Manifest not loaded in production mode');
+        return '<!-- Manifest not available -->';
+      }
+
+      // Try multiple manifest key formats for compatibility
+      const possibleKeys = [
+        originalImagePath,                                          // e.g., "/images/logo.png"
+        originalImagePath.startsWith('/') ? originalImagePath.substring(1) : originalImagePath, // e.g., "images/logo.png"
+        `public${originalImagePath}`,                              // e.g., "public/images/logo.png"
+        originalImagePath.replace('/images/', 'images/'),          // e.g., "images/logo.png"
+      ];
+
+      let hashedOriginalPath = null;
+      let hashedWebpPath = null;
+      let foundKey = null;
+
+      // Find the correct manifest key
+      for (const key of possibleKeys) {
+        if (manifest[key]) {
+          hashedOriginalPath = manifest[key];
+          foundKey = key;
+          break;
+        }
+      }      // Look for WebP version using the same key pattern
+      if (foundKey && /\.(jpg|jpeg|png)$/i.test(foundKey)) {
+        const webpKey = foundKey.replace(/\.(jpg|jpeg|png)$/i, '.webp');
+        hashedWebpPath = manifest[webpKey];
+      }
+
+      // Return fallback if no manifest entry found
+      if (!hashedOriginalPath) {
+        console.warn(`[picture helper] Image not found in manifest: ${originalImagePath}`);
+        const fallbackPath = originalImagePath.startsWith('/') ? originalImagePath : `/${originalImagePath}`;
+        return new Handlebars.SafeString(
+          `<img src="${fallbackPath}" alt="${safeAltText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}${decodingAttr}>`
+        );
+      }
+
+      // Generate picture element with WebP support
+      let pictureHtml = '<picture>\n';
+      if (hashedWebpPath) {
+        pictureHtml += `  <source srcset="${hashedWebpPath}" type="image/webp">\n`;
+      }
+      pictureHtml += `  <img src="${hashedOriginalPath}" alt="${safeAltText}"${classAttr}${widthAttr}${heightAttr}${loadingAttr}${decodingAttr}>\n`;
+      pictureHtml += '</picture>';
 
       return new Handlebars.SafeString(pictureHtml);
     },

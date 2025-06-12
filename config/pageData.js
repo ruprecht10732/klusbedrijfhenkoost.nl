@@ -365,9 +365,8 @@ const pageData = {
 
       // --- Core Service Data (Required) ---
       serviceName: "Klusjesman per uur boeken",
-      price: "55",
-      image: {
-        path: "/images/klusjesman-per-uur.jpg", // Placeholder, will be updated
+      price: "55", image: {
+        path: "/images/klusjesman-per-uur.jpeg", // Fixed extension
         alt: "Vakkundige klusjesman met gereedschapskist in een woning in Den Helder."
       },
 
@@ -471,9 +470,8 @@ const pageData = {
 
       // --- Core Service Data (Required) ---
       serviceName: "Lamp laten ophangen",
-      price: "75",
-      image: {
-        path: "/images/lamp-ophangen.jpg", // Placeholder, will be updated
+      price: "75", image: {
+        path: "/images/lamp-ophangen.jpeg", // Fixed extension
         alt: "Veilig opgehangen moderne hanglamp boven een eettafel in Den Helder."
       },
 
@@ -580,7 +578,7 @@ const pageData = {
       serviceName: "Kattenluik laten plaatsen",
       price: "95",
       image: {
-        path: "/images/kattenluik-plaatsen.jpg", // Placeholder, will be updated
+        path: "/images/kattenluik-plaatsen.jpeg", // Fixed extension
         alt: "Professioneel geplaatst kattenluik in een achterdeur in Den Helder."
       },
 
@@ -685,7 +683,7 @@ const pageData = {
       serviceName: "Gordijnrail laten monteren",
       price: "85",
       image: {
-        path: "/images/gordijnrail-monteren.jpg", // Placeholder, will be updated
+        path: "/images/gordijnrail-monteren.jpeg", // Fixed extension
         alt: "Strak gemonteerde witte gordijnrail aan het plafond in een woonkamer in Den Helder."
       },
 
@@ -788,7 +786,7 @@ const pageData = {
       canonicalPath: "/klus/reparatie-en-onderhoud-service",
       serviceName: "Reparatie en onderhoud-service",
       price: "60",
-      image: { path: "/images/reparatie-onderhoud.jpg", alt: "Vakkundige reparatie van een houten kozijn in Den Helder." },
+      image: { path: "/images/reparatie-onderhoud.jpeg", alt: "Vakkundige reparatie van een houten kozijn in Den Helder." },
       hero: {
         subtitle: "Voorkom problemen, verleng de levensduur",
         description1: "Een klemmende deur, een beschadigd kozijn of beginnende houtrot? <strong>Wacht niet tot het erger wordt.</strong> Klein onderhoud bespaart u op termijn veel geld.",
@@ -850,7 +848,7 @@ const pageData = {
       canonicalPath: "/klus/rolgordijn-laten-ophangen",
       serviceName: "Rolgordijn laten ophangen",
       price: "70",
-      image: { path: "/images/rolgordijn-ophangen.jpg", alt: "Perfect op maat gemonteerd verduisterend rolgordijn in een slaapkamer in Den Helder." },
+      image: { path: "/images/rolgordijn-ophangen.jpeg", alt: "Perfect op maat gemonteerd verduisterend rolgordijn in een slaapkamer in Den Helder." },
       hero: {
         subtitle: "Voor een strakke en functionele raambekleding",
         description1: "Een rolgordijn ophangen lijkt simpel, maar voor een <strong>strak en recht resultaat</strong> is precisie vereist. Voorkom een scheef hangend gordijn of schade aan uw kozijn.",
@@ -974,7 +972,7 @@ const pageData = {
       canonicalPath: "/klus/gordijn-laten-ophangen",
       serviceName: "Gordijn laten ophangen",
       price: "65",
-      image: { path: "/images/gordijn-ophangen.jpg", alt: "Perfect ingehaakte en opgehangen gordijnen in een woonkamer in Den Helder." },
+      image: { path: "/images/gordijn-ophangen.jpeg", alt: "Perfect ingehaakte en opgehangen gordijnen in een woonkamer in Den Helder." },
       hero: {
         subtitle: "De laatste stap naar een sfeervol huis",
         description1: "De rails hangen, de gordijnen zijn binnen, maar nu nog het <strong>tijdrovende werk van het inhaken</strong> en ophangen. Een klus waar veel mensen tegenop zien.",
@@ -1086,7 +1084,7 @@ const pageData = {
       canonicalPath: "/klus/tochtstrips-laten-plaatsen",
       serviceName: "Tochtstrips laten plaatsen",
       price: "80",
-      image: { path: "/images/tochtstrips-plaatsen.jpg", alt: "Vakkundig aangebrachte tochtstrip in een deurkozijn in Den Helder." },
+      image: { path: "/images/tochtstrips-plaatsen.jpeg", alt: "Vakkundig aangebrachte tochtstrip in een deurkozijn in Den Helder." },
       hero: {
         subtitle: "Direct meer comfort en een lagere energierekening",
         description1: "Voelt u koude lucht langs uw deuren of ramen? <strong>Tocht is een grote bron van energieverlies</strong> en ongemak in huis. Een simpele tochtstrip maakt een wereld van verschil.",
@@ -1254,7 +1252,7 @@ const pageData = {
       canonicalPath: "/klus/gaten-laten-boren",
       serviceName: "Gaten laten boren",
       price: "60",
-      image: { path: "/images/gaten-boren.jpg", alt: "Krachtige boormachine die een precies gat boort in een betonnen muur in Den Helder." },
+      image: { path: "/images/gaten-boren.jpeg", alt: "Krachtige boormachine die een precies gat boort in een betonnen muur in Den Helder." },
       hero: {
         subtitle: "Het juiste gat, op de juiste plek, zonder gedoe",
         description1: "Wilt u iets ophangen, maar komt uw eigen boormachine <strong>niet door die keiharde betonnen muur</strong>? Of bent u bang leidingen te raken?",
@@ -1366,7 +1364,7 @@ const pageData = {
       canonicalPath: "/klus/deur-laten-inkorten",
       serviceName: "Deur laten inkorten",
       price: "70",
-      image: { path: "/images/deur-inkorten.jpg", alt: "Vakman die een binnendeur nauwkeurig inkort met een professionele zaag in Den Helder." },
+      image: { path: "/images/deur-inkorten.jpeg", alt: "Vakman die een binnendeur nauwkeurig inkort met een professionele zaag in Den Helder." },
       hero: {
         subtitle: "Laat uw deuren weer soepel sluiten",
         description1: "Een nieuwe vloer is prachtig, maar vaak het begin van een nieuw probleem: <strong>een klemmende deur</strong>. Zelf zagen geeft vaak een scheef en splinterig resultaat.",
@@ -1478,7 +1476,7 @@ const pageData = {
       canonicalPath: "/klus/houtrot-laten-repareren",
       serviceName: "Houtrot laten repareren",
       price: "90",
-      image: { path: "/images/houtrot-repareren.jpg", alt: "Vakkundige reparatie van houtrot in een wit raamkozijn in Den Helder." },
+      image: { path: "/images/houtrot-repareren.jpeg", alt: "Vakkundige reparatie van houtrot in een wit raamkozijn in Den Helder." },
       hero: {
         subtitle: "Stop houtrot voordat het te laat is",
         description1: "Houtrot is meer dan een lelijk plekje; het is een <strong>aantasting van de constructie</strong> van uw kozijn of deur. Tijdig en vakkundig herstel is cruciaal.",
@@ -1591,7 +1589,7 @@ const pageData = {
       serviceName: "Buiten zonnescherm laten plaatsen",
       price: "250",
       image: {
-        path: "/images/buiten-zonnescherm-laten-plaatsen.jpg",
+        path: "/images/buiten-zonnescherm-laten-plaatsen.jpeg",
         alt: "Groot, modern zonnescherm, veilig gemonteerd aan de gevel van een huis in Den Helder."
       },
       hero: {
@@ -1761,7 +1759,7 @@ const pageData = {
       canonicalPath: "/klus/koof-laten-maken",
       serviceName: "Koof laten maken",
       price: "50",
-      image: { path: "/images/koof-maken.jpg", alt: "Strakke, wit gestucte koof met inbouwspots boven een keuken in Den Helder." },
+      image: { path: "/images/koof-maken.jpeg", alt: "Strakke, wit gestucte koof met inbouwspots boven een keuken in Den Helder." },
       hero: {
         subtitle: "Een stijlvolle oplossing voor ontsierende elementen",
         description1: "Lelijke leidingen, een afzuigkapbuis of een bundel kabels in het zicht? Een <strong>op maat gemaakte koof</strong> is de perfecte manier om dit strak en onzichtbaar weg te werken.",
@@ -1817,7 +1815,7 @@ const pageData = {
       canonicalPath: "/klus/dakraam-laten-plaatsen",
       serviceName: "Dakraam laten plaatsen",
       price: "450",
-      image: { path: "/images/dakraam-plaatsen.jpg", alt: "Nieuw VELUX dakraam, perfect geplaatst in een schuin dak in Den Helder, wat zorgt voor veel licht." },
+      image: { path: "/images/dakraam-plaatsen.jpeg", alt: "Nieuw VELUX dakraam, perfect geplaatst in een schuin dak in Den Helder, wat zorgt voor veel licht." },
       hero: {
         subtitle: "Transformeer uw donkere zolder naar een lichte leefruimte",
         description1: "Een donkere, benauwde zolder? Een <strong>dakraam is de snelste manier om daglicht</strong> en frisse lucht binnen te halen en een volwaardige kamer te creëren.",
@@ -1873,7 +1871,7 @@ const pageData = {
       canonicalPath: "/klus/stompe-deur-laten-afhangen",
       serviceName: "Stompe deur laten afhangen",
       price: "125",
-      image: { path: "/images/stompe-deur-afhangen.jpg", alt: "Vakman die met een freesmal de scharnieren uitfreest in een nieuwe, stompe binnendeur in Den Helder." },
+      image: { path: "/images/stompe-deur-afhangen.jpeg", alt: "Vakman die met een freesmal de scharnieren uitfreest in een nieuwe, stompe binnendeur in Den Helder." },
       hero: {
         subtitle: "Het klassieke vakmanschap voor een perfecte deur",
         description1: "Een stompe deur, die volledig in het kozijn valt, vereist echt vakmanschap. Het <strong>inmeten, schaven en frezen van scharnieren</strong> moet perfect gebeuren voor een mooi resultaat.",

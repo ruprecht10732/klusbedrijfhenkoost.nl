@@ -5,10 +5,10 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "npm run preprocess:images && concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
-    "preprocess:images": "node scripts/preprocess-images.js",
-    "build": "node scripts/generate-sitemap.js && npm run preprocess:images && webpack --mode production",
-    "start": "npm run build && cross-env NODE_ENV=production node server.js"
+    "dev": "concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
+    "build": "node scripts/generate-sitemap.js && webpack --mode production && node scripts/generate-webp.js && node scripts/validate-manifest.js",
+    "start": "npm run build && cross-env NODE_ENV=production node server.js",
+    "validate:manifest": "node scripts/validate-manifest.js"
   },
   "keywords": [],
   "author": "",
