@@ -461,14 +461,25 @@ app.get("/diensten", (req, res) => {
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
 
   // Define ItemList schema for services
-  const serviceItems = [
-    { name: "Houten Kozijnen, Plaatsen & Renoveren", urlPath: "/houten-kozijnen-plaatsen-renoveren", description: pageDataConfig.houtenKozijnenPlaatsenRenoveren.serviceDescription },
-    { name: "Kunststof Kozijnen Den Helder", urlPath: "/diensten/kunststof-kozijnen-den-helder", description: pageDataConfig.kunststofKozijnenDenHelder.serviceDescription },
-    { name: "Deuren & Puien op Maat", urlPath: "/deuren-en-puien-op-maat", description: pageDataConfig.deurenEnPuienOpMaat.serviceDescription },
-    { name: "Maatwerk Timmerwerk Den Helder", urlPath: "/maatwerk-timmerwerk-den-helder", description: pageDataConfig.maatwerkTimmerwerkDenHelder.serviceDescription },
-    { name: "Onderhoud & Reparatie Houtwerk", urlPath: "/onderhoud-en-reparatie-houtwerk", description: pageDataConfig.onderhoudEnReparatieHoutwerk.serviceDescription },
-    // Add other services if they have dedicated pages and are listed
+  const serviceKeys = [
+    'houtenKozijnenPlaatsenRenoveren',
+    'kunststofKozijnenDenHelder',
+    'deurenEnPuienOpMaat',
+    'maatwerkTimmerwerkDenHelder',
+    'onderhoudEnReparatieHoutwerk',
+    'tuinHoutwerkOpMaat',
+    'interieurMontageEnAfwerking',
+    'woningaanpassingenDenHelder'
   ];
+
+  const serviceItems = serviceKeys.map(key => {
+    const service = pageDataConfig[key];
+    return {
+      name: service.serviceName,
+      urlPath: service.canonicalPath,
+      description: service.serviceDescription || service.metaDescription
+    };
+  });
 
   const servicesItemListSchema = {
     "@context": "https://schema.org",

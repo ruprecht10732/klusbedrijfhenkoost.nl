@@ -14,8 +14,8 @@ const pageData = {
     sitemap_priority: "1.0",
   },
   diensten: {
-    pageTitle: "Diensten: Timmerwerk & Renovatie | Klusbedrijf Henk Oost",
-    metaDescription: "Houten kozijnen, deuren, maatwerk interieur & onderhoud in Den Helder. Vakmanschap en duidelijke afspraken. Bekijk mijn diensten en vraag een offerte aan.",
+    pageTitle: "Timmerdiensten & Renovatie in Den Helder | Klusbedrijf Henk Oost",
+    metaDescription: "Overzicht van alle timmerdiensten en renovaties door Klusbedrijf Henk Oost in Den Helder. Van houten kozijnen tot maatwerk. Bekijk de mogelijkheden en vraag een offerte aan.",
     canonicalPath: "/diensten",
     ogTitle: "Vakkundig Timmerwerk op Maat | Klusbedrijf Henk Oost",
     ogDescription: "Of het nu gaat om nieuwe kozijnen, een schuifpui op maat of onderhoud, ik help u graag met persoonlijk advies en vakmanschap.",
