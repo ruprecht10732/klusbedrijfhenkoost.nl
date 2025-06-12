@@ -4,7 +4,6 @@ const CssMinimizerPlugin = require('css-minimizer-webpack-plugin');
 const TerserPlugin = require('terser-webpack-plugin');
 const { WebpackManifestPlugin } = require('webpack-manifest-plugin');
 const CopyPlugin = require('copy-webpack-plugin');
-const ImageMinimizerPlugin = require('image-minimizer-webpack-plugin');
 
 const isProduction = process.env.NODE_ENV === 'production';
 
@@ -85,40 +84,14 @@ module.exports = {
         { from: 'public/images/browserconfig.xml', to: 'browserconfig.xml' },
         { from: 'public/images/site.webmanifest', to: 'site.webmanifest' },
       ],
-    }),], optimization: {
-      minimize: isProduction,
-      minimizer: [new TerserPlugin(),
-      new CssMinimizerPlugin(),      ...(isProduction ? [
-        new ImageMinimizerPlugin({
-          test: /\.(jpe?g|png|gif)$/i,
-          minimizer: {
-            implementation: ImageMinimizerPlugin.imageminMinimize,
-            options: {
-              plugins: [
-                ['imagemin-mozjpeg', { quality: 85, progressive: true }],
-                ['imagemin-pngquant', { quality: [0.6, 0.8] }],
-                ['imagemin-gifsicle', { optimizationLevel: 3 }],
-              ],
-            },
-          },
-        }),
-      ] : []),
-      // Generate WebP versions for production and development  
-      new ImageMinimizerPlugin({
-        test: /\.(jpe?g|png)$/i,
-        generator: [
-          {
-            type: 'asset',
-            implementation: ImageMinimizerPlugin.imageminGenerate,
-            options: {
-              plugins: [
-                ['imagemin-webp', { quality: 75 }],
-              ],
-            },
-          },
-        ],
-      }),
-      ],
-    },
+    }),
+  ],
+  optimization: {
+    minimize: isProduction,
+    minimizer: [
+      new TerserPlugin(),
+      new CssMinimizerPlugin(),
+    ],
+  },
   devtool: isProduction ? 'source-map' : 'eval-source-map',
 };
