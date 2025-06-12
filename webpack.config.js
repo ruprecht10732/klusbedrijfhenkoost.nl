@@ -91,18 +91,16 @@ module.exports = {
       new CssMinimizerPlugin(),      ...(isProduction ? [
         new ImageMinimizerPlugin({
           test: /\.(jpe?g|png|gif)$/i,
-          minimizer: [
-            {
-              implementation: ImageMinimizerPlugin.imageminMinimize,
-              options: {
-                plugins: [
-                  ['imagemin-mozjpeg', { quality: 85, progressive: true }],
-                  ['imagemin-pngquant', { quality: [0.6, 0.8] }],
-                  ['imagemin-gifsicle', { optimizationLevel: 3 }],
-                ],
-              },
+          minimizer: {
+            implementation: ImageMinimizerPlugin.imageminMinimize,
+            options: {
+              plugins: [
+                ['imagemin-mozjpeg', { quality: 85, progressive: true }],
+                ['imagemin-pngquant', { quality: [0.6, 0.8] }],
+                ['imagemin-gifsicle', { optimizationLevel: 3 }],
+              ],
             },
-          ],
+          },
         }),
       ] : []),
       // Generate WebP versions for production and development  
