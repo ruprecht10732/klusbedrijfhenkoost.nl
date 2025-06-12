@@ -88,33 +88,34 @@ module.exports = {
     }),], optimization: {
       minimize: isProduction,
       minimizer: [new TerserPlugin(),
-      new CssMinimizerPlugin(),
-      ...(isProduction ? [
+      new CssMinimizerPlugin(),      ...(isProduction ? [
         new ImageMinimizerPlugin({
           test: /\.(jpe?g|png|gif)$/i,
-          minimizer: {
-            implementation: ImageMinimizerPlugin.sharpMinimizer,
-            options: {
-              encodeOptions: {
-                jpeg: { quality: 85, progressive: true },
-                png: { quality: 85, compressionLevel: 8 },
-                gif: { quality: 85 },
+          minimizer: [
+            {
+              implementation: ImageMinimizerPlugin.imageminMinimize,
+              options: {
+                plugins: [
+                  ['imagemin-mozjpeg', { quality: 85, progressive: true }],
+                  ['imagemin-pngquant', { quality: [0.6, 0.8] }],
+                  ['imagemin-gifsicle', { optimizationLevel: 3 }],
+                ],
               },
             },
-          },
+          ],
         }),
       ] : []),
-      // Generate WebP versions for production and development
+      // Generate WebP versions for production and development  
       new ImageMinimizerPlugin({
         test: /\.(jpe?g|png)$/i,
         generator: [
           {
             type: 'asset',
-            implementation: ImageMinimizerPlugin.sharpGenerate,
+            implementation: ImageMinimizerPlugin.imageminGenerate,
             options: {
-              encodeOptions: {
-                webp: { quality: 75 },
-              },
+              plugins: [
+                ['imagemin-webp', { quality: 75 }],
+              ],
             },
           },
         ],
