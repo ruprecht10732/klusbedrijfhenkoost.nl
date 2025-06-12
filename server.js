@@ -12,6 +12,7 @@ const multer = require("multer");
 
 const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generateBreadcrumbSchema, generateServiceSchema, generateOrganizationSchema, generateJsonLdScript, generateArticleSchema } = require('./utils/seoUtils');
 const pageDataConfig = require('./config/pageData');
+const faqData = require('./config/faqData');
 const { escapeHTML } = require('./utils/sanitizeUtils');
 // Load and compile email templates at startup
 let compiledContactTemplate, compiledBookingCustomerTemplate, compiledBookingAdminTemplate;
@@ -252,6 +253,9 @@ const handlebars = exphbs.create({
     multiply: function (a, b) {
       return a * b;
     },
+    concat: function () {
+      return Array.prototype.slice.call(arguments, 0, -1).join('');
+    }
   },
 });
 
@@ -380,9 +384,7 @@ for (const [oldPath, newPath] of Object.entries(redirects)) {
 // -- END OF REDIRECTS --
 
 app.get("/", (req, res) => {
-  // Import FAQ data
-  const faqDataModule = require('./config/faqData');
-  const homeFaqs = faqDataModule.home || []; // Get 'home' FAQs, default to empty array if not found
+  const homeFaqs = faqData.home || []; // Get 'home' FAQs, default to empty array if not found
 
   // Aggregate all services for the homepage
   const dienstenKeys = [
@@ -421,7 +423,7 @@ app.get("/", (req, res) => {
 
 
   // Generate schemas
-  const businessSchema = generateBusinessSchema();
+  const businessSchema = generateBusinessSchema(pageDataConfig.businessData);
   const faqSchema = generateFaqSchema(homeFaqs);
 
   // Generate base SEO data
@@ -512,8 +514,7 @@ app.get("/diensten", (req, res) => {
 // Dynamic route for all service pages
 app.get('/deuren-en-puien-op-maat', (req, res) => {
   const pageConfig = pageDataConfig.deurenEnPuienOpMaat;
-  const faqDataModule = require('./config/faqData');
-  const pageFaqs = faqDataModule.deurenPuien || [];
+  const pageFaqs = faqData.deurenPuien || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
@@ -545,8 +546,7 @@ app.get('/deuren-en-puien-op-maat', (req, res) => {
 
 app.get('/interieur-montage-en-afwerking', (req, res) => {
   const pageConfig = pageDataConfig.interieurMontageEnAfwerking;
-  const faqDataModule = require('./config/faqData');
-  const pageFaqs = faqDataModule.interieurMontage || [];
+  const pageFaqs = faqData.interieurMontage || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
@@ -578,8 +578,7 @@ app.get('/interieur-montage-en-afwerking', (req, res) => {
 
 app.get('/houten-kozijnen-plaatsen-renoveren', (req, res) => {
   const pageConfig = pageDataConfig.houtenKozijnenPlaatsenRenoveren;
-  const faqDataModule = require('./config/faqData');
-  const pageFaqs = faqDataModule.houtenKozijnen || [];
+  const pageFaqs = faqData.houtenKozijnen || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
@@ -611,8 +610,7 @@ app.get('/houten-kozijnen-plaatsen-renoveren', (req, res) => {
 
 app.get('/diensten/kunststof-kozijnen-den-helder', (req, res) => {
   const pageConfig = pageDataConfig.kunststofKozijnenDenHelder;
-  const faqDataModule = require('./config/faqData');
-  const pageFaqs = faqDataModule.kunststofKozijnen || [];
+  const pageFaqs = faqData.kunststofKozijnen || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
@@ -644,8 +642,7 @@ app.get('/diensten/kunststof-kozijnen-den-helder', (req, res) => {
 
 app.get('/maatwerk-timmerwerk-den-helder', (req, res) => {
   const pageConfig = pageDataConfig.maatwerkTimmerwerkDenHelder;
-  const faqDataModule = require('./config/faqData');
-  const pageFaqs = faqDataModule.maatwerkTimmerwerk || [];
+  const pageFaqs = faqData.maatwerkTimmerwerk || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
@@ -677,8 +674,7 @@ app.get('/maatwerk-timmerwerk-den-helder', (req, res) => {
 
 app.get('/onderhoud-en-reparatie-houtwerk', (req, res) => {
   const pageConfig = pageDataConfig.onderhoudEnReparatieHoutwerk;
-  const faqDataModule = require('./config/faqData');
-  const pageFaqs = faqDataModule.onderhoudReparatie || [];
+  const pageFaqs = faqData.onderhoudReparatie || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
@@ -710,8 +706,7 @@ app.get('/onderhoud-en-reparatie-houtwerk', (req, res) => {
 
 app.get('/tuin-houtwerk-op-maat', (req, res) => {
   const pageConfig = pageDataConfig.tuinHoutwerkOpMaat;
-  const faqDataModule = require('./config/faqData');
-  const pageFaqs = faqDataModule.tuinBuitenHoutwerk || [];
+  const pageFaqs = faqData.tuinBuitenHoutwerk || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
@@ -743,8 +738,7 @@ app.get('/tuin-houtwerk-op-maat', (req, res) => {
 
 app.get('/woningaanpassingen-den-helder', (req, res) => {
   const pageConfig = pageDataConfig.woningaanpassingenDenHelder;
-  const faqDataModule = require('./config/faqData');
-  const pageFaqs = faqDataModule.woningaanpassingen || [];
+  const pageFaqs = faqData.woningaanpassingen || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
@@ -922,7 +916,7 @@ app.get("/contact", (req, res) => {
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
   // The main business schema already contains contactPoint details.
   // We should include the main business schema here.
-  const businessSchema = generateBusinessSchema();
+  const businessSchema = generateBusinessSchema(pageDataConfig.businessData);
 
 
   // Generate base SEO data using config

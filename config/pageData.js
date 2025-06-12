@@ -2,8 +2,8 @@
 
 const pageData = {
   home: {
-    pageTitle: "Uw Vakman in Den Helder & omstreken | Klusbedrijf Henk Oost",
-    metaDescription: "Betrouwbare timmerman in Den Helder voor renovatie, onderhoud & maatwerk. Al 25+ jaar ervaring en 10 jaar garantie. Vraag gratis een offerte aan.",
+    pageTitle: "Klusbedrijf Henk Oost: Uw Timmerman in Den Helder voor Kwaliteit & Garantie",
+    metaDescription: "Zoekt u een betrouwbare timmerman in Den Helder? Henk Oost biedt 25+ jaar ervaring in renovatie, houten kozijnen & maatwerk. Vraag uw gratis offerte!",
     canonicalPath: "/",
     ogTitle: "Henk Oost: Uw Persoonlijke Partner in Timmerwerk & Renovatie",
     ogDescription: "Voor al uw timmerwerk, van houten kozijnen tot complete renovaties in de regio Den Helder. Vertrouw op het vakmanschap en de persoonlijke service van Henk Oost.",
@@ -27,11 +27,12 @@ const pageData = {
   },
   houtenKozijnenPlaatsenRenoveren: {
     pageTitle: "Houten Kozijnen op Maat | Klusbedrijf Henk Oost",
-    serviceName: "Houten Kozijnen, Ramen & Deuren",
+    serviceName: "Houten Kozijnen Plaatsen in Den Helder",
     slug: "houten-kozijnen-plaatsen-renoveren",
     metaDescription: "Houten kozijnen, ramen & deuren in Den Helder laten plaatsen of renoveren. Voor een authentieke uitstraling, perfecte isolatie en een duurzaam resultaat.",
     canonicalPath: "/houten-kozijnen-plaatsen-renoveren",
-    serviceDescription: "Ik zorg voor de vakkundige plaatsing, renovatie en het onderhoud van uw houten kozijnen, ramen en deuren. Voor een resultaat dat niet alleen mooi is, maar ook bijdraagt aan de waarde en het comfort van uw woning.",
+    serviceDescription: "Houten kozijnen die bestand zijn tegen het Helderse klimaat. Vakkundig geplaatst voor perfecte isolatie en een authentieke uitstraling die de waarde van uw woning verhoogt.",
+    actionText: "Meer over houten kozijnen in Den Helder",
     ogImage: '/images/houten-kozijnen-ramen-en-deuren-plaatsen.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["houten kozijnen Den Helder", "ramen vervangen", "deuren plaatsen", "kozijnrenovatie", "timmerman Den Helder", "Henk Oost"],
@@ -42,11 +43,12 @@ const pageData = {
   },
   tuinHoutwerkOpMaat: {
     pageTitle: "Duurzaam Tuin Houtwerk in Den Helder | Klusbedrijf Henk Oost",
-    serviceName: "Duurzaam Tuin Houtwerk",
+    serviceName: "Tuin Houtwerk op Maat in Den Helder",
     slug: "tuin-houtwerk-op-maat",
     metaDescription: "Droomtuin met duurzaam houtwerk? Ik maak en plaats schuttingen, tuinhuizen en vlonders in Den Helder. Robuust, stijlvol en op maat. Vraag advies.",
     canonicalPath: "/tuin-houtwerk-op-maat",
-    serviceDescription: "Ik help u graag met het realiseren van uw ideale buitenruimte. Denk aan een stevige nieuwe schutting, een praktisch tuinhuis of een sfeervolle overkapping. Alles op maat en naar uw wens.",
+    serviceDescription: "Van een robuuste schutting die privacy biedt tot een sfeervolle overkapping voor lange zomeravonden. Ik creëer duurzaam tuin-houtwerk dat uw buitenleven in Den Helder verrijkt.",
+    actionText: "Details over tuin houtwerk in Den Helder",
     ogImage: '/images/duurzaam-tuin-houtwerk-plaatsen.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["tuin houtwerk Den Helder", "schutting plaatsen", "tuinhuis op maat", "vlonder aanleggen", "overkapping", "timmerman Den Helder", "Henk Oost"],
@@ -57,11 +59,12 @@ const pageData = {
   },
   interieurMontageEnAfwerking: {
     pageTitle: "Interieurmontage & Afwerking in Den Helder | Henk Oost",
-    serviceName: "Interieurmontage & Afwerking",
+    serviceName: "Interieurmontage in Regio Den Helder",
     slug: "interieur-montage-en-afwerking",
     metaDescription: "Voor de perfecte afwerking van uw interieur in Den Helder. Ik monteer o.a. wandpanelen, plinten en zonwering. Nauwkeurig en netjes. Neem contact op.",
     canonicalPath: "/interieur-montage-en-afwerking",
-    serviceDescription: "Een nieuw interieur is pas af met de juiste details. Ik zorg voor een vakkundige en precieze montage van bijvoorbeeld wandafwerking, kasten en raambekleding, zodat alles perfect op zijn plek valt.",
+    serviceDescription: "De perfecte finishing touch voor uw interieur. Ik zorg voor een naadloze montage van plinten, deuren en kasten voor een strak en verzorgd eindresultaat in uw Helderse woning.",
+    actionText: "Alles over interieurmontage",
     ogImage: '/images/interieur-montage-en-afwerkingen.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["interieurmontage Den Helder", "afwerking", "montage service", "timmerman", "klusbedrijf Den Helder", "Henk Oost"],
@@ -72,11 +75,12 @@ const pageData = {
   },
   deurenEnPuienOpMaat: {
     pageTitle: "Houten Deuren & Schuifpuien op Maat | Klusbedrijf Henk Oost",
-    serviceName: "Houten Deuren & Schuifpuien",
+    serviceName: "Deuren & Schuifpuien Plaatsen in Den Helder",
     slug: "deuren-en-puien-op-maat",
     metaDescription: "Nieuwe voordeur, binnendeuren of houten schuifpui in Den Helder? Vakkundige plaatsing en afwerking. Stijlvol, veilig en op maat. Vraag een offerte aan.",
     canonicalPath: "/deuren-en-puien-op-maat",
-    serviceDescription: "Ik installeer stijlvolle en veilige houten deuren en puien die perfect passen bij uw woning. Of u nu een klassieke of moderne uitstraling wenst, ik denk met u mee voor de beste oplossing.",
+    serviceDescription: "Een nieuwe voordeur of een stijlvolle schuifpui verhoogt de uitstraling en veiligheid. Ik zorg voor een perfect sluitende en tochtvrije installatie op maat.",
+    actionText: "Info over deuren & puien in Den Helder",
     ogImage: '/images/houten-deuren-en-schuifpuien-plaatsen.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["houten deuren Den Helder", "schuifpui plaatsen", "voordeur vervangen", "binnendeuren op maat", "timmerman Den Helder", "Henk Oost"],
@@ -87,11 +91,12 @@ const pageData = {
   },
   maatwerkTimmerwerkDenHelder: {
     pageTitle: "Maatwerk Timmerwerk in Den Helder | Klusbedrijf Henk Oost",
-    serviceName: "Maatwerk Timmerwerk",
+    serviceName: "Maatwerk Timmerwerk in Den Helder",
     slug: "maatwerk-timmerwerk-den-helder",
     metaDescription: "Specifieke wens? Ik realiseer uw ideeën met maatwerk timmerwerk in Den Helder. Van inbouwkasten tot unieke meubels. Precies zoals u het wilt.",
     canonicalPath: "/maatwerk-timmerwerk-den-helder",
-    serviceDescription: "Uw wensen staan centraal bij mijn maatwerk. Ik vertaal uw ideeën naar een praktisch en mooi eindresultaat, of het nu gaat om een slimme opbergoplossing, een nieuw dakraam of een complete zolderverbouwing.",
+    serviceDescription: "Heeft u een uniek idee? Van een slimme inbouwkast tot een complete zolderverbouwing, ik vertaal uw woonwensen naar praktisch en prachtig maatwerk.",
+    actionText: "Bekijk maatwerk projecten",
     ogImage: '/images/maatwerk-timmerwerk.jpeg',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["maatwerk timmerwerk Den Helder", "inbouwkast op maat", "meubelmaker", "zolderverbouwing", "timmerman Den Helder", "Henk Oost"],
@@ -102,11 +107,12 @@ const pageData = {
   },
   onderhoudEnReparatieHoutwerk: {
     pageTitle: "Onderhoud & Reparatie van Houtwerk | Klusbedrijf Henk Oost",
-    serviceName: "Onderhoud & Reparatie",
+    serviceName: "Houtwerk Onderhoud in Den Helder",
     slug: "onderhoud-en-reparatie-houtwerk",
     metaDescription: "Vakkundig onderhoud en reparatie van houtwerk in Den Helder. Voorkom hoge kosten en laat uw kozijnen, deuren of vloer vakkundig herstellen.",
     canonicalPath: "/onderhoud-en-reparatie-houtwerk",
-    serviceDescription: "Goed onderhoud is essentieel. Ik inspecteer en repareer uw houten kozijnen, deuren, en ander timmerwerk om problemen voor te zijn en de levensduur aanzienlijk te verlengen. Zo bespaart u op lange termijn.",
+    serviceDescription: "Voorkom hoge kosten door tijdig onderhoud. Ik repareer klemmende deuren, beginnende houtrot en andere gebreken om de levensduur van uw houtwerk te verlengen.",
+    actionText: "Meer over onderhoud & reparatie",
     ogImage: '/images/onderhoud_image.png',
     ogImageDimensions: { width: 1200, height: 630 },
     metaKeywords: ["houtreparatie Den Helder", "onderhoud kozijnen", "deur reparatie", "houtrot repareren", "timmerman Den Helder", "Henk Oost"],
@@ -117,11 +123,12 @@ const pageData = {
   },
   kunststofKozijnenDenHelder: {
     pageTitle: "Kunststof Kozijnen in Den Helder | Advies & Plaatsing",
-    serviceName: "Kunststof Kozijnen",
+    serviceName: "Kunststof Kozijnen Plaatsen in Den Helder",
     slug: "kunststof-kozijnen",
     metaDescription: "Kunststof kozijnen in Den Helder? Ik geef eerlijk advies en zorg voor een vakkundige installatie. Onderhoudsarm, energiezuinig en 10 jaar garantie.",
     canonicalPath: "/diensten/kunststof-kozijnen-den-helder",
-    serviceDescription: "Ik help u de juiste keuze te maken voor kunststof kozijnen in Den Helder. U kunt rekenen op persoonlijk advies, topkwaliteit materialen en een perfecte montage voor een duurzaam en zorgeloos resultaat.",
+    serviceDescription: "Kies voor onderhoudsarm en perfect geïsoleerd. Ik adviseer en installeer kunststof kozijnen die passen bij de stijl van uw Helderse woning, voor een zorgeloos en duurzaam resultaat.",
+    actionText: "Info over kunststof kozijnen",
     ogTitle: "Laat uw Kunststof Kozijnen in Den Helder Plaatsen door Henk Oost",
     ogDescription: "Kies voor het gemak en de kwaliteit van kunststof kozijnen. Vakkundig geïnstalleerd, energiezuinig en duurzaam. Vraag direct uw persoonlijke offerte aan!",
     ogImage: '/images/kunststof-kozijnen-plaatsen.jpeg',
@@ -133,11 +140,12 @@ const pageData = {
   },
   woningaanpassingenDenHelder: {
     pageTitle: "Woningaanpassingen voor Comfort & Veiligheid in Den Helder",
-    serviceName: "Woningaanpassingen",
+    serviceName: "Woningaanpassingen in Den Helder",
     slug: "woningaanpassingen",
     metaDescription: "Maak uw huis in Den Helder veiliger en comfortabeler met slimme woningaanpassingen. Ik help met drempels verwijderen en beugels plaatsen. Vraag advies.",
     canonicalPath: "/woningaanpassingen-den-helder",
-    serviceDescription: "Samen zorgen we ervoor dat u zo lang mogelijk veilig en comfortabel in uw eigen huis kunt blijven wonen. Ik denk met u mee over praktische aanpassingen die het dagelijks leven makkelijker maken.",
+    serviceDescription: "Veilig en comfortabel blijven wonen in uw eigen huis. Ik help met praktische aanpassingen zoals drempels verwijderen of beugels plaatsen, zodat u langer zelfstandig blijft.",
+    actionText: "Ontdek woningaanpassingen",
     ogTitle: "Veilig en Zelfstandig Wonen in Den Helder | Henk Oost",
     ogDescription: "Met de juiste woningaanpassingen blijft u comfortabel en veilig in uw vertrouwde omgeving wonen. Ik help u graag met persoonlijk advies en vakkundige uitvoering.",
     ogImage: '/images/woningaanpassingen-laten-doen.jpeg',
@@ -241,6 +249,55 @@ const pageData = {
     sitemap_lastmod: "2025-06-10",
     sitemap_changefreq: "yearly",
     sitemap_priority: "0.3"
+  },
+  businessData: {
+    '@type': 'HomeAndConstructionBusiness',
+    '@id': 'https://www.klusbedrijfhenkoost.nl/',
+    name: 'Klusbedrijf Henk Oost',
+    url: 'https://www.klusbedrijfhenkoost.nl/',
+    logo: 'https://www.klusbedrijfhenkoost.nl/images/logo.png',
+    description: 'Zoekt u een betrouwbare timmerman in Den Helder? Henk Oost biedt 25+ jaar ervaring in renovatie, houten kozijnen & maatwerk. Vraag uw gratis offerte!',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'Soembastraat 46',
+      addressLocality: 'Den Helder',
+      postalCode: '1782 SP',
+      addressCountry: 'NL'
+    },
+    telephone: '+31629397687',
+    email: 'info@klusbedrijfhenkoost.nl',
+    areaServed: [
+      {
+        '@type': 'City',
+        name: 'Den Helder'
+      },
+      {
+        '@type': 'State',
+        name: 'Kop van Noord-Holland'
+      },
+      {
+        '@type': 'City',
+        name: 'Julianadorp'
+      },
+      {
+        '@type': 'City',
+        name: 'Schagen'
+      }
+    ],
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: [
+          'Monday',
+          'Tuesday',
+          'Wednesday',
+          'Thursday',
+          'Friday'
+        ],
+        opens: '08:00',
+        closes: '17:00'
+      }
+    ]
   },
   klus_pages: {
     'timmerman-per-uur': {

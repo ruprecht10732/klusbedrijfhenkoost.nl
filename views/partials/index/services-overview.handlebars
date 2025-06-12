@@ -18,7 +18,7 @@
                 Mijn diensten
             </span>
             <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-8 leading-tight">
-                Vakkundig Timmerwerk voor Elk Project in Den Helder
+                Diensten die uw Huis in Den Helder Verbeteren
             </h2>
             <div class="flex justify-center mb-8">
                 <div class="w-32 h-1 bg-gradient-to-r from-transparent via-[#F87516] to-transparent rounded-full"></div>
@@ -44,7 +44,7 @@
 
                     <div class="cs-image-group aspect-4/3 mb-6 relative rounded-2xl overflow-hidden">
                         <picture class="cs-picture block w-full h-full">
-                            {{picture this.imageUrl this.title
+                            {{picture this.imageUrl (concat this.title " door Klusbedrijf Henk Oost in Den Helder")
                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                             loading="lazy"}}
                         </picture>
@@ -65,7 +65,7 @@
                         <a href="{{this.url}}"
                             class="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-gray-100 to-gray-50 text-gray-700 rounded-xl hover:from-[#F87516] hover:to-orange-500 hover:text-white transition-all duration-300 font-semibold group/link"
                             aria-label="Meer informatie over {{this.title}}">
-                            <span>Meer informatie</span>
+                            <span>{{this.actionText}}</span>
                             <svg xmlns="http://www.w3.org/2000/svg"
                                 class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1"
                                 fill="none" viewBox="0 0 24 24" stroke="currentColor">

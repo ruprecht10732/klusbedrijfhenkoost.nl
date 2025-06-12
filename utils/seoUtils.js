@@ -139,9 +139,13 @@ function generateFaqSchema(faqData) {
 
 /**
  * Generates HomeAndConstructionBusiness schema.
+ * @param {object} [data] Optional business data object. If provided, it will be used to generate the schema.
  * @returns {object} HomeAndConstructionBusiness schema object.
  */
-function generateBusinessSchema() {
+function generateBusinessSchema(data) {
+  if (data) {
+    return data;
+  }
   return {
     "@type": "HomeAndConstructionBusiness",
     "@id": `${BASE_URL}/#organization`, // Unique ID for the main business entity
