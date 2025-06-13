@@ -9,6 +9,7 @@ const path = require("path"); // Already here, ensure used for template
 const Handlebars = require("handlebars"); // Already here, ensure used for template
 const { sendTransactionalEmail } = require("./services/emailService");
 const multer = require("multer");
+const cors = require('cors');
 
 const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generateBreadcrumbSchema, generateServiceSchema, generateOrganizationSchema, generateJsonLdScript, generateArticleSchema } = require('./utils/seoUtils');
 const pageDataConfig = require('./config/pageData');
@@ -37,6 +38,30 @@ try {
 }
 
 const app = express();
+
+// --- CORS Configuration --- //
+const allowedOrigins = [
+  'https://klussenbedrijfdenhelder.nl',
+  'https://www.klussenbedrijfdenhelder.nl'
+];
+
+const corsOptions = {
+  origin: function (origin, callback) {
+    if (!origin || allowedOrigins.indexOf(origin) !== -1) {
+      callback(null, true);
+    } else {
+      console.warn(`CORS: Blocked origin - ${origin}`);
+      callback(new Error('Not allowed by CORS'));
+    }
+  },
+  methods: ['GET', 'POST', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Accept', 'Authorization'],
+  credentials: true
+};
+
+app.use(cors(corsOptions));
+// --- CORS Configuration --- //
+
 const isProduction = process.env.NODE_ENV === "production";
 
 // Load manifest in production
