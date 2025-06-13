@@ -250,6 +250,30 @@ const pageData = {
     sitemap_changefreq: "yearly",
     sitemap_priority: "0.3"
   },
+  processStepsKleineKlussen: {
+    steps: [
+      {
+        icon: "fa-solid fa-list-check",
+        title: "Kies uw Klus",
+        description: "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op."
+      },
+      {
+        icon: "fa-solid fa-calendar-days",
+        title: "Plan Direct In",
+        description: "Voor veel klussen ziet u direct een vaste prijs. U kunt online een afspraak inplannen op een moment dat u uitkomt."
+      },
+      {
+        icon: "fa-solid fa-toolbox",
+        title: "Vakkundige Uitvoering",
+        description: "Ik kom op de afgesproken tijd bij u in Den Helder langs en voer de klus netjes en efficiënt voor u uit."
+      },
+      {
+        icon: "fa-solid fa-star",
+        title: "Oplevering & Tevredenheid",
+        description: "We lopen het werk samen na. Ik ga pas weg als u 100% tevreden bent met het resultaat."
+      }
+    ]
+  },
   businessData: {
     '@type': 'HomeAndConstructionBusiness',
     '@id': 'https://www.klusbedrijfhenkoost.nl/',
@@ -305,6 +329,8 @@ const pageData = {
       metaDescription: "Heeft u kleine klussen in Den Helder? Huur een vakkundige timmerman per uur. Snel, betrouwbaar en ideaal voor reparaties en montage. Vraag vandaag nog hulp aan!",
       canonicalPath: "/klus/timmerman-per-uur",
       serviceName: "Timmerman per uur",
+      category: "Algemeen Kluswerk & Advies",
+      cardDescription: "Voor die lijst met kleine klussen in Den Helder die maar blijft liggen. Ik los het snel en vakkundig voor u op, zonder verrassingen.",
       price: "60",
       image: {
         path: "/images/timmerman-per-uur.jpeg",
@@ -359,6 +385,8 @@ const pageData = {
       metaDescription: "Nieuwe binnendeur laten plaatsen in Den Helder? Ik zorg voor een perfecte, klemmvrije montage van uw stompe of opdekdeur. Vaste prijs, 10 jaar garantie. Vraag nu aan!",
       canonicalPath: "/klus/binnendeur-plaatsen",
       serviceName: "Binnendeur plaatsen",
+      category: "Deuren, Ramen & Toegang",
+      cardDescription: "Een nieuwe binnendeur geeft uw interieur direct een upgrade. Ik zorg voor een perfecte, klemmvrije montage in de regio Den Helder.",
       price: "85",
       image: {
         path: "/images/binnendeur-laten-plaatsen.jpeg",
@@ -422,6 +450,8 @@ const pageData = {
 
       // --- Core Service Data (Required) ---
       serviceName: "Klusjesman per uur boeken",
+      category: "Algemeen Kluswerk & Advies",
+      cardDescription: "Heeft u diverse kleine klusjes in huis? Boek een vakkundige klusjesman per uur in Den Helder voor een snelle en efficiënte oplossing.",
       price: "55", image: {
         path: "/images/klusjesman-per-uur.jpeg", // Fixed extension
         alt: "Vakkundige klusjesman met gereedschapskist in een woning in Den Helder."
@@ -527,6 +557,8 @@ const pageData = {
 
       // --- Core Service Data (Required) ---
       serviceName: "Lamp laten ophangen",
+      category: "Montage & Ophangwerk",
+      cardDescription: "Veilige en nette montage van uw nieuwe lamp in Den Helder. Direct de juiste sfeer in huis, zonder gedoe.",
       price: "75", image: {
         path: "/images/lamp-ophangen.jpeg", // Fixed extension
         alt: "Veilig opgehangen moderne hanglamp boven een eettafel in Den Helder."
@@ -633,6 +665,8 @@ const pageData = {
 
       // --- Core Service Data (Required) ---
       serviceName: "Kattenluik laten plaatsen",
+      category: "Deuren, Ramen & Toegang",
+      cardDescription: "Geef uw kat de vrijheid en houd de kou buiten. Ik installeer uw kattenluik tochtvrij in uw deur of muur in Den Helder.",
       price: "95",
       image: {
         path: "/images/kattenluik-plaatsen.jpeg", // Fixed extension
@@ -738,6 +772,8 @@ const pageData = {
 
       // --- Core Service Data (Required) ---
       serviceName: "Gordijnrail laten monteren",
+      category: "Montage & Ophangwerk",
+      cardDescription: "Laat uw gordijnrail strak en waterpas monteren in Den Helder. De perfecte basis voor prachtig hangende gordijnen.",
       price: "85",
       image: {
         path: "/images/gordijnrail-monteren.jpeg", // Fixed extension
@@ -842,6 +878,8 @@ const pageData = {
       metaDescription: "Houtwerk in topconditie houden? Maak gebruik van de reparatie en onderhoud-service in Den Helder. Snel, vakkundig en voorkomt grotere schade.",
       canonicalPath: "/klus/reparatie-en-onderhoud-service",
       serviceName: "Reparatie en onderhoud-service",
+      category: "Reparatie & Klein Onderhoud",
+      cardDescription: "Een klemmende deur of een beschadigd kozijn in Den Helder? Wacht niet tot het erger wordt. Ik los kleine houtproblemen snel en vakkundig voor u op.",
       price: "60",
       image: { path: "/images/reparatie-onderhoud.jpeg", alt: "Vakkundige reparatie van een houten kozijn in Den Helder." },
       hero: {
@@ -904,6 +942,8 @@ const pageData = {
       metaDescription: "Laat uw rolgordijn vakkundig ophangen in Den Helder. Ik zorg voor een perfect rechte en stevige montage, in of op het kozijn. Voor alle merken.",
       canonicalPath: "/klus/rolgordijn-laten-ophangen",
       serviceName: "Rolgordijn laten ophangen",
+      category: "Montage & Ophangwerk",
+      cardDescription: "Voorkom een scheef rolgordijn. Ik zorg voor een perfect rechte en stevige montage in Den Helder, in of op uw kozijn.",
       price: "70",
       image: { path: "/images/rolgordijn-ophangen.jpeg", alt: "Perfect op maat gemonteerd verduisterend rolgordijn in een slaapkamer in Den Helder." },
       hero: {
@@ -966,6 +1006,8 @@ const pageData = {
       metaDescription: "Laat uw vouwgordijn professioneel ophangen in Den Helder. Ik zorg voor een nauwkeurige en waterpasse montage voor een luxe uitstraling.",
       canonicalPath: "/klus/vouwgordijn-laten-ophangen",
       serviceName: "Vouwgordijn laten ophangen",
+      category: "Montage & Ophangwerk",
+      cardDescription: "Vouwgordijnen geven een warme, luxe uitstraling. Ik zorg voor een nauwkeurige montage in Den Helder voor een perfect resultaat.",
       price: "80",
       image: { path: "/images/vouwgordijn-ophangen.jpg", alt: "Lichtdoorlatend vouwgordijn, strak gemonteerd in een erker in Den Helder." },
       hero: {
@@ -1028,6 +1070,8 @@ const pageData = {
       metaDescription: "Hulp nodig met het ophangen van uw nieuwe gordijnen in Den Helder? Ik haak de gordijnen voor u in en hang ze netjes op aan de rail of roede.",
       canonicalPath: "/klus/gordijn-laten-ophangen",
       serviceName: "Gordijn laten ophangen",
+      category: "Montage & Ophangwerk",
+      cardDescription: "Bespaar uzelf de moeite van het inhaken van de gordijnen. Ik hang ze snel en met een perfecte plooi voor u op in Den Helder.",
       price: "65",
       image: { path: "/images/gordijn-ophangen.jpeg", alt: "Perfect ingehaakte en opgehangen gordijnen in een woonkamer in Den Helder." },
       hero: {
@@ -1084,6 +1128,8 @@ const pageData = {
       metaDescription: "Laat uw stellingkast (voor garage, schuur of berging) vakkundig monteren in Den Helder. Snel, stevig en veilig voor al uw zware spullen.",
       canonicalPath: "/klus/stellingkast-laten-monteren",
       serviceName: "Stellingkast laten monteren",
+      category: "Montage & Ophangwerk",
+      cardDescription: "Een stellingkast monteren zonder frustratie? Ik zet hem snel en stevig voor u in elkaar in Den Helder, klaar voor al uw spullen.",
       price: "75",
       image: { path: "/images/stellingkast-monteren.jpg", alt: "Stevig gemonteerde metalen stellingkast in een garage in Den Helder." },
       hero: {
@@ -1140,6 +1186,8 @@ const pageData = {
       metaDescription: "Last van tocht? Laat professioneel tochtstrips plaatsen in uw deuren en ramen in Den Helder. Verhoog uw comfort en verlaag uw energierekening.",
       canonicalPath: "/klus/tochtstrips-laten-plaatsen",
       serviceName: "Tochtstrips laten plaatsen",
+      category: "Deuren, Ramen & Toegang",
+      cardDescription: "Verhoog uw comfort en verlaag de energierekening. Ik plaats professionele tochtstrips in uw deuren en ramen in Den Helder.",
       price: "80",
       image: { path: "/images/tochtstrips-plaatsen.jpeg", alt: "Vakkundig aangebrachte tochtstrip in een deurkozijn in Den Helder." },
       hero: {
@@ -1196,6 +1244,8 @@ const pageData = {
       metaDescription: "Laat uw (akoestische) wandpanelen of lattenwand vakkundig monteren in Den Helder. Voor een stijlvolle en kaarsrechte afwerking van uw muur.",
       canonicalPath: "/klus/wandpaneel-laten-plaatsen",
       serviceName: "Wandpaneel laten plaatsen",
+      category: "Montage & Ophangwerk",
+      cardDescription: "Geef uw interieur een moderne uitstraling met een lattenwand. Ik zorg voor een kaarsrechte en naadloze montage in Den Helder.",
       price: "150",
       image: { path: "/images/wandpaneel-plaatsen.jpg", alt: "Stijlvolle akoestische wandpanelen (lattenwand) gemonteerd achter een TV in Den Helder." },
       hero: {
@@ -1252,6 +1302,8 @@ const pageData = {
       metaDescription: "Voorkom meetfouten. Maak gebruik van de professionele inmeetservice in Den Helder voor uw kozijnen, deuren of maatwerk project. Zekerheid voor u bestelt.",
       canonicalPath: "/klus/inmeetservice",
       serviceName: "Inmeetservice",
+      category: "Algemeen Kluswerk & Advies",
+      cardDescription: "Voorkom dure meetfouten. Ik meet uw deuren, kozijnen of raamdecoratie professioneel voor u in in Den Helder voor 100% zekerheid.",
       price: "50",
       image: { path: "/images/inmeetservice.jpg", alt: "Vakman die nauwkeurig een deurkozijn inmeet in een woning in Den Helder." },
       hero: {
@@ -1308,6 +1360,8 @@ const pageData = {
       metaDescription: "Hulp nodig met het boren van gaten in een harde muur of plafond in Den Helder? Ik boor het voor u, op de juiste plek en met het juiste gereedschap.",
       canonicalPath: "/klus/gaten-laten-boren",
       serviceName: "Gaten laten boren",
+      category: "Algemeen Kluswerk & Advies",
+      cardDescription: "Komt uw boor de muur niet in? Ik boor veilige gaten in elke muur in Den Helder, ook in hard beton. Snel en stofvrij.",
       price: "60",
       image: { path: "/images/gaten-boren.jpeg", alt: "Krachtige boormachine die een precies gat boort in een betonnen muur in Den Helder." },
       hero: {
@@ -1364,6 +1418,8 @@ const pageData = {
       metaDescription: "Laat uw traphekje veilig en stevig monteren in Den Helder. Ik zorg voor een professionele installatie van alle merken. Voor de veiligheid van uw kind.",
       canonicalPath: "/klus/traphekje-laten-plaatsen",
       serviceName: "Traphekje laten plaatsen",
+      category: "Deuren, Ramen & Toegang",
+      cardDescription: "Neem geen risico met de veiligheid van uw kind. Ik zorg voor een oersterke en veilige montage van uw traphekje in Den Helder.",
       price: "85",
       image: { path: "/images/traphekje-plaatsen.jpg", alt: "Veilig en stevig gemonteerd wit traphekje bovenaan een trap in een woning in Den Helder." },
       hero: {
@@ -1420,6 +1476,8 @@ const pageData = {
       metaDescription: "Nieuwe vloer gelegd en nu klemt de deur? Laat uw deur professioneel inkorten in Den Helder. Precies op maat, zonder splinters. Voor alle soorten deuren.",
       canonicalPath: "/klus/deur-laten-inkorten",
       serviceName: "Deur laten inkorten",
+      category: "Deuren, Ramen & Toegang",
+      cardDescription: "Klemt uw deur na een nieuwe vloer? Ik kort hem in Den Helder precies op maat, splintervrij.",
       price: "70",
       image: { path: "/images/deur-inkorten.jpeg", alt: "Vakman die een binnendeur nauwkeurig inkort met een professionele zaag in Den Helder." },
       hero: {
@@ -1476,6 +1534,8 @@ const pageData = {
       metaDescription: "Laat uw nieuwe schutting professioneel plaatsen in Den Helder. Ik zorg voor een stevige verankering en een kaarsrechte lijn. Voor een duurzaam resultaat.",
       canonicalPath: "/klus/schutting-laten-plaatsen",
       serviceName: "Schutting laten plaatsen",
+      category: "Tuin & Buiten",
+      cardDescription: "Een nieuwe schutting voor uw tuin in Den Helder? Ik zorg voor een kaarsrechte en stormvaste plaatsing waar u jarenlang plezier van heeft.",
       price: "45",
       image: { path: "/images/schutting-plaatsen.jpg", alt: "Nieuwe, kaarsrecht geplaatste houten schutting in een achtertuin in Den Helder." },
       hero: {
@@ -1532,6 +1592,8 @@ const pageData = {
       metaDescription: "Houtrot in uw kozijn of deur? Laat het vakkundig repareren in Den Helder. Ik herstel de schade duurzaam en voorkom verdere aantasting.",
       canonicalPath: "/klus/houtrot-laten-repareren",
       serviceName: "Houtrot laten repareren",
+      category: "Reparatie & Klein Onderhoud",
+      cardDescription: "Houtrot in uw kozijn in Den Helder? Wacht niet te lang. Ik repareer het duurzaam en voorkom dure vervanging van uw kozijnen.",
       price: "90",
       image: { path: "/images/houtrot-repareren.jpeg", alt: "Vakkundige reparatie van houtrot in een wit raamkozijn in Den Helder." },
       hero: {
@@ -1588,6 +1650,8 @@ const pageData = {
       metaDescription: "Nieuw binnendeurkozijn laten plaatsen in Den Helder? Ik zorg voor een vakkundige en waterpasse montage van uw nieuwe deurkozijn. Strak en perfect passend.",
       canonicalPath: "/klus/deurkozijn-laten-plaatsen",
       serviceName: "Deurkozijn laten plaatsen",
+      category: "Deuren, Ramen & Toegang",
+      cardDescription: "Een nieuw deurkozijn nodig in Den Helder? Ik zorg voor een perfect waterpasse en stevige montage, de ideale basis voor uw nieuwe deur.",
       price: "175",
       image: { path: "/images/deur-kozijn-laten-plaatsen.jpeg", alt: "Nieuw, wit afgelakt binnendeurkozijn, perfect waterpas geplaatst in een woning in Den Helder." },
       hero: {
@@ -1644,6 +1708,8 @@ const pageData = {
       metaDescription: "Laat uw zonnescherm of uitvalscherm vakkundig monteren in Den Helder. Ik zorg voor een veilige en oersterke verankering aan uw gevel.",
       canonicalPath: "/klus/buiten-zonnescherm-laten-plaatsen",
       serviceName: "Buiten zonnescherm laten plaatsen",
+      category: "Tuin & Buiten",
+      cardDescription: "Geniet van de schaduw met een veilig gemonteerd zonnescherm. Ik zorg voor een oersterke verankering aan uw gevel in Den Helder.",
       price: "250",
       image: {
         path: "/images/buiten-zonnescherm-laten-plaatsen.jpeg",
@@ -1703,6 +1769,8 @@ const pageData = {
       metaDescription: "Last van een klemmend of moeilijk sluitend raam in Den Helder? Ik stel uw raam opnieuw af of schaaf het bij voor een soepele werking.",
       canonicalPath: "/klus/klemmend-raam-laten-maken",
       serviceName: "Klemmend raam laten maken",
+      category: "Reparatie & Klein Onderhoud",
+      cardDescription: "Last van een klemmend raam in Den Helder? Ik zorg dat uw raam weer soepel opent en sluit, zonder schade aan uw kozijn.",
       price: "75",
       image: { path: "/images/klemmend-raam.jpg", alt: "Vakman die een klemmend houten raam afstelt in een woning in Den Helder." },
       hero: {
@@ -1759,6 +1827,8 @@ const pageData = {
       metaDescription: "Nieuwe opdekdeur laten afhangen in Den Helder? Ik zorg voor een perfect passende en soepel sluitende deur. Inclusief montage van paumelle scharnieren.",
       canonicalPath: "/klus/opdekdeur-laten-afhangen",
       serviceName: "Opdekdeur laten afhangen",
+      category: "Deuren, Ramen & Toegang",
+      cardDescription: "Een nieuwe opdekdeur laten afhangen in Den Helder? Ik zorg voor een snelle en perfect passende montage, zonder kieren of klemmen.",
       price: "80",
       image: { path: "/images/opdekdeur-afhangen.jpg", alt: "Nieuwe, witte opdekdeur die perfect wordt afgehangen in een stalen kozijn in Den Helder." },
       hero: {
@@ -1815,6 +1885,7 @@ const pageData = {
       metaDescription: "Laat een strakke koof op maat maken in Den Helder. Ideaal voor het wegwerken van leidingen, afzuigbuizen of het inbouwen van spotjes. Strak en modern.",
       canonicalPath: "/klus/koof-laten-maken",
       serviceName: "Koof laten maken",
+      cardDescription: "Last van lelijke leidingen? Ik maak een strakke koof op maat in Den Helder om ze netjes weg te werken of spotjes in te bouwen.",
       price: "50",
       image: { path: "/images/koof-maken.jpeg", alt: "Strakke, wit gestucte koof met inbouwspots boven een keuken in Den Helder." },
       hero: {
@@ -1871,6 +1942,8 @@ const pageData = {
       metaDescription: "Laat een VELUX of ander merk dakraam plaatsen in Den Helder. Voor direct meer daglicht en ventilatie op uw zolder. Vakkundige en waterdichte installatie.",
       canonicalPath: "/klus/dakraam-laten-plaatsen",
       serviceName: "Dakraam laten plaatsen",
+      category: "Deuren, Ramen & Toegang",
+      cardDescription: "Tover uw donkere zolder in Den Helder om tot een lichte ruimte. Ik zorg voor een 100% waterdichte en vakkundige plaatsing van uw dakraam.",
       price: "450",
       image: { path: "/images/dakraam-plaatsen.jpeg", alt: "Nieuw VELUX dakraam, perfect geplaatst in een schuin dak in Den Helder, wat zorgt voor veel licht." },
       hero: {
@@ -1927,6 +2000,7 @@ const pageData = {
       metaDescription: "Laat uw nieuwe stompe deur vakkundig afhangen in Den Helder. Inclusief infrezen van scharnieren en monteren van het slot. Perfect passend en sluitend.",
       canonicalPath: "/klus/stompe-deur-laten-afhangen",
       serviceName: "Stompe deur laten afhangen",
+      cardDescription: "Een stompe deur afhangen is vakwerk. Ik zorg voor een perfect passende deur in Den Helder, inclusief het infrezen van scharnieren en slot.",
       price: "125",
       image: { path: "/images/stompe-deur-afhangen.jpeg", alt: "Vakman die met een freesmal de scharnieren uitfreest in een nieuwe, stompe binnendeur in Den Helder." },
       hero: {

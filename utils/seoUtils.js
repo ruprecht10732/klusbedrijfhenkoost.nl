@@ -25,30 +25,24 @@ const DEFAULT_TELEPHONE = "+31629397687";
  * @param {string[]} [config.metaKeywords] - Array of meta keywords.
  * @returns {object} SEO data object.
  */
-function generateBaseSeoData(config, req) {
-  // Construct the full URL using request properties
-  const protocol = req.headers['x-forwarded-proto'] || req.protocol;
-  const canonicalUrl = `${protocol}://${req.get('host')}${req.originalUrl}`;
-  const ogImage = config.ogImage ? `${BASE_URL}${config.ogImage}` : DEFAULT_LOGO;
+function generateBaseSeoData(pageData) {
+  const defaultTitle = 'Klusbedrijf Henk Oost - Uw Vakkundige Partner in Den Helder';
+  const defaultDescription = 'Klusbedrijf Henk Oost is uw betrouwbare partner voor timmerwerk, renovatie, en onderhoud in Den Helder en omstreken.';
+  const defaultOgImage = 'https://www.klusbedrijfhenkoost.nl/images/logo.png';
+
+  const title = pageData?.title || defaultTitle;
+  const metaDescription = pageData?.metaDescription || defaultDescription;
+
+  // Safely access the image url, falling back to a default
+  const ogImage = pageData?.ogImage || defaultOgImage;
 
   return {
-    pageTitle: config.pageTitle,
-    metaDescription: config.metaDescription,
-    canonicalUrl: canonicalUrl,
-    ogUrl: canonicalUrl,
-    ogTitle: config.ogTitle || config.pageTitle,
-    ogDescription: config.ogDescription || config.metaDescription,
+    title: title,
+    metaDescription: metaDescription,
+    ogTitle: title,
+    ogDescription: metaDescription,
     ogImage: ogImage,
-    ogImageDimensions: config.ogImageDimensions,
-    twitterCard: config.twitterCard || "summary_large_image",
-    twitterUrl: canonicalUrl,
-    twitterTitle: config.twitterTitle || config.pageTitle,
-    twitterDescription: config.twitterDescription || config.metaDescription,
-    twitterImage: ogImage,
-    metaKeywords: config.metaKeywords ? config.metaKeywords.join(', ') : '',
-    page: {
-      url: canonicalUrl
-    }
+    canonicalUrl: pageData?.canonicalUrl || 'https://www.klusbedrijfhenkoost.nl',
   };
 }
 

@@ -1,0 +1,45 @@
+<div class="group h-full">
+    <div
+        class="cs-item h-full bg-white/80 backdrop-blur-sm border border-gray-100 rounded-3xl shadow-xl hover:shadow-2xl hover:shadow-orange-500/10 p-6 transition-all duration-700 ease-out flex flex-col relative overflow-hidden hover:border-orange-500/30 hover:-translate-y-2 hover:scale-[1.02]">
+        {{! Card glow effect }}
+        <div
+            class="absolute inset-0 bg-gradient-to-br from-orange-500/5 via-transparent to-orange-400/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl">
+        </div>
+
+        <div
+            class="cs-image-group aspect-[4/3] mb-6 relative rounded-2xl overflow-hidden ring-1 ring-gray-200/50 group-hover:ring-orange-500/30 transition-all duration-500">
+            <picture class="cs-picture block w-full h-full">
+                {{{picture this.image.path this.serviceName class="w-full h-full object-cover transition-all
+                duration-1000 group-hover:scale-110 group-hover:brightness-110" loading="lazy"}}}
+            </picture>
+            <div
+                class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-700">
+            </div>
+            {{! Icon overlay }}
+            <div
+                class="absolute top-4 right-4 w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-500">
+                <i class="fas fa-tools text-orange-500 text-lg"></i>
+            </div>
+        </div>
+
+        <div class="cs-info flex flex-col flex-grow z-10 relative">
+            <h4
+                class="text-xl font-bold leading-tight mb-3 text-gray-900 group-hover:text-orange-600 transition-colors duration-500">
+                {{this.serviceName}}
+            </h4>
+            <p class="text-base text-gray-600 leading-relaxed mb-6 flex-grow">
+                {{this.cardDescription}}
+            </p>
+            <a href="{{canonicalPath}}"
+                class="inline-flex items-center justify-center px-6 py-3 bg-gray-100 hover:bg-orange-500 text-gray-700 hover:text-white font-bold rounded-xl border-2 border-gray-200/80 hover:border-orange-500 transition-all duration-300 group/link mt-auto">
+                <span>Meer Info & Prijs</span>
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5 ml-2 transition-transform duration-300 group-hover/link:translate-x-1" fill="none"
+                    viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                        d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+        </div>
+    </div>
+</div>

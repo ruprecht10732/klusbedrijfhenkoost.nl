@@ -247,6 +247,17 @@ const handlebars = exphbs.create({
       return a === b;
     },
     // Math helpers
+    math: function (lvalue, operator, rvalue, options) {
+      lvalue = parseFloat(lvalue);
+      rvalue = parseFloat(rvalue);
+      return {
+        "+": lvalue + rvalue,
+        "-": lvalue - rvalue,
+        "*": lvalue * rvalue,
+        "/": lvalue / rvalue,
+        "%": lvalue % rvalue
+      }[operator];
+    },
     add: function (a, b) {
       return a + b;
     },
@@ -255,7 +266,12 @@ const handlebars = exphbs.create({
     },
     concat: function () {
       return Array.prototype.slice.call(arguments, 0, -1).join('');
-    }
+    },
+    or: function (...args) {
+      // The last argument is the options object, remove it
+      args.pop();
+      return args.some(Boolean);
+    },
   },
 });
 
@@ -779,47 +795,42 @@ app.get('/woningaanpassingen-den-helder', (req, res) => {
   res.render('diensten/woningaanpassingen-den-helder', viewData);
 });
 // Dynamic route for "klus" service pages
-app.get('/klus/:slug', (req, res) => {
+app.get('/klus/:slug', (req, res, next) => {
   const slug = req.params.slug;
-  const serviceData = pageDataConfig.klus_pages[slug];
+  const pageData = pageDataConfig.klus_pages.find(p => p.slug === slug);
 
-  if (!serviceData) {
-    return res.status(404).send('Pagina niet gevonden');
+  // --- ADD THIS BLOCK ---
+  if (!pageData) {
+    // If no page data is found for the slug, treat it as a 404
+    return res.status(404).render('index', { // Or a dedicated 404 template if you have one
+      title: 'Pagina Niet Gevonden',
+      metaDescription: 'De opgevraagde pagina kon niet worden gevonden.'
+    });
   }
+  // --- END BLOCK ---
 
-  // --- START OF REVISED LOGIC ---
+  // ... rest of the route handler logic ...
+  const seoData = generateBaseSeoData(pageData);
 
-  // 1. Generate Base SEO Data for <head> tags
-  const seoData = generateBaseSeoData({
-    pageTitle: serviceData.pageTitle,
-    metaDescription: serviceData.metaDescription,
-    canonicalPath: serviceData.canonicalPath,
-    ogTitle: serviceData.ogTitle || serviceData.pageTitle,
-    ogDescription: serviceData.ogDescription || serviceData.metaDescription,
-    ogImage: serviceData.image ? serviceData.image.path : null, // Use specific service image for OG
-    metaKeywords: serviceData.metaKeywords,
-  }, req);
-
-  // 2. Prepare data for schemas
   const breadcrumbsData = [
     { label: "Home", url: "/" },
     { label: "Diensten", url: "/diensten" },
-    { label: serviceData.serviceName },
+    { label: pageData.serviceName },
   ];
 
   // 3. Generate all individual schemas
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  const faqSchema = serviceData.faq ? generateFaqSchema(serviceData.faq) : null;
+  const faqSchema = pageData.faq ? generateFaqSchema(pageData.faq) : null;
 
   const serviceSchema = generateServiceSchema({
-    serviceType: serviceData.serviceName,
-    description: serviceData.metaDescription,
-    price: serviceData.price,
-    pageUrl: serviceData.canonicalPath,
-    image: serviceData.image,
+    serviceType: pageData.serviceName,
+    description: pageData.metaDescription,
+    price: pageData.price,
+    pageUrl: pageData.canonicalPath,
+    image: pageData.image,
   });
 
-  const articleSchema = serviceData.mainContent ? generateArticleSchema(serviceData) : null;
+  const articleSchema = pageData.mainContent ? generateArticleSchema(pageData) : null;
 
   // 4. Combine all schemas into a graph
   const allSchemas = [breadcrumbSchema, serviceSchema, faqSchema, articleSchema].filter(Boolean);
@@ -829,7 +840,7 @@ app.get('/klus/:slug', (req, res) => {
   const viewData = {
     ...seoData,
     pageData: {
-      ...serviceData,
+      ...pageData,
       isServicePage: true
     },
     breadcrumbs: breadcrumbsData, // Pass breadcrumbs for display in the topbar
@@ -837,7 +848,138 @@ app.get('/klus/:slug', (req, res) => {
 
   // 6. Render the page with the combined data
   res.render('klus/service-page', viewData);
-  // --- END OF REVISED LOGIC ---
+});
+
+// Route for the "Kleine Klussen Den Helder" overview page
+app.get("/kleine-klussen-den-helder", (req, res) => {
+  const klussen = Object.values(pageDataConfig.klus_pages);
+  const pageConfig = pageDataConfig.kleineKlussen;
+
+  // Group klussen by category
+  const klussenByCategory = klussen.reduce((acc, klus) => {
+    const category = klus.category || "Overig";
+    if (!acc[category]) {
+      acc[category] = [];
+    }
+    acc[category].push(klus);
+    return acc;
+  }, {});
+
+  const categories = Object.keys(klussenByCategory).map(category => {
+    return {
+      name: category,
+      klussen: klussenByCategory[category]
+    };
+  });
+
+  // Generate base SEO data
+  const seoData = generateBaseSeoData(pageConfig, req);
+
+  // 1. BreadcrumbList Schema
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.klusbedrijfhenkoost.nl/"
+    }, {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Kleine Klussen Den Helder",
+      "item": "https://www.klusbedrijfhenkoost.nl/kleine-klussen-den-helder"
+    }]
+  };
+
+  // 2. ItemList Schema for Services
+  const itemListSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Diensten voor Kleine Klussen",
+    "description": "Een overzicht van kleine klussen en diensten aangeboden door Klusbedrijf Henk Oost in Den Helder.",
+    "itemListElement": klussen.map((klus, index) => {
+      const service = {
+        "@type": "Service",
+        "name": klus.serviceName,
+        "description": klus.metaDescription,
+        "url": `https://www.klusbedrijfhenkoost.nl${klus.canonicalPath}`,
+        "provider": {
+          "@type": "HomeAndConstructionBusiness",
+          "name": "Klusbedrijf Henk Oost"
+        }
+      };
+      if (klus.price) {
+        service.offers = {
+          "@type": "Offer",
+          "price": klus.price,
+          "priceCurrency": "EUR"
+        };
+      }
+      return {
+        "@type": "ListItem",
+        "position": index + 1,
+        "item": service
+      };
+    })
+  };
+
+  // 3. FAQPage Schema
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [{
+      "@type": "Question",
+      "name": "Wat kost een klusjesman voor kleine klussen in Den Helder?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Voor veelvoorkomende kleine klussen hanteer ik vaste, transparante prijzen. Zo weet u vooraf precies waar u aan toe bent, zonder verrassingen. Voor maatwerk of grotere projecten maak ik graag een vrijblijvende offerte."
+      }
+    }, {
+      "@type": "Question",
+      "name": "Rekent u voorrijkosten in Den Helder en omgeving?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nee, voor klussen binnen Den Helder, Julianadorp en directe omgeving reken ik geen voorrijkosten. Wel zo eerlijk."
+      }
+    }, {
+      "@type": "Question",
+      "name": "Hoe snel kunt u een kleine klus uitvoeren?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ik streef ernaar om kleine klussen zo snel mogelijk in te plannen. Vaak kan dit al binnen enkele dagen. Neem contact op om de actuele beschikbaarheid te bespreken."
+      }
+    }, {
+      "@type": "Question",
+      "name": "Krijg ik garantie op het uitgevoerde werk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absoluut. Ik sta voor de kwaliteit van mijn werk. U krijgt standaard garantie op alle uitgevoerde klussen, zodat u verzekerd bent van een duurzaam en vakkundig resultaat."
+      }
+    }]
+  };
+
+  // 4. Combine schemas into a @graph
+  const finalSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbSchema,
+      itemListSchema,
+      faqSchema
+    ]
+  };
+
+  // 5. Pass data to the template
+  res.render("kleine-klussen-den-helder", {
+    ...seoData,
+    ogImage: '/images/logo.png',
+    pageIdentifier: "page-kleine-klussen-overview",
+    categories: categories, // Pass categorized data
+    pageData: {
+      processStepsKleineKlussen: pageDataConfig.processStepsKleineKlussen
+    },
+    schema: JSON.stringify(finalSchema, null, 2) // Pass the stringified schema
+  });
 });
 
 // Projecten page route (placeholder for future implementation)
