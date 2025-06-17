@@ -822,7 +822,7 @@ app.get('/woningaanpassingen-den-helder', (req, res) => {
 // Dynamic route for "klus" service pages
 app.get('/klus/:slug', (req, res, next) => {
   const slug = req.params.slug;
-  const pageData = pageDataConfig.klus_pages.find(p => p.slug === slug);
+  const pageData = pageDataConfig.klus_pages[slug];
 
   // --- ADD THIS BLOCK ---
   if (!pageData) {
