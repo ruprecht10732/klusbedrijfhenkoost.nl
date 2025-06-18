@@ -30,7 +30,7 @@ function generateBaseSeoData(pageData) {
   const defaultDescription = 'Klusbedrijf Henk Oost is uw betrouwbare partner voor timmerwerk, renovatie, en onderhoud in Den Helder en omstreken.';
   const defaultOgImage = 'https://www.klusbedrijfhenkoost.nl/images/logo.png';
 
-  const title = pageData?.title || defaultTitle;
+  const title = pageData?.pageTitle || defaultTitle;
   const metaDescription = pageData?.metaDescription || defaultDescription;
 
   // Safely access the image url, falling back to a default
@@ -39,10 +39,10 @@ function generateBaseSeoData(pageData) {
   return {
     title: title,
     metaDescription: metaDescription,
-    ogTitle: title,
+    ogTitle: pageData?.ogTitle || title,
     ogDescription: metaDescription,
     ogImage: ogImage,
-    canonicalUrl: pageData?.canonicalUrl || 'https://www.klusbedrijfhenkoost.nl',
+    canonicalPath: pageData?.canonicalPath || '/',
   };
 }
 

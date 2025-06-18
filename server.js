@@ -41,6 +41,8 @@ const app = express();
 
 // --- CORS Configuration --- //
 const allowedOrigins = [
+  'https://klusbedrijfhenkoost.nl',
+  'https://www.klusbedrijfhenkoost.nl',
   'https://klussenbedrijfdenhelder.nl',
   'https://www.klussenbedrijfdenhelder.nl'
 ];
@@ -824,15 +826,13 @@ app.get('/klus/:slug', (req, res, next) => {
   const slug = req.params.slug;
   const pageData = pageDataConfig.klus_pages[slug];
 
-  // --- ADD THIS BLOCK ---
   if (!pageData) {
-    // If no page data is found for the slug, treat it as a 404
-    return res.status(404).render('index', { // Or a dedicated 404 template if you have one
-      title: 'Pagina Niet Gevonden',
+    return res.status(404).render('404', {
+      layout: 'main',
+      pageTitle: '404 - Pagina Niet Gevonden',
       metaDescription: 'De opgevraagde pagina kon niet worden gevonden.'
     });
   }
-  // --- END BLOCK ---
 
   // ... rest of the route handler logic ...
   const seoData = generateBaseSeoData(pageData);
