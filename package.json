@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "jest",
     "dev": "concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
     "build": "node scripts/generate-sitemap.js && webpack --mode production && node scripts/generate-webp.js && node scripts/validate-manifest.js",
     "start": "npm run build && cross-env NODE_ENV=production node server.js",
@@ -44,6 +44,8 @@
     "daisyui": "^5.0.12",
     "imagemin": "^9.0.1",
     "imagemin-webp": "^8.0.0",
+    "jest": "^30.0.2",
+    "jest-environment-jsdom": "^30.0.2",
     "mini-css-extract-plugin": "^2.9.2",
     "nodemon": "^3.1.9",
     "postcss": "^8.5.3",
@@ -55,5 +57,8 @@
     "webpack-cli": "^6.0.1",
     "webpack-manifest-plugin": "^5.0.1",
     "xml2js": "^0.6.2"
+  },
+  "jest": {
+    "testEnvironment": "jsdom"
   }
 }

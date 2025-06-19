@@ -63,6 +63,11 @@ document.addEventListener('DOMContentLoaded', function () {
     const messagesDiv = document.getElementById('form-messages');
     let currentStep = 1;
 
+    const resetSubmitButton = () => {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = 'Aanvraag Versturen';
+    };
+
     // Initialize Flatpickr
     const datePicker = document.getElementById("date-picker");
     if (datePicker) {
@@ -109,20 +114,43 @@ document.addEventListener('DOMContentLoaded', function () {
         field.classList.remove('input-error');
     };
 
+    const trackValidationError = (field, errorType) => {
+        if (typeof gtag_event === 'function') {
+            gtag_event('form_validation_error', {
+                form_id: 'booking-form',
+                field_id: field.id,
+                error_type: errorType
+            });
+        }
+    };
+
     const validateStep = (stepNumber) => {
         let isValid = true;
         const currentStepElement = document.querySelector(`[data-step="${stepNumber}"]`);
-        currentStepElement.querySelectorAll('[required]').forEach(field => {
+        currentStepElement.querySelectorAll('[required], [type="email"], [pattern]').forEach(field => {
             clearFieldError(field);
-            if (!field.value.trim()) {
-                isValid = false;
-                showFieldError(field, 'Dit veld is verplicht.');
-            } else if (field.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value)) {
-                isValid = false;
-                showFieldError(field, 'Voer een geldig e-mailadres in.');
-            } else if (field.pattern && !new RegExp(field.pattern).test(field.value)) {
-                isValid = false;
-                showFieldError(field, 'Voer een geldige waarde in (bijv. 1234 AB).');
+
+            const validations = [{
+                condition: field.required && !field.value.trim(),
+                message: 'Dit veld is verplicht.',
+                errorType: 'required'
+            }, {
+                condition: field.type === 'email' && field.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value),
+                message: 'Voer een geldig e-mailadres in.',
+                errorType: 'invalid_email'
+            }, {
+                condition: field.pattern && field.value.trim() && !new RegExp(field.pattern).test(field.value),
+                message: 'Voer een geldige waarde in (bijv. 1234 AB).',
+                errorType: 'pattern_mismatch'
+            }];
+
+            for (const validation of validations) {
+                if (validation.condition) {
+                    isValid = false;
+                    showFieldError(field, validation.message);
+                    trackValidationError(field, validation.errorType);
+                    break; // Stop after first error for this field
+                }
             }
         });
         return isValid;
@@ -203,13 +231,11 @@ document.addEventListener('DOMContentLoaded', function () {
                     errorMsg = Object.values(result.errors).join(' ');
                 }
                 messagesDiv.innerHTML = `<div class="alert alert-error">${errorMsg}</div>`;
-                submitBtn.disabled = false;
-                submitBtn.innerHTML = 'Aanvraag Versturen';
+                resetSubmitButton();
             }
         } catch (error) {
             messagesDiv.innerHTML = `<div class="alert alert-error">Er is een netwerkfout opgetreden. Probeer het later opnieuw.</div>`;
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = 'Aanvraag Versturen';
+            resetSubmitButton();
         }
     });
 
