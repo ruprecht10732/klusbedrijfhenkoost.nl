@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Uitzetten van de lijn", "Graven van de gaten voor de palen", "Waterpas stellen en vastzetten van de palen", "Monteren van de tuinschermen"],
-        "not_included": ["De schuttingmaterialen (palen, schermen, beton, etc.)", "Verwijderen en afvoeren van de oude schutting", "Grondwerk of het egaliseren van de tuin"]
+        "not_included": [
+            { "item": "De schuttingmaterialen (palen, schermen, beton, etc.)", "reason": "U kiest de materialen die passen bij uw tuin en budget, ik zorg voor een vakkundige plaatsing." },
+            { "item": "Verwijderen en afvoeren van de oude schutting", "reason": "Dit kan tegen een meerprijs worden uitgevoerd. Geef dit aub vooraf aan." },
+            { "item": "Grondwerk of het egaliseren van de tuin", "reason": "Voor een rechte schutting is een relatief vlakke ondergrond nodig. Groot grondverzet is niet inbegrepen." }
+        ]
     },
     "why": ["Een correct geplaatste schutting is bestand tegen de Hollandse wind en storm.", "Een kaarsrechte schutting is een enorme upgrade voor de uitstraling van uw tuin.", "Bespaar uzelf het zware werk van het graven en het stellen van de palen."],
     "faq": [

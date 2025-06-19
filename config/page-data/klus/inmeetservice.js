@@ -44,7 +44,10 @@ module.exports = {
     },
     "details": {
         "included": ["Opmeten van de benodigde maten (hoogte, breedte, diepte)", "Controleren op haaksheid en eventuele obstakels", "Aanleveren van een overzichtelijk meetrapport"],
-        "not_included": ["Het plaatsen van de bestelling bij de leverancier", "Verantwoordelijkheid voor de toleranties van de fabrikant"]
+        "not_included": [
+            { "item": "Het plaatsen van de bestelling bij de leverancier", "reason": "U ontvangt van mij een gedetailleerd meetrapport waarmee u zelf de bestelling kunt plaatsen." },
+            { "item": "Verantwoordelijkheid voor de toleranties van de fabrikant", "reason": "Ik meet exact wat nodig is. Controleer altijd de aanleverspecificaties van uw leverancier." }
+        ]
     },
     "why": ["De kleine kosten van inmeten wegen niet op tegen de kosten van een verkeerd besteld product.", "Krijg zekerheid en gemoedsrust voordat u een grote uitgave doet.", "Profiteer van mijn praktijkervaring; ik zie vaak details die een leek over het hoofd ziet."],
     "faq": [

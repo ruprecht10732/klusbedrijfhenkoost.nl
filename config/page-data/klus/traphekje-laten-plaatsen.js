@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Bepalen van de veiligste en meest praktische positie", "Monteren van het hekje volgens de instructies van de fabrikant", "Gebruik van de juiste, stevige pluggen en schroeven", "Afstellen van de sluiting"],
-        "not_included": ["Het traphekje zelf", "Installatie op glazen of metalen balustrades", "Het aanpassen van het hekje zelf"]
+        "not_included": [
+            { "item": "Het traphekje zelf", "reason": "U kiest het hekje dat u het mooist en veiligst vindt, ik zorg voor een robuuste montage." },
+            { "item": "Installatie op glazen of metalen balustrades", "reason": "Dit vereist speciaal montagemateriaal en een andere aanpak. Neem contact op voor de mogelijkheden." },
+            { "item": "Het aanpassen van het hekje zelf", "reason": "De service omvat de montage van het hekje zoals het is ontworpen door de fabrikant." }
+        ]
     },
     "why": ["Neem geen enkel risico als het om de veiligheid van uw kind gaat.", "Een professionele montage garandeert dat het hekje de krachten kan weerstaan.", "Bespaar uzelf de stress en onzekerheid van de montage."],
     "faq": [

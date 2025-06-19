@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Bepalen van de boorpositie", "Boren van de gaten op de gewenste diepte en diameter", "Plaatsen van de juiste plug in het gat"],
-        "not_included": ["Het daadwerkelijk ophangen van het object (kan tegen meerprijs)", "Boren in tegels (vereist meer precisie, aparte prijs)", "Detectie van leidingen (ik adviseer wel over logische plekken)"]
+        "not_included": [
+            { "item": "Het daadwerkelijk ophangen van het object", "reason": "Deze service is voor het boren. Het ophangen kan tegen een kleine meerprijs." },
+            { "item": "Boren in tegels", "reason": "Dit vereist speciale boren en extra precisie, hiervoor geldt een kleine meerprijs." },
+            { "item": "Detectie van leidingen", "reason": "Ik adviseer over logische plekken, maar kan geen 100% garantie geven zonder bouwtekeningen." }
+        ]
     },
     "why": ["Bespaar de kosten en de aankoop van een dure boorhamer die u zelden gebruikt.", "Voorkom een muur vol mislukte boorgaten op de verkeerde plek.", "Weet zeker dat het gat goed is en de plug stevig vastzit."],
     "faq": [

@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Deur uit de scharnieren halen", "Nauwkeurig aftekenen van de juiste lengte", "Kaarsrecht en splintervrij afzagen", "Eventueel de onderkant licht afschuinen en terugplaatsen"],
-        "not_included": ["Schilderen van de afgezaagde onderkant", "Het verplaatsen van het slot of de scharnieren", "Reparaties aan de deur zelf"]
+        "not_included": [
+            { "item": "Schilderen van de afgezaagde onderkant", "reason": "Voor een optimale bescherming is het aan te raden de onderkant te (laten) schilderen." },
+            { "item": "Het verplaatsen van het slot of de scharnieren", "reason": "Deze service is specifiek voor het inkorten van de deur aan de onderzijde." },
+            { "item": "Reparaties aan de deur zelf", "reason": "Eventuele schade aan de deur valt buiten deze service." }
+        ]
     },
     "why": ["Voorkom onherstelbare schade aan uw deur door een mislukte zaagpoging.", "Een professionele invalzaag zorgt voor een veel strakker resultaat dan een hand- of decoupeerzaag.", "Geniet snel weer van een soepel sluitende deur zonder beschadigingen aan uw nieuwe vloer."],
     "faq": [
