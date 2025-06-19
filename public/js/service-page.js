@@ -6,19 +6,19 @@ document.addEventListener('DOMContentLoaded', function () {
         const observer = new IntersectionObserver(
             ([entry]) => {
                 if (entry.isIntersecting) {
-                    // Main button is in view
+
                     floatingBookingButton.classList.add('opacity-0', 'translate-y-16', 'pointer-events-none');
                     floatingBookingButton.classList.remove('opacity-100', 'translate-y-0', 'pointer-events-auto');
                 } else {
-                    // Main button is out of view
+
                     floatingBookingButton.classList.remove('opacity-0', 'translate-y-16', 'pointer-events-none');
                     floatingBookingButton.classList.add('opacity-100', 'translate-y-0', 'pointer-events-auto');
                 }
             },
             {
-                root: null, // observing intersections relative to the viewport
+                root: null,
                 rootMargin: '0px',
-                threshold: 0, // callback executes when the element is even 1px in view
+                threshold: 0,
             }
         );
 

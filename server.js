@@ -4,9 +4,9 @@ const express = require("express");
 const exphbs = require("express-handlebars");
 const helmet = require("helmet");
 const winston = require("winston");
-const fs = require("fs"); // Already here, ensure used for template
-const path = require("path"); // Already here, ensure used for template
-const Handlebars = require("handlebars"); // Already here, ensure used for template
+const fs = require("fs");
+const path = require("path");
+const Handlebars = require("handlebars");
 const { sendTransactionalEmail } = require("./services/emailService");
 const multer = require("multer");
 const cors = require('cors');
@@ -15,7 +15,7 @@ const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generate
 const pageDataConfig = require('./config/pageData');
 const faqData = require('./config/faqData');
 const { escapeHTML } = require('./utils/sanitizeUtils');
-// Load and compile email templates at startup
+
 let compiledContactTemplate, compiledBookingCustomerTemplate, compiledBookingAdminTemplate;
 try {
   const contactTemplatePath = path.join(__dirname, 'views', 'emails', 'contact-submission.handlebars');
@@ -39,7 +39,7 @@ try {
 
 const app = express();
 
-// --- CORS Configuration --- //
+
 const allowedOrigins = [
   'https://klusbedrijfhenkoost.nl',
   'https://www.klusbedrijfhenkoost.nl',
@@ -62,11 +62,11 @@ const corsOptions = {
 };
 
 app.use(cors(corsOptions));
-// --- CORS Configuration --- //
+
 
 const isProduction = process.env.NODE_ENV === "production";
 
-// Load manifest in production
+
 let manifest = {};
 if (isProduction) {
   try {
@@ -82,12 +82,12 @@ if (isProduction) {
     logger.error("Failed to read or parse manifest.json:", err);
   }
 }
-app.locals.manifest = manifest; // Make manifest available in templates via app.locals
+app.locals.manifest = manifest;
 
-// Force HTTPS redirect in production
+
 if (isProduction) {
   app.use((req, res, next) => {
-    // Heroku and other hosts set this header
+
     if (req.headers['x-forwarded-proto'] !== 'https') {
       return res.redirect(`https://${req.hostname}${req.originalUrl}`);
     }
@@ -95,13 +95,13 @@ if (isProduction) {
   });
 }
 
-// Middleware for URL normalization and security headers
+
 app.use((req, res, next) => {
-  // Set security headers
+
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Frame-Options', 'SAMEORIGIN');
 
-  // URL normalization
+
   const hasUpperCase = /[A-Z]/.test(req.path);
   const hasTrailingSlash = req.path.length > 1 && req.path.endsWith('/');
   const hasSpaces = /%20/.test(req.path);
@@ -117,7 +117,7 @@ app.use((req, res, next) => {
     if (hasSpaces) {
       newPath = newPath.replace(/%20/g, '-');
     }
-    // Preserve query parameters
+
     const query = req.url.slice(req.path.length);
     return res.redirect(301, newPath + query);
   }
@@ -125,7 +125,7 @@ app.use((req, res, next) => {
   next();
 });
 
-// Configure Winston logger
+
 const logger = winston.createLogger({
   level: "info",
   format: winston.format.combine(
@@ -137,7 +137,7 @@ const logger = winston.createLogger({
   transports: [new winston.transports.Console()],
 });
 
-// Check if essential environment variables are set
+
 if (!process.env.BREVO_API_KEY) {
   logger.warn("BREVO_API_KEY environment variable is not set! Email sending will fail.");
 }
@@ -158,29 +158,29 @@ const handlebars = exphbs.create({
     },
   ],
   helpers: {
-    // Helper to resolve hashed asset paths from manifest.json
+
     asset: function (originalPath) {
-      const manifest = app.locals.manifest; // Access manifest from app.locals
+      const manifest = app.locals.manifest;
       if (isProduction && manifest && manifest[originalPath]) {
-        // In production, return the hashed path from the manifest
+
         return manifest[originalPath];
       } else {
-        // In development or if not found, return a standard path
-        // Assuming assets are directly under /css, /js, /images in dev or as fallback
-        // Adjust this logic if your non-hashed paths are different
+
+
+
         if (originalPath.endsWith(".css")) {
           return `/css/${originalPath}`;
         } else if (originalPath.endsWith(".js")) {
           return `/js/${originalPath}`;
         } else {
-          // Assuming images might be nested, return relative to /images
-          // This might need refinement based on actual image paths
+
+
           return `/images/${originalPath}`;
         }
       }
-    },    // Enhanced picture helper with dual system support and better error handling
+    },
     picture: function (originalImagePath, altText, options) {
-      // Input validation and sanitization
+
       if (!originalImagePath || typeof originalImagePath !== 'string') {
         console.warn('[picture helper] Invalid originalImagePath provided:', originalImagePath);
         return '<!-- Invalid image path -->';
@@ -193,7 +193,7 @@ const handlebars = exphbs.create({
       const loadingAttr = options.hash.loading ? ` loading="${escapeHTML(options.hash.loading)}"` : ' loading="lazy"';
       const decodingAttr = options.hash.decoding ? ` decoding="${escapeHTML(options.hash.decoding)}"` : ' decoding="async"';
 
-      // Development mode: serve directly (consistent behavior)
+
       if (!isProduction) {
         const devPath = originalImagePath.startsWith('/') ? originalImagePath : `/${originalImagePath}`;
         return new Handlebars.SafeString(
@@ -201,39 +201,39 @@ const handlebars = exphbs.create({
         );
       }
 
-      // Production mode: use manifest with multiple fallback strategies
+
       const manifest = app.locals.manifest;
       if (!manifest) {
         console.error('[picture helper] Manifest not loaded in production mode');
         return '<!-- Manifest not available -->';
       }
 
-      // Try multiple manifest key formats for compatibility
+
       const possibleKeys = [
-        originalImagePath,                                          // e.g., "/images/logo.png"
-        originalImagePath.startsWith('/') ? originalImagePath.substring(1) : originalImagePath, // e.g., "images/logo.png"
-        `public${originalImagePath}`,                              // e.g., "public/images/logo.png"
-        originalImagePath.replace('/images/', 'images/'),          // e.g., "images/logo.png"
+        originalImagePath,
+        originalImagePath.startsWith('/') ? originalImagePath.substring(1) : originalImagePath,
+        `public${originalImagePath}`,
+        originalImagePath.replace('/images/', 'images/'),
       ];
 
       let hashedOriginalPath = null;
       let hashedWebpPath = null;
       let foundKey = null;
 
-      // Find the correct manifest key
+
       for (const key of possibleKeys) {
         if (manifest[key]) {
           hashedOriginalPath = manifest[key];
           foundKey = key;
           break;
         }
-      }      // Look for WebP version using the same key pattern
+      }
       if (foundKey && /\.(jpg|jpeg|png)$/i.test(foundKey)) {
         const webpKey = foundKey.replace(/\.(jpg|jpeg|png)$/i, '.webp');
         hashedWebpPath = manifest[webpKey];
       }
 
-      // Return fallback if no manifest entry found
+
       if (!hashedOriginalPath) {
         console.warn(`[picture helper] Image not found in manifest: ${originalImagePath}`);
         const fallbackPath = originalImagePath.startsWith('/') ? originalImagePath : `/${originalImagePath}`;
@@ -242,7 +242,7 @@ const handlebars = exphbs.create({
         );
       }
 
-      // Generate picture element with WebP support
+
       let pictureHtml = '<picture>\n';
       if (hashedWebpPath) {
         pictureHtml += `  <source srcset="${hashedWebpPath}" type="image/webp">\n`;
@@ -252,7 +252,7 @@ const handlebars = exphbs.create({
 
       return new Handlebars.SafeString(pictureHtml);
     },
-    // Helper to generate a range of numbers
+
     range: function (start, end) {
       let arr = [];
       let s = 0;
@@ -273,7 +273,7 @@ const handlebars = exphbs.create({
     eq: function (a, b) {
       return a === b;
     },
-    // Math helpers
+
     math: function (lvalue, operator, rvalue, options) {
       lvalue = parseFloat(lvalue);
       rvalue = parseFloat(rvalue);
@@ -295,7 +295,7 @@ const handlebars = exphbs.create({
       return Array.prototype.slice.call(arguments, 0, -1).join('');
     },
     or: function (...args) {
-      // The last argument is the options object, remove it
+
       args.pop();
       return args.some(Boolean);
     },
@@ -309,7 +309,7 @@ app.use(
   helmet.contentSecurityPolicy({
     directives: {
       defaultSrc: ["'self'"],
-      scriptSrc: [ // 'unsafe-eval' is removed from here
+      scriptSrc: [
         "'self'",
         "https://kit.fontawesome.com",
         "https://www.googletagmanager.com",
@@ -318,7 +318,7 @@ app.use(
         "https://unpkg.com",
         "'unsafe-inline'",
       ],
-      scriptSrcElem: [ // 'unsafe-eval' is added here
+      scriptSrcElem: [
         "'self'",
         "https://kit.fontawesome.com",
         "https://www.googletagmanager.com",
@@ -326,7 +326,7 @@ app.use(
         "https://cdn.jsdelivr.net",
         "https://unpkg.com",
         "'unsafe-inline'",
-        "'unsafe-eval'", // <-- FIX #2: Moved here to resolve console warning
+        "'unsafe-eval'",
       ],
       scriptSrcAttr: ["'unsafe-inline'"],
       styleSrc: [
@@ -335,7 +335,7 @@ app.use(
         "https://kit.fontawesome.com",
         "https://fonts.googleapis.com",
         "https://cdn.jsdelivr.net",
-        "https://cdnjs.cloudflare.com", // <-- FIX #1: Added to allow Font Awesome styles
+        "https://cdnjs.cloudflare.com",
       ],
       connectSrc: [
         "'self'",
@@ -357,7 +357,7 @@ app.use(
         "'self'",
         "https://ka-f.fontawesome.com",
         "https://fonts.gstatic.com",
-        "https://cdnjs.cloudflare.com", // It's good practice to also add the font source here
+        "https://cdnjs.cloudflare.com",
       ],
       frameSrc: [
         "'self'",
@@ -370,21 +370,21 @@ app.use(
 
 app.set("views", "./views");
 
-// Middleware to parse URL-encoded bodies (needed for form submissions)
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// Serve static files
 
-// Serve built assets from dist (common for both prod and dev)
+
+
 app.use(express.static(path.join(__dirname, "dist")));
 logger.info("Serving static assets from ./dist");
 app.use("/processed_images", express.static(path.join(__dirname, "public/processed_images")));
 
-// Serve sitemap.xml and robots.txt from public (common for both prod and dev)
+
 app.use(
   express.static(path.join(__dirname, "public"), {
-    index: false, // Don't serve index.html from public
+    index: false,
     setHeaders: (res, path) => {
       if (path.endsWith(".xml")) {
         res.setHeader("Content-Type", "application/xml");
@@ -396,20 +396,20 @@ app.use(
   })
 );
 
-// Serve original images from public only in development
+
 if (!isProduction) {
   logger.info("Serving original images from ./public/images in development");
   app.use("/images", express.static(path.join(__dirname, "public/images")));
 }
 
-// Handle favicon requests
+
 app.get('/favicon.ico', (req, res) => res.status(204).send());
 
 app.use((req, res, next) => {
   res.locals.year = new Date().getFullYear();
   next();
 });
-// -- 301 REDIRECTS FOR SEO --
+
 const redirects = {
   '/diensten/kozijnen-ramen-deuren': '/houten-kozijnen-plaatsen-renoveren',
   '/diensten/deuren-puien': '/deuren-en-puien-op-maat',
@@ -424,12 +424,12 @@ for (const [oldPath, newPath] of Object.entries(redirects)) {
     res.redirect(301, newPath);
   });
 }
-// -- END OF REDIRECTS --
+
 
 app.get("/", (req, res) => {
-  const homeFaqs = faqData.home || []; // Get 'home' FAQs, default to empty array if not found
+  const homeFaqs = faqData.home || [];
 
-  // Aggregate all services for the homepage
+
   const dienstenKeys = [
     'houtenKozijnenPlaatsenRenoveren',
     'tuinHoutwerkOpMaat',
@@ -465,11 +465,11 @@ app.get("/", (req, res) => {
   const allServices = [...mainServices, ...klusServices];
 
 
-  // Generate schemas
+
   const businessSchema = generateBusinessSchema(pageDataConfig.businessData);
   const faqSchema = generateFaqSchema(homeFaqs);
 
-  // Generate base SEO data
+
   const homePageData = pageDataConfig.home;
   const seoData = generateBaseSeoData({
     pageTitle: homePageData.pageTitle,
@@ -482,28 +482,28 @@ app.get("/", (req, res) => {
     metaKeywords: homePageData.metaKeywords,
   }, req);
 
-  // Add JSON-LD script and raw FAQ data to SEO data
+
   seoData.jsonLdSchema = generateJsonLdScript([businessSchema, faqSchema]);
-  seoData.faqs = homeFaqs; // Pass 'home' specific FAQs for Handlebars rendering
+  seoData.faqs = homeFaqs;
   seoData.allServices = allServices;
   seoData.showLoadMoreButton = allServices.length > 4;
 
-  res.render("index", seoData); // Pass all data to the template
+  res.render("index", seoData);
 });
 
 app.get("/diensten", (req, res) => {
-  const { BASE_URL } = require('./utils/seoUtils'); // Import BASE_URL
+  const { BASE_URL } = require('./utils/seoUtils');
 
-  // Define breadcrumbs for template rendering
+
   const breadcrumbsData = [
     { label: "Home", url: "/" },
-    { label: "Diensten" }, // Current page, no URL needed for schema generation here
+    { label: "Diensten" },
   ];
 
-  // Generate schemas
+
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
 
-  // Define ItemList schema for services
+
   const serviceKeys = [
     'houtenKozijnenPlaatsenRenoveren',
     'kunststofKozijnenDenHelder',
@@ -533,7 +533,7 @@ app.get("/diensten", (req, res) => {
       "@type": "ListItem",
       position: index + 1,
       item: {
-        "@type": "Service", // Could also be Product if it's more fitting, or just Thing
+        "@type": "Service",
         "@id": `${BASE_URL}${service.urlPath}`,
         name: service.name,
         description: service.description,
@@ -546,7 +546,7 @@ app.get("/diensten", (req, res) => {
     }))
   };
 
-  // Generate base SEO data
+
   const dienstenPageData = pageDataConfig.diensten;
   const seoData = generateBaseSeoData({
     pageTitle: dienstenPageData.pageTitle,
@@ -559,13 +559,13 @@ app.get("/diensten", (req, res) => {
     metaKeywords: dienstenPageData.metaKeywords,
   }, req);
 
-  // Add JSON-LD script and breadcrumbs data to SEO data
+
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, servicesItemListSchema]);
-  seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
+  seoData.breadcrumbs = breadcrumbsData;
 
   res.render("diensten", seoData);
 });
-// Dynamic route for all service pages
+
 app.get('/deuren-en-puien-op-maat', (req, res) => {
   const pageConfig = pageDataConfig.deurenEnPuienOpMaat;
   const pageFaqs = faqData.deurenPuien || [];
@@ -821,7 +821,7 @@ app.get('/woningaanpassingen-den-helder', (req, res) => {
 
   res.render('diensten/woningaanpassingen-den-helder', viewData);
 });
-// Dynamic route for "klus" service pages
+
 app.get('/klus/:slug', (req, res, next) => {
   const slug = req.params.slug;
   const pageData = pageDataConfig.klus_pages[slug];
@@ -834,7 +834,7 @@ app.get('/klus/:slug', (req, res, next) => {
     });
   }
 
-  // ... rest of the route handler logic ...
+
   const seoData = generateBaseSeoData(pageData);
 
   const breadcrumbsData = [
@@ -843,7 +843,7 @@ app.get('/klus/:slug', (req, res, next) => {
     { label: pageData.serviceName },
   ];
 
-  // 3. Generate all individual schemas
+
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
   const faqSchema = pageData.faq ? generateFaqSchema(pageData.faq) : null;
 
@@ -858,30 +858,30 @@ app.get('/klus/:slug', (req, res, next) => {
   const articleSchema = pageData.mainContent ? generateArticleSchema(pageData) : null;
   const howToSchema = pageData.howTo ? generateHowToSchema(pageData) : null;
 
-  // 4. Combine all schemas into a graph
+
   const allSchemas = [breadcrumbSchema, serviceSchema, faqSchema, articleSchema, howToSchema].filter(Boolean);
   seoData.jsonLdSchema = generateJsonLdScript(allSchemas);
 
-  // 5. Prepare the final data object for the view
+
   const viewData = {
     ...seoData,
     pageData: {
       ...pageData,
       isServicePage: true
     },
-    breadcrumbs: breadcrumbsData, // Pass breadcrumbs for display in the topbar
+    breadcrumbs: breadcrumbsData,
   };
 
-  // 6. Render the page with the combined data
+
   res.render('klus/service-page', viewData);
 });
 
-// Route for the "Kleine Klussen Den Helder" overview page
+
 app.get("/kleine-klussen-den-helder", (req, res) => {
   const klussen = Object.values(pageDataConfig.klus_pages);
   const pageConfig = pageDataConfig.kleineKlussen;
 
-  // Group klussen by category
+
   const klussenByCategory = klussen.reduce((acc, klus) => {
     const category = klus.category || "Overig";
     if (!acc[category]) {
@@ -898,10 +898,10 @@ app.get("/kleine-klussen-den-helder", (req, res) => {
     };
   });
 
-  // Generate base SEO data
+
   const seoData = generateBaseSeoData(pageConfig, req);
 
-  // 1. BreadcrumbList Schema
+
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -918,7 +918,7 @@ app.get("/kleine-klussen-den-helder", (req, res) => {
     }]
   };
 
-  // 2. ItemList Schema for Services
+
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -950,7 +950,7 @@ app.get("/kleine-klussen-den-helder", (req, res) => {
     })
   };
 
-  // 3. FAQPage Schema
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -985,7 +985,7 @@ app.get("/kleine-klussen-den-helder", (req, res) => {
     }]
   };
 
-  // 4. Combine schemas into a @graph
+
   const finalSchema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -995,34 +995,34 @@ app.get("/kleine-klussen-den-helder", (req, res) => {
     ]
   };
 
-  // 5. Pass data to the template
+
   res.render("kleine-klussen-den-helder", {
     ...seoData,
     ogImage: '/images/logo.png',
     pageIdentifier: "page-kleine-klussen-overview",
-    categories: categories, // Pass categorized data
+    categories: categories,
     pageData: {
       processStepsKleineKlussen: pageDataConfig.processStepsKleineKlussen
     },
-    schema: JSON.stringify(finalSchema, null, 2) // Pass the stringified schema
+    schema: JSON.stringify(finalSchema, null, 2)
   });
 });
 
-// Projecten page route (placeholder for future implementation)
+
 app.get("/projecten", (req, res) => {
   const pageConfig = pageDataConfig.projecten;
   const pagePath = pageConfig.canonicalPath;
 
-  // Define Schema.org data (CollectionPage)
+
   const projectsSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: pageConfig.pageTitle, // Use title from config
-    description: pageConfig.schemaDescription, // Use schema description from config
-    // publisher details are implicitly handled by Organization schema if needed later
+    name: pageConfig.pageTitle,
+    description: pageConfig.schemaDescription,
+
   };
 
-  // Generate base SEO data using config (will not be used due to redirect, but kept for consistency)
+
   const seoData = generateBaseSeoData({
     pageTitle: pageConfig.pageTitle,
     metaDescription: pageConfig.metaDescription,
@@ -1030,75 +1030,35 @@ app.get("/projecten", (req, res) => {
     ogTitle: pageConfig.ogTitle,
     ogDescription: pageConfig.ogDescription,
     ogImage: pageConfig.ogImage,
-    metaKeywords: pageConfig.metaKeywords, // Will be undefined, resulting in empty string
+    metaKeywords: pageConfig.metaKeywords,
   }, req);
 
-  // Add JSON-LD script (will not be used due to redirect)
-  seoData.jsonLdSchema = generateJsonLdScript([projectsSchema]);
-  // No breadcrumbs needed for a redirecting page
 
-  // For now, redirect to home page since the page is not implemented yet
-  // When the page is implemented, change this to: res.render('projecten', seoData);
+  seoData.jsonLdSchema = generateJsonLdScript([projectsSchema]);
+
+
+
+
   res.redirect("/");
 });
 
-// Route for Over Ons page
+
 app.get("/over-mij", (req, res) => {
   const pageConfig = pageDataConfig.overOns;
   const pagePath = pageConfig.canonicalPath;
 
-  // Define breadcrumbs for template rendering
+
   const breadcrumbsData = [
     { label: "Home", url: "/" },
-    { label: "Over mij" }, // Current page
+    { label: "Over mij" },
   ];
 
-  // Generate schemas
+
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  // Use the specific organization schema generator for this page, passing the pagePath
+
   const organizationSchema = generateOrganizationSchema(pageConfig.metaDescription, pagePath);
 
-  // Generate base SEO data using config
-  const seoData = generateBaseSeoData({
-    pageTitle: pageConfig.pageTitle,
-    metaDescription: pageConfig.metaDescription,
-    canonicalPath: pagePath,
-    ogTitle: pageConfig.ogTitle, // Use OG title from config
-    ogDescription: pageConfig.ogDescription, // Use OG description from config
-    ogImage: pageConfig.ogImage,
-    ogImageDimensions: pageConfig.ogImageDimensions,
-    twitterCard: pageConfig.twitterCard, // Use twitter card from config
-    metaKeywords: pageConfig.metaKeywords,
-  }, req);
 
-  // Add JSON-LD script and breadcrumbs data to SEO data
-  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, organizationSchema]);
-  seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
-
-  res.render("over-mij", seoData);
-});
-
-// GET route for the contact page
-app.get("/contact", (req, res) => {
-  logger.info(`GET /contact - Rendering contact page`);
-
-  const pageConfig = pageDataConfig.contact;
-  const pagePath = pageConfig.canonicalPath;
-
-  // Define breadcrumbs for template rendering
-  const breadcrumbsData = [
-    { label: "Home", url: "/" },
-    { label: "Contact" }, // Current page
-  ];
-
-  // Generate schemas
-  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  // The main business schema already contains contactPoint details.
-  // We should include the main business schema here.
-  const businessSchema = generateBusinessSchema(pageDataConfig.businessData);
-
-
-  // Generate base SEO data using config
   const seoData = generateBaseSeoData({
     pageTitle: pageConfig.pageTitle,
     metaDescription: pageConfig.metaDescription,
@@ -1111,12 +1071,52 @@ app.get("/contact", (req, res) => {
     metaKeywords: pageConfig.metaKeywords,
   }, req);
 
-  // Add JSON-LD script and breadcrumbs data to SEO data
-  seoData.jsonLdSchema = generateJsonLdScript([businessSchema, breadcrumbSchema]);
-  seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
-  seoData.layout = "main"; // Ensure layout is still passed
 
-  // Check for error messages from POST redirect
+  seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, organizationSchema]);
+  seoData.breadcrumbs = breadcrumbsData;
+
+  res.render("over-mij", seoData);
+});
+
+
+app.get("/contact", (req, res) => {
+  logger.info(`GET /contact - Rendering contact page`);
+
+  const pageConfig = pageDataConfig.contact;
+  const pagePath = pageConfig.canonicalPath;
+
+
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Contact" },
+  ];
+
+
+  const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+
+
+  const businessSchema = generateBusinessSchema(pageDataConfig.businessData);
+
+
+
+  const seoData = generateBaseSeoData({
+    pageTitle: pageConfig.pageTitle,
+    metaDescription: pageConfig.metaDescription,
+    canonicalPath: pagePath,
+    ogTitle: pageConfig.ogTitle,
+    ogDescription: pageConfig.ogDescription,
+    ogImage: pageConfig.ogImage,
+    ogImageDimensions: pageConfig.ogImageDimensions,
+    twitterCard: pageConfig.twitterCard,
+    metaKeywords: pageConfig.metaKeywords,
+  }, req);
+
+
+  seoData.jsonLdSchema = generateJsonLdScript([businessSchema, breadcrumbSchema]);
+  seoData.breadcrumbs = breadcrumbsData;
+  seoData.layout = "main";
+
+
   if (req.query.message === 'error') {
     switch (req.query.reason) {
       case 'missing_fields':
@@ -1131,16 +1131,16 @@ app.get("/contact", (req, res) => {
         break;
     }
   }
-  // Pass submitted data back to refill form (if available from POST error)
+
   seoData.formData = req.query.formData ? JSON.parse(decodeURIComponent(req.query.formData)) : {};
 
 
   res.render("contact", seoData);
 });
 
-// POST route for handling contact form submission
+
 app.post("/contact", async (req, res) => {
-  // Check if this is an AJAX request (expecting JSON)
+
   const wantsJson = req.headers.accept && req.headers.accept.includes('application/json');
 
   logger.info(`POST /contact - Headers: ${JSON.stringify(req.headers)}`);
@@ -1148,7 +1148,7 @@ app.post("/contact", async (req, res) => {
   logger.info(`POST /contact - Body content: ${JSON.stringify(req.body || {})}`);
   logger.info(`POST /contact - Wants JSON response: ${wantsJson}`);
 
-  // If body is empty, return more detailed error
+
   if (!req.body || Object.keys(req.body).length === 0) {
     logger.error("POST /contact - Empty request body. Form data not parsed correctly.");
 
@@ -1162,7 +1162,7 @@ app.post("/contact", async (req, res) => {
     }
   }
 
-  // Prepare common data for rendering the contact page in case of errors
+
   const pageConfig = pageDataConfig.contact;
   const breadcrumbsData = [{ label: "Home", url: "/" }, { label: "Contact" }];
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
@@ -1170,12 +1170,12 @@ app.post("/contact", async (req, res) => {
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema]);
   seoData.breadcrumbs = breadcrumbsData;
   seoData.layout = "main";
-  seoData.formData = req.body; // Pre-populate form data
+  seoData.formData = req.body;
 
   try {
     const { name, email, phone, message } = req.body;
 
-    // Basic validation
+
     if (!name || !email || !message) {
       logger.warn(`POST /contact - Missing required fields: ${!name ? 'name ' : ''}${!email ? 'email ' : ''}${!message ? 'message' : ''}`);
 
@@ -1185,35 +1185,35 @@ app.post("/contact", async (req, res) => {
           message: "Vul alstublieft alle verplichte velden in (naam, e-mail en bericht)."
         });
       } else {
-        // Re-render form with validation error
+
         seoData.errorMessage = "Vul alstublieft alle verplichte velden in (naam, e-mail en bericht).";
-        return res.status(400).render("contact", seoData); // Send 400 status
+        return res.status(400).render("contact", seoData);
       }
     }
 
-    // Log successful submission details (but mask email for privacy)
+
     const maskedEmail = email.replace(/(.{2})(.*)(@.*)/, "$1***$3");
     logger.info(`POST /contact - Valid submission from: ${name}, ${maskedEmail}, phone: ${phone || 'Not provided'}`);
 
-    // Format the message by replacing newlines with <br> tags for HTML email
+
     const formattedMessage = message.replace(/\n/g, '<br>');
 
-    // Email template is now loaded and compiled at startup (compiledContactTemplate)
 
-    // Removed template compilation - using pre-compiled template
-    // const compiledTemplate = Handlebars.compile(emailTemplate); // Removed
 
-    // Render the template with data
-    // Sanitize user input before rendering in template
-    const htmlContent = compiledContactTemplate({ // Use pre-compiled template
+
+
+
+
+
+    const htmlContent = compiledContactTemplate({
       name: escapeHTML(name),
-      email: email, // Email is used in replyTo, assumed valid format
+      email: email,
       phone: escapeHTML(phone || 'Niet opgegeven'),
       message: escapeHTML(formattedMessage),
       logoUrl: `${process.env.BASE_URL || 'https://klusbedrijfhenkoost.nl'}/images/logo.png`
     });
 
-    // Prepare email options
+
     const emailOptions = {
       to: [
         { email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }
@@ -1230,19 +1230,19 @@ app.post("/contact", async (req, res) => {
       }
     };
 
-    // Send the email
+
     try {
       await sendTransactionalEmail(emailOptions);
       logger.info(`POST /contact - Email sent successfully to ${process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl'}`);
 
       if (wantsJson) {
-        // Return JSON response for AJAX requests
+
         return res.json({
           success: true,
           message: "Bericht succesvol verzonden! We nemen spoedig contact met u op."
         });
       } else {
-        // Redirect for traditional form submits
+
         return res.redirect("/thank-you");
       }
     } catch (emailError) {
@@ -1254,11 +1254,11 @@ app.post("/contact", async (req, res) => {
           message: "Er was een probleem bij het verzenden van uw bericht. Probeer het later opnieuw of neem direct contact op via telefoon."
         });
       } else {
-        // Re-render form with error and submitted data
-        // Set the correct error message for email failure
+
+
         seoData.errorMessage = "Er was een probleem bij het verzenden van uw bericht. Probeer het later opnieuw of neem direct contact op via telefoon.";
-        seoData.formData = req.body; // Pass submitted data back
-        return res.status(500).render("contact", seoData); // Send 500 status
+        seoData.formData = req.body;
+        return res.status(500).render("contact", seoData);
       }
     }
   } catch (error) {
@@ -1270,14 +1270,14 @@ app.post("/contact", async (req, res) => {
         message: "Er is iets misgegaan bij het verwerken van uw bericht. Probeer het later opnieuw."
       });
     } else {
-      // Re-render form with general processing error
+
       seoData.errorMessage = "Er is iets misgegaan bij het verwerken van uw bericht. Probeer het later opnieuw.";
-      return res.status(500).render("contact", seoData); // Send 500 status
-    } // Correct closing brace for the 'else' block in catch(error)
-  } // Correct closing brace for the main try...catch block
+      return res.status(500).render("contact", seoData);
+    }
+  }
 });
 
-// Multer configuration for file uploads
+
 const uploadDir = path.join(__dirname, 'uploads');
 if (!fs.existsSync(uploadDir)) {
   fs.mkdirSync(uploadDir);
@@ -1304,11 +1304,11 @@ const upload = multer({
   storage: storage,
   fileFilter: fileFilter,
   limits: {
-    fileSize: 5 * 1024 * 1024, // 5MB
+    fileSize: 5 * 1024 * 1024,
   },
 });
 
-// POST route for handling booking form submission
+
 app.post("/boeken", upload.array("photos", 3), async (req, res) => {
   const wantsJson =
     req.headers.accept && req.headers.accept.includes("application/json");
@@ -1329,7 +1329,7 @@ app.post("/boeken", upload.array("photos", 3), async (req, res) => {
       comments,
     } = req.body;
 
-    // --- Server-side Validation ---
+
     const errors = {};
     if (!name) errors.name = "Naam is verplicht.";
     if (!email) errors.email = "E-mailadres is verplicht.";
@@ -1350,12 +1350,12 @@ app.post("/boeken", upload.array("photos", 3), async (req, res) => {
       return res.status(400).json({ success: false, errors });
     }
 
-    // Sanitize all text inputs
+
     const sanitizedData = {
       serviceCategory: escapeHTML(serviceCategory),
       serviceType: escapeHTML(serviceType),
       name: escapeHTML(name),
-      email: email, // Email is validated, not escaped
+      email: email,
       phone: escapeHTML(phone),
       address: escapeHTML(address),
       postalCode: escapeHTML(postalCode),
@@ -1369,7 +1369,7 @@ app.post("/boeken", upload.array("photos", 3), async (req, res) => {
     logger.info(`POST /boeken - Valid submission from: ${sanitizedData.name} (${sanitizedData.email}). Files uploaded: ${files.length}`);
 
     try {
-      // 1. Send confirmation email to customer
+
       const customerHtmlContent = compiledBookingCustomerTemplate({
         customerName: sanitizedData.name,
         service: `${sanitizedData.serviceCategory} - ${sanitizedData.serviceType}`,
@@ -1387,7 +1387,7 @@ app.post("/boeken", upload.array("photos", 3), async (req, res) => {
         replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
       });
 
-      // 2. Send notification email to admin
+
       const adminHtmlContent = compiledBookingAdminTemplate({
         customerName: sanitizedData.name,
         email: sanitizedData.email,
@@ -1423,7 +1423,7 @@ app.post("/boeken", upload.array("photos", 3), async (req, res) => {
         message: "Uw aanvraag is ontvangen, maar er is een fout opgetreden bij het verzenden van de bevestigingsmails. We nemen handmatig contact met u op."
       });
     } finally {
-      // 3. Clean up uploaded files
+
       for (const file of files) {
         try {
           await fs.promises.unlink(file.path);
@@ -1446,35 +1446,35 @@ app.post("/boeken", upload.array("photos", 3), async (req, res) => {
   }
 });
 
-// GET route for the thank-you page
+
 app.get("/thank-you", (req, res) => {
   logger.info(`GET /thank-you - Rendering thank you page`);
   res.render("thank-you", {
     layout: "main",
     pageTitle: "Bericht Ontvangen - Klusbedrijf Henk Oost",
     metaDescription: "Bedankt voor uw bericht aan Klusbedrijf Henk Oost. We nemen zo spoedig mogelijk contact met u op.",
-    metaKeywords: "bedankt, bericht ontvangen, contact, bevestiging, Henk Oost", // Added keywords
-    // You can add specific OG/Twitter data if desired
+    metaKeywords: "bedankt, bericht ontvangen, contact, bevestiging, Henk Oost",
+
   });
 });
 
-// GET route for the quote request page
+
 app.get("/offerte-aanvragen", (req, res) => {
   logger.info(`GET /offerte-aanvragen - Rendering quote request page`);
 
   const pageConfig = pageDataConfig.offerteAanvragen;
   const pagePath = pageConfig.canonicalPath;
 
-  // Define breadcrumbs for template rendering
+
   const breadcrumbsData = [
     { label: "Home", url: "/" },
-    { label: "Offerte Aanvragen" }, // Current page
+    { label: "Offerte Aanvragen" },
   ];
 
-  // Generate schemas (only breadcrumbs needed for this page)
+
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
 
-  // Generate base SEO data using config
+
   const seoData = generateBaseSeoData({
     pageTitle: pageConfig.pageTitle,
     metaDescription: pageConfig.metaDescription,
@@ -1487,10 +1487,10 @@ app.get("/offerte-aanvragen", (req, res) => {
     metaKeywords: pageConfig.metaKeywords,
   }, req);
 
-  // Add JSON-LD script and breadcrumbs data to SEO data
+
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema]);
-  seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
-  seoData.layout = "main"; // Ensure layout is still passed
+  seoData.breadcrumbs = breadcrumbsData;
+  seoData.layout = "main";
 
   res.render("offerte-aanvragen", seoData);
 });
@@ -1499,37 +1499,37 @@ app.get("/werkgebied", (req, res) => {
   const pageConfig = pageDataConfig.werkgebied;
   const pagePath = pageConfig.canonicalPath;
 
-  // Define breadcrumbs for template rendering
+
   const breadcrumbsData = [
     { label: "Home", url: "/" },
-    { label: "Werkgebied" }, // Current page
+    { label: "Werkgebied" },
   ];
 
-  // Generate schemas (only breadcrumbs needed)
+
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  // Generate base SEO data using config
+
   const seoData = generateBaseSeoData({
     pageTitle: pageConfig.pageTitle,
     metaDescription: pageConfig.metaDescription,
     canonicalPath: pagePath,
-    ogTitle: pageConfig.ogTitle, // Use defaults if not specified in config
+    ogTitle: pageConfig.ogTitle,
     ogDescription: pageConfig.ogDescription,
     ogImage: pageConfig.ogImage,
     ogImageDimensions: pageConfig.ogImageDimensions,
     metaKeywords: pageConfig.metaKeywords,
   }, req);
 
-  // Add JSON-LD script and breadcrumbs data to SEO data
+
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema]);
-  seoData.breadcrumbs = breadcrumbsData; // Pass data for Handlebars rendering
-  // Pass title and description separately if the template expects them directly
-  // seoData.title = pageConfig.pageTitle;
-  // seoData.description = pageConfig.metaDescription;
+  seoData.breadcrumbs = breadcrumbsData;
+
+
+
 
   res.render("werkgebied", seoData);
 });
 
-// Legal Pages Routes
+
 app.get("/privacybeleid", (req, res) => {
   const pageConfig = pageDataConfig.privacybeleid;
   const seoData = generateBaseSeoData({
@@ -1560,11 +1560,11 @@ app.get("/cookie-beleid", (req, res) => {
   res.render("cookie-beleid", seoData);
 });
 
-// Generic Error Handler (Must be the LAST middleware)
+
 app.use((err, req, res, next) => {
   logger.error(`Unhandled error: ${err.message}`, { stack: err.stack });
 
-  // Avoid sending stack trace in production
+
   if (isProduction) {
     res.status(500).send("Something went wrong!");
   } else {

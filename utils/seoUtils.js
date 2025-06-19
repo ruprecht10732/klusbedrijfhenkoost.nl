@@ -33,7 +33,7 @@ function generateBaseSeoData(pageData) {
   const title = pageData?.pageTitle || defaultTitle;
   const metaDescription = pageData?.metaDescription || defaultDescription;
 
-  // Safely access the image url, falling back to a default
+
   const ogImage = pageData?.ogImage || defaultOgImage;
 
   return {
@@ -59,7 +59,7 @@ function generateBreadcrumbSchema(breadcrumbs) {
       "@type": "ListItem",
       position: index + 1,
       name: crumb.label,
-      // Only add 'item' if a URL is provided
+
       ...(crumb.url && { item: `${BASE_URL}${crumb.url}` }),
     })),
   };
@@ -142,7 +142,7 @@ function generateBusinessSchema(data) {
   }
   return {
     "@type": "HomeAndConstructionBusiness",
-    "@id": `${BASE_URL}/#organization`, // Unique ID for the main business entity
+    "@id": `${BASE_URL}/#organization`,
     name: DEFAULT_BUSINESS_NAME,
     url: `${BASE_URL}/`,
     logo: DEFAULT_LOGO,
@@ -152,7 +152,7 @@ function generateBusinessSchema(data) {
     contactPoint: {
       "@type": "ContactPoint",
       telephone: DEFAULT_TELEPHONE,
-      contactType: "Customer Service", // General contact type
+      contactType: "Customer Service",
     },
     areaServed: {
       "@type": "Place",
@@ -176,18 +176,18 @@ function generateBusinessSchema(data) {
 function generateOrganizationSchema(description, pagePath) {
   return {
     "@type": "HomeAndConstructionBusiness",
-    "@id": `${BASE_URL}${pagePath}#organization`, // Unique ID for this page's org representation
+    "@id": `${BASE_URL}${pagePath}#organization`,
     name: DEFAULT_BUSINESS_NAME,
-    url: `${BASE_URL}/`, // Main URL of the business
+    url: `${BASE_URL}/`,
     logo: DEFAULT_LOGO,
-    description: description, // Page-specific description
+    description: description,
     address: DEFAULT_ADDRESS,
     telephone: DEFAULT_TELEPHONE,
     areaServed: {
       "@type": "Place",
       name: DEFAULT_AREA_SERVED_NAME,
     },
-    // Optionally, add openingHoursSpecification if relevant here too
+
   };
 }
 
@@ -204,11 +204,11 @@ function generateJsonLdScript(schemas) {
 
   const combinedSchema = {
     "@context": "https://schema.org",
-    // If only one schema, output directly, otherwise use @graph
+
     ...(schemas.length === 1 ? schemas[0] : { "@graph": schemas }),
   };
 
-  // Use JSON.stringify with indentation for readability
+
   return `<script type="application/ld+json">${JSON.stringify(
     combinedSchema,
     null,
@@ -276,5 +276,5 @@ module.exports = {
   generateJsonLdScript,
   generateArticleSchema,
   generateHowToSchema,
-  BASE_URL, // Export BASE_URL if needed elsewhere
+  BASE_URL,
 };

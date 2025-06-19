@@ -1,10 +1,10 @@
 const Brevo = require('@getbrevo/brevo');
 const fs = require('fs').promises;
 
-// Configure API key authorization: api-key
+
 const apiInstance = new Brevo.TransactionalEmailsApi();
 
-// Configure API key authorization directly on the instance
+
 const apiKey = apiInstance.authentications['apiKey'];
 apiKey.apiKey = process.env.BREVO_API_KEY;
 

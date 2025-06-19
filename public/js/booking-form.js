@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const bookingModal = document.getElementById('bookingModal');
     if (!bookingModal) return;
 
-    // --- Modal Opening/Closing Logic ---
+
     const openBookingModalBtns = document.querySelectorAll('#open-booking-modal, #open-booking-modal-sidebar, #open-booking-modal-process, #floatingBookingBtn button');
     const closeBookingModalBtn = document.getElementById('closeBookingModalBtn');
 
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function () {
         bookingModal.classList.add('flex');
         document.body.style.overflow = 'hidden';
 
-        // GA4 Event
+
         if (typeof gtag_event === 'function') {
             gtag_event('begin_booking');
         }
@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    // --- Multi-Step Form Logic ---
+
     const bookingForm = document.getElementById('booking-form');
     if (!bookingForm) return;
 
@@ -68,10 +68,10 @@ document.addEventListener('DOMContentLoaded', function () {
         submitBtn.innerHTML = 'Aanvraag Versturen';
     };
 
-    // Initialize Flatpickr
+
     const datePicker = document.getElementById("date-picker");
     if (datePicker) {
-        datePicker.value = ''; // Clear potentially invalid pre-filled value before init
+        datePicker.value = '';
         flatpickr(datePicker, {
             locale: "nl",
             minDate: "today",
@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     isValid = false;
                     showFieldError(field, validation.message);
                     trackValidationError(field, validation.errorType);
-                    break; // Stop after first error for this field
+                    break;
                 }
             }
         });
@@ -158,7 +158,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     nextBtn.addEventListener('click', () => {
         if (validateStep(currentStep)) {
-            // GA4 Event
+
             if (typeof gtag_event === 'function') {
                 gtag_event('booking_progress', {
                     step: currentStep
@@ -197,8 +197,8 @@ document.addEventListener('DOMContentLoaded', function () {
         }
         formData.delete('streetName');
         formData.delete('houseNumber');
-        // The backend expects 'service-category' and 'service-type', let's add them
-        formData.append('service-category', 'Specifieke Klus'); // Or derive from page if needed
+
+        formData.append('service-category', 'Specifieke Klus');
         formData.append('service-type', document.getElementById('serviceName').value);
 
 
@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded', function () {
             if (response.ok) {
                 messagesDiv.innerHTML = `<div class="alert alert-success">${result.message}</div>`;
 
-                // GA4 Event
+
                 if (typeof gtag_event === 'function') {
                     gtag_event('generate_lead');
                 }
@@ -239,14 +239,14 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    // Photo Preview Logic
+
     const photoInput = document.getElementById('photos');
     const photoPreview = document.getElementById('photo-preview');
     photoInput.addEventListener('change', () => {
         photoPreview.innerHTML = '';
         if (photoInput.files.length > 5) {
             alert('U kunt maximaal 5 foto\'s uploaden.');
-            photoInput.value = ''; // Clear files
+            photoInput.value = '';
             return;
         }
         Array.from(photoInput.files).forEach(file => {
@@ -261,6 +261,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
-    // Initial setup
+
     showStep(1);
 });

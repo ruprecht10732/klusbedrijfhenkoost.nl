@@ -18,7 +18,7 @@ async function generateWebPFiles() {
 
     console.log('🔄 Starting WebP generation for new system...');
 
-    // Read existing manifest
+
     let manifest = {};
     if (fs.existsSync(manifestPath)) {
         manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
@@ -38,18 +38,18 @@ async function generateWebPFiles() {
         const outputPath = path.join(imagesDir, webpFileName);
 
         try {
-            // Generate WebP
+
             await sharp(inputPath)
                 .webp({ quality: 75, effort: 6 })
                 .toFile(outputPath);
 
             webpCount++;
 
-            // Add to manifest with consistent naming
+
             const webpUrl = `/images/${webpFileName}`;
             manifest[`images/${webpFileName}`] = webpUrl;
             manifest[webpUrl] = webpUrl;
-            manifest[webpUrl.substring(1)] = webpUrl; // without leading slash
+            manifest[webpUrl.substring(1)] = webpUrl;
 
             console.log(`✅ Generated: ${webpFileName}`);
 
@@ -58,7 +58,7 @@ async function generateWebPFiles() {
         }
     }
 
-    // Update manifest
+
     fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
 
     console.log(`🎉 Generated ${webpCount} WebP files for new system`);
@@ -67,7 +67,7 @@ async function generateWebPFiles() {
 
 module.exports = { generateWebPFiles };
 
-// Run if called directly
+
 if (require.main === module) {
     generateWebPFiles().catch(console.error);
 }

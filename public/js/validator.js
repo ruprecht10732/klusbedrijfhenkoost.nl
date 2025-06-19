@@ -38,7 +38,7 @@ class FormValidator {
             return;
         }
 
-        // Initialize fields and event listeners
+
         this.initializeFields();
         this.initializeEventListeners();
     }
@@ -65,7 +65,7 @@ class FormValidator {
                 valid: false
             };
 
-            // Add input event listener for real-time validation
+
             element.addEventListener('input', () => {
                 if (!this.formStarted) {
                     this.formStarted = true;
@@ -78,7 +78,7 @@ class FormValidator {
                 this.validateField(fieldId);
             });
 
-            // Also validate on blur for a better UX
+
             element.addEventListener('blur', () => {
                 this.validateField(fieldId);
             });
@@ -89,7 +89,7 @@ class FormValidator {
      * Initialize form event listeners
      */
     initializeEventListeners() {
-        // Form submission
+
         if (this.form) {
             this.form.addEventListener('submit', (e) => {
                 e.preventDefault();
@@ -97,7 +97,7 @@ class FormValidator {
             });
         }
 
-        // Reset button
+
         if (this.resetButton) {
             this.resetButton.addEventListener('click', () => {
                 this.resetForm();
@@ -121,22 +121,22 @@ class FormValidator {
         let isValid = true;
         let errorMessage = '';
 
-        // Required validation
+
         if (field.required && value === '') {
             isValid = false;
             errorMessage = 'Dit veld is verplicht';
         }
-        // Custom validator if provided and passed the required check
+
         else if (field.validator && isValid) {
             const validationResult = field.validator(value);
             isValid = validationResult.valid;
             errorMessage = validationResult.message || '';
         }
 
-        // Update UI based on validation result
+
         this.updateFieldUI(field, isValid, errorMessage);
 
-        // Update field state
+
         field.valid = isValid;
 
         return isValid;
@@ -149,12 +149,12 @@ class FormValidator {
      * @param {string} errorMessage - The error message to display
      */
     updateFieldUI(field, isValid, errorMessage) {
-        // Update error message
+
         if (field.errorElement) {
             field.errorElement.textContent = errorMessage;
         }
 
-        // Update success icon
+
         if (field.successIcon) {
             if (isValid && field.element.value.trim() !== '') {
                 field.successIcon.innerHTML = this.getSuccessIcon();
@@ -165,7 +165,7 @@ class FormValidator {
             }
         }
 
-        // Apply validation classes to the input
+
         if (isValid) {
             field.element.classList.remove('input-error');
             if (field.element.value.trim() !== '') {
@@ -198,24 +198,24 @@ class FormValidator {
      * Handle form submission
      */
     handleSubmit() {
-        // Clear previous status alerts
+
         if (this.statusAlert) {
             this.statusAlert.innerHTML = '';
         }
 
-        // Validate all fields
+
         const isValid = this.validateAllFields();
 
         if (!isValid) {
-            // Show general error alert
+
             this.showAlert('error', 'Controleer de invoervelden en probeer het opnieuw.');
             return;
         }
 
-        // Show loading state
+
         this.showLoadingState(true);
 
-        // Submit form
+
         this.submitForm();
     }
 
@@ -234,12 +234,12 @@ class FormValidator {
             body: new URLSearchParams(formData).toString()
         })
             .then(response => {
-                // Check if the response is JSON before trying to parse it
+
                 const contentType = response.headers.get('content-type');
                 if (contentType && contentType.includes('application/json')) {
                     return response.json();
                 } else {
-                    // For non-JSON responses (like HTML), create a simple result object
+
                     return {
                         success: response.ok,
                         message: response.ok ? 'Bericht succesvol verzonden!' : 'Er is een fout opgetreden.'
@@ -282,7 +282,7 @@ class FormValidator {
                 submitButton.innerHTML = '<span class="loading loading-spinner loading-sm mr-2"></span> Verzenden...';
             } else {
                 submitButton.disabled = false;
-                // Restore original content (depends on your button structure)
+
                 submitButton.innerHTML = 'Verstuur Bericht';
             }
         }
@@ -305,7 +305,7 @@ class FormValidator {
         if (this.form) {
             this.form.reset();
 
-            // Clear all validation states
+
             for (const fieldId in this.fields) {
                 const field = this.fields[fieldId];
                 if (field.errorElement) {
@@ -317,13 +317,13 @@ class FormValidator {
                 field.element.classList.remove('input-error', 'border-success');
             }
 
-            // Hide success card if visible
+
             if (this.successCard) {
                 this.successCard.classList.add('hidden');
                 this.form.style.display = 'block';
             }
 
-            // Clear status alert
+
             if (this.statusAlert) {
                 this.statusAlert.innerHTML = '';
             }
@@ -394,7 +394,7 @@ class FormValidator {
      * @returns {Object} - Validation result object with valid and message properties
      */
     static validatePhone(phone) {
-        // Allow empty for optional phone fields
+
         if (!phone) {
             return {
                 valid: true,
@@ -402,7 +402,7 @@ class FormValidator {
             };
         }
 
-        // Basic Dutch phone number validation (very simplified)
+
         const regex = /^((\+|00(\s|\s?\-\s?)?)31(\s|\s?\-\s?)?(\(0\)[\-\s]?)?|0)[1-9]((\s|\s?\-\s?)?[0-9]){8}$/; return {
             valid: regex.test(phone),
             message: regex.test(phone) ? '' : 'Voer een geldig telefoonnummer in'
@@ -410,7 +410,7 @@ class FormValidator {
     }
 }
 
-// Export for module use
+
 if (typeof module !== 'undefined' && module.exports) {
     module.exports = FormValidator;
 }

@@ -3,13 +3,13 @@
      * This file initializes the form validation for all contact forms.
      */
 document.addEventListener('DOMContentLoaded', function () {
-    // Initialize the homepage contact form
+
     initHomepageContactForm();
 
-    // Initialize the main contact page form
+
     initMainContactPageForm();
 
-    // Initialize service-specific contact forms
+
     initServiceContactForms();
 });
 
@@ -120,7 +120,7 @@ function initServiceContactForms() {
             const formId = `contact-form-${slug}`;
             const formElement = document.getElementById(formId);
             if (!formElement) {
-                return; // Skip if form not found on the current page
+                return;
             }
 
             new FormValidator({

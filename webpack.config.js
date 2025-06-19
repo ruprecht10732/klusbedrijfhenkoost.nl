@@ -8,16 +8,16 @@ const CopyPlugin = require('copy-webpack-plugin');
 const isProduction = process.env.NODE_ENV === 'production';
 
 module.exports = {
-  mode: isProduction ? 'production' : 'development',  // Entry point for CSS processing
+  mode: isProduction ? 'production' : 'development',
   entry: {
-    main: './src/input.css', // Existing CSS entry point
-    app: './src/app.js',   // New single JS entry point
-    // Add new image entry point for testing
+    main: './src/input.css',
+    app: './src/app.js',
+
     images: './src/js/image-loader.js',
   }, output: {
     path: path.resolve(__dirname, 'dist'),
     filename: isProduction ? 'js/[name].[contenthash].js' : 'js/[name].js',
-    // Keep consistent hashing for all assets in production
+
     assetModuleFilename: isProduction ? 'images/[name].[contenthash][ext]' : 'images/[name][ext]',
     clean: true,
   }, module: {
@@ -52,24 +52,24 @@ module.exports = {
     }), new WebpackManifestPlugin({
       fileName: 'manifest.json',
       publicPath: '/',
-      // Enhanced manifest generation for better debugging
+
       generate: (seed, files) => {
         const manifest = files.reduce((manifest, file) => {
-          // Create multiple key formats for compatibility
+
           manifest[file.name] = file.path;
 
-          // Add original path format for easier lookup
+
           if (file.name.startsWith('images/')) {
             const originalPath = file.name.replace('images/', '/images/');
             manifest[originalPath] = file.path;
-            // Also add without leading slash
+
             manifest[originalPath.substring(1)] = file.path;
           }
 
           return manifest;
         }, seed);
 
-        // Log manifest keys for debugging (only in development)
+
         if (!isProduction) {
           console.log('🔍 Manifest keys generated:', Object.keys(manifest).filter(k => k.includes('images')));
         }
@@ -78,7 +78,7 @@ module.exports = {
       },
     }), new CopyPlugin({
       patterns: [
-        // Static files
+
         { from: 'public/robots.txt', to: 'robots.txt' },
         { from: 'public/sitemap.xml', to: 'sitemap.xml' },
         { from: 'public/images/browserconfig.xml', to: 'browserconfig.xml' },

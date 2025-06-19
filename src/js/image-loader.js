@@ -4,8 +4,8 @@
  * Modified to be compatible with WebP generation.
  */
 
-// Import images individually to trigger proper asset processing
-// This approach should work better with ImageMinimizerPlugin generators
+
+
 
 function importAll(r) {
     const images = {};
@@ -15,10 +15,10 @@ function importAll(r) {
     return images;
 }
 
-// Use require.context to dynamically import all images.
+
 const images = importAll(
     require.context('../../public/images', true, /\.(png|jpe?g|svg|gif|webp)$/)
 );
 
-// Export the images object so webpack can track dependencies properly
+
 module.exports = images;

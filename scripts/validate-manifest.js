@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-// Validate that all referenced images in templates exist in manifest
+
 function validateManifest() {
     try {
         const manifestPath = path.join(__dirname, '..', 'dist', 'manifest.json');
@@ -18,7 +18,7 @@ function validateManifest() {
         console.log(`   🖼️  Image assets: ${imageKeys.length}`);
         console.log(`   📱 WebP variants: ${imageKeys.filter(k => k.endsWith('.webp')).length}`);
 
-        // Sample some keys to verify format
+
         console.log('🔍 Sample image keys:');
         imageKeys.slice(0, 5).forEach(key => {
             console.log(`   ${key} -> ${manifest[key]}`);

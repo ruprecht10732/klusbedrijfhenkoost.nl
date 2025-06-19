@@ -1,4 +1,4 @@
-// Helper function to send events to Google Tag Manager
+
 function gtag_event(eventName, eventParams) {
     if (typeof gtag === 'function') {
         gtag('event', eventName, eventParams);
@@ -8,7 +8,7 @@ function gtag_event(eventName, eventParams) {
 }
 
 document.addEventListener('DOMContentLoaded', function () {
-    // Track contact clicks
+
     document.body.addEventListener('click', function (e) {
         if (e.target.matches('[data-ga-event="contact_click"]')) {
             const contactMethod = e.target.dataset.gaLabel;
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    // Track CTA clicks
+
     document.body.addEventListener('click', function (e) {
         if (e.target.matches('[data-ga-event="cta_click"]')) {
             const ctaType = e.target.dataset.gaLabel;
@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    // Track clicks on "View Service Details"
+
     document.body.addEventListener('click', function (e) {
         const serviceLink = e.target.closest('[data-ga-event="view_service_details"]');
         if (serviceLink) {

@@ -1,4 +1,4 @@
-// config/pageData.js
+
 const { processStepsKleineKlussen, businessData } = require('./page-data/shared');
 const legalData = require('./page-data/legal');
 const mainData = require('./page-data/main');
