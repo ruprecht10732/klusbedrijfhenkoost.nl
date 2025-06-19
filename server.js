@@ -11,7 +11,7 @@ const { sendTransactionalEmail } = require("./services/emailService");
 const multer = require("multer");
 const cors = require('cors');
 
-const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generateBreadcrumbSchema, generateServiceSchema, generateOrganizationSchema, generateJsonLdScript, generateArticleSchema } = require('./utils/seoUtils');
+const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generateBreadcrumbSchema, generateServiceSchema, generateOrganizationSchema, generateJsonLdScript, generateArticleSchema, generateHowToSchema } = require('./utils/seoUtils');
 const pageDataConfig = require('./config/pageData');
 const faqData = require('./config/faqData');
 const { escapeHTML } = require('./utils/sanitizeUtils');
@@ -856,9 +856,10 @@ app.get('/klus/:slug', (req, res, next) => {
   });
 
   const articleSchema = pageData.mainContent ? generateArticleSchema(pageData) : null;
+  const howToSchema = pageData.howTo ? generateHowToSchema(pageData) : null;
 
   // 4. Combine all schemas into a graph
-  const allSchemas = [breadcrumbSchema, serviceSchema, faqSchema, articleSchema].filter(Boolean);
+  const allSchemas = [breadcrumbSchema, serviceSchema, faqSchema, articleSchema, howToSchema].filter(Boolean);
   seoData.jsonLdSchema = generateJsonLdScript(allSchemas);
 
   // 5. Prepare the final data object for the view

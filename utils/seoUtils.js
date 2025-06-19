@@ -248,6 +248,24 @@ function generateArticleSchema(pageData) {
   };
 }
 
+function generateHowToSchema(pageData) {
+  if (!pageData || !pageData.howTo) {
+    return null;
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name: pageData.howTo.name,
+    step: pageData.howTo.steps.map(step => ({
+      "@type": step['@type'],
+      name: step.name,
+      text: step.text,
+      url: step.url
+    }))
+  };
+}
+
 module.exports = {
   generateBaseSeoData,
   generateBreadcrumbSchema,
@@ -257,5 +275,6 @@ module.exports = {
   generateOrganizationSchema,
   generateJsonLdScript,
   generateArticleSchema,
+  generateHowToSchema,
   BASE_URL, // Export BASE_URL if needed elsewhere
 };
