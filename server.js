@@ -183,7 +183,7 @@ const handlebars = exphbs.create({
 
       if (!originalImagePath || typeof originalImagePath !== 'string') {
         console.warn('[picture helper] Invalid originalImagePath provided:', originalImagePath);
-        return '<!-- Invalid image path -->';
+        return '';
       }
 
       const safeAltText = escapeHTML(altText || 'Image');
@@ -205,7 +205,7 @@ const handlebars = exphbs.create({
       const manifest = app.locals.manifest;
       if (!manifest) {
         console.error('[picture helper] Manifest not loaded in production mode');
-        return '<!-- Manifest not available -->';
+        return '';
       }
 
 
