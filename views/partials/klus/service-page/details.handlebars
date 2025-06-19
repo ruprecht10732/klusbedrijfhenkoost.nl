@@ -1,0 +1,116 @@
+{{! Details Section }}
+<section id="details" class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6">
+        <div class="grid lg:grid-cols-5 gap-12 lg:gap-16">
+            <!-- Main Content -->
+            <div class="lg:col-span-3">
+                <div class="mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Details van de dienst</h2>
+                    <p class="text-lg text-gray-700 mb-6">
+                        Ontdek wat er allemaal inbegrepen is bij deze professionele service van
+                        {{pageData.serviceName}}.
+                    </p>
+                </div> <!-- Included Services -->
+                <div class="mb-12">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <svg class="w-8 h-8 text-green-600 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Inbegrepen in de prijs
+                    </h3>
+                    <div class="bg-white rounded-2xl shadow-sm border border-green-100 p-8">
+                        <ul class="space-y-4">
+                            {{#each pageData.details.included}}
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="currentColor"
+                                    viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 11.59l-2.29-2.3a1 1 0 011.41-1.42L9 11.17l3.88-3.88a1 1 0 111.42 1.42L10 13a1 1 0 01-1 .41z" />
+                                </svg>
+                                <span class="text-gray-800 text-lg font-medium">{{this}}</span>
+                            </li>
+                            {{/each}}
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Not Included -->
+                <div class="mb-12 p-6 bg-red-50 border-l-4 border-red-500 rounded-r-lg">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 flex items-center">
+                        <svg class="w-8 h-8 text-red-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                        Niet inbegrepen
+                    </h3>
+                    <ul class="space-y-3">
+                        {{#each pageData.details.not_included}}
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                            <span class="text-gray-800 text-lg font-medium">{{this}}</span>
+                        </li>
+                        {{/each}}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Sidebar with additional info -->
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-8 sticky top-8">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Service Overzicht</h3>
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Prijs vanaf:</span>
+                            <div class="text-right">
+                                <span class="text-2xl font-bold text-orange-600">€{{pageData.price}}</span>
+                                <p class="text-sm text-gray-500">{{pageData.priceCard.description}}</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Inclusief BTW:</span>
+                            <span class="text-green-700 font-semibold flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Ja
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Garantie:</span>
+                            <span class="text-green-700 font-semibold flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                </svg>
+                                Inbegrepen
+                            </span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Geschatte Doorlooptijd:</span>
+                            <span class="font-semibold text-gray-800">{{pageData.estimatedDuration}}</span>
+                        </div>
+                        <div class="flex justify-between items-center py-3">
+                            <span class="text-gray-600">Werkgebied:</span>
+                            <span class="text-blue-700 font-semibold flex items-center">
+                                <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd"
+                                        d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                                Den Helder e.o.
+                            </span>
+                        </div>
+                    </div>
+                    <button id="open-booking-modal-sidebar"
+                        class="w-full mt-8 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold py-4 px-6 rounded-xl hover:from-orange-600 hover:to-orange-700 transition-all duration-300 transform hover:scale-105 shadow-lg"
+                        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
+                        Boek Nu
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

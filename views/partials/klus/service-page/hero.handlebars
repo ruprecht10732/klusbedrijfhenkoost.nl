@@ -1,0 +1,132 @@
+{{! Hero Section }}
+<section
+    class="hero-service-detail relative min-h-screen flex items-center text-white overflow-hidden pt-24 pb-12 sm:pt-32 sm:pb-20">
+    <!-- Background Video/Image with Enhanced Overlay -->
+    <div class="absolute inset-0 z-0">
+        <div class="w-full h-full bg-gradient-to-br from-orange-900 via-orange-800 to-red-900"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-orange-900/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+    </div>
+
+    <!-- Floating Elements -->
+    <div
+        class="absolute top-20 right-10 w-32 h-32 bg-orange-500/10 rounded-full blur-3xl animate-pulse hidden lg:block">
+    </div>
+    <div class="absolute bottom-20 left-10 w-24 h-24 bg-white/5 rounded-full blur-2xl animate-pulse hidden lg:block">
+    </div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Breadcrumb -->
+        <nav class="mb-8 opacity-90 hidden sm:block">
+            <div class="flex items-center space-x-2 text-sm">
+                <a href="https://www.klusbedrijfhenkoost.nl/"
+                    class="text-white/70 hover:text-orange-400 transition-colors">Home</a>
+                <span class="text-white/50">/</span>
+                <a href="https://www.klusbedrijfhenkoost.nl/diensten"
+                    class="text-white/70 hover:text-orange-400 transition-colors">Diensten</a>
+                <span class="text-white/50">/</span>
+                <span class="text-orange-400 font-medium">{{pageData.serviceName}}</span>
+            </div>
+        </nav>
+
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+            <!-- Main Content -->
+            <div class="lg:col-span-8 space-y-8"> <!-- Service Badge -->
+                <div
+                    class="inline-flex items-center space-x-2 bg-orange-500/20 backdrop-blur-sm border border-orange-400/30 rounded-full px-6 py-3">
+                    <svg class="w-5 h-5 text-orange-400" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span class="text-orange-200 font-medium text-sm uppercase tracking-wider">Professionele
+                        Service</span>
+                </div>
+
+                <!-- Main Heading -->
+                <div class="space-y-4">
+                    <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black leading-tight">
+                        <span class="block text-white">{{pageData.serviceName}}</span>
+                        <span
+                            class="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">
+                            {{pageData.hero.subtitle}}
+                        </span>
+                    </h1>
+                    <div class="w-24 h-1 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full"></div>
+                </div>
+
+                <!-- Enhanced Subtitle -->
+                <div class="space-y-4 max-w-2xl">
+                    <p class="text-xl md:text-2xl font-medium leading-relaxed text-white/90">
+                        {{{pageData.hero.description1}}}
+                    </p>
+                    <p class="text-lg text-white/80 leading-relaxed">
+                        {{{pageData.hero.description2}}}
+                    </p>
+                </div> <!-- Service Highlights -->
+                <div class="grid sm:grid-cols-3 gap-4 py-6">
+                    {{#each pageData.hero.highlights}}
+                    <div
+                        class="flex items-center space-x-3 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="{{this.icon}} text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <strong class="font-semibold text-white text-sm">{{this.title}}</strong>
+                            <p class="text-white/70 text-xs">{{this.subtitle}}</p>
+                        </div>
+                    </div>
+                    {{/each}}
+                </div> <!-- Enhanced CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <button id="open-booking-modal"
+                        class="group relative inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold text-lg rounded-2xl hover:from-orange-600 hover:to-orange-700 hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/25 transition-all duration-300 overflow-hidden"
+                        data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
+                        <span
+                            class="absolute inset-0 bg-white/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+                        <span class="relative flex items-center gap-3">
+                            Boek deze Klus
+                            <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+                                    d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                            </svg>
+                        </span>
+                    </button>
+
+                    <a href="#details"
+                        class="group inline-flex items-center justify-center px-8 py-4 bg-white/10 backdrop-blur-sm text-white font-semibold text-lg rounded-2xl border-2 border-white/30 hover:bg-white/20 hover:border-orange-400/50 hover:text-orange-300 transition-all duration-300">
+                        <span class="flex items-center gap-3">
+                            Lees meer
+                            <svg class="w-5 h-5 group-hover:translate-y-[-2px] transition-transform duration-300"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side - Price Card -->
+            <div class="lg:col-span-4">
+                <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 shadow-2xl">
+                    <div class="space-y-6">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-orange-400 mb-2">€{{pageData.price}}</div>
+                            <div class="text-white/80 text-sm uppercase tracking-wider">
+                                {{pageData.priceCard.description}}</div>
+                        </div>
+                        <div class="w-full h-px bg-gradient-to-r from-transparent via-white/30 to-transparent"></div>
+                        <div class="space-y-4">
+                            {{#each pageData.priceCard.benefits}}
+                            <div class="flex items-center space-x-3">
+                                <div class="w-2 h-2 bg-orange-400 rounded-full"></div>
+                                <span class="text-white/90 text-sm">{{this}}</span>
+                            </div>
+                            {{/each}}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -323,7 +323,7 @@ const pageData = {
       }
     ]
   },
-  klus_pages: {
+  "klus_pages": {
     "schuifdeur-laten-plaatsen": {
       "pageTitle": "Schuifdeur Laten Plaatsen Den Helder | Kosten & Montage",
       "metaDescription": "Wilt u een schuifdeur laten plaatsen in Den Helder? Vraag naar de kosten voor de montage van een schuifdeur in of voor de muur. Ook voor het inbouwen van een glazen of stalen schuifdeur.",
@@ -346,44 +346,24 @@ const pageData = {
           { "title": "In de Muur & ervoor", "subtitle": "Alle systemen mogelijk", "icon": "fas fa-door-open" }
         ]
       },
-      estimatedDuration: '1-2 werkdagen',
-
-      guarantee: {
-        heading: 'Onze Kwaliteitsgarantie',
-        text: 'Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop.'
+      "estimatedDuration": "1-2 werkdagen",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
       },
-
-      portfolio: {
-        subheading: 'Bekijk ons Vakmanschap',
-        heading: 'Ons Recente Werk',
-        description: 'Hier ziet u een selectie van projecten die we met trots hebben afgerond in de regio.',
-        projects: [
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
           {
-            title: 'Moderne Schuifdeur voor Badkamer',
-            location: 'Julianadorp',
-            imageUrl: '/images/20200821_145413.jpg'
+            "quote": "De schuifdeur is perfect geplaatst. Precies zoals afgesproken en het bespaart enorm veel ruimte. Een aanrader!",
+            "name": "Karin J.",
+            "location": "Julianadorp"
           },
           {
-            title: 'Stalen Schuifdeur in Woonkamer',
-            location: 'Den Helder',
-            imageUrl: '/images/schuifdeur-plaatsen.jpg'
-          }
-        ]
-      },
-
-      testimonials: {
-        subheading: 'Betrouwbaar & Vakkundig',
-        heading: 'Wat Onze Klanten Zeggen',
-        reviews: [
-          {
-            quote: 'De schuifdeur is perfect geplaatst. Precies zoals afgesproken en het bespaart enorm veel ruimte. Een aanrader!',
-            name: 'Karin J.',
-            location: 'Julianadorp'
-          },
-          {
-            quote: 'Henk werkt netjes en is een echte vakman. Zeer tevreden met de nieuwe schuifdeur in de muur.',
-            name: 'Willem G.',
-            location: 'Den Helder'
+            "quote": "Henk werkt netjes en is een echte vakman. Zeer tevreden met de nieuwe schuifdeur in de muur.",
+            "name": "Willem G.",
+            "location": "Den Helder"
           }
         ]
       },
@@ -497,6 +477,27 @@ const pageData = {
           { "title": "Duidelijk Uurtarief", "subtitle": "Betaal alleen voor de gewerkte tijd", "icon": "fas fa-euro-sign" }
         ]
       },
+      "estimatedDuration": "Vanaf 1 uur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Voor een paar kleine timmerklusjes Henk ingehuurd. Werkt snel, netjes en voor een eerlijk uurtarief. Top!",
+            "name": "Peter de B.",
+            "location": "Schagen"
+          },
+          {
+            "quote": "Eindelijk die lijst met klusjes afgewerkt. Heel blij met de hulp, een echte vakman.",
+            "name": "Fam. Visser",
+            "location": "Julianadorp"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per uur, incl. BTW",
         "benefits": [
@@ -565,6 +566,27 @@ const pageData = {
           { "title": "Perfect Afhangen", "text": "Nooit meer een klemmende deur", "icon": "fas fa-ruler-combined" },
           { "title": "Opdek- & Stompe Deuren", "text": "Vakkundige montage", "icon": "fas fa-door-open" },
           { "title": "Heldere Kosten", "text": "Vaste prijs voor montage", "icon": "fas fa-tag" }
+        ]
+      },
+      "estimatedDuration": "Circa 2 uur per deur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Onze nieuwe binnendeuren zijn perfect afgehangen. Geen geklem meer en het ziet er strak uit.",
+            "name": "Anja K.",
+            "location": "Den Helder"
+          },
+          {
+            "quote": "Snel en vakkundig 3 deuren laten plaatsen. Zeer tevreden over het resultaat.",
+            "name": "Robert S.",
+            "location": "Anna Paulowna"
+          }
         ]
       },
       "priceCard": {
@@ -636,6 +658,27 @@ const pageData = {
           { "title": "Efficiënt", "subtitle": "Meerdere klusjes in één afspraak", "icon": "fas fa-rocket" },
           { "title": "Flexibel", "subtitle": "U bepaalt de prioriteiten", "icon": "fas fa-user-clock" },
           { "title": "Duidelijk Uurtarief", "subtitle": "Direct weten wat het kost", "icon": "fas fa-euro-sign" }
+        ]
+      },
+      "estimatedDuration": "Vanaf 1 uur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Ideaal voor die diverse kleine klusjes in huis. Lampen opgehangen, plint vastgezet. Alles in één keer gefikst.",
+            "name": "Linda W.",
+            "location": "Julianadorp"
+          },
+          {
+            "quote": "Betrouwbare en handige klusjesman. Komt afspraken na en werkt netjes. Een aanrader.",
+            "name": "Gerard van L.",
+            "location": "Den Helder"
+          }
         ]
       },
       "priceCard": {
@@ -718,6 +761,27 @@ const pageData = {
           { "title": "Veilige Aansluiting", "subtitle": "Professionele aanpak", "icon": "fas fa-shield-alt" },
           { "title": "Alle Soorten Lampen", "subtitle": "Van hanglamp tot spotjes", "icon": "fas fa-lightbulb" },
           { "title": "Vaste Prijs", "subtitle": "Duidelijke montagekosten", "icon": "fas fa-tag" }
+        ]
+      },
+      "estimatedDuration": "Circa 30-45 minuten per lamp",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Eindelijk hangt die zware lamp boven de eettafel. Veilig en recht gemonteerd. Super blij mee!",
+            "name": "Simone V.",
+            "location": "Callantsoog"
+          },
+          {
+            "quote": "Snel een afspraak kunnen maken om een paar lampen op te hangen. Vakkundig en netjes gedaan.",
+            "name": "Dhr. Elzinga",
+            "location": "Schagen"
+          }
         ]
       },
       "priceCard": {
@@ -804,6 +868,27 @@ const pageData = {
           { "title": "Veilig & Betrouwbaar", "subtitle": "Vakkundige montage", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Circa 1.5 - 2 uur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Het kattenluik is super netjes geplaatst in onze achterdeur, zonder tocht. Onze kat is er blij mee!",
+            "name": "Brenda de J.",
+            "location": "Den Helder"
+          },
+          {
+            "quote": "Vakkundig een luik in de muur van de bijkeuken laten maken. Ziet er perfect uit, zowel binnen als buiten.",
+            "name": "Fam. Bakker",
+            "location": "Julianadorp"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per stuk, incl. BTW & montage",
         "benefits": [
@@ -884,6 +969,27 @@ const pageData = {
           { "title": "Waterpas Garantie", "subtitle": "Voor een strak resultaat", "icon": "fas fa-ruler-horizontal" },
           { "title": "Plafond & Muur", "subtitle": "De juiste bevestiging", "icon": "fas fa-home" },
           { "title": "Rails & Roedes", "subtitle": "Alle soorten en merken", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Circa 1 uur per rail",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "De gordijnrail hangt kaarsrecht aan het plafond. De gordijnen glijden nu soepel. Top service!",
+            "name": "Mevr. de Graaf",
+            "location": "Anna Paulowna"
+          },
+          {
+            "quote": "Snel en vakkundig de roedes in de woonkamer laten ophangen. Scheelt een hoop gedoe.",
+            "name": "Tom H.",
+            "location": "Den Helder"
+          }
         ]
       },
       "priceCard": {
@@ -967,6 +1073,27 @@ const pageData = {
           { "title": "Waardebehoud", "subtitle": "Houd uw woning in topstaat", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Vanaf 1 uur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "De klemmende deur is gerepareerd en een paar losse plinten zijn vastgezet. Snel en vakkundig opgelost.",
+            "name": "Hans R.",
+            "location": "Schagen"
+          },
+          {
+            "quote": "Fijn dat je voor klein onderhoud ook een vakman kunt bellen. De beschadiging in de deurpost is netjes hersteld.",
+            "name": "Corina M.",
+            "location": "Julianadorp"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per uur, incl. BTW, excl. materiaal",
         "benefits": ["Inspectie van het probleem", "Directe kleine reparaties", "Advies voor lange termijn"]
@@ -1023,6 +1150,27 @@ const pageData = {
           { "title": "Waterpas Garantie", "subtitle": "Altijd perfect recht", "icon": "fas fa-ruler-horizontal" },
           { "title": "In of op het Kozijn", "subtitle": "De beste montage voor u", "icon": "fas fa-box-open" },
           { "title": "Alle Merken", "subtitle": "IKEA, Leen Bakker, etc.", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Circa 45 minuten per stuk",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Onze rolgordijnen hangen perfect recht. Zelf was dit nooit zo strak gelukt. Erg tevreden!",
+            "name": "Fam. Janssen",
+            "location": "Den Helder"
+          },
+          {
+            "quote": "Snel en netjes de rolgordijnen in de slaapkamers laten monteren. Goede service.",
+            "name": "Erik van der Wal",
+            "location": "Julianadorp"
+          }
         ]
       },
       "priceCard": {
@@ -1084,6 +1232,27 @@ const pageData = {
           { "title": "Zorgvuldige Afstelling", "subtitle": "Soepele bediening", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Circa 1 - 1.5 uur per stuk",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Het vouwgordijn is prachtig gemonteerd. Het hangt perfect recht en de koordjes lopen soepel. Geeft een luxe uitstraling.",
+            "name": "Ingrid P.",
+            "location": "Callantsoog"
+          },
+          {
+            "quote": "Vakkundige montage van onze nieuwe vouwgordijnen. Henk werkt precies en netjes.",
+            "name": "Dhr. en Mevr. Smit",
+            "location": "Schagen"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per stuk, incl. BTW & montage",
         "benefits": ["Montage op muur of plafond", "Inclusief standaard montagemateriaal", "Geen voorrijkosten in Den Helder"]
@@ -1140,6 +1309,27 @@ const pageData = {
           { "title": "Gelijkmatige Plooien", "subtitle": "Voor een luxe uitstraling", "icon": "fas fa-swatchbook" },
           { "title": "Snel & Efficiënt", "subtitle": "Bespaar uzelf uren werk", "icon": "fas fa-rocket" },
           { "title": "Geen Gedoe", "subtitle": "Direct genieten van het resultaat", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Circa 45 minuten per paar",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Wat een verademing om de gordijnen te laten inhaken en ophangen. Ze hangen prachtig met een mooie plooi.",
+            "name": "Marja de V.",
+            "location": "Den Helder"
+          },
+          {
+            "quote": "Bespaart een hoop tijd en gepriegel. De gordijnen hingen binnen no-time perfect.",
+            "name": "Kevin B.",
+            "location": "Julianadorp"
+          }
         ]
       },
       "priceCard": {
@@ -1200,6 +1390,27 @@ const pageData = {
           { "title": "Alle Merken", "subtitle": "Van bouwmarkt tot online", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Circa 1.5 uur per kast",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "De stellingkast voor in de garage was zo in elkaar gezet. Stevig, recht en zelfs aan de muur verankerd. Top!",
+            "name": "Ron S.",
+            "location": "Anna Paulowna"
+          },
+          {
+            "quote": "Geen zin in die frustrerende montage. Henk had het zo voor elkaar. De kast staat als een huis.",
+            "name": "Fam. de Boer",
+            "location": "Den Helder"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per kast, incl. BTW & montage",
         "benefits": ["Montage van metalen of houten systemen", "Advies over de beste plaatsing", "Inclusief eventuele muurverankering"]
@@ -1256,6 +1467,27 @@ const pageData = {
           { "title": "Energiebesparing", "subtitle": "Houd warmte binnen", "icon": "fas fa-leaf" },
           { "title": "Meer Comfort", "subtitle": "Geen koude luchtstromen", "icon": "fas fa-couch" },
           { "title": "Voor Deur & Raam", "subtitle": "Complete tochtwering", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Circa 2 uur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Het verschil is direct merkbaar. Geen koude tocht meer bij de voordeur. Professioneel aangebracht.",
+            "name": "Aad K.",
+            "location": "Julianadorp"
+          },
+          {
+            "quote": "Onze oude, krakkemikkige tochtstrips laten vervangen. Het huis voelt meteen een stuk comfortabeler.",
+            "name": "Mevr. Jansen",
+            "location": "Den Helder"
+          }
         ]
       },
       "priceCard": {
@@ -1316,6 +1548,27 @@ const pageData = {
           { "title": "Lattenwand & Akupanel", "subtitle": "Alle soorten panelen", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Vanaf 3 uur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "De akupanel wand is prachtig geworden. Kaarsrecht en naadloos gemonteerd. Een echte eyecatcher.",
+            "name": "Sanne en Mark",
+            "location": "Schagen"
+          },
+          {
+            "quote": "Zeer vakkundig de lattenwand achter de tv laten plaatsen. Zelfs de uitsparing voor de stopcontacten is perfect.",
+            "name": "Jeroen L.",
+            "location": "Den Helder"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per wand tot 6m², incl. BTW",
         "benefits": ["Inclusief montage op een vlakke muur", "Advies over positionering", "Nette afwerking rondom"]
@@ -1372,6 +1625,27 @@ const pageData = {
           { "title": "Voorkom Fouten", "subtitle": "Geen dure miskopen", "icon": "fas fa-times-circle" },
           { "title": "100% Zekerheid", "subtitle": "Professioneel opgemeten", "icon": "fas fa-ruler" },
           { "title": "Voor Kozijn & Deur", "subtitle": "En alle maatwerk", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Circa 1 uur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Voor het bestellen van de nieuwe kozijnen de inmeetservice gebruikt. Gaf een hoop zekerheid en rust.",
+            "name": "Fam. van Dijk",
+            "location": "Julianadorp"
+          },
+          {
+            "quote": "Fijn dat iemand met verstand van zaken de maten opneemt. Voorkomt dure fouten. De helft van de kosten kregen we terug bij de montage.",
+            "name": "Richard G.",
+            "location": "Den Helder"
+          }
         ]
       },
       "priceCard": {
@@ -1432,6 +1706,27 @@ const pageData = {
           { "title": "Stofvrij Boren", "subtitle": "Minimale overlast", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Circa 45 minuten",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Ik kwam met mijn eigen boor de betonnen muur niet in. Henk had het met zijn machine zo voor elkaar. Top!",
+            "name": "Dennis P.",
+            "location": "Den Helder"
+          },
+          {
+            "quote": "Snel en stofvrij een paar gaten laten boren voor een zware spiegel. Heel handig, deze service.",
+            "name": "Laura B.",
+            "location": "Julianadorp"
+          }
+        ]
+      },
       "priceCard": {
         "description": "voor max. 10 gaten, incl. BTW",
         "benefits": ["Inclusief gebruik van professionele boorhamer", "Geschikt voor alle steensoorten", "Inclusief standaard pluggen en schroeven"]
@@ -1488,6 +1783,27 @@ const pageData = {
           { "title": "Extra Stevige Montage", "subtitle": "Veiligheid voorop", "icon": "fas fa-shield-alt" },
           { "title": "Alle Merken & Typen", "subtitle": "Schroef- en klemhekjes", "icon": "fas fa-baby" },
           { "title": "Perfect Afgesteld", "subtitle": "Soepele en veilige sluiting", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Circa 1 uur per hekje",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Het traphekje is oersterk gemonteerd, zelfs in onze gipswand. Geeft een heel veilig gevoel.",
+            "name": "Niels en Chantal",
+            "location": "Schagen"
+          },
+          {
+            "quote": "Geen risico genomen en het hekje laten plaatsen door een vakman. Snel, stevig en netjes gedaan.",
+            "name": "Fam. Kramer",
+            "location": "Den Helder"
+          }
         ]
       },
       "priceCard": {
@@ -1548,6 +1864,27 @@ const pageData = {
           { "title": "Opdek & Stompe Deuren", "subtitle": "Alle soorten deuren", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Circa 1 uur per deur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Na het leggen van laminaat klemde de deur. Nu is hij perfect en splintervrij ingekort. Loopt weer als een zonnetje.",
+            "name": "Martin S.",
+            "location": "Julianadorp"
+          },
+          {
+            "quote": "Zelf aan beginnen is geen optie. Henk heeft de deur met professioneel gereedschap kaarsrecht afgezaagd. Super strak.",
+            "name": "Petra de W.",
+            "location": "Anna Paulowna"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per deur, incl. BTW",
         "benefits": ["Inclusief aftekenen en zagen", "Geschikt voor binnen- en buitendeuren", "Minimale overlast"]
@@ -1604,6 +1941,27 @@ const pageData = {
           { "title": "Stevig Verankerd", "subtitle": "Bestand tegen storm", "icon": "fas fa-anchor" },
           { "title": "Kaarsrecht Geplaatst", "subtitle": "Voor een strakke look", "icon": "fas fa-ruler-combined" },
           { "title": "Hout & Hout-Beton", "subtitle": "Alle soorten schuttingen", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Vanaf 1 dag",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Onze nieuwe schutting staat kaarsrecht en is stormvast geplaatst. Ziet er fantastisch uit.",
+            "name": "Fam. de Groot",
+            "location": "Den Helder"
+          },
+          {
+            "quote": "Vakkundig de hout-beton schutting laten zetten. Het zware werk uitbesteed en het resultaat is perfect.",
+            "name": "Kees J.",
+            "location": "Julianadorp"
+          }
         ]
       },
       "priceCard": {
@@ -1664,6 +2022,27 @@ const pageData = {
           { "title": "Kostenbesparend", "subtitle": "Voorkom dure vervanging", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Vanaf 2 uur per reparatie",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "De houtrot in ons kozijn is vakkundig gerepareerd. Je ziet er niets meer van en het is weer keihard. Voorkomt een heel nieuw kozijn.",
+            "name": "Willem H.",
+            "location": "Schagen"
+          },
+          {
+            "quote": "Eerlijk advies en een duurzame reparatie. Al het rotte hout is verwijderd. Zeer tevreden.",
+            "name": "Mevr. van Veen",
+            "location": "Den Helder"
+          }
+        ]
+      },
       "priceCard": {
         "description": "vanaf, per reparatie, incl. BTW",
         "benefits": ["Inspectie van de schade", "Verwijderen van al het rotte hout", "Herstel met professionele houtrotvuller"]
@@ -1720,6 +2099,27 @@ const pageData = {
           { "title": "Waterpas & Haaks", "subtitle": "Voor een perfect sluitende deur", "icon": "fas fa-ruler-combined" },
           { "title": "Stevig Gemonteerd", "subtitle": "Stabiel en duurzaam", "icon": "fas fa-hammer" },
           { "title": "Hout & Staal", "subtitle": "Alle soorten kozijnen", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Circa 3-4 uur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Het nieuwe deurkozijn is perfect waterpas geplaatst. De deur kon daarna moeiteloos worden afgehangen.",
+            "name": "Bert V.",
+            "location": "Julianadorp"
+          },
+          {
+            "quote": "Vakwerk. Het oude kozijn is netjes verwijderd en het nieuwe stalen kozijn staat er strak in. Een solide basis.",
+            "name": "Sandra P.",
+            "location": "Den Helder"
+          }
         ]
       },
       "priceCard": {
@@ -1783,6 +2183,27 @@ const pageData = {
           { "title": "Elektrisch Aansluiten", "subtitle": "Indien van toepassing", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Circa 4 uur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Ons nieuwe zonnescherm is met chemische ankers muurvast gemonteerd. Geeft een heel veilig gevoel. Top werk!",
+            "name": "Fam. Molenaar",
+            "location": "Callantsoog"
+          },
+          {
+            "quote": "Professionele en veilige montage. Het scherm is perfect afgesteld en de elektrische aansluiting is netjes gedaan.",
+            "name": "Henk-Jan de R.",
+            "location": "Den Helder"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per stuk, incl. BTW & montage",
         "benefits": ["Montage van knikarm- en uitvalschermen", "Inclusief chemische ankers en montage", "Advies over de beste positie"]
@@ -1839,6 +2260,27 @@ const pageData = {
           { "title": "Soepele Werking", "subtitle": "Geen gewrik en geduw meer", "icon": "fas fa-wind" },
           { "title": "Voorkomt Schade", "subtitle": "Behoud van uw kozijn", "icon": "fas fa-shield-alt" },
           { "title": "Hout & Kunststof", "subtitle": "Voor alle type ramen", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Circa 1 - 1.5 uur per raam",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Eindelijk gaat het raam in de slaapkamer weer soepel open en dicht. Geen gewrik meer nodig.",
+            "name": "Els B.",
+            "location": "Den Helder"
+          },
+          {
+            "quote": "Ons kunststof raam is vakkundig afgesteld. Het probleem was snel gevonden en opgelost.",
+            "name": "Dhr. Pieters",
+            "location": "Julianadorp"
+          }
         ]
       },
       "priceCard": {
@@ -1899,6 +2341,27 @@ const pageData = {
           { "title": "Inclusief Deurbeslag", "subtitle": "Montage van klink en slot", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Circa 1.5 uur per deur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "De nieuwe opdekdeuren zijn snel en perfect afgehangen. Ze sluiten nu mooi aan zonder kieren.",
+            "name": "Kim de L.",
+            "location": "Schagen"
+          },
+          {
+            "quote": "Vakkundig de paumelles laten monteren en de deur laten afhangen. Ziet er strak uit.",
+            "name": "Frank W.",
+            "location": "Den Helder"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per deur, incl. BTW & montage",
         "benefits": ["Montage van de paumelle scharnieren", "Plaatsen van de deur", "Monteren van het deurbeslag"]
@@ -1954,6 +2417,27 @@ const pageData = {
           { "title": "Strak & Onzichtbaar", "subtitle": "Weg met lelijke leidingen", "icon": "fas fa-eye-slash" },
           { "title": "Ideaal voor Spots", "subtitle": "Creëer sfeerverlichting", "icon": "fas fa-lightbulb" },
           { "title": "Perfect op Maat", "subtitle": "Voor elke situatie", "icon": "fas fa-check-circle" }
+        ]
+      },
+      "estimatedDuration": "Vanaf een halve dag",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "De lelijke buizen in de keuken zijn nu weggewerkt in een strakke koof. Ziet er super uit!",
+            "name": "Miranda en Joost",
+            "location": "Julianadorp"
+          },
+          {
+            "quote": "Een koof met spotjes laten maken boven de bank. Geeft een heel sfeervol effect. Vakkundig gebouwd.",
+            "name": "Paul van E.",
+            "location": "Den Helder"
+          }
         ]
       },
       "priceCard": {
@@ -2014,6 +2498,27 @@ const pageData = {
           { "title": "VELUX & FAKRO", "subtitle": "Alle merken", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "1 dag",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "De zolder is nu een volwaardige kamer dankzij het nieuwe dakraam. Waterdicht en netjes afgetimmerd.",
+            "name": "Fam. Schipper",
+            "location": "Anna Paulowna"
+          },
+          {
+            "quote": "Professionele installatie van ons VELUX dakraam. We zijn erg blij met het extra licht en de frisse lucht.",
+            "name": "Remco T.",
+            "location": "Den Helder"
+          }
+        ]
+      },
       "priceCard": {
         "description": "vanaf, per stuk, incl. BTW & montage",
         "benefits": ["Inclusief maken van de daksparing", "Waterdichte montage en afwerking", "Nette binnenafwerking (aftimmering)"]
@@ -2071,6 +2576,27 @@ const pageData = {
           { "title": "Slotgat Frezen", "subtitle": "Compleet gemonteerd", "icon": "fas fa-check-circle" }
         ]
       },
+      "estimatedDuration": "Circa 2.5 - 3 uur per deur",
+      "guarantee": {
+        "heading": "Onze Kwaliteitsgarantie",
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+      },
+      "testimonials": {
+        "subheading": "Betrouwbaar & Vakkundig",
+        "heading": "Wat Onze Klanten Zeggen",
+        "reviews": [
+          {
+            "quote": "Het afhangen van een stompe deur is echt vakwerk. De scharnieren zijn perfect ingefreesd en de deur sluit als een kluis.",
+            "name": "Leo de V.",
+            "location": "Schagen"
+          },
+          {
+            "quote": "Zeer tevreden over hoe onze nieuwe stompe deur is afgehangen. Precies op maat geschaafd en perfect passend.",
+            "name": "Carla S.",
+            "location": "Julianadorp"
+          }
+        ]
+      },
       "priceCard": {
         "description": "per deur, incl. BTW & montage",
         "benefits": ["Op maat schaven van de deur", "Infrezen van scharnieren in deur & kozijn", "Monteren van slot en sluitplaat"]
@@ -2111,6 +2637,7 @@ const pageData = {
       "sitemap_priority": "0.7"
     }
   }
+
 };
 
 module.exports = Object.freeze(pageData);
