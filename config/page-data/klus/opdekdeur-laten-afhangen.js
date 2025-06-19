@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Indraaien van de paumelle scharnieren in de deur en het kozijn", "Inhangen en afstellen van de deur", "Monteren van de deurklink en het slotgatplaatje"],
-        "not_included": ["De deur en het deurbeslag zelf", "Het inkorten van de deur (zie andere service)", "Schilderwerk"]
+        "not_included": [
+            { "item": "De deur en het deurbeslag zelf", "reason": "U kiest de deur en het beslag dat u mooi vindt, ik zorg voor een perfecte montage." },
+            { "item": "Het inkorten van de deur", "reason": "Als de deur te lang is, is dit een aparte service. Ik kan dit direct voor u uitvoeren." },
+            { "item": "Schilderwerk", "reason": "Voor het strakste resultaat is het aan te raden de deur vooraf te schilderen." }
+        ]
     },
     "why": ["Een correct afgehangen deur sluit beter en voorkomt tocht.", "Voorkom schade aan uw nieuwe deur of kozijn door verkeerde montage.", "Bespaar uzelf het gedoe met het precies opmeten en indraaien van de scharnieren."],
     "faq": [

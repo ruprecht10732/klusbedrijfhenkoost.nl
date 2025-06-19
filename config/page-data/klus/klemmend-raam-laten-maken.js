@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Analyseren waar het raam klemt", "Afstellen van de scharnieren voor een betere passing", "Indien nodig: het raam (deels) verwijderen en op de juiste plek bijschaven"],
-        "not_included": ["Vervangen van rotte houten delen", "Vervangen van defect hang- en sluitwerk", "Schilderwerk"]
+        "not_included": [
+            { "item": "Vervangen van rotte houten delen", "reason": "Als het hout rot is, is een meer omvattende houtrotreparatie nodig." },
+            { "item": "Vervangen van defect hang- en sluitwerk", "reason": "Deze service is gericht op het afstellen. Vervanging van onderdelen is een aparte klus." },
+            { "item": "Schilderwerk", "reason": "Eventueel geschaafd hout is direct overschilderbaar, maar het schilderwerk zelf is een aparte dienst." }
+        ]
     },
     "why": ["Een goed sluitend raam voorkomt tocht en verbetert de isolatie.", "Voorkom geforceerd sluiten, wat leidt tot grotere schade aan scharnieren en sloten.", "Geniet weer van het gemak van een raam dat soepel open en dicht gaat."],
     "faq": [

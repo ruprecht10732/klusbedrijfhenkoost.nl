@@ -43,7 +43,11 @@ module.exports = {
     },
     "details": {
         "included": ["Maken van een stevig houten rachelwerk", "Bekleden van het rachelwerk met gipsplaten", "Nette afwerking van de hoeken en naden"],
-        "not_included": ["Het materiaal (hout, gipsplaten, schroeven)", "Het stuc- of schilderwerk", "Het installeren van elektra of spotjes (ik kan wel de gaten voorbereiden)"]
+        "not_included": [
+            { "item": "Het materiaal (hout, gipsplaten, schroeven)", "reason": "De materiaalkosten worden apart berekend op basis van de afmetingen van de koof." },
+            { "item": "Het stuc- of schilderwerk", "reason": "Ik lever de koof 'stuc-klaar' op. De eindafwerking is een aparte stap." },
+            { "item": "Het installeren van elektra of spotjes", "reason": "Voor uw veiligheid vereist dit werk een erkend elektricien. Ik kan wel de gaten voorbereiden." }
+        ]
     },
     "why": ["Verhoog de waarde en uitstraling van uw woning met een strakke afwerking.", "Creëer de mogelijkheid voor prachtige, indirecte verlichting of inbouwspots.", "Een op maat gemaakte koof is mooier en duurzamer dan een standaard kabelgoot."],
     "faq": [

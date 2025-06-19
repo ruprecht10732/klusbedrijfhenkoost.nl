@@ -48,7 +48,11 @@ module.exports = {
     },
     "details": {
         "included": ["Bepalen van de exacte montagepositie", "Boren van de gaten en plaatsen van de chemische ankers", "Monteren van de steunen en het scherm", "Elektrisch aansluiten (indien voorbereid) en afstellen"],
-        "not_included": ["Het zonnescherm zelf", "Het aanleggen van een nieuw stroompunt", "Montage op een zwakke of ongeschikte muur"]
+        "not_included": [
+            { "item": "Het zonnescherm zelf", "reason": "U kiest het scherm dat past bij uw wensen en gevel, ik zorg voor een veilige montage." },
+            { "item": "Het aanleggen van een nieuw stroompunt", "reason": "Voor de veiligheid vereist dit werk een erkend elektricien. Ik kan het scherm wel aansluiten op een bestaand punt." },
+            { "item": "Montage op een zwakke of ongeschikte muur", "reason": "Veiligheid staat voorop. Ik inspecteer de muur altijd vooraf en adviseer over de mogelijkheden." }
+        ]
     },
     "why": ["Neem geen enkel risico met een zware constructie die van de gevel kan vallen.", "Een correcte montage voorkomt schade aan uw gevel en het scherm zelf.", "Weet zeker dat het scherm soepel in- en uitrolt en perfect is afgesteld."],
     "faq": [
