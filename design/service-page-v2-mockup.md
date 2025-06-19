@@ -101,7 +101,7 @@ This mockup details the new sections to be added to the service page. The recomm
     *   **Description:** `text-xl text-gray-600 max-w-3xl mx-auto`.
 *   **Gallery Grid:** A `grid` with `md:grid-cols-2 lg:grid-cols-3` and `gap-8`.
 *   **Image Card:**
-    *   A container with `rounded-2xl shadow-lg overflow-hidden group`.
+    *   A container with `rounded-2xl  overflow-hidden group`.
     *   **Image:** `<img>` tag within a container that has a `aspect-ratio-4/3`. The image should have a subtle zoom effect on hover (`group-hover:scale-105 transition-transform duration-300`).
     *   **Caption:** A `div` below the image with padding (`p-6`).
         *   **Project Title:** `font-bold text-lg text-gray-900`.
@@ -144,7 +144,7 @@ This mockup details the new sections to be added to the service page. The recomm
 *   **Header:** Centered text, similar style to other sections.
 *   **Testimonial Grid:** A `grid` with `md:grid-cols-2` and `gap-8 lg:gap-12`, with `max-w-5xl mx-auto`.
 *   **Testimonial Card:**
-    *   Container: `div` with `bg-white p-8 rounded-2xl shadow-xl`. A subtle border could be added (`border border-gray-100`).
+    *   Container: `div` with `bg-white p-8 rounded-2xl `. A subtle border could be added (`border border-gray-100`).
     *   **Quotation Mark Icon:** An `svg` of a large, decorative quotation mark at the top-left, styled with `text-orange-200/50` to be subtle.
     *   **Testimonial Text:** `p` tag with `text-lg text-gray-700 italic mb-6`.
     *   **Client Info:** `p` tag with `font-bold text-gray-900`. The city should be a lighter weight, e.g., `<span class="font-medium text-gray-600">, Julianadorp</span>`.
@@ -180,7 +180,7 @@ This mockup details the new sections to be added to the service page. The recomm
 *   **Wrapper:** A `<section>` with standard vertical padding.
 *   **Callout Box:**
     *   A `div` with `max-w-4xl mx-auto`.
-    *   Styled with `bg-gradient-to-br from-gray-800 to-gray-900`, `text-white`, `rounded-3xl`, `p-10 md:p-12`, and a subtle glow (`shadow-2xl shadow-orange-500/10`).
+    *   Styled with `bg-gradient-to-br from-gray-800 to-gray-900`, `text-white`, `rounded-3xl`, `p-10 md:p-12`, and a subtle glow (` shadow-orange-500/10`).
     *   Uses `flex` or `grid` to align the icon and text.
 *   **Icon:** A large `svg` shield icon (`w-16 h-16`), styled with `text-orange-500`.
 *   **Content:**

@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Maken van de opening in het dak (de 'sparing')", "Plaatsen en monteren van het dakraam", "Aanbrengen van de waterkerende manchet en gootstukken aan de buitenzijde", "Aftimmeren van de binnenzijde met een standaard afwerking"],
-        "not_included": ["Het dakraam zelf en de benodigde gootstukken", "Verwijderen en opnieuw aanbrengen van dakpannen", "Stuc- en schilderwerk aan de binnenzijde"]
+        "not_included": [
+            { "item": "Het dakraam zelf en de benodigde gootstukken", "reason": "U kiest het merk en type dat past bij uw wensen, ik zorg voor een waterdichte installatie." },
+            { "item": "Verwijderen en opnieuw aanbrengen van dakpannen", "reason": "Dit is specialistisch werk dat afhankelijk is van het type dakbedekking." },
+            { "item": "Stuc- en schilderwerk aan de binnenzijde", "reason": "Ik lever de aftimmering 'schilder-klaar' op. De eindafwerking is een aparte stap." }
+        ]
     },
     "why": ["Een dakraam plaatsen is een complexe klus waarbij waterdichtheid cruciaal is. Neem geen risico.", "Verhoog de leefbaarheid en de waarde van uw woning aanzienlijk.", "Een professionele installatie garandeert een probleemloze werking voor vele jaren."],
     "faq": [

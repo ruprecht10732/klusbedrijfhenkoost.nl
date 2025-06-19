@@ -43,7 +43,11 @@ module.exports = {
     },
     "details": {
         "included": ["Deur op de juiste maat maken (schaafwerk)", "Nauwkeurig aftekenen en infrezen van de scharnierkrozingen", "Boren van het slotgat en monteren van het slot", "Monteren van de sluitplaat in het kozijn en afhangen van de deur"],
-        "not_included": ["De deur, scharnieren en het deurbeslag zelf", "Schilderwerk", "Het plaatsen van het kozijn zelf"]
+        "not_included": [
+            { "item": "De deur, scharnieren en het deurbeslag zelf", "reason": "U kiest de materialen die passen bij uw stijl, ik zorg voor een perfecte montage." },
+            { "item": "Schilderwerk", "reason": "Voor het strakste resultaat is het aan te raden de deur en het kozijn vooraf te schilderen." },
+            { "item": "Het plaatsen van het kozijn zelf", "reason": "Deze service is voor het afhangen van de deur in een bestaand of nieuw geplaatst kozijn." }
+        ]
     },
     "why": ["Het afhangen van een stompe deur is een precisiewerk dat het beste aan een vakman overgelaten kan worden.", "Voorkom een klemmende of kierende deur door onnauwkeurig meet- of freeswerk.", "Een perfect afgehangen deur draagt bij aan de luxe uitstraling van uw interieur."],
     "faq": [

@@ -12,13 +12,13 @@
             class="grid gap-8 max-w-5xl mx-auto {{#if (eq pageData.relatedServices.length 2)}}md:grid-cols-2{{else}}md:grid-cols-1 lg:grid-cols-3{{/if}}">
             {{#each pageData.relatedServices}}
             <div
-                class="group bg-white rounded-3xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                class="group bg-white rounded-3xl  border border-gray-100  transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
                 <a href="{{this.url}}" class="block">
                     <!-- Header with icon and price -->
                     <div class="relative p-8 pb-6 bg-gradient-to-br from-gray-50 to-white">
                         <div class="flex items-start justify-between mb-6">
                             <div
-                                class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                                class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 ">
                                 <i class="{{this.icon}} text-white text-2xl"></i>
                             </div>
                             {{#if this.price}}
@@ -76,7 +76,7 @@
         <!-- Call to action for all services -->
         <div class="text-center mt-12">
             <a href="https://www.klusbedrijfhenkoost.nl/diensten"
-                class="inline-flex items-center px-8 py-4 bg-white text-orange-600 font-semibold rounded-2xl border-2 border-orange-200 hover:bg-orange-50 hover:border-orange-300 transition-all duration-300 shadow-sm hover:shadow-md">
+                class="inline-flex items-center px-8 py-4 bg-white text-orange-600 font-semibold rounded-2xl border-2 border-orange-200 hover:bg-orange-50 hover:border-orange-300 transition-all duration-300  hover:shadow-md">
                 <span>Bekijk alle diensten</span>
                 <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
