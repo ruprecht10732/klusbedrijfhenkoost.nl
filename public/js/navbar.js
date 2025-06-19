@@ -65,13 +65,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const openModal = () => {
       body.classList.add('overflow-hidden');
       openMenuButton.setAttribute('aria-expanded', 'true');
-      console.log('Mobile menu modal opened');
     };
 
     const closeModal = () => {
       body.classList.remove('overflow-hidden');
       openMenuButton.setAttribute('aria-expanded', 'false');
-      console.log('Mobile menu modal closed');
     };
 
     openMenuButton.addEventListener('click', () => {

@@ -20,7 +20,7 @@ module.exports = {
     "estimatedDuration": "Vanaf 3 uur",
     "guarantee": {
         "heading": "Onze Kwaliteitsgarantie",
-        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
+        "text": "Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>10 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop."
     },
     "testimonials": {
         "subheading": "Betrouwbaar & Vakkundig",
