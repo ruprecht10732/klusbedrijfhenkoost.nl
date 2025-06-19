@@ -56,9 +56,9 @@ module.exports = {
             "Tocht- en watervrije afwerking"
         ],
         "not_included": [
-            "Het kattenluik zelf (deze levert u aan)",
-            "Installatie in (dubbel) glas (hiervoor is een glasspecialist nodig)",
-            "Complexe muurinstallaties met spouwmuurisolatie"
+            { "item": "Het kattenluik zelf", "reason": "Deze levert u aan, zodat u het model kunt kiezen dat het beste bij uw kat en wensen past." },
+            { "item": "Installatie in (dubbel) glas", "reason": "Dit vereist een gespecialiseerde glaszetter die een nieuwe ruit met een voorgezaagde opening kan leveren." },
+            { "item": "Complexe muurinstallaties met spouwmuurisolatie", "reason": "Dit kan extra werk vereisen om de isolatie correct af te dichten. Neem contact op voor een inschatting." }
         ]
     },
     "why": [
@@ -97,7 +97,7 @@ module.exports = {
             { "icon": "fa-solid fa-star", "title": "Oplevering & Tevredenheid", "description": "We lopen het werk samen na. Ik ga pas weg als u 100% tevreden bent met het resultaat." }
         ]
     },
-    "sitemap_lastmod": "2023-10-26",
+    "sitemap_lastmod": "2025-06-19",
     "sitemap_changefreq": "monthly",
     "sitemap_priority": "0.7"
 }

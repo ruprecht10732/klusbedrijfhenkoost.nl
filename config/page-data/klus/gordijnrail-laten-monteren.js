@@ -57,9 +57,9 @@ module.exports = {
             "Plaatsen van de eindstops en runners"
         ],
         "not_included": [
-            "De gordijnrail en gordijnen zelf",
-            "Het inkorten van de gordijnrail (kan tegen meerprijs)",
-            "Complexe erkers of rails met meerdere bochten"
+            { "item": "De gordijnrail en gordijnen zelf", "reason": "U levert de materialen aan die u het mooist vindt, ik zorg voor de perfecte montage." },
+            { "item": "Het inkorten van de gordijnrail", "reason": "Dit is mogelijk tegen een kleine meerprijs. Geef dit aub vooraf aan." },
+            { "item": "Complexe erkers of rails met meerdere bochten", "reason": "Dit vereist vaak maatwerk. Neem contact op voor een passende offerte." }
         ]
     },
     "why": [
@@ -99,7 +99,7 @@ module.exports = {
             { "icon": "fa-solid fa-star", "title": "Oplevering & Tevredenheid", "description": "We lopen het werk samen na. Ik ga pas weg als u 100% tevreden bent met het resultaat." }
         ]
     },
-    "sitemap_lastmod": "2023-10-26",
+    "sitemap_lastmod": "2025-06-19",
     "sitemap_changefreq": "monthly",
     "sitemap_priority": "0.7"
 }

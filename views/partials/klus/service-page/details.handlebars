@@ -51,7 +51,10 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M6 18L18 6M6 6l12 12"></path>
                             </svg>
-                            <span class="text-gray-800 text-lg font-medium">{{this}}</span>
+                            <div>
+                                <span class="text-gray-800 text-lg font-medium">{{this.item}}</span>
+                                <p class="text-sm italic text-gray-600 mt-1">{{this.reason}}</p>
+                            </div>
                         </li>
                         {{/each}}
                     </ul>

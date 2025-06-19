@@ -58,9 +58,9 @@ module.exports = {
             "Testen van de werking"
         ],
         "not_included": [
-            "Het aanleggen van nieuwe lichtpunten of verleggen van leidingen",
-            "Het monteren van een dimmer (kan tegen meerprijs)",
-            "Lampen zwaarder dan 15 kg of met een complexe montage"
+            { "item": "Het aanleggen van nieuwe lichtpunten of verleggen van leidingen", "reason": "Voor uw veiligheid vereist dit werk een erkend elektricien." },
+            { "item": "Het monteren van een dimmer", "reason": "Dit is mogelijk tegen een kleine meerprijs. Geef dit aub vooraf aan." },
+            { "item": "Lampen zwaarder dan 15 kg of met een complexe montage", "reason": "Hiervoor is mogelijk speciaal gereedschap of een extra paar handen nodig. Neem contact op om de mogelijkheden te bespreken." }
         ]
     },
     "why": [
@@ -100,7 +100,7 @@ module.exports = {
             { "icon": "fa-solid fa-star", "title": "Oplevering & Tevredenheid", "description": "We lopen het werk samen na. Ik ga pas weg als u 100% tevreden bent met het resultaat." }
         ]
     },
-    "sitemap_lastmod": "2023-10-26",
+    "sitemap_lastmod": "2025-06-19",
     "sitemap_changefreq": "monthly",
     "sitemap_priority": "0.7"
 }

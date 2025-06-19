@@ -7,7 +7,7 @@ const legalData = {
         ogDescription: "Informatie over hoe ik uw gegevens bescherm.",
         metaKeywords: "privacybeleid klusbedrijf henk oost, avg, gdpr, persoonsgegevens, privacyverklaring",
         sitemap_include: true,
-        sitemap_lastmod: "2025-06-10",
+        sitemap_lastmod: "2025-06-19",
         sitemap_changefreq: "yearly",
         sitemap_priority: "0.3"
     },
@@ -19,7 +19,7 @@ const legalData = {
         ogDescription: "Bekijk de voorwaarden voor mijn dienstverlening.",
         metaKeywords: "algemene voorwaarden klusbedrijf henk oost, leveringsvoorwaarden, contractvoorwaarden, servicevoorwaarden",
         sitemap_include: true,
-        sitemap_lastmod: "2025-06-10",
+        sitemap_lastmod: "2025-06-19",
         sitemap_changefreq: "yearly",
         sitemap_priority: "0.3"
     },
@@ -31,7 +31,7 @@ const legalData = {
         ogDescription: "Informatie over het cookiebeleid van deze website.",
         metaKeywords: "cookiebeleid klusbedrijf henk oost, cookies, website cookies, privacy cookies, cookieverklaring",
         sitemap_include: true,
-        sitemap_lastmod: "2025-06-10",
+        sitemap_lastmod: "2025-06-19",
         sitemap_changefreq: "yearly",
         sitemap_priority: "0.3"
     }

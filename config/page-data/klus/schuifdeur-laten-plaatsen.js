@@ -125,7 +125,7 @@ const schuifdeurLatenPlaatsen = {
             { "icon": "fa-solid fa-star", "title": "Oplevering & Tevredenheid", "description": "We lopen het werk samen na. Ik ga pas weg als de deur perfect glijdt en u 100% tevreden bent met het resultaat." }
         ]
     },
-    "sitemap_lastmod": "2023-11-15",
+    "sitemap_lastmod": "2025-06-19",
     "sitemap_changefreq": "monthly",
     "sitemap_priority": "0.8"
 };

@@ -74,7 +74,7 @@ module.exports = {
             { "icon": "fa-solid fa-star", "title": "Oplevering & Tevredenheid", "description": "We lopen het werk samen na. Ik ga pas weg als u 100% tevreden bent met het resultaat." }
         ]
     },
-    "sitemap_lastmod": "2023-10-26",
+    "sitemap_lastmod": "2025-06-19",
     "sitemap_changefreq": "monthly",
     "sitemap_priority": "0.7"
 }
