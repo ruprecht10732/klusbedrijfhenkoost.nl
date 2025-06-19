@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Schoonmaken en ontvetten van de sponning", "Nauwkeurig op maat snijden en aanbrengen van de tochtstrip", "Controleren op een goede sluiting van de deur/raam"],
-        "not_included": ["De tochtstrips zelf (ik kan wel adviseren)", "Reparatie van kromgetrokken deuren of ramen", "Het verhelpen van kieren groter dan 1 cm"]
+        "not_included": [
+            { "item": "De tochtstrips zelf", "reason": "Ik kan u adviseren over de beste strips voor uw situatie, die u vervolgens zelf kunt aanschaffen." },
+            { "item": "Reparatie van kromgetrokken deuren of ramen", "reason": "Voor een effectieve tochtwering moet de kier niet te groot zijn. Grote reparaties vallen buiten deze service." },
+            { "item": "Het verhelpen van kieren groter dan 1 cm", "reason": "Hiervoor zijn vaak meer ingrijpende maatregelen nodig dan alleen een tochtstrip. Ik kan u hierover adviseren." }
+        ]
     },
     "why": ["Een kleine investering die u direct terugverdient op uw stookkosten.", "Verhoog het comfort in huis aanzienlijk, vooral in de herfst en winter.", "Laat het door een vakman doen voor een onzichtbare en effectieve afdichting."],
     "faq": [

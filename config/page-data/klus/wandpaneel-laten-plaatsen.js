@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Uitmeten en bepalen van de startlijn", "Monteren van de panelen op de muur", "Zorgen voor een strakke en naadloze aansluiting"],
-        "not_included": ["De wandpanelen zelf", "Het maken van uitsparingen voor stopcontacten (kan tegen meerprijs)", "Montage op een onregelmatige of niet-vlakke muur"]
+        "not_included": [
+            { "item": "De wandpanelen zelf", "reason": "U kiest de panelen die passen bij uw stijl, ik zorg voor een perfecte installatie." },
+            { "item": "Het maken van uitsparingen voor stopcontacten", "reason": "Dit is mogelijk tegen een kleine meerprijs. Geef dit aub vooraf aan." },
+            { "item": "Montage op een onregelmatige of niet-vlakke muur", "reason": "Voor een strak resultaat is een vlakke ondergrond nodig. Eventueel voorbereidend werk is niet inbegrepen." }
+        ]
     },
     "why": ["Weet zeker dat de panelen perfect recht en op gelijke afstand van elkaar worden gemonteerd.", "Voorkom een rommelig resultaat door zichtbare kieren of scheve lijnen.", "Een professionele montage garandeert dat de panelen stevig vastzitten."],
     "faq": [
