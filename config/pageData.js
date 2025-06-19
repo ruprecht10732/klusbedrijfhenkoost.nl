@@ -323,7 +323,7 @@ const pageData = {
       }
     ]
   },
-  "klus_pages": {
+  klus_pages: {
     "schuifdeur-laten-plaatsen": {
       "pageTitle": "Schuifdeur Laten Plaatsen Den Helder | Kosten & Montage",
       "metaDescription": "Wilt u een schuifdeur laten plaatsen in Den Helder? Vraag naar de kosten voor de montage van een schuifdeur in of voor de muur. Ook voor het inbouwen van een glazen of stalen schuifdeur.",
@@ -441,7 +441,7 @@ const pageData = {
       "serviceName": "Timmerman per uur",
       "category": "Algemeen Kluswerk & Advies",
       "cardDescription": "Voor die lijst met kleine klussen in Den Helder die maar blijft liggen. Ik los het snel en vakkundig voor u op, zonder verrassingen.",
-      "price": "60",
+      "price": "58",
       "image": {
         "path": "/images/timmerman-per-uur.jpeg",
         "alt": "Vakkundige timmerman in Den Helder die per uur wordt ingehuurd voor een kleine timmerklus."
@@ -470,7 +470,7 @@ const pageData = {
       },
       "why": ["Krijg eindelijk die vervelende klusjes gedaan", "U betaalt nooit te veel, alleen voor de effectieve werktijd", "Dezelfde hoge kwaliteit en service als bij mijn grote projecten"],
       "faq": [
-        { "question": "Wat kost een timmerman per uur in Den Helder?", "answer": "Mijn uurtarief als timmerman is €60 inclusief BTW. Dit is een helder en eerlijk tarief voor een vakkundige ZZP timmerman in de regio Den Helder. U betaalt alleen voor de daadwerkelijk gewerkte tijd.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost een timmerman per uur in Den Helder?", "answer": "Mijn uurtarief als timmerman is €58 inclusief BTW. Dit is een helder en eerlijk tarief voor een vakkundige ZZP timmerman in de regio Den Helder. U betaalt alleen voor de daadwerkelijk gewerkte tijd.", "icon": "fas fa-question-circle" },
         { "question": "Voor welke kleine timmerklus kan ik u inhuren?", "answer": "Deze service is ideaal voor die kluslijstjes die maar blijven liggen. Denk aan het monteren van planken, het repareren van een klemmende deur, het vervangen van deurbeslag, kleine houtreparaties of het in elkaar zetten van een meubel. Heeft u een groter project? Dan maak ik graag een <a href='/offerte-aanvragen' class='text-orange-600 hover:underline'>offerte op maat</a>.", "icon": "fas fa-question-circle" },
         { "question": "Hoe wordt de tijd precies berekend?", "answer": "Ik werk transparant. U boekt mij voor een minimum van één uur. Duurt de klus langer? Dan reken ik daarna gewoon per half uur af. Zo betaalt u nooit voor tijd die niet gewerkt is.", "icon": "fas fa-question-circle" },
         { "question": "Rekent u voorrijkosten in Den Helder?", "answer": "Nee, voor alle klussen in Den Helder en Julianadorp reken ik absoluut geen voorrijkosten. Dat is onderdeel van mijn lokale service.", "icon": "fas fa-question-circle" }
@@ -664,7 +664,7 @@ const pageData = {
       "serviceName": "Lamp laten ophangen",
       "category": "Montage & Ophangwerk",
       "cardDescription": "Veilige en nette montage van uw nieuwe lamp in Den Helder. Direct de juiste sfeer in huis, zonder gedoe.",
-      "price": "75",
+      "price": "54",
       "image": {
         "path": "/images/lamp-ophangen.jpeg",
         "alt": "Klusjesman hangt een lamp op boven een eettafel in Den Helder."
@@ -706,7 +706,7 @@ const pageData = {
         "Weet zeker dat uw dure nieuwe lamp stevig hangt en perfect werkt."
       ],
       "faq": [
-        { "question": "Wat zijn de kosten om een lamp op te hangen?", "answer": "De vaste prijs voor het laten ophangen van één lamp is €75. Dit is inclusief de montage en het veilig aansluiten op een bestaand lichtpunt.", "icon": "fas fa-question-circle" },
+        { "question": "Wat zijn de kosten om een lamp op te hangen?", "answer": "De vaste prijs voor het laten ophangen van één lamp is €54. Dit is inclusief de montage en het veilig aansluiten op een bestaand lichtpunt.", "icon": "fas fa-question-circle" },
         { "question": "Kunt u ook helpen met het aansluiten van een dimmer?", "answer": "Jazeker. Het installeren en aansluiten van een dimmer is mogelijk tegen een kleine meerprijs. Geef dit alstublieft aan bij het boeken, zodat ik de juiste materialen kan meenemen.", "icon": "fas fa-question-circle" },
         { "question": "Hoe hang je een zware lamp op?", "answer": "Voor zware lampen, zeker aan een gipsplaat plafond, gebruik ik speciale, extra sterke pluggen. Ik beoordeel ter plekke de situatie om een absoluut veilige montage te garanderen.", "icon": "fas fa-question-circle" },
         { "question": "Wat als er nog geen lichtpunt is?", "answer": "Deze service gaat uit van een bestaand lichtpunt. Het creëren van een nieuw lichtpunt is een grotere klus. Neem daarvoor contact op voor een aparte offerte.", "icon": "fas fa-question-circle" }
@@ -748,7 +748,7 @@ const pageData = {
       "serviceName": "Kattenluik laten plaatsen",
       "category": "Deuren, Ramen & Toegang",
       "cardDescription": "Geef uw kat de vrijheid en houd de kou buiten. Ik installeer uw kattenluik tochtvrij in uw deur of muur in Den Helder.",
-      "price": "95",
+      "price": "94",
       "image": {
         "path": "/images/kattenluik-plaatsen.jpeg",
         "alt": "Professioneel geplaatst kattenluik in een kunststof deur in Den Helder."
@@ -789,7 +789,7 @@ const pageData = {
         "Een professionele installatie voorkomt schade aan uw deur of muur."
       ],
       "faq": [
-        { "question": "Wat zijn de kosten voor het plaatsen van een kattenluik?", "answer": "De prijs voor het monteren van een kattenluik in een deur of muur is €95. De kosten voor het kattenluik zelf zijn hier niet bij inbegrepen.", "icon": "fas fa-question-circle" },
+        { "question": "Wat zijn de kosten voor het plaatsen van een kattenluik?", "answer": "De prijs voor het monteren van een kattenluik in een deur of muur is €94. De kosten voor het kattenluik zelf zijn hier niet bij inbegrepen.", "icon": "fas fa-question-circle" },
         { "question": "Kan een kattenluik in een kunststof deur geplaatst worden?", "answer": "Ja, ik kan vakkundig een kattenluik in een kunststof (PVC) deur monteren. Ik zorg ervoor dat de opening netjes wordt uitgezaagd en perfect wordt afgedicht.", "icon": "fas fa-question-circle" },
         { "question": "Kunnen jullie een kattenluik in een muur maken?", "answer": "Jazeker, het maken van een opening in een muur voor een kattenluik is een veelvoorkomende klus. Ik zorg voor de juiste tunnel en een waterdichte afwerking aan de buitenzijde.", "icon": "fas fa-question-circle" },
         { "question": "Plaatsen jullie ook een kattenluik in dubbel glas?", "answer": "Nee, voor het plaatsen van een kattenluik in (dubbel) glas moet het glas volledig vervangen worden door een ruit met een voorgezaagde opening. Dit is werk voor een gespecialiseerde glaszetter.", "icon": "fas fa-question-circle" }
@@ -830,7 +830,7 @@ const pageData = {
       "serviceName": "Gordijnrail laten monteren",
       "category": "Montage & Ophangwerk",
       "cardDescription": "Laat uw gordijnrail strak en waterpas monteren in Den Helder. De perfecte basis voor prachtig hangende gordijnen.",
-      "price": "85",
+      "price": "48",
       "image": {
         "path": "/images/gordijnrail-monteren.jpeg",
         "alt": "Gordijnrails die worden opgehangen aan een plafond in een woonkamer in Den Helder."
@@ -872,7 +872,7 @@ const pageData = {
         "Bespaar tijd en het gedoe met onhandig gereedschap op een trapje."
       ],
       "faq": [
-        { "question": "Wat kost het om een gordijnrail te laten monteren?", "answer": "De prijs voor het monteren van een gordijnrail of -roede tot 4 meter is €85. Dit is inclusief het montagemateriaal en de zekerheid van een perfect waterpasse installatie.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een gordijnrail te laten monteren?", "answer": "De prijs voor het monteren van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief het montagemateriaal en de zekerheid van een perfect waterpasse installatie.", "icon": "fas fa-question-circle" },
         { "question": "Kan de rail ook aan een gipsplafond worden bevestigd?", "answer": "Ja, met de juiste hollewandpluggen is het geen enkel probleem om een gordijnrail stevig aan een gipsplafond te monteren. Ik heb de juiste materialen en ervaring hiervoor.", "icon": "fas fa-question-circle" },
         { "question": "Monteren jullie ook gordijnroedes?", "answer": "Jazeker, deze service is voor alle type gordijnrails en roedes. De aanpak is vergelijkbaar en de prijs is hetzelfde.", "icon": "fas fa-question-circle" },
         { "question": "Mijn rail is te lang, kunt u deze inkorten?", "answer": "Ja, het inkorten van een standaard aluminium of stalen gordijnrail kan ik voor u doen tegen een kleine meerprijs. Geef dit graag vooraf aan.", "icon": "fas fa-question-circle" }
@@ -914,7 +914,7 @@ const pageData = {
       "serviceName": "Reparatie en onderhoud-service",
       "category": "Reparatie & Klein Onderhoud",
       "cardDescription": "Een klemmende deur of een beschadigd kozijn in Den Helder? Wacht niet tot het erger wordt. Ik los kleine houtproblemen snel en vakkundig voor u op.",
-      "price": "60",
+      "price": "58",
       "image": { "path": "/images/reparatie-onderhoud.jpeg", "alt": "Vakkundige houtreparatie aan een kozijn in Den Helder." },
       "hero": {
         "subtitle": "Voorkom problemen, verleng de levensduur",
@@ -972,7 +972,7 @@ const pageData = {
       "serviceName": "Rolgordijn laten ophangen",
       "category": "Montage & Ophangwerk",
       "cardDescription": "Voorkom een scheef rolgordijn. Ik zorg voor een perfect rechte en stevige montage in Den Helder, in of op uw kozijn.",
-      "price": "70",
+      "price": "48",
       "image": { "path": "/images/rolgordijn-ophangen.jpeg", "alt": "Vakman is een rolgordijn aan het monteren in een woning in Den Helder." },
       "hero": {
         "subtitle": "Voor een strakke en functionale raambekleding",
@@ -994,7 +994,7 @@ const pageData = {
       },
       "why": ["Geniet direct van uw nieuwe raamdecoratie zonder montage-stress.", "Een perfect recht rolgordijn rolt soepeler en gaat langer mee.", "Voorkom lelijke boorgaten op de verkeerde plek in uw kozijn of muur."],
       "faq": [
-        { "question": "Wat kost het om een rolgordijn te laten ophangen?", "answer": "De kosten voor het monteren van een rolgordijn zijn €70 per stuk. Dit is een vaste prijs voor een vakkundige en waterpasse montage.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een rolgordijn te laten ophangen?", "answer": "De kosten voor het monteren van een rolgordijn zijn €48 per stuk. Dit is een vaste prijs voor een vakkundige en waterpasse montage.", "icon": "fas fa-question-circle" },
         { "question": "Wat is beter: 'in de dag' of 'op de dag' montage?", "answer": "'In de dag' (in het kozijn) geeft een strakkere look. 'Op de dag' (op de muur/kozijn) zorgt voor betere verduistering. Ik kan u ter plekke adviseren wat de beste keuze is voor uw situatie.", "icon": "fas fa-question-circle" },
         { "question": "Kunnen jullie ook een VELUX rolgordijn monteren?", "answer": "Jazeker, ik heb ervaring met het monteren van alle merken rolgordijnen, inclusief de specifieke systemen van VELUX voor dakramen.", "icon": "fas fa-question-circle" },
         { "question": "Kunt u het rolgordijn ook voor mij inkorten?", "answer": "Het inkorten van een rolgordijn is specialistisch werk dat ik niet standaard aanbied. Het is aan te raden het rolgordijn op de juiste maat te kopen.", "icon": "fas fa-question-circle" }
@@ -1031,7 +1031,7 @@ const pageData = {
       "serviceName": "Vouwgordijn laten ophangen",
       "category": "Montage & Ophangwerk",
       "cardDescription": "Vouwgordijnen geven een warme, luxe uitstraling. Ik zorg voor een nauwkeurige montage in Den Helder voor een perfect resultaat.",
-      "price": "80",
+      "price": "79",
       "image": { "path": "/images/vouwgordijn-ophangen.jpg", "alt": "Vakman is een vouwgordijn aan het monteren voor een raam in Den Helder." },
       "hero": {
         "subtitle": "De finishing touch voor uw interieur",
@@ -1053,7 +1053,7 @@ const pageData = {
       },
       "why": ["Een perfect gemonteerd vouwgordijn is een sieraad voor uw raam.", "Voorkom dat de koorden in de knoop raken door een scheef systeem.", "Laat het precisiewerk over aan een vakman voor een zorgeloos resultaat."],
       "faq": [
-        { "question": "Wat kost het om een vouwgordijn te laten monteren?", "answer": "De kosten voor het ophangen en installeren van een vouwgordijn zijn €80. Hiervoor zorg ik dat het systeem perfect waterpas hangt en de koorden correct zijn afgesteld.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een vouwgordijn te laten monteren?", "answer": "De kosten voor het ophangen en installeren van een vouwgordijn zijn €79. Hiervoor zorg ik dat het systeem perfect waterpas hangt en de koorden correct zijn afgesteld.", "icon": "fas fa-question-circle" },
         { "question": "Hoe hoog moet het vouwgordijn hangen?", "answer": "Dat hangt af van uw wensen. Meestal wordt het systeem strak tegen het plafond of net boven het kozijn gemonteerd voor een zo hoog mogelijke lichtinval wanneer het gordijn is opgetrokken. We bepalen de ideale positie samen.", "icon": "fas fa-question-circle" },
         { "question": "Mijn vouwgordijn is erg breed, is dat een probleem?", "answer": "Voor de meeste standaardmaten is dat geen probleem. Bij extreem brede of zware vouwgordijnen kunnen extra steunen nodig zijn. Ik beoordeel dit ter plekke en zorg voor een stevige montage.", "icon": "fas fa-question-circle" }
       ],
@@ -1089,7 +1089,7 @@ const pageData = {
       "serviceName": "Gordijn laten ophangen",
       "category": "Montage & Ophangwerk",
       "cardDescription": "Bespaar uzelf de moeite van het inhaken van de gordijnen. Ik hang ze snel en met een perfecte plooi voor u op in Den Helder.",
-      "price": "65",
+      "price": "48",
       "image": { "path": "/images/gordijn-ophangen.jpeg", "alt": "Vakman is gordijnen aan het ophangen aan een rail in een woonkamer in Den Helder." },
       "hero": {
         "subtitle": "De laatste stap naar een sfeervol huis",
@@ -1111,7 +1111,7 @@ const pageData = {
       },
       "why": ["Voorkom de frustratie van het tellen van runners en het priegelen met haakjes.", "Weet zeker dat de plooien mooi en gelijkmatig verdeeld zijn.", "Geniet sneller van uw nieuwe gordijnen zonder rugpijn of een stijve nek."],
       "faq": [
-        { "question": "Wat kost het om gordijnen te laten ophangen?", "answer": "De kosten voor het inhaken en ophangen van een paar gordijnen zijn €65. Dit is exclusief het monteren van de rail of roede.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om gordijnen te laten ophangen?", "answer": "De kosten voor het inhaken en ophangen van een paar gordijnen zijn €48. Dit is exclusief het monteren van de rail of roede.", "icon": "fas fa-question-circle" },
         { "question": "Hangen jullie ook zware, verduisterende gordijnen op?", "answer": "Jazeker. Zolang de gordijnrail of roede stevig gemonteerd is, is het gewicht van de gordijnen geen enkel probleem. Ik zorg dat ze netjes en soepel hangen.", "icon": "fas fa-question-circle" },
         { "question": "Wat voor type plooi kunt u maken?", "answer": "Ik zorg voor een correcte inhaking voor de meest voorkomende plooien, zoals de enkele plooi, dubbele (vlinder)plooi of de platte plooi. De plooi wordt bepaald door het stiksel in het gordijn.", "icon": "fas fa-question-circle" }
       ],
@@ -1147,7 +1147,7 @@ const pageData = {
       "serviceName": "Stellingkast laten monteren",
       "category": "Montage & Ophangwerk",
       "cardDescription": "Een stellingkast monteren zonder frustratie? Ik zet hem snel en stevig voor u in elkaar in Den Helder, klaar voor al uw spullen.",
-      "price": "75",
+      "price": "74",
       "image": { "path": "/images/stellingkast-monteren.jpg", "alt": "Vakman is een metalen stellingkast aan het monteren in een garage in Den Helder." },
       "hero": {
         "subtitle": "Creëer snel en veilig extra opbergruimte",
@@ -1169,7 +1169,7 @@ const pageData = {
       },
       "why": ["Bespaar uzelf de pijnlijke vingers en frustratie van onduidelijke handleidingen.", "Een correct gemonteerde kast kan meer gewicht dragen en is veiliger.", "Weet zeker dat de kast stabiel staat en niet kan omvallen."],
       "faq": [
-        { "question": "Wat kost het om een stellingkast te laten monteren?", "answer": "De kosten voor de montage van een standaard stellingkast zijn €75. Dit is inclusief de volledige opbouw en, indien nodig, de verankering aan de muur.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een stellingkast te laten monteren?", "answer": "De kosten voor de montage van een standaard stellingkast zijn €74. Dit is inclusief de volledige opbouw en, indien nodig, de verankering aan de muur.", "icon": "fas fa-question-circle" },
         { "question": "Moet de stellingkast aan de muur vastgemaakt worden?", "answer": "Voor hoge en zwaar beladen stellingkasten is dat sterk aan te raden om omvallen te voorkomen. Ik adviseer u hierover en kan de verankering direct voor u uitvoeren voor maximale veiligheid.", "icon": "fas fa-question-circle" },
         { "question": "Monteren jullie ook andere, complexere kastsystemen?", "answer": "Deze service is gericht op de typische (metalen) stellingkasten voor opslag. Voor complexe meubels of kledingkasten kunt u beter de 'klusjesman per uur' boeken.", "icon": "fas fa-question-circle" }
       ],
@@ -1263,7 +1263,7 @@ const pageData = {
       "serviceName": "Wandpaneel laten plaatsen",
       "category": "Montage & Ophangwerk",
       "cardDescription": "Geef uw interieur een moderne uitstraling met een lattenwand. Ik zorg voor een kaarsrechte en naadloze montage in Den Helder.",
-      "price": "150",
+      "price": "145",
       "image": { "path": "/images/wandpaneel-plaatsen.jpg", "alt": "Vakman is een Akupanel lattenwand aan het installeren in een woning in Den Helder." },
       "hero": {
         "subtitle": "Creëer een unieke en sfeervolle accentmuur",
@@ -1285,7 +1285,7 @@ const pageData = {
       },
       "why": ["Weet zeker dat de panelen perfect recht en op gelijke afstand van elkaar worden gemonteerd.", "Voorkom een rommelig resultaat door zichtbare kieren of scheve lijnen.", "Een professionele montage garandeert dat de panelen stevig vastzitten."],
       "faq": [
-        { "question": "Wat kost het om wandpanelen te laten plaatsen?", "answer": "De kosten voor het monteren van een wand tot 6m² zijn €150. Dit is voor de montage van de panelen die u zelf aanlevert.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om wandpanelen te laten plaatsen?", "answer": "De kosten voor het monteren van een wand tot 6m² zijn €145. Dit is voor de montage van de panelen die u zelf aanlevert.", "icon": "fas fa-question-circle" },
         { "question": "Kunnen jullie een lattenwand of Akupanel monteren?", "answer": "Jazeker, ik ben gespecialiseerd in het monteren van allerlei soorten wandpanelen, inclusief de populaire houten lattenwanden en akoestische panelen zoals Akupanel.", "icon": "fas fa-question-circle" },
         { "question": "Kunt u ook uitsparingen maken voor stopcontacten?", "answer": "Ja, het maken van nette uitsparingen voor stopcontacten of lichtschakelaars kan ik voor u verzorgen tegen een kleine meerprijs. Geef dit graag vooraf aan.", "icon": "fas fa-question-circle" }
       ],
@@ -1379,7 +1379,7 @@ const pageData = {
       "serviceName": "Gaten laten boren",
       "category": "Algemeen Kluswerk & Advies",
       "cardDescription": "Komt uw boor de muur niet in? Ik boor veilige gaten in elke muur in Den Helder, ook in hard beton. Snel en stofvrij.",
-      "price": "60",
+      "price": "54",
       "image": { "path": "/images/gaten-boren.jpeg", "alt": "Krachtige boorhamer die een gat boort in een betonnen muur in Den Helder." },
       "hero": {
         "subtitle": "Het juiste gat, op de juiste plek, zonder gedoe",
@@ -1437,7 +1437,7 @@ const pageData = {
       "serviceName": "Traphekje laten plaatsen",
       "category": "Deuren, Ramen & Toegang",
       "cardDescription": "Neem geen risico met de veiligheid van uw kind. Ik zorg voor een oersterke en veilige montage van uw traphekje in Den Helder.",
-      "price": "85",
+      "price": "58",
       "image": { "path": "/images/traphekje-plaatsen.jpg", "alt": "Veilig en stevig gemonteerd traphekje bovenaan een trap in Den Helder." },
       "hero": {
         "subtitle": "Voor de veiligheid van uw meest dierbaren",
@@ -1459,7 +1459,7 @@ const pageData = {
       },
       "why": ["Neem geen enkel risico als het om de veiligheid van uw kind gaat.", "Een professionele montage garandeert dat het hekje de krachten kan weerstaan.", "Bespaar uzelf de stress en onzekerheid van de montage."],
       "faq": [
-        { "question": "Wat kost het om een traphekje te laten plaatsen?", "answer": "De kosten voor het veilig en stevig monteren van een traphekje zijn €85. Dit is inclusief het benodigde, extra stevige montagemateriaal.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een traphekje te laten plaatsen?", "answer": "De kosten voor het veilig en stevig monteren van een traphekje zijn €58. Dit is inclusief het benodigde, extra stevige montagemateriaal.", "icon": "fas fa-question-circle" },
         { "question": "Mijn muren zijn van gipsplaat, is dat wel stevig genoeg?", "answer": "Ja, ook op gipsplaten muren kan een traphekje veilig gemonteerd worden. Ik gebruik hiervoor speciale hollewandpluggen die zorgen voor een zeer sterke verankering.", "icon": "fas fa-question-circle" },
         { "question": "Ik heb een klemhekje, kunt u dat ook installeren?", "answer": "Jazeker. Hoewel klemhekjes geen schroeven vereisen, is het cruciaal dat ze met de juiste spanning en perfect waterpas worden geplaatst om wegglijden te voorkomen. Ik zorg voor een correcte en veilige installatie.", "icon": "fas fa-question-circle" }
       ],
@@ -1611,7 +1611,7 @@ const pageData = {
       "serviceName": "Houtrot laten repareren",
       "category": "Reparatie & Klein Onderhoud",
       "cardDescription": "Houtrot in uw kozijn in Den Helder? Wacht niet te lang. Ik repareer het duurzaam en voorkom dure vervanging van uw kozijnen.",
-      "price": "90",
+      "price": "85",
       "image": { "path": "/images/houtrot-repareren.jpeg", "alt": "Vakman is houtrot aan het repareren aan een raamkozijn in Den Helder." },
       "hero": {
         "subtitle": "Stop houtrot voordat het te laat is",
@@ -1633,7 +1633,7 @@ const pageData = {
       },
       "why": ["Een professionele reparatie is sterker en duurzamer dan zelf plamuren.", "Voorkom dat u op termijn een compleet nieuw en duur kozijn moet laten plaatsen.", "Herstel de constructieve integriteit en de waarde van uw woning."],
       "faq": [
-        { "question": "Wat kost het om houtrot te laten repareren?", "answer": "De kosten voor een houtrot reparatie starten vanaf €90. De uiteindelijke prijs hangt af van de grootte en de locatie van de aantasting. Ik geef altijd vooraf een duidelijke prijsopgave.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om houtrot te laten repareren?", "answer": "De kosten voor een houtrot reparatie starten vanaf €85. De uiteindelijke prijs hangt af van de grootte en de locatie van de aantasting. Ik geef altijd vooraf een duidelijke prijsopgave.", "icon": "fas fa-question-circle" },
         { "question": "Hoe repareren jullie houtrot in een kozijn?", "answer": "Ik verwijder al het aangetaste hout grondig met een frees. Daarna behandel ik het gezonde hout met een impregneermiddel en vul ik de opening op met een sterke 2-componenten epoxy. Na uitharding is de reparatie vaak sterker dan het originele hout.", "icon": "fas fa-question-circle" },
         { "question": "Wanneer is houtrot te erg om nog te repareren?", "answer": "Als de houtrot een te groot deel van de constructie heeft aangetast (bijv. een complete hoekverbinding), kan deelvervanging of volledige vervanging van het kozijn een betere optie zijn. Ik geef u hierover altijd een eerlijk advies.", "icon": "fas fa-question-circle" }
       ],
@@ -1669,7 +1669,7 @@ const pageData = {
       "serviceName": "Deurkozijn laten plaatsen",
       "category": "Deuren, Ramen & Toegang",
       "cardDescription": "Een nieuw deurkozijn nodig in Den Helder? Ik zorg voor een perfect waterpasse en stevige montage, de ideale basis voor uw nieuwe deur.",
-      "price": "175",
+      "price": "169",
       "image": { "path": "/images/deur-kozijn-laten-plaatsen.jpeg", "alt": "Vakman is een nieuw binnendeurkozijn aan het monteren in een woning in Den Helder." },
       "hero": {
         "subtitle": "De perfecte basis voor uw nieuwe binnendeur",
@@ -1691,7 +1691,7 @@ const pageData = {
       },
       "why": ["Een scheef kozijn zorgt ervoor dat een deur nooit mooi zal sluiten.", "Voorkom een wiebelig kozijn dat na verloop van tijd loskomt uit de muur.", "Laat het precisiewerk over aan een vakman voor een professionele basis."],
       "faq": [
-        { "question": "Wat kost het om een deurkozijn te laten plaatsen?", "answer": "De kosten voor het monteren van een standaard binnendeurkozijn zijn €175. Dit is inclusief het stellen, verankeren en afdichten van het kozijn.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een deurkozijn te laten plaatsen?", "answer": "De kosten voor het monteren van een standaard binnendeurkozijn zijn €169. Dit is inclusief het stellen, verankeren en afdichten van het kozijn.", "icon": "fas fa-question-circle" },
         { "question": "Kunnen jullie ook een oud deurkozijn vervangen?", "answer": "Jazeker. Naast het plaatsen van nieuwe kozijnen kan ik ook uw oude deurkozijn verwijderen en het nieuwe kozijn monteren. Voor het sloopwerk kan een meerprijs gelden.", "icon": "fas fa-question-circle" },
         { "question": "Wat is het verschil tussen een opdek- en een stomp kozijn?", "answer": "Een stomp kozijn heeft een 'sponning' waar de deur invalt. Een opdekkozijn heeft een opdekrand waar de deur overheen valt. De keuze hangt af van het type deur dat u wilt plaatsen. Ik kan beide soorten kozijnen voor u monteren.", "icon": "fas fa-question-circle" }
       ],
@@ -1727,7 +1727,7 @@ const pageData = {
       "serviceName": "Buiten zonnescherm laten plaatsen",
       "category": "Tuin & Buiten",
       "cardDescription": "Geniet van de schaduw met een veilig gemonteerd zonnescherm. Ik zorg voor een oersterke verankering aan uw gevel in Den Helder.",
-      "price": "250",
+      "price": "245",
       "image": {
         "path": "/images/buiten-zonnescherm-laten-plaatsen.jpeg",
         "alt": "Vakman is een knikarmscherm aan het monteren aan een gevel in Den Helder."
@@ -1752,7 +1752,7 @@ const pageData = {
       },
       "why": ["Neem geen enkel risico met een zware constructie die van de gevel kan vallen.", "Een correcte montage voorkomt schade aan uw gevel en het scherm zelf.", "Weet zeker dat het scherm soepel in- en uitrolt en perfect is afgesteld."],
       "faq": [
-        { "question": "Wat kost het om een zonnescherm te laten plaatsen?", "answer": "De kosten voor het monteren van een standaard knikarmscherm of uitvalscherm zijn €250. Dit is inclusief het gebruik van hoogwaardige chemische ankers voor een veilige verankering.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een zonnescherm te laten plaatsen?", "answer": "De kosten voor het monteren van een standaard knikarmscherm of uitvalscherm zijn €245. Dit is inclusief het gebruik van hoogwaardige chemische ankers voor een veilige verankering.", "icon": "fas fa-question-circle" },
         { "question": "Is mijn muur wel sterk genoeg voor een zonnescherm?", "answer": "De meeste gemetselde muren zijn sterk genoeg. Ik inspecteer de muur altijd vooraf. Bij twijfel of bij zwakkere muren (bijv. houtskeletbouw) bespreken we de mogelijkheden en eventuele extra verstevigingen.", "icon": "fas fa-question-circle" },
         { "question": "Wat zijn chemische ankers en waarom zijn ze nodig?", "answer": "Een chemisch anker is een 2-componentenlijm die in het boorgat wordt gespoten, waarna de draadstang erin wordt geplaatst. Na uitharding vormt dit een oersterke, spanningsvrije verbinding die veel sterker is dan een normale plug. Dit is de enige veilige methode voor het monteren van een zwaar zonnescherm.", "icon": "fas fa-question-circle" }
       ],
@@ -1788,7 +1788,7 @@ const pageData = {
       "serviceName": "Klemmend raam laten maken",
       "category": "Reparatie & Klein Onderhoud",
       "cardDescription": "Last van een klemmend raam in Den Helder? Ik zorg dat uw raam weer soepel opent en sluit, zonder schade aan uw kozijn.",
-      "price": "75",
+      "price": "74",
       "image": { "path": "/images/klemmend-raam.jpg", "alt": "Vakman is een klemmend houten raam aan het afstellen in Den Helder." },
       "hero": {
         "subtitle": "Open en sluit uw ramen weer zonder moeite",
@@ -1961,7 +1961,7 @@ const pageData = {
       "serviceName": "Dakraam laten plaatsen",
       "category": "Deuren, Ramen & Toegang",
       "cardDescription": "Tover uw donkere zolder in Den Helder om tot een lichte ruimte. Ik zorg voor een 100% waterdichte en vakkundige plaatsing van uw dakraam.",
-      "price": "450",
+      "price": "395",
       "image": { "path": "/images/dakraam-plaatsen.jpeg", "alt": "Vakman is een VELUX dakraam aan het installeren in een schuin dak in Den Helder." },
       "hero": {
         "subtitle": "Transformeer uw donkere zolder naar een lichte leefruimte",
@@ -1983,7 +1983,7 @@ const pageData = {
       },
       "why": ["Een dakraam plaatsen is een complexe klus waarbij waterdichtheid cruciaal is. Neem geen risico.", "Verhoog de leefbaarheid en de waarde van uw woning aanzienlijk.", "Een professionele installatie garandeert een probleemloze werking voor vele jaren."],
       "faq": [
-        { "question": "Wat zijn de kosten voor het plaatsen van een dakraam?", "answer": "De kosten voor de installatie van een standaard dakraam beginnen bij €450. De uiteindelijke prijs is afhankelijk van de grootte, het merk (bijv. VELUX) en de complexiteit van de dakconstructie. Vraag een exacte offerte aan.", "icon": "fas fa-question-circle" },
+        { "question": "Wat zijn de kosten voor het plaatsen van een dakraam?", "answer": "De kosten voor de installatie van een standaard dakraam beginnen bij €395. De uiteindelijke prijs is afhankelijk van de grootte, het merk (bijv. VELUX) en de complexiteit van de dakconstructie. Vraag een exacte offerte aan.", "icon": "fas fa-question-circle" },
         { "question": "Is er een vergunning nodig voor het plaatsen van een dakraam?", "answer": "Voor een standaard dakraam aan de achterzijde van de woning is meestal geen vergunning nodig. Aan de voorzijde of bij monumentale panden kunnen de regels anders zijn. Controleer dit altijd voor de zekerheid bij de gemeente Den Helder.", "icon": "fas fa-question-circle" },
         { "question": "Hoe lang duurt de installatie van een dakraam?", "answer": "Onder normale omstandigheden kan een dakraam binnen één dag geplaatst en afgetimmerd worden. Het dak is dus maar voor korte tijd 'open'.", "icon": "fas fa-question-circle" }
       ],
