@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Vastzetten van losse onderdelen", "Repareren van kleine beschadigingen", "Smeren en afstellen van hang- en sluitwerk", "Klemmende deuren of ramen repareren"],
-        "not_included": ["Grote houtrot-sanering (aparte offerte)", "Schilderwerk", "Vervanging van complete onderdelen"]
+        "not_included": [
+            { "item": "Grote houtrot-sanering", "reason": "Voor omvangrijke houtrot is een aparte, gedetailleerde offerte nodig." },
+            { "item": "Schilderwerk", "reason": "De reparaties zijn direct overschilderbaar, maar het schilderwerk zelf is een aparte dienst." },
+            { "item": "Vervanging van complete onderdelen", "reason": "Deze service is gericht op reparatie. Voor vervanging maken we een aparte offerte." }
+        ]
     },
     "why": ["Een kleine reparatie nu voorkomt een grote, dure vervanging later.", "Goed onderhouden houtwerk gaat tientallen jaren langer mee.", "Vertrouw op een snelle en eerlijke oplossing voor uw probleem."],
     "faq": [

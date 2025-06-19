@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Nauwkeurig bepalen van de positie", "Stevig monteren van de beugels", "Plaatsen en testen van het rolgordijn"],
-        "not_included": ["Het rolgordijn zelf", "Het op maat maken of inkorten van het rolgordijn", "Speciale montagesituaties (bijv. op een dakraam)"]
+        "not_included": [
+            { "item": "Het rolgordijn zelf", "reason": "U kiest het design en materiaal, ik zorg voor de perfecte montage." },
+            { "item": "Het op maat maken of inkorten van het rolgordijn", "reason": "Voor een perfecte passing is het aan te raden het rolgordijn op de juiste maat te bestellen." },
+            { "item": "Speciale montagesituaties (bijv. op een dakraam)", "reason": "Hiervoor is vaak specifiek montagemateriaal nodig. Neem contact op om de mogelijkheden te bespreken." }
+        ]
     },
     "why": ["Geniet direct van uw nieuwe raamdecoratie zonder montage-stress.", "Een perfect recht rolgordijn rolt soepeler en gaat langer mee.", "Voorkom lelijke boorgaten op de verkeerde plek in uw kozijn of muur."],
     "faq": [
