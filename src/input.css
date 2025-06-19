@@ -5,4 +5,3 @@
 }
 
 @custom-variant dark (&:where(.never-apply-dark-mode, .never-apply-dark-mode *));
-/* Disable prefers-color-scheme dark mode */

@@ -123,9 +123,9 @@ A CSS file with Tailwind CSS, daisyUI and a custom daisyUI theme looks like this
 @plugin "daisyui";
 @plugin "daisyui/theme" {
   name: "mytheme";
-  default: true; /* set as default */
-  prefersdark: false; /* set as default dark mode (prefers-color-scheme:dark) */
-  color-scheme: light; /* color of browser-provided UI */
+  default: true; 
+  prefersdark: false; 
+  color-scheme: light; 
 
   --color-base-100: oklch(98% 0.02 240);
   --color-base-200: oklch(95% 0.03 240);
@@ -148,17 +148,17 @@ A CSS file with Tailwind CSS, daisyUI and a custom daisyUI theme looks like this
   --color-error: oklch(65% 0.3 30);
   --color-error-content: oklch(98% 0.01 30);
 
-  --radius-selector: 1rem; /* border radius of selectors (checkbox, toggle, badge) */
-  --radius-field: 0.25rem; /* border radius of fields (button, input, select, tab) */
-  --radius-box: 0.5rem; /* border radius of boxes (card, modal, alert) */
+  --radius-selector: 1rem; 
+  --radius-field: 0.25rem; 
+  --radius-box: 0.5rem; 
 
-  --size-selector: 0.25rem; /* base size of selectors (checkbox, toggle, badge) */
-  --size-field: 0.25rem; /* base size of fields (button, input, select, tab) */
+  --size-selector: 0.25rem; 
+  --size-field: 0.25rem; 
 
-  --border: 1px; /* border size */
+  --border: 1px; 
 
-  --depth: 1; /* Adds a shadow and subtle 3D effect to components */
-  --noise: 0; /* Adds a subtle noise effect to components */
+  --depth: 1; 
+  --noise: 0; 
 }
 ```
 You can use https://daisyui.com/theme-generator/ to create your own theme
