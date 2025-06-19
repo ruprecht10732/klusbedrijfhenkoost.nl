@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Wegfrezen of -steken van het aangetaste hout tot op het gezonde hout", "Impregneren van het gezonde hout", "Opvullen en modelleren van de reparatieplek met 2-componenten epoxy"],
-        "not_included": ["Schilderwerk (de reparatie is wel direct overschilderbaar)", "Vervanging van complete houten delen", "De oorzaak van de houtrot (bijv. lekkage) verhelpen"]
+        "not_included": [
+            { "item": "Schilderwerk", "reason": "De reparatie is direct overschilderbaar, maar het schilderwerk zelf is een aparte dienst." },
+            { "item": "Vervanging van complete houten delen", "reason": "Als de schade te groot is, is deelvervanging een betere optie. Ik adviseer u hierover." },
+            { "item": "De oorzaak van de houtrot (bijv. lekkage) verhelpen", "reason": "Het is belangrijk de oorzaak aan te pakken om nieuwe problemen te voorkomen. Dit valt buiten de reparatieservice." }
+        ]
     },
     "why": ["Een professionele reparatie is sterker en duurzamer dan zelf plamuren.", "Voorkom dat u op termijn een compleet nieuw en duur kozijn moet laten plaatsen.", "Herstel de constructieve integriteit en de waarde van uw woning."],
     "faq": [

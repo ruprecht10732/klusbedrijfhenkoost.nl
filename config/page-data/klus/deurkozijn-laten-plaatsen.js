@@ -44,7 +44,12 @@ module.exports = {
     },
     "details": {
         "included": ["In elkaar zetten van het kozijn (indien nodig)", "Waterpas en haaks stellen in de deuropening", "Verankeren van het kozijn in de muur", "Afdichten van de naad tussen kozijn en muur met purschuim"],
-        "not_included": ["Het deurkozijn zelf", "Het afhangen van de deur (zie andere service)", "Sloopwerk van het oude kozijn", "Aftimmering en schilderwerk"]
+        "not_included": [
+            { "item": "Het deurkozijn zelf", "reason": "U kiest het kozijn dat past bij uw deur en stijl, ik zorg voor een perfecte montage." },
+            { "item": "Het afhangen van de deur", "reason": "Dit is een aparte service. Ik kan de deur voor u afhangen nadat het kozijn is geplaatst." },
+            { "item": "Sloopwerk van het oude kozijn", "reason": "Het verwijderen van een oud kozijn kan tegen een meerprijs worden uitgevoerd." },
+            { "item": "Aftimmering en schilderwerk", "reason": "De service omvat het plaatsen van het kozijn. De afwerking is een aparte stap." }
+        ]
     },
     "why": ["Een scheef kozijn zorgt ervoor dat een deur nooit mooi zal sluiten.", "Voorkom een wiebelig kozijn dat na verloop van tijd loskomt uit de muur.", "Laat het precisiewerk over aan een vakman voor een professionele basis."],
     "faq": [
