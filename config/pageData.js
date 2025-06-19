@@ -323,7 +323,117 @@ const pageData = {
       }
     ]
   },
-  klus_pages: {
+  "klus_pages": {
+    "schuifdeur-laten-plaatsen": {
+      "pageTitle": "Schuifdeur Laten Plaatsen Den Helder | Kosten & Montage",
+      "metaDescription": "Wilt u een schuifdeur laten plaatsen in Den Helder? Vraag naar de kosten voor de montage van een schuifdeur in of voor de muur. Ook voor het inbouwen van een glazen of stalen schuifdeur.",
+      "canonicalPath": "/klus/schuifdeur-laten-plaatsen",
+      "serviceName": "Schuifdeur laten plaatsen",
+      "category": "Deuren, Ramen & Toegang",
+      "cardDescription": "Laat uw schuifdeur vakkundig plaatsen of inbouwen in Den Helder. Perfect voor een moderne look en een efficiënt ruimtegebruik.",
+      "price": "189",
+      "image": {
+        "path": "/images/schuifdeur-plaatsen.jpg",
+        "alt": "Schuifdeur specialist is een moderne houten schuifdeur aan het inbouwen in een woning in Den Helder."
+      },
+      "hero": {
+        "subtitle": "Creëer Ruimte en Stijl met een Perfect Geplaatste Schuifdeur",
+        "description1": "Een <strong>schuifdeur laten plaatsen</strong> is de ideale manier om ruimte te besparen en een moderne, open sfeer te creëren. Een perfecte <strong>montage</strong> is echter cruciaal voor een soepele, duurzame werking.",
+        "description2": "Als <strong>schuifdeur specialist</strong> in Den Helder zorg ik voor een vakkundige installatie, of het nu gaat om een schuifdeur voor de wand of een <strong>schuifdeur inbouwen</strong> in de muur (pocketdeur).",
+        "highlights": [
+          { "title": "Soepele Montage", "subtitle": "Perfect uitgelijnd railsysteem", "icon": "fas fa-ruler-horizontal" },
+          { "title": "Ruimtebesparend", "subtitle": "Ideaal voor elke kamer", "icon": "fas fa-expand-arrows-alt" },
+          { "title": "In de Muur & ervoor", "subtitle": "Alle systemen mogelijk", "icon": "fas fa-door-open" }
+        ]
+      },
+      "priceCard": {
+        "description": "vanaf, per deur, incl. BTW & montage",
+        "benefits": [
+          "Vakkundige montage van railsysteem",
+          "Perfecte afstelling voor soepel glijden",
+          "Advies van een schuifdeur specialist"
+        ]
+      },
+      "details": {
+        "included": [
+          "Nauwkeurig en waterpas monteren van het schuifdeursysteem (rail)",
+          "Het afhangen van de schuifdeur en afstellen van de rollers/geleiders",
+          "Installeren van deurgrepen en eventuele vloergeleider",
+          "Advies over het beste systeem voor uw situatie"
+        ],
+        "not_included": [
+          "De schuifdeur en het schuifdeursysteem (deze levert u zelf aan)",
+          "Het maken van een 'pocket' of voorzetwand voor het inbouwen van de deur (aparte offerte)",
+          "Stuc- en schilderwerk",
+          "Het plaatsen van een grote schuifpui (dit is een groter project, vraag hiervoor een aparte offerte aan)"
+        ]
+      },
+      "why": [
+        "Voorkom een stroef lopende of scheef hangende deur door een perfect waterpasse montage.",
+        "Een professionele installatie is de basis voor een duurzame en geruisloze werking.",
+        "Bespaar uzelf de complexe en precieze klus van het uitmeten en monteren van het railsysteem."
+      ],
+      "faq": [
+        {
+          "question": "Wat zijn de kosten voor het plaatsen van een schuifdeur?",
+          "answer": "De kosten voor de montage van een standaard schuifdeur beginnen bij €189. De uiteindelijke prijs is afhankelijk van het type systeem (voor de wand of in de wand) en de complexiteit. Vraag een exacte offerte aan voor een helder overzicht van de kosten voor uw project.",
+          "icon": "fas fa-question-circle"
+        },
+        {
+          "question": "Kunnen jullie een schuifdeur in de muur inbouwen (pocketdeur)?",
+          "answer": "Jazeker, het inbouwen van een schuifdeur in de muur is een specialiteit. Ik kan het stalen frame (cassette) plaatsen en de deur afhangen. Dit geeft het strakste en meest minimalistische resultaat. Dit is een complexere klus dan een schuifdeur voor de wand.",
+          "icon": "fas fa-question-circle"
+        },
+        {
+          "question": "Plaatsen jullie ook glazen of stalen schuifdeuren?",
+          "answer": "Ja, ik heb ervaring met de montage van diverse materialen, waaronder een glazen schuifdeur of een zwaardere stalen schuifdeur. Ik zorg ervoor dat het gekozen railsysteem geschikt is voor het gewicht van de deur, wat cruciaal is voor een veilige en soepele werking.",
+          "icon": "fas fa-question-circle"
+        },
+        {
+          "question": "Wat is het verschil tussen een schuifdeur en een schuifpui?",
+          "answer": "Een schuifdeur wordt doorgaans binnen gebruikt, om ruimtes van elkaar te scheiden. Een schuifpui is een buitendeur, vaak van glas, die toegang geeft tot een tuin of balkon. Het plaatsen van een schuifpui is een veel grotere ingreep waarvoor een aparte offerte nodig is.",
+          "icon": "fas fa-question-circle"
+        }
+      ],
+      "mainContent": [
+        {
+          "type": "h2",
+          "text": "Professionele Schuifdeur Montage: Het Verschil zit in de Details"
+        },
+        {
+          "type": "p",
+          "text": "Een schuifdeur is een prachtig element in elk modern interieur. Het succes van de deur valt of staat echter met de kwaliteit van de installatie. Het railsysteem moet perfect waterpas gemonteerd worden, zodat de deur zonder moeite en geluidloos open en dicht glijdt. Ik neem dit precisiewerk serieus, want een goede montage is de basis voor jarenlang plezier van uw nieuwe deur."
+        },
+        {
+          "type": "h3",
+          "text": "Verschillende Systemen: Schuifdeur Inbouwen of Voor de Wand?"
+        },
+        {
+          "type": "ul",
+          "items": [
+            { "strong": "Schuifdeur voor de wand:", "text": " De meest gekozen optie. De rail wordt zichtbaar (of achter een koof) op de muur gemonteerd. Dit is relatief eenvoudig en vereist geen grote bouwkundige aanpassingen." },
+            { "strong": "Schuifdeur in de wand (inbouwen):", "text": " De meest luxe en strakke oplossing. De deur verdwijnt volledig in de muur. Dit vereist het plaatsen van een metalen of houten frame (een 'pocket') in een (voorzet)wand. Een klus die precisie en bouwkundig inzicht vereist." }
+          ]
+        }
+      ],
+      "relatedServices": [
+        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Het traditionele alternatief voor een schuifdeur." },
+        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Plaatsen", "description": "Essentieel voor het inbouwen van een schuifdeur in de wand." },
+        { "url": "/klus/koof-laten-maken", "icon": "fas fa-eye-slash", "title": "Koof Laten Maken", "description": "Een strakke oplossing om het railsysteem weg te werken." }
+      ],
+      "processSteps": {
+        "title": "Van Idee tot Perfect Glijdende Deur",
+        "steps": [
+          { "icon": "fa-solid fa-comments", "title": "Contact & Advies", "description": "Neem contact op met uw ideeën. We bespreken de mogelijkheden, het type schuifdeur en de beste aanpak voor uw situatie." },
+          { "icon": "fa-solid fa-file-invoice-dollar", "title": "Offerte op Maat", "description": "Op basis van uw wensen ontvangt u een duidelijke en vrijblijvende offerte, zodat u precies weet wat de kosten voor de montage zijn." },
+          { "icon": "fa-solid fa-toolbox", "title": "Vakkundige Installatie", "description": "Ik kom op de afgesproken dag bij u in Den Helder langs en zorg voor een nauwkeurige en professionele installatie van uw schuifdeur." },
+          { "icon": "fa-solid fa-star", "title": "Oplevering & Tevredenheid", "description": "We lopen het werk samen na. Ik ga pas weg als de deur perfect glijdt en u 100% tevreden bent met het resultaat." }
+        ]
+      },
+      "sitemap_lastmod": "2023-11-15",
+      "sitemap_changefreq": "monthly",
+      "sitemap_priority": "0.8"
+    },
     "timmerman-per-uur": {
       "pageTitle": "Timmerman per Uur Den Helder | Wat kost een Timmerman?",
       "metaDescription": "Vakkundige timmerman inhuren in Den Helder? Bekijk het uurtarief voor een timmerman per uur. Ideaal voor elke kleine timmerklus, reparaties en montage. Vraag direct hulp aan.",
@@ -376,6 +486,11 @@ const pageData = {
             { "strong": "Vakmanschap Gegarandeerd:", "text": " Ook voor de kleinste klus mag u de hoogste kwaliteit verwachten. Ik sta voor mijn werk en geef u de zekerheid van goed uitgevoerd timmerwerk." }
           ]
         }
+      ],
+      "relatedServices": [
+        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Een moderne en ruimtebesparende oplossing voor uw interieur." },
+        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie & Onderhoud", "description": "Voor het vakkundig herstellen van al uw houtwerk." },
+        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine klussen die geen specialistisch timmerwerk vereisen." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -442,6 +557,11 @@ const pageData = {
             { "strong": "Fijne Afstelling:", "text": " De laatste en belangrijkste stap is het afhangen. Ik stel de deur zo af dat deze soepel opent, geruisloos sluit en perfect in het slot valt." }
           ]
         }
+      ],
+      "relatedServices": [
+        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Overweeg een modern en ruimtebesparend alternatief." },
+        { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Voor het klassieke, in het kozijn vallende deurwerk." },
+        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemt uw deur na het leggen van een nieuwe vloer?" }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -606,8 +726,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren in een harde muur of plafond?" },
-        { "url": "/klus/gordijnrail-laten-monteren", "icon": "fas fa-ruler-horizontal", "title": "Gordijnrail Laten Monteren", "description": "Laat uw gordijnrail strak en waterpas monteren." },
-        { "url": "/klus/koof-laten-maken", "icon": "fas fa-lightbulb", "title": "Koof Laten Maken", "description": "Een strakke koof voor het wegwerken van leidingen of spotjes." }
+        { "url": "/klus/koof-laten-maken", "icon": "fas fa-lightbulb", "title": "Koof Laten Maken", "description": "Een strakke koof voor het wegwerken van leidingen of spotjes." },
+        { "url": "/klus/wandpaneel-laten-plaatsen", "icon": "fas fa-layer-group", "title": "Wandpaneel Laten Plaatsen", "description": "Creëer een stijlvolle accentmuur met (akoestische) panelen." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -855,7 +975,7 @@ const pageData = {
       "price": "70",
       "image": { "path": "/images/rolgordijn-ophangen.jpeg", "alt": "Vakman is een rolgordijn aan het monteren in een woning in Den Helder." },
       "hero": {
-        "subtitle": "Voor een strakke en functionele raambekleding",
+        "subtitle": "Voor een strakke en functionale raambekleding",
         "description1": "Een rolgordijn ophangen lijkt simpel, maar voor een <strong>strak en recht resultaat</strong> is precisie vereist. Voorkom een scheef hangend gordijn of schade aan uw kozijn.",
         "description2": "Ik monteer uw rolgordijnen snel en vakkundig in de regio Den Helder, precies zoals u het wilt.",
         "highlights": [
@@ -1005,7 +1125,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/gordijnrail-laten-monteren", "icon": "fas fa-ruler-horizontal", "title": "Gordijnrail Laten Monteren", "description": "De basis voor perfect hangende gordijnen." },
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in." }
+        { "url": "/klus/rolgordijn-laten-ophangen", "icon": "fas fa-ruler-horizontal", "title": "Rolgordijn Laten Ophangen", "description": "Een ander type raamdecoratie vakkundig gemonteerd." },
+        { "url": "/klus/inmeetservice", "icon": "fas fa-ruler", "title": "Inmeetservice", "description": "Zeker weten dat uw raamdecoratie perfect past." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1062,7 +1183,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en reparatieklussen." },
-        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren in een harde muur of plafond?" }
+        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren voor de muurverankering?" },
+        { "url": "/klus/schutting-laten-plaatsen", "icon": "fas fa-tree", "title": "Schutting Laten Plaatsen", "description": "Ook voor het creëren van orde en structuur in de tuin." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1119,7 +1241,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/klemmend-raam-laten-maken", "icon": "fas fa-wind", "title": "Klemmend Raam Laten Maken", "description": "Laat uw klemmende raam weer soepel sluiten." },
-        { "url": "/houten-kozijnen-plaatsen-renoveren", "icon": "fas fa-hammer", "title": "Houten Kozijnen Renoveren", "description": "Zorg voor perfect sluitende en geïsoleerde kozijnen." }
+        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Zorgt voor een goede sluiting voordat tochtstrips worden geplaatst." },
+        { "url": "/klus/houtrot-laten-repareren", "icon": "fas fa-hammer", "title": "Houtrot Laten Repareren", "description": "Herstel eerst de schade, maak het daarna tochtvrij." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1176,7 +1299,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/koof-laten-maken", "icon": "fas fa-lightbulb", "title": "Koof Laten Maken", "description": "Een strakke koof voor het wegwerken van leidingen of spotjes." },
-        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en afwerkklussen." }
+        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en afwerkklussen." },
+        { "url": "/klus/inmeetservice", "icon": "fas fa-ruler", "title": "Inmeetservice", "description": "Zeker weten dat uw panelen perfect passen en uitkomen." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1233,7 +1357,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe binnendeur." },
-        { "url": "/houten-kozijnen-plaatsen-renoveren", "icon": "fas fa-hammer", "title": "Houten Kozijnen Plaatsen", "description": "Zorg voor perfect passende kozijnen door vooraf in te meten." }
+        { "url": "/klus/dakraam-laten-plaatsen", "icon": "fas fa-sun", "title": "Dakraam Laten Plaatsen", "description": "Zorg voor een perfect passend dakraam door vooraf in te meten." },
+        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Essentieel voor een naadloos schuifdeursysteem." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1290,7 +1415,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/lamp-laten-ophangen", "icon": "fas fa-lightbulb", "title": "Lamp Laten Ophangen", "description": "Veilige en vakkundige montage van uw nieuwe lamp." },
-        { "url": "/klus/stellingkast-laten-monteren", "icon": "fas fa-wrench", "title": "Stellingkast Laten Monteren", "description": "Snel en stevig uw stellingkast gemonteerd." }
+        { "url": "/klus/stellingkast-laten-monteren", "icon": "fas fa-wrench", "title": "Stellingkast Laten Monteren", "description": "Snel en stevig uw stellingkast gemonteerd." },
+        { "url": "/klus/gordijnrail-laten-monteren", "icon": "fas fa-ruler-horizontal", "title": "Gordijnrail Laten Monteren", "description": "Laat uw gordijnrail strak en waterpas monteren." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1347,7 +1473,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en veiligheidsklussen." },
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in." }
+        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in." },
+        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Voor een veilige en stevige verankering in elke muur." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1404,7 +1531,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Vakkundige montage van uw nieuwe binnendeur." },
-        { "url": "/klus/opdekdeur-laten-afhangen", "icon": "fas fa-door-open", "title": "Opdekdeur Laten Afhangen", "description": "Een snelle en perfecte montage van uw nieuwe opdekdeur." }
+        { "url": "/klus/opdekdeur-laten-afhangen", "icon": "fas fa-door-open", "title": "Opdekdeur Laten Afhangen", "description": "Een snelle en perfecte montage van uw nieuwe opdekdeur." },
+        { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Laat uw stompe deur perfect op maat afhangen." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1461,7 +1589,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie en Onderhoud", "description": "Houd uw houtwerk in topconditie." },
-        { "url": "/tuin-houtwerk-op-maat", "icon": "fas fa-tree", "title": "Tuin Houtwerk op Maat", "description": "Van vlonders tot overkappingen, perfect op maat gemaakt." }
+        { "url": "/klus/buiten-zonnescherm-laten-plaatsen", "icon": "fas fa-sun", "title": "Zonnescherm Laten Plaatsen", "description": "Een andere grote klus voor uw tuin en gevel." },
+        { "url": "/klus/timmerman-per-uur", "icon": "fas fa-toolbox", "title": "Timmerman per Uur", "description": "Voor maatwerk of reparaties aan uw tuinhout." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1518,7 +1647,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/klemmend-raam-laten-maken", "icon": "fas fa-wind", "title": "Klemmend Raam Laten Maken", "description": "Laat uw klemmende raam weer soepel sluiten." },
-        { "url": "/houten-kozijnen-plaatsen-renoveren", "icon": "fas fa-hammer", "title": "Houten Kozijnen Renoveren", "description": "Complete renovatie van uw houten kozijnen." }
+        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-toolbox", "title": "Reparatie & Onderhoud", "description": "Voor algemeen onderhoud en kleinere reparaties." },
+        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "Vervang een kozijn dat niet meer te redden is." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1575,7 +1705,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Vakkundige montage van uw nieuwe binnendeur." },
-        { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Laat uw stompe deur perfect op maat afhangen." }
+        { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Laat uw stompe deur perfect op maat afhangen." },
+        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Perfect voor systemen die in de muur worden ingebouwd." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1634,8 +1765,9 @@ const pageData = {
         }
       ],
       "relatedServices": [
-        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie en Onderhoud", "description": "Houd uw houtwerk in topconditie." },
-        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren in een harde muur of plafond?" }
+        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren in een harde gevel?" },
+        { "url": "/klus/schutting-laten-plaatsen", "icon": "fas fa-tree", "title": "Schutting Laten Plaatsen", "description": "Maak uw tuin compleet met een nieuwe schutting." },
+        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie en Onderhoud", "description": "Houd uw houtwerk en gevel in topconditie." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1692,7 +1824,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/houtrot-laten-repareren", "icon": "fas fa-hammer", "title": "Houtrot Laten Repareren", "description": "Vakkundig herstel van houtrot in kozijnen en deuren." },
-        { "url": "/klus/tochtstrips-laten-plaatsen", "icon": "fas fa-leaf", "title": "Tochtstrips Laten Plaatsen", "description": "Bespaar energie en verhoog uw comfort met tochtstrips." }
+        { "url": "/klus/tochtstrips-laten-plaatsen", "icon": "fas fa-leaf", "title": "Tochtstrips Laten Plaatsen", "description": "Bespaar energie en verhoog uw comfort met tochtstrips." },
+        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-toolbox", "title": "Reparatie & Onderhoud", "description": "Voor algemeen onderhoud en diverse reparaties." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1749,7 +1882,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Laat uw stompe deur perfect op maat afhangen." },
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in." }
+        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in." },
+        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "De algemene service voor alle binnendeuren." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1805,7 +1939,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/wandpaneel-laten-plaatsen", "icon": "fas fa-layer-group", "title": "Wandpaneel Laten Plaatsen", "description": "Creëer een stijlvolle accentmuur met (akoestische) panelen." },
-        { "url": "/klus/lamp-laten-ophangen", "icon": "fas fa-lightbulb", "title": "Lamp Laten Ophangen", "description": "Veilige en vakkundige montage van uw nieuwe lamp." }
+        { "url": "/klus/lamp-laten-ophangen", "icon": "fas fa-lightbulb", "title": "Lamp Laten Ophangen", "description": "Veilige en vakkundige montage van uw nieuwe lamp." },
+        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Een koof kan het railsysteem van een schuifdeur netjes verbergen." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1861,8 +1996,9 @@ const pageData = {
         }
       ],
       "relatedServices": [
-        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie en Onderhoud", "description": "Houd uw houtwerk in topconditie." },
-        { "url": "/klus/inmeetservice", "icon": "fas fa-ruler", "title": "Inmeetservice", "description": "Voorkom meetfouten en bestel met zekerheid." }
+        { "url": "/klus/inmeetservice", "icon": "fas fa-ruler", "title": "Inmeetservice", "description": "Voorkom meetfouten en bestel met zekerheid." },
+        { "url": "/klus/koof-laten-maken", "icon": "fas fa-lightbulb", "title": "Koof Laten Maken", "description": "Voor een strakke afwerking van de binnenzijde." },
+        { "url": "/klus/timmerman-per-uur", "icon": "fas fa-toolbox", "title": "Timmerman per Uur", "description": "Voor de aftimmering of andere zolderklussen." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
@@ -1918,7 +2054,8 @@ const pageData = {
       ],
       "relatedServices": [
         { "url": "/klus/opdekdeur-laten-afhangen", "icon": "fas fa-door-open", "title": "Opdekdeur Laten Afhangen", "description": "Een snelle en perfecte montage van uw nieuwe opdekdeur." },
-        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe binnendeur." }
+        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe binnendeur." },
+        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Een moderne en ruimtebesparende oplossing voor uw interieur." }
       ],
       "processStepsKleineKlussen": {
         "steps": [
