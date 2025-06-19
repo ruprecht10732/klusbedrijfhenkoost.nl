@@ -360,6 +360,9 @@
     </div>
 </section>
 
+{{> klus/testimonials }}
+{{> klus/guarantee }}
+
 {{! Details Section }}
 <section id="details" class="py-16 md:py-24 bg-gray-50">
     <div class="container mx-auto px-4 sm:px-6">
@@ -446,6 +449,10 @@
                                 </svg>
                                 Inbegrepen
                             </span>
+                        </div>
+                        <div class="flex justify-between items-center py-3 border-b border-gray-100">
+                            <span class="text-gray-600">Geschatte Doorlooptijd:</span>
+                            <span class="font-semibold text-gray-800">{{pageData.estimatedDuration}}</span>
                         </div>
                         <div class="flex justify-between items-center py-3">
                             <span class="text-gray-600">Werkgebied:</span>

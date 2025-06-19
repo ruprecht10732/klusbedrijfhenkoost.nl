@@ -346,6 +346,47 @@ const pageData = {
           { "title": "In de Muur & ervoor", "subtitle": "Alle systemen mogelijk", "icon": "fas fa-door-open" }
         ]
       },
+      estimatedDuration: '1-2 werkdagen',
+
+      guarantee: {
+        heading: 'Onze Kwaliteitsgarantie',
+        text: 'Wij staan 100% achter ons werk. Daarom ontvangt u standaard <strong>5 jaar garantie</strong> op al het door ons uitgevoerde werk. Kwaliteit en uw tevredenheid staan voorop.'
+      },
+
+      portfolio: {
+        subheading: 'Bekijk ons Vakmanschap',
+        heading: 'Ons Recente Werk',
+        description: 'Hier ziet u een selectie van projecten die we met trots hebben afgerond in de regio.',
+        projects: [
+          {
+            title: 'Moderne Schuifdeur voor Badkamer',
+            location: 'Julianadorp',
+            imageUrl: '/images/20200821_145413.jpg'
+          },
+          {
+            title: 'Stalen Schuifdeur in Woonkamer',
+            location: 'Den Helder',
+            imageUrl: '/images/schuifdeur-plaatsen.jpg'
+          }
+        ]
+      },
+
+      testimonials: {
+        subheading: 'Betrouwbaar & Vakkundig',
+        heading: 'Wat Onze Klanten Zeggen',
+        reviews: [
+          {
+            quote: 'De schuifdeur is perfect geplaatst. Precies zoals afgesproken en het bespaart enorm veel ruimte. Een aanrader!',
+            name: 'Karin J.',
+            location: 'Julianadorp'
+          },
+          {
+            quote: 'Henk werkt netjes en is een echte vakman. Zeer tevreden met de nieuwe schuifdeur in de muur.',
+            name: 'Willem G.',
+            location: 'Den Helder'
+          }
+        ]
+      },
       "priceCard": {
         "description": "vanaf, per deur, incl. BTW & montage",
         "benefits": [

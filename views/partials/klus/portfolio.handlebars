@@ -1,0 +1,23 @@
+<section class="bg-gray-50 py-20 md:py-32">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <p class="text-orange-600 font-semibold tracking-wide uppercase">{{pageData.portfolio.subheading}}</p>
+            <h2 class="text-4xl md:text-5xl font-black text-gray-900 mt-2">{{pageData.portfolio.heading}}</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mt-4">{{pageData.portfolio.description}}</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {{#each pageData.portfolio.projects}}
+            <div class="rounded-2xl shadow-lg overflow-hidden group">
+                <div class="aspect-w-4 aspect-h-3">
+                    <img class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300"
+                        src="{{this.imageUrl}}" alt="{{this.title}}">
+                </div>
+                <div class="p-6 bg-white">
+                    <h3 class="font-bold text-lg text-gray-900">{{this.title}}</h3>
+                    <p class="text-sm text-gray-600">{{this.location}}</p>
+                </div>
+            </div>
+            {{/each}}
+        </div>
+    </div>
+</section>
