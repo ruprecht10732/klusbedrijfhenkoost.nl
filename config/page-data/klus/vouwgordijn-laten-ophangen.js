@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Uitmeten en monteren van het ophangsysteem", "Bevestigen van het vouwgordijn", "Afstellen van de koorden voor soepele bediening"],
-        "not_included": ["Het vouwgordijn zelf", "Het op maat maken van het gordijn", "Elektrische systemen"]
+        "not_included": [
+            { "item": "Het vouwgordijn zelf", "reason": "U kiest het design en de stof, ik zorg voor een vlekkeloze montage." },
+            { "item": "Het op maat maken van het gordijn", "reason": "Voor een perfecte passing is het aan te raden het vouwgordijn op de juiste maat te bestellen." },
+            { "item": "Elektrische systemen", "reason": "Het aansluiten van elektrische raamdecoratie vereist een erkend elektricien." }
+        ]
     },
     "why": ["Een perfect gemonteerd vouwgordijn is een sieraad voor uw raam.", "Voorkom dat de koorden in de knoop raken door een scheef systeem.", "Laat het precisiewerk over aan een vakman voor een zorgeloos resultaat."],
     "faq": [

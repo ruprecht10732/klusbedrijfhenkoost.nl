@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Gelijkmatig verdelen en insteken van de haken", "Ophangen van de gordijnen in de runners of aan de ringen", "Controleren of de gordijnen netjes vallen en soepel glijden"],
-        "not_included": ["Het monteren van de gordijnrail of roede (zie andere service)", "Gordijnen op maat maken of vermaken", "Stomen of strijken van de gordijnen"]
+        "not_included": [
+            { "item": "Het monteren van de gordijnrail of roede", "reason": "Dit is een aparte service. Ik kan de rail eerst voor u monteren." },
+            { "item": "Gordijnen op maat maken of vermaken", "reason": "Deze service is voor het ophangen van kant-en-klare gordijnen." },
+            { "item": "Stomen of strijken van de gordijnen", "reason": "Voor het mooiste resultaat is het aan te raden de gordijnen kreukvrij aan te leveren." }
+        ]
     },
     "why": ["Voorkom de frustratie van het tellen van runners en het priegelen met haakjes.", "Weet zeker dat de plooien mooi en gelijkmatig verdeeld zijn.", "Geniet sneller van uw nieuwe gordijnen zonder rugpijn of een stijve nek."],
     "faq": [

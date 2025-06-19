@@ -44,7 +44,11 @@ module.exports = {
     },
     "details": {
         "included": ["Correct in elkaar zetten van het frame", "Plaatsen van de legborden op de gewenste hoogte", "Controleren op stabiliteit en haaksheid", "Indien nodig en mogelijk: verankeren aan de muur"],
-        "not_included": ["De stellingkast zelf", "Verplaatsen van zware objecten om ruimte te maken", "Afvoeren van de verpakking"]
+        "not_included": [
+            { "item": "De stellingkast zelf", "reason": "U kiest de kast die het beste past bij uw opslagwensen, ik zorg voor een solide montage." },
+            { "item": "Verplaatsen van zware objecten om ruimte te maken", "reason": "Zorg er aub voor dat de werkplek vrij is, zodat ik direct aan de slag kan." },
+            { "item": "Afvoeren van de verpakking", "reason": "Het afvoeren van het verpakkingsmateriaal is de verantwoordelijkheid van de klant." }
+        ]
     },
     "why": ["Bespaar uzelf de pijnlijke vingers en frustratie van onduidelijke handleidingen.", "Een correct gemonteerde kast kan meer gewicht dragen en is veiliger.", "Weet zeker dat de kast stabiel staat en niet kan omvallen."],
     "faq": [
