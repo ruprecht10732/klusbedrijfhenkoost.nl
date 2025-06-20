@@ -1,33 +1,33 @@
 {{! Details Section }}
-<section id="details" class="py-16 md:py-24 bg-gray-50">
+<section id="details" class="py-12 sm:py-16 md:py-24 bg-gray-50">
     <div class="container mx-auto px-4 sm:px-6">
-        <div class="grid lg:grid-cols-5 gap-12 lg:gap-16">
+        <div class="grid lg:grid-cols-5 gap-8 lg:gap-16">
 
             <div class="lg:col-span-3">
-                <div class="mb-12">
-                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Details van de dienst</h2>
-                    <p class="text-lg text-gray-700 mb-6">
+                <div class="mb-8 sm:mb-12">
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4">Details van de dienst</h2>
+                    <p class="text-base sm:text-lg text-gray-700 mb-6 leading-relaxed">
                         Ontdek wat er allemaal inbegrepen is bij deze professionele service van
                         {{pageData.serviceName}}.
                     </p>
                 </div>
-                <div class="mb-12">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
-                        <svg class="w-8 h-8 text-green-600 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                <div class="mb-8 sm:mb-12">
+                    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-6 flex items-center">
+                        <svg class="w-6 h-6 sm:w-8 sm:h-8 text-green-600 mr-3" fill="currentColor" viewBox="0 0 20 20">
                             <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
                         Inbegrepen in de prijs
                     </h3>
-                    <div class="bg-white rounded-2xl  border border-green-100 p-8">
+                    <div class="bg-white rounded-2xl border border-green-100 p-6 sm:p-8 shadow-sm">
                         <ul class="space-y-4">
                             {{#each pageData.details.included}}
                             <li class="flex items-start">
-                                <svg class="w-6 h-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="currentColor"
+                                <svg class="w-5 h-5 sm:w-6 sm:h-6 text-green-600 mr-3 mt-1 flex-shrink-0" fill="currentColor"
                                     viewBox="0 0 20 20">
                                     <path
                                         d="M10 2a8 8 0 100 16 8 8 0 000-16zm-1 11.59l-2.29-2.3a1 1 0 011.41-1.42L9 11.17l3.88-3.88a1 1 0 111.42 1.42L10 13a1 1 0 01-1 .41z" />
                                 </svg>
-                                <span class="text-gray-800 text-lg font-medium">{{this}}</span>
+                                <span class="text-gray-800 text-base sm:text-lg font-medium">{{this}}</span>
                             </li>
                             {{/each}}
                         </ul>
@@ -35,9 +35,9 @@
                 </div>
 
 
-                <div class="mb-12 p-6 bg-red-50 border-l-4 border-red-500 rounded-r-lg">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-3 flex items-center">
-                        <svg class="w-8 h-8 text-red-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
+                <div class="mb-8 sm:mb-12 p-4 sm:p-6 bg-red-50 border-l-4 border-red-500 rounded-r-lg">
+                    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3 flex items-center">
+                        <svg class="w-6 h-6 sm:w-8 sm:h-8 text-red-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M6 18L18 6M6 6l12 12"></path>
                         </svg>
@@ -46,13 +46,13 @@
                     <ul class="space-y-3">
                         {{#each pageData.details.not_included}}
                         <li class="flex items-start">
-                            <svg class="w-6 h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor"
+                            <svg class="w-5 h-5 sm:w-6 sm:h-6 text-red-500 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor"
                                 viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M6 18L18 6M6 6l12 12"></path>
                             </svg>
                             <div>
-                                <span class="text-gray-800 text-lg font-medium">{{this.item}}</span>
+                                <span class="text-gray-800 text-base sm:text-lg font-medium">{{this.item}}</span>
                                 <p class="text-sm italic text-gray-600 mt-1">{{this.reason}}</p>
                             </div>
                         </li>
@@ -63,13 +63,13 @@
 
 
             <div class="lg:col-span-2">
-                <div class="bg-white rounded-2xl  border border-gray-100 p-8 sticky top-8">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Service Overzicht</h3>
+                <div class="bg-white rounded-2xl border border-gray-100 p-6 sm:p-8 sticky top-8 shadow-sm">
+                    <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mb-6">Service Overzicht</h3>
                     <div class="space-y-6">
                         <div class="flex justify-between items-center py-3 border-b border-gray-100">
                             <span class="text-gray-600">Prijs vanaf:</span>
                             <div class="text-right">
-                                <span class="text-2xl font-bold text-orange-600">€{{pageData.price}}</span>
+                                <span class="text-xl sm:text-2xl font-bold text-orange-600">€{{pageData.price}}</span>
                                 <p class="text-sm text-gray-500">{{pageData.priceCard.description}}</p>
                             </div>
                         </div>
@@ -108,7 +108,7 @@
                         </div>
                     </div>
                     <button id="open-booking-modal-sidebar"
-                        class="w-full mt-8 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold py-4 px-6 rounded-xl hover:from-orange-600 hover:to-orange-700 transition-all duration-300 transform hover:scale-105 "
+                        class="w-full mt-8 bg-gradient-to-r from-orange-500 to-orange-600 text-black font-bold py-4 px-6 rounded-xl hover:from-orange-600 hover:to-orange-700 transition-all duration-300 transform hover:scale-105 min-h-[56px] active:scale-95"
                         data-service-name="{{pageData.serviceName}}" data-service-price="{{pageData.price}}">
                         Boek Nu
                     </button>
