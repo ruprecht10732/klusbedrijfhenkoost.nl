@@ -156,6 +156,365 @@ if (!process.env.CONTACT_EMAIL) {
 
 const PORT = process.env.PORT || 3000;
 
+// FR-1: Centralized Keyword & URL Mapping
+// Build the keyword-to-URL map from pageData configuration
+const keywordLinkMap = {};
+const allServicePages = { ...pageDataConfig.klus_pages, ...pageDataConfig };
+
+// Generate the keyword map at server startup for optimal performance
+for (const key in allServicePages) {
+  const page = allServicePages[key];
+  if (page && page.serviceName && page.canonicalPath) {
+    const serviceNameLower = page.serviceName.toLowerCase();
+    keywordLinkMap[serviceNameLower] = page.canonicalPath;
+
+    // Add common variations by removing "laten" and "per uur"
+    let variation = serviceNameLower.replace(' laten', '').trim();
+    if (variation !== serviceNameLower && variation.length > 0) {
+      keywordLinkMap[variation] = page.canonicalPath;
+    }
+
+    variation = serviceNameLower.replace(' per uur', '').trim();
+    if (variation !== serviceNameLower && variation.length > 0) {
+      keywordLinkMap[variation] = page.canonicalPath;
+    }
+
+    // Also try removing both "laten" and "per uur"
+    variation = serviceNameLower.replace(' laten', '').replace(' per uur', '').trim();
+    if (variation !== serviceNameLower && variation.length > 0) {
+      keywordLinkMap[variation] = page.canonicalPath;
+    }
+  }
+}
+
+// Add important page keywords manually - Very elaborate keyword mapping
+const importantPageKeywords = {
+  // About/Contact Pages
+  'over mij': '/over-mij',
+  'over henk oost': '/over-mij',
+  'over ons': '/over-mij',
+  'mijn verhaal': '/over-mij',
+  'kennis maken': '/over-mij',
+  'persoonlijke aanpak': '/over-mij',
+  'vakman': '/over-mij',
+  'ervaring': '/over-mij',
+  'betrouwbaar': '/over-mij',
+  'contact': '/contact',
+  'contactpagina': '/contact',
+  'neem contact op': '/contact',
+  'bellen': '/contact',
+  'telefoonnummer': '/contact',
+  'bereikbaarheid': '/contact',
+  'afspraak maken': '/contact',
+  'advies': '/contact',
+  'persoonlijk advies': '/contact',
+
+  // Quote/Pricing
+  'offerte': '/offerte-aanvragen',
+  'offerte aanvragen': '/offerte-aanvragen',
+  'prijsopgave': '/offerte-aanvragen',
+  'gratis offerte': '/offerte-aanvragen',
+  'vrijblijvende offerte': '/offerte-aanvragen',
+  'kosten': '/offerte-aanvragen',
+  'prijs': '/offerte-aanvragen',
+  'tarieven': '/offerte-aanvragen',
+  'budget': '/offerte-aanvragen',
+  'kostenplaatje': '/offerte-aanvragen',
+  'wat kost het': '/offerte-aanvragen',
+  'investering': '/offerte-aanvragen',
+
+  // Services
+  'diensten': '/diensten',
+  'alle diensten': '/diensten',
+  'onze diensten': '/diensten',
+  'timmerdiensten': '/diensten',
+  'timmerwerk': '/diensten',
+  'renovatie': '/diensten',
+  'verbouwing': '/diensten',
+  'klussen': '/diensten',
+  'onderhoud': '/diensten',
+  'reparatie': '/diensten',
+  'maatwerk': '/maatwerk-timmerwerk-den-helder',
+  'op maat': '/maatwerk-timmerwerk-den-helder',
+  'maatwerk timmerwerk': '/maatwerk-timmerwerk-den-helder',
+  'custom made': '/maatwerk-timmerwerk-den-helder',
+
+  // Location Keywords
+  'werkgebied': '/werkgebied',
+  'den helder': '/werkgebied',
+  'kop van noord-holland': '/werkgebied',
+  'julianadorp': '/werkgebied',
+  'anna paulowna': '/werkgebied',
+  'callantsoog': '/werkgebied',
+  'texel': '/werkgebied',
+  'schagen': '/werkgebied',
+  'alkmaar': '/werkgebied',
+  'bergen': '/werkgebied',
+  'schoorl': '/werkgebied',
+  'heerhugowaard': '/werkgebied',
+  'petten': '/werkgebied',
+  'bergen aan zee': '/werkgebied',
+  'egmond aan zee': '/werkgebied',
+  'breezand': '/werkgebied',
+  'hippolytushoef': '/werkgebied',
+  'den oever': '/werkgebied',
+  'wieringerwerf': '/werkgebied',
+  'middenmeer': '/werkgebied',
+  'groote keeten': '/werkgebied',
+  'lokale timmerman': '/werkgebied',
+  'regionale vakman': '/werkgebied',
+  'buurt': '/werkgebied',
+  'omgeving': '/werkgebied',
+  'regio': '/werkgebied',
+
+  // Small Jobs
+  'kleine klussen': '/kleine-klussen-den-helder',
+  'klusjesman': '/kleine-klussen-den-helder',
+  'klusjes': '/kleine-klussen-den-helder',
+  'klein onderhoud': '/kleine-klussen-den-helder',
+  'huishoudelijke klussen': '/kleine-klussen-den-helder',
+  'dagelijks onderhoud': '/kleine-klussen-den-helder',
+  'handyman': '/kleine-klussen-den-helder',
+  'allround vakman': '/kleine-klussen-den-helder',
+
+  // Home Adaptations
+  'woningaanpassingen': '/woningaanpassingen-den-helder',
+  'woningaanpassing': '/woningaanpassingen-den-helder',
+  'toegankelijkheid': '/woningaanpassingen-den-helder',
+  'drempels verlagen': '/woningaanpassingen-den-helder',
+  'leuningen': '/woningaanpassingen-den-helder',
+  'badkamer aanpassing': '/woningaanpassingen-den-helder',
+  'toilet aanpassing': '/woningaanpassingen-den-helder',
+  'veiligheid': '/woningaanpassingen-den-helder',
+  'ouderen': '/woningaanpassingen-den-helder',
+  'rolstoel toegankelijk': '/woningaanpassingen-den-helder',
+  'beugels': '/woningaanpassingen-den-helder',
+  'steun': '/woningaanpassingen-den-helder',
+
+  // Business Identity
+  'klusbedrijf': '/',
+  'timmerman': '/',
+  'henk oost': '/',
+  'timmerbedrijf': '/',
+  'vakmanschap': '/',
+  'kwaliteit': '/',
+  'betrouwbaarheid': '/',
+  'garantie': '/',
+  'service': '/',
+  'persoonlijke service': '/',
+  'één aanspreekpunt': '/',
+  'lokaal bedrijf': '/',
+  'familiebedrijf': '/',
+  'zelfstandig ondernemer': '/',
+  'eenmanszaak': '/',
+
+  // Materials & Quality
+  'duurzaam hout': '/diensten',
+  'kwaliteitsmaterialen': '/diensten',
+  'materialen': '/diensten',
+  'houtsoorten': '/diensten',
+  'grenen': '/diensten',
+  'eiken': '/diensten',
+  'mahonie': '/diensten',
+  'meranti': '/diensten',
+  'hardhout': '/diensten',
+  'zachthout': '/diensten',
+  'behandeld hout': '/diensten',
+  'duurzaamheid': '/diensten',
+  'levensduur': '/diensten',
+  'onderhoudsarm': '/diensten',
+
+  // Tools & Craftsmanship
+  'gereedschap': '/over-mij',
+  'professioneel gereedschap': '/over-mij',
+  'vakkundig': '/over-mij',
+  'precisie': '/over-mij',
+  'nauwkeurig': '/over-mij',
+  'oog voor detail': '/over-mij',
+  'afwerking': '/over-mij',
+  'eindresultaat': '/over-mij',
+  'perfectie': '/over-mij',
+  'traditioneel timmerwerk': '/over-mij',
+  'moderne technieken': '/over-mij',
+
+  // Communication & Process
+  'communicatie': '/over-mij',
+  'duidelijke afspraken': '/over-mij',
+  'transparant': '/over-mij',
+  'betrouwbaar': '/over-mij',
+  'op tijd': '/over-mij',
+  'planning': '/over-mij',
+  'projectmanagement': '/over-mij',
+  'voortgang': '/over-mij',
+  'oplevering': '/over-mij',
+  'nazorg': '/over-mij',
+  'klantenservice': '/over-mij',
+  'klantgericht': '/over-mij',
+  'tevreden klanten': '/over-mij',
+
+  // Specific Services (more elaborate)
+  'kozijnen': '/diensten/houten-kozijnen-den-helder',
+  'houten kozijnen': '/diensten/houten-kozijnen-den-helder',
+  'kunststof kozijnen': '/diensten/kunststof-kozijnen-den-helder',
+  'ramen': '/diensten/houten-kozijnen-den-helder',
+  'vensters': '/diensten/houten-kozijnen-den-helder',
+  'draairamen': '/diensten/houten-kozijnen-den-helder',
+  'kiepramen': '/diensten/houten-kozijnen-den-helder',
+  'schuiframen': '/diensten/houten-kozijnen-den-helder',
+  'isolatieglas': '/diensten/houten-kozijnen-den-helder',
+  'dubbel glas': '/diensten/houten-kozijnen-den-helder',
+  'energiezuinig': '/diensten/houten-kozijnen-den-helder',
+  'warmtewering': '/diensten/houten-kozijnen-den-helder',
+  'geluidsisolatie': '/diensten/houten-kozijnen-den-helder',
+  'tocht': '/diensten/houten-kozijnen-den-helder',
+  'tochtstrip': '/tochtstrips-laten-plaatsen',
+  'tochtstrips': '/tochtstrips-laten-plaatsen',
+
+  // Doors
+  'deuren': '/diensten/deuren-puien-den-helder',
+  'binnendeur': '/binnendeur-plaatsen',
+  'binnendeur plaatsen': '/binnendeur-plaatsen',
+  'buitendeur': '/buitendeur-plaatsen',
+  'voordeur': '/buitendeur-plaatsen',
+  'achterdeur': '/buitendeur-plaatsen',
+  'openslaande deuren': '/diensten/deuren-puien-den-helder',
+  'schuifdeuren': '/schuifdeur-laten-plaatsen',
+  'schuifdeur': '/schuifdeur-laten-plaatsen',
+  'deurkozijn': '/deurkozijn-laten-plaatsen',
+  'dorpel': '/deurkozijn-laten-plaatsen',
+  'hang en sluitwerk': '/diensten/deuren-puien-den-helder',
+  'scharnieren': '/diensten/deuren-puien-den-helder',
+  'sloten': '/diensten/deuren-puien-den-helder',
+  'krukken': '/diensten/deuren-puien-den-helder',
+  'beslag': '/diensten/deuren-puien-den-helder',
+
+  // Interior Work
+  'interieur': '/diensten/interieur-montage-den-helder',
+  'kast': '/stellingkast-laten-monteren',
+  'kasten': '/stellingkast-laten-monteren',
+  'inbouwkast': '/stellingkast-laten-monteren',
+  'stellingkast': '/stellingkast-laten-monteren',
+  'boekenkast': '/stellingkast-laten-monteren',
+  'kledingkast': '/stellingkast-laten-monteren',
+  'wandmeubel': '/diensten/interieur-montage-den-helder',
+  'op maat gemaakt': '/maatwerk-timmerwerk-den-helder',
+  'maatkasten': '/maatwerk-timmerwerk-den-helder',
+  'wandbekleding': '/wandpaneel-laten-plaatsen',
+  'wandpaneel': '/wandpaneel-laten-plaatsen',
+  'lambrisering': '/wandpaneel-laten-plaatsen',
+  'plafond': '/diensten/interieur-montage-den-helder',
+  'balken': '/diensten/interieur-montage-den-helder',
+  'houten vloer': '/diensten/interieur-montage-den-helder',
+  'parket': '/diensten/interieur-montage-den-helder',
+  'laminaat': '/diensten/interieur-montage-den-helder',
+
+  // Hanging Services
+  'ophangen': '/ophangservice',
+  'ophangservice': '/ophangservice',
+  'tv ophangen': '/tv-laten-ophangen',
+  'televisie ophangen': '/tv-laten-ophangen',
+  'schilderij ophangen': '/ophangservice',
+  'spiegel ophangen': '/ophangservice',
+  'lamp ophangen': '/lamp-laten-ophangen',
+  'verlichting': '/lamp-laten-ophangen',
+  'kroonluchter': '/lamp-laten-ophangen',
+  'hanglamp': '/lamp-laten-ophangen',
+  'plafondlamp': '/lamp-laten-ophangen',
+  'wandlamp': '/lamp-laten-ophangen',
+
+  // Window Treatments
+  'gordijnen': '/gordijn-laten-ophangen',
+  'gordijn': '/gordijn-laten-ophangen',
+  'gordijnrail': '/gordijnrail-laten-monteren',
+  'gordijnroede': '/gordijnrail-laten-monteren',
+  'rolgordijn': '/rolgordijn-laten-ophangen',
+  'vouwgordijn': '/vouwgordijn-laten-ophangen',
+  'jaloezie': '/diensten/interieur-montage-den-helder',
+  'zonwering': '/buiten-zonnescherm-laten-plaatsen',
+  'zonnescherm': '/buiten-zonnescherm-laten-plaatsen',
+  'markies': '/buiten-zonnescherm-laten-plaatsen',
+  'screens': '/diensten/interieur-montage-den-helder',
+
+  // Specialized Services
+  'dakraam': '/dakraam-laten-plaatsen',
+  'velux': '/dakraam-laten-plaatsen',
+  'daglicht': '/dakraam-laten-plaatsen',
+  'kattenluik': '/kattenluik-laten-plaatsen',
+  'hondenluik': '/kattenluik-laten-plaatsen',
+  'huisdierluik': '/kattenluik-laten-plaatsen',
+  'traphek': '/traphekje-laten-plaatsen',
+  'veiligheidshek': '/traphekje-laten-plaatsen',
+  'kinderveiligheid': '/traphekje-laten-plaatsen',
+  'beveiliging': '/traphekje-laten-plaatsen',
+  'schutting': '/schutting-laten-plaatsen',
+  'tuinschutting': '/schutting-laten-plaatsen',
+  'privacy': '/schutting-laten-plaatsen',
+  'afscheiding': '/schutting-laten-plaatsen',
+
+  // Repairs
+  'repareren': '/reparatie-en-onderhoud-service',
+  'reparatie': '/reparatie-en-onderhoud-service',
+  'herstel': '/reparatie-en-onderhoud-service',
+  'restauratie': '/reparatie-en-onderhoud-service',
+  'houtrot': '/houtrot-laten-repareren',
+  'rot hout': '/houtrot-laten-repareren',
+  'vervangen': '/reparatie-en-onderhoud-service',
+  'opknappen': '/reparatie-en-onderhoud-service',
+  'renoveren': '/reparatie-en-onderhoud-service',
+  'vernieuwen': '/reparatie-en-onderhoud-service',
+  'bijwerken': '/reparatie-en-onderhoud-service',
+  'onderhoudswerkzaamheden': '/reparatie-en-onderhoud-service',
+
+  // Time-based Services
+  'per uur': '/timmerman-per-uur',
+  'uurtarief': '/timmerman-per-uur',
+  'uurloon': '/timmerman-per-uur',
+  'klusjesman per uur': '/klusjesman-per-uur-boeken',
+  'dagdeel': '/timmerman-per-uur',
+  'halve dag': '/timmerman-per-uur',
+  'hele dag': '/timmerman-per-uur',
+  'flexibel': '/timmerman-per-uur',
+  'beschikbaarheid': '/timmerman-per-uur',
+
+  // Specific Tasks
+  'inmeten': '/inmeetservice',
+  'inmeetservice': '/inmeetservice',
+  'opmeten': '/inmeetservice',
+  'maten nemen': '/inmeetservice',
+  'maatvoering': '/inmeetservice',
+  'gaten boren': '/gaten-laten-boren',
+  'boren': '/gaten-laten-boren',
+  'bevestigen': '/gaten-laten-boren',
+  'monteren': '/diensten/interieur-montage-den-helder',
+  'installeren': '/diensten/interieur-montage-den-helder',
+  'assembleren': '/diensten/interieur-montage-den-helder',
+  'in elkaar zetten': '/diensten/interieur-montage-den-helder',
+  'deur inkorten': '/deur-laten-inkorten',
+  'op maat maken': '/deur-laten-inkorten',
+  'aanpassen': '/deur-laten-inkorten',
+  'afstellen': '/reparatie-en-onderhoud-service',
+
+  // Weather & Climate Terms
+  'zeelucht': '/werkgebied',
+  'zout': '/werkgebied',
+  'corrosie': '/diensten',
+  'wind': '/werkgebied',
+  'weer': '/werkgebied',
+  'klimaat': '/werkgebied',
+  'kust': '/werkgebied',
+  'zeeklimaat': '/werkgebied',
+  'weerbestendig': '/diensten',
+  'duurzaam tegen weer': '/diensten'
+};
+
+// Add important page keywords to the main keyword map
+Object.assign(keywordLinkMap, importantPageKeywords);
+
+// Sort keywords by length in descending order for prioritization
+const sortedKeywords = Object.keys(keywordLinkMap).sort((a, b) => b.length - a.length);
+
+console.log(`Generated ${sortedKeywords.length} keywords for internal linking:`, sortedKeywords);
+
 const handlebars = exphbs.create({
   defaultLayout: "main",
   layoutsDir: "views/layouts",
@@ -166,7 +525,6 @@ const handlebars = exphbs.create({
     },
   ],
   helpers: {
-
     asset: function (originalPath) {
       const manifest = app.locals.manifest;
       if (isProduction && manifest && manifest[originalPath]) {
@@ -306,6 +664,44 @@ const handlebars = exphbs.create({
 
       args.pop();
       return args.some(Boolean);
+    },
+    // FR-2: The interlink Handlebars Helper
+    interlink: function (text, options) {
+      if (typeof text !== 'string' || !text) {
+        return '';
+      }
+
+      let linkedText = text;
+      const linkedHrefs = new Set();
+      const currentPageUrl = options.data.root.canonicalPath;
+
+      sortedKeywords.forEach(keyword => {
+        const url = keywordLinkMap[keyword];
+
+        // Skip if URL is same as current page or already linked to this URL
+        if (url === currentPageUrl || linkedHrefs.has(url)) {
+          return;
+        }
+
+        // Create regex for whole word matching, case-insensitive
+        const regex = new RegExp(`\\b(${keyword.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\b`, 'i');
+
+        // Check if keyword exists in the text
+        if (regex.test(linkedText)) {
+          // Replace only the first match found in the text block
+          let replaced = false;
+          linkedText = linkedText.replace(regex, (match) => {
+            if (!replaced) {
+              replaced = true;
+              linkedHrefs.add(url);
+              return `<a href="${url}" class="text-orange-600 hover:underline font-semibold">${match}</a>`;
+            }
+            return match;
+          });
+        }
+      });
+
+      return new Handlebars.SafeString(linkedText);
     },
   },
 });
@@ -490,11 +886,11 @@ app.get("/", (req, res) => {
     metaKeywords: homePageData.metaKeywords,
   }, req);
 
-
   seoData.jsonLdSchema = generateJsonLdScript([businessSchema, faqSchema]);
   seoData.faqs = homeFaqs;
   seoData.allServices = allServices;
   seoData.showLoadMoreButton = allServices.length > 4;
+  seoData.canonicalPath = "/"; // Add canonicalPath for interlink helper
 
   res.render("index", seoData);
 });
@@ -567,9 +963,9 @@ app.get("/diensten", (req, res) => {
     metaKeywords: dienstenPageData.metaKeywords,
   }, req);
 
-
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, servicesItemListSchema]);
   seoData.breadcrumbs = breadcrumbsData;
+  seoData.canonicalPath = "/diensten"; // Add canonicalPath for interlink helper
 
   res.render("diensten", seoData);
 });
@@ -596,9 +992,9 @@ app.get('/deuren-en-puien-op-maat', (req, res) => {
   });
 
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
-
   const viewData = {
     ...seoData,
+    canonicalPath: pageConfig.canonicalPath, // Add canonicalPath for interlink helper
     breadcrumbs: breadcrumbsData,
     faqs: pageFaqs,
   };
@@ -628,9 +1024,9 @@ app.get('/interieur-montage-en-afwerking', (req, res) => {
   });
 
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
-
   const viewData = {
     ...seoData,
+    canonicalPath: pageConfig.canonicalPath, // Add canonicalPath for interlink helper
     breadcrumbs: breadcrumbsData,
     faqs: pageFaqs,
   };
@@ -660,9 +1056,9 @@ app.get('/houten-kozijnen-plaatsen-renoveren', (req, res) => {
   });
 
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, serviceSchema, faqSchema]);
-
   const viewData = {
     ...seoData,
+    canonicalPath: pageConfig.canonicalPath, // Add canonicalPath for interlink helper
     breadcrumbs: breadcrumbsData,
     faqs: pageFaqs,
   };
@@ -735,7 +1131,7 @@ app.get('/maatwerk-timmerwerk-den-helder', (req, res) => {
 });
 
 app.get('/onderhoud-en-reparatie-houtwerk', (req, res) => {
-  const pageConfig = pageDataConfig.onderhoudEnReparatieHoutwerk;
+  const pageConfig = pageDataConfig.onderhoudEnReparatieHoutWerk;
   const pageFaqs = faqData.onderhoudReparatie || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
@@ -948,9 +1344,9 @@ app.get('/klus/:slug', (req, res, next) => {
 
   const allSchemas = [breadcrumbSchema, serviceSchema, faqSchema, articleSchema, howToSchema].filter(Boolean);
   seoData.jsonLdSchema = generateJsonLdScript(allSchemas);
-
   const viewData = {
     ...seoData,
+    canonicalPath: pageData.canonicalPath, // Add canonicalPath to root for interlink helper
     pageData: {
       ...pageData,
       isServicePage: true,
@@ -1158,9 +1554,9 @@ app.get("/over-mij", (req, res) => {
     metaKeywords: pageConfig.metaKeywords,
   }, req);
 
-
   seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema, organizationSchema]);
   seoData.breadcrumbs = breadcrumbsData;
+  seoData.canonicalPath = pageConfig.canonicalPath; // Add canonicalPath for interlink helper
 
   res.render("over-mij", seoData);
 });

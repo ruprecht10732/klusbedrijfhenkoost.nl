@@ -3,17 +3,16 @@
     <div class="container mx-auto px-4 sm:px-6 max-w-4xl">
         <div class="prose prose-lg max-w-none">
             <div class="bg-white rounded-2xl  border border-gray-100 p-8 lg:p-12">
-                {{#each pageData.mainContent}}
-                {{#if (eq type 'h2')}}
-                <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mt-10">{{{text}}}</h2>
+                {{#each pageData.mainContent}} {{#if (eq type 'h2')}}
+                <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl mt-10">{{{interlink text}}}</h2>
                 {{/if}}
 
                 {{#if (eq type 'h3')}}
-                <h3 class="text-2xl font-bold tracking-tight text-gray-900 mt-8">{{{text}}}</h3>
+                <h3 class="text-2xl font-bold tracking-tight text-gray-900 mt-8">{{{interlink text}}}</h3>
                 {{/if}}
 
                 {{#if (eq type 'p')}}
-                <p class="mt-6 text-xl text-gray-700 leading-8">{{{text}}}</p>
+                <p class="mt-6 text-xl text-gray-700 leading-8">{{{interlink text}}}</p>
                 {{/if}}
 
                 {{#if (eq type 'ul')}}
@@ -25,7 +24,7 @@
                             <path stroke-linecap="round" stroke-linejoin="round"
                                 d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
-                        <span>{{#if strong}}<strong>{{{strong}}}</strong>{{/if}}{{{text}}}</span>
+                        <span>{{#if strong}}<strong>{{{interlink strong}}}</strong>{{/if}}{{{interlink text}}}</span>
                     </li>
                     {{/each}}
                 </ul>
