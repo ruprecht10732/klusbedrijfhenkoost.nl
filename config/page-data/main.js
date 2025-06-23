@@ -82,6 +82,18 @@ const mainData = {
         sitemap_changefreq: "yearly",
         sitemap_priority: "0.1",
     },
+    kleineKlussen: {
+        pageTitle: "Kleine Klussen in Den Helder | Klusjesman Henk Oost",
+        metaDescription: "Henk Oost, uw klusjesman in Den Helder voor alle kleine klussen. Van lamp ophangen tot deur repareren. Geen voorrijkosten. Vaste prijzen voor veel klussen.",
+        canonicalPath: "/kleine-klussen-den-helder",
+        ogTitle: "Uw Betrouwbare Klusjesman in Den Helder | Henk Oost",
+        ogDescription: "Voor al die kleine klusjes die blijven liggen. Van een lamp ophangen tot een klemmende deur repareren. Geen voorrijkosten in Den Helder.",
+        metaKeywords: ["kleine klussen", "klusjesman Den Helder", "lamp ophangen", "deur repareren", "handyman", "geen voorrijkosten", "vaste prijzen", "Henk Oost"],
+        sitemap_include: true,
+        sitemap_lastmod: "2025-06-23",
+        sitemap_changefreq: "weekly",
+        sitemap_priority: "0.8",
+    },
 };
 
 module.exports = mainData;

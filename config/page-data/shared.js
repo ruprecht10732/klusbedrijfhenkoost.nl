@@ -25,10 +25,10 @@ const processStepsKleineKlussen = {
 
 const businessData = {
     '@type': 'HomeAndConstructionBusiness',
-    '@id': 'https://www.klusbedrijfhenkoost.nl/',
+    '@id': 'https://klusbedrijfhenkoost.nl/',
     name: 'Klusbedrijf Henk Oost',
-    url: 'https://www.klusbedrijfhenkoost.nl/',
-    logo: 'https://www.klusbedrijfhenkoost.nl/images/logo.png',
+    url: 'https://klusbedrijfhenkoost.nl/',
+    logo: 'https://klusbedrijfhenkoost.nl/images/logo.png',
     description: 'Zoekt u een betrouwbare timmerman in Den Helder? Henk Oost biedt 25+ jaar ervaring in renovatie, houten kozijnen & maatwerk. Vraag uw gratis offerte!',
     address: {
         '@type': 'PostalAddress',

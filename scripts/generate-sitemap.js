@@ -9,7 +9,7 @@ const { BASE_URL: SEO_UTILS_BASE_URL } = require('../utils/seoUtils.js');
 
 
 
-const ACTUAL_BASE_URL = process.env.BASE_URL || 'https://www.klusbedrijfhenkoost.nl';
+const ACTUAL_BASE_URL = process.env.BASE_URL || 'https://klusbedrijfhenkoost.nl';
 
 
 const mainPages = Object.keys(pageDataObject)

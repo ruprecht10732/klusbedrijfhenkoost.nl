@@ -28,7 +28,7 @@ const DEFAULT_TELEPHONE = "+31629397687";
 function generateBaseSeoData(pageData) {
   const defaultTitle = 'Klusbedrijf Henk Oost - Uw Vakkundige Partner in Den Helder';
   const defaultDescription = 'Klusbedrijf Henk Oost is uw betrouwbare partner voor timmerwerk, renovatie, en onderhoud in Den Helder en omstreken.';
-  const defaultOgImage = 'https://www.klusbedrijfhenkoost.nl/images/logo.png';
+  const defaultOgImage = 'https://klusbedrijfhenkoost.nl/images/logo.png';
 
   const title = pageData?.pageTitle || defaultTitle;
   const metaDescription = pageData?.metaDescription || defaultDescription;

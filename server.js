@@ -1392,12 +1392,12 @@ app.get("/kleine-klussen-den-helder", (req, res) => {
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.klusbedrijfhenkoost.nl/"
+      "item": "https://klusbedrijfhenkoost.nl/"
     }, {
       "@type": "ListItem",
       "position": 2,
       "name": "Kleine Klussen Den Helder",
-      "item": "https://www.klusbedrijfhenkoost.nl/kleine-klussen-den-helder"
+      "item": "https://klusbedrijfhenkoost.nl/kleine-klussen-den-helder"
     }]
   };
 
@@ -1412,7 +1412,7 @@ app.get("/kleine-klussen-den-helder", (req, res) => {
         "@type": "Service",
         "name": klus.serviceName,
         "description": klus.metaDescription,
-        "url": `https://www.klusbedrijfhenkoost.nl${klus.canonicalPath}`,
+        "url": `https://klusbedrijfhenkoost.nl${klus.canonicalPath}`,
         "provider": {
           "@type": "HomeAndConstructionBusiness",
           "name": "Klusbedrijf Henk Oost"
