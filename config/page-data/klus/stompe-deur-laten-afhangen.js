@@ -2,6 +2,8 @@ module.exports = {
     "pageTitle": "Stompe Deur Laten Afhangen in Den Helder | Kosten & Vakwerk",
     "metaDescription": "Laat uw nieuwe stompe deur vakkundig afhangen in Den Helder. Inclusief scharnieren infrezen en slotgat frezen. Perfect passend en sluitend. Bekijk de kosten.",
     "canonicalPath": "/klus/stompe-deur-laten-afhangen",
+    "category": "Deuren, Ramen & Toegang",
+
     "serviceName": "Stompe deur laten afhangen", "cardDescription": "Een stompe deur afhangen is vakwerk. Ik zorg voor een perfect passende deur in Den Helder, inclusief het infrezen van scharnieren en slot.",
     "price": "135",
     "image": { "path": "/images/stompe-deur-afhangen.jpeg", "alt": "Vakman is scharnieren aan het infrezen in een stompe deur in Den Helder." },

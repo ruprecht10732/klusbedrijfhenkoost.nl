@@ -30,6 +30,9 @@ const houtrotLatenRepareren = require('./page-data/klus/houtrot-laten-repareren'
 const deurkozijnLatenPlaatsen = require('./page-data/klus/deurkozijn-laten-plaatsen');
 const opdekdeurLatenAfhangen = require('./page-data/klus/opdekdeur-laten-afhangen');
 const stompeDeurLatenAfhangen = require('./page-data/klus/stompe-deur-laten-afhangen');
+const tvLatenOphangen = require('./page-data/klus/tv-laten-ophangen');
+const ophangservice = require('./page-data/klus/ophangservice');
+const buitendeurPlaatsen = require('./page-data/klus/buitendeur-plaatsen');
 
 const pageData = {
   ...mainData,
@@ -64,7 +67,10 @@ const pageData = {
     "opdekdeur-laten-afhangen": opdekdeurLatenAfhangen,
     "koof-laten-maken": koofLatenMaken,
     "dakraam-laten-plaatsen": dakraamLatenPlaatsen,
-    "stompe-deur-laten-afhangen": stompeDeurLatenAfhangen
+    "stompe-deur-laten-afhangen": stompeDeurLatenAfhangen,
+    "tv-laten-ophangen": tvLatenOphangen,
+    "ophangservice": ophangservice,
+    "buitendeur-plaatsen": buitendeurPlaatsen
   }
 
 };
