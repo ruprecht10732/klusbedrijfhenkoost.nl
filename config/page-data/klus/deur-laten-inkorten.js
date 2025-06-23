@@ -65,7 +65,7 @@ module.exports = {
         }
     ],
     "relatedServices": [
-        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Vakkundige montage van uw nieuwe binnendeur." },
+        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Vakkundige montage van uw nieuwe binnendeur.", "price": "99", "pricePrefix": "Vanaf" },
         { "url": "/klus/opdekdeur-laten-afhangen", "icon": "fas fa-door-open", "title": "Opdekdeur Laten Afhangen", "description": "Een snelle en perfecte montage van uw nieuwe opdekdeur." },
         { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Laat uw stompe deur perfect op maat afhangen." }
     ],

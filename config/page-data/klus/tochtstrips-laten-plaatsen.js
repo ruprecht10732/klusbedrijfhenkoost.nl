@@ -63,11 +63,10 @@ module.exports = {
             "type": "p",
             "text": "Goed sluitende ramen en deuren zijn een belangrijk onderdeel van het <a href='/onderhoud-en-reparatie-houtwerk' class='text-[#F87516] hover:underline'>onderhoud aan uw houtwerk</a>."
         }
-    ],
-    "relatedServices": [
-        { "url": "/klus/klemmend-raam-laten-maken", "icon": "fas fa-wind", "title": "Klemmend Raam Laten Maken", "description": "Laat uw klemmende raam weer soepel sluiten." },
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Zorgt voor een goede sluiting voordat tochtstrips worden geplaatst." },
-        { "url": "/klus/houtrot-laten-repareren", "icon": "fas fa-hammer", "title": "Houtrot Laten Repareren", "description": "Herstel eerst de schade, maak het daarna tochtvrij." }
+    ], "relatedServices": [
+        { "url": "/klus/klemmend-raam-laten-maken", "icon": "fas fa-wind", "title": "Klemmend Raam Laten Maken", "description": "Laat uw klemmende raam weer soepel sluiten.", "price": "49" },
+        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Zorgt voor een goede sluiting voordat tochtstrips worden geplaatst.", "price": "59" },
+        { "url": "/klus/houtrot-laten-repareren", "icon": "fas fa-hammer", "title": "Houtrot Laten Repareren", "description": "Herstel eerst de schade, maak het daarna tochtvrij.", "price": "59", "pricePrefix": "Vanaf" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

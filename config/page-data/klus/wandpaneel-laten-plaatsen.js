@@ -3,9 +3,9 @@ module.exports = {
     "metaDescription": "Laat uw akoestische wandpanelen (Akupanel) of lattenwand vakkundig monteren in Den Helder. Voor een stijlvolle en kaarsrechte afwerking van uw muur.",
     "canonicalPath": "/klus/wandpaneel-laten-plaatsen",
     "serviceName": "Wandpaneel laten plaatsen",
-    "category": "Montage & Ophangwerk",
-    "cardDescription": "Geef uw interieur een moderne uitstraling met een lattenwand. Ik zorg voor een kaarsrechte en naadloze montage in Den Helder.",
+    "category": "Montage & Ophangwerk", "cardDescription": "Geef uw interieur een moderne uitstraling met een lattenwand. Ik zorg voor een kaarsrechte en naadloze montage in Den Helder.",
     "price": "145",
+    "pricePrefix": "Vanaf",
     "image": { "path": "/images/wandpaneel-plaatsen.jpg", "alt": "Vakman is een Akupanel lattenwand aan het installeren in een woning in Den Helder." },
     "hero": {
         "subtitle": "Creëer een unieke en sfeervolle accentmuur",
@@ -37,22 +37,21 @@ module.exports = {
                 "location": "Den Helder"
             }
         ]
-    },
-    "priceCard": {
-        "description": "per wand tot 6m², incl. BTW",
-        "benefits": ["Inclusief montage op een vlakke muur", "Advies over positionering", "Nette afwerking rondom"]
+    }, "priceCard": {
+        "description": "vanaf €145 per wand tot 6m², incl. BTW",
+        "benefits": ["Montage op een vlakke, rechte muur", "Advies over positionering", "Nette afwerking rondom"]
     },
     "details": {
-        "included": ["Uitmeten en bepalen van de startlijn", "Monteren van de panelen op de muur", "Zorgen voor een strakke en naadloze aansluiting"],
-        "not_included": [
+        "included": ["Uitmeten en bepalen van de startlijn", "Monteren van de panelen op de muur", "Zorgen voor een strakke en naadloze aansluiting"], "not_included": [
             { "item": "De wandpanelen zelf", "reason": "U kiest de panelen die passen bij uw stijl, ik zorg voor een perfecte installatie." },
-            { "item": "Het maken van uitsparingen voor stopcontacten", "reason": "Dit is mogelijk tegen een kleine meerprijs. Geef dit aub vooraf aan." },
-            { "item": "Montage op een onregelmatige of niet-vlakke muur", "reason": "Voor een strak resultaat is een vlakke ondergrond nodig. Eventueel voorbereidend werk is niet inbegrepen." }
+            { "item": "Uitsparingen voor stopcontacten of schakelaars", "reason": "Dit vereist extra precisiewerk en wordt berekend als meerwerk (+€15 per uitsparing)." },
+            { "item": "Montage om een hoek of rondom obstakels", "reason": "Voor complexere montage waar panelen om hoeken moeten lopen geldt een meerprijs." },
+            { "item": "Voorbereidend werk aan niet-vlakke muren", "reason": "Voor een strak resultaat is een vlakke ondergrond nodig. Eventueel voorbereidend werk is niet inbegrepen." }
         ]
     },
     "why": ["Weet zeker dat de panelen perfect recht en op gelijke afstand van elkaar worden gemonteerd.", "Voorkom een rommelig resultaat door zichtbare kieren of scheve lijnen.", "Een professionele montage garandeert dat de panelen stevig vastzitten."],
     "faq": [
-        { "question": "Wat kost het om wandpanelen te laten plaatsen?", "answer": "De kosten voor het monteren van een wand tot 6m² zijn €145. Dit is voor de montage van de panelen die u zelf aanlevert.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om wandpanelen te laten plaatsen?", "answer": "De montage van wandpanelen kost vanaf €145 voor een wand tot 6m². Deze prijs geldt voor montage op een vlakke, rechte, ononderbroken muur. Voor uitsparingen rondom stopcontacten, montage om een hoek of voorbereidend werk aan niet-vlakke muren geldt een meerprijs.", "icon": "fas fa-question-circle" },
         { "question": "Kunnen jullie een lattenwand of Akupanel monteren?", "answer": "Jazeker, ik ben gespecialiseerd in het monteren van allerlei soorten wandpanelen, inclusief de populaire houten lattenwanden en akoestische panelen zoals Akupanel.", "icon": "fas fa-question-circle" },
         { "question": "Kunt u ook uitsparingen maken voor stopcontacten?", "answer": "Ja, het maken van nette uitsparingen voor stopcontacten of lichtschakelaars kan ik voor u verzorgen tegen een kleine meerprijs. Geef dit graag vooraf aan.", "icon": "fas fa-question-circle" }
     ],

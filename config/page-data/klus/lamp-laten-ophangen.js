@@ -90,7 +90,7 @@ module.exports = {
     "relatedServices": [
         { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren in een harde muur of plafond?" },
         { "url": "/klus/koof-laten-maken", "icon": "fas fa-lightbulb", "title": "Koof Laten Maken", "description": "Een strakke koof voor het wegwerken van leidingen of spotjes." },
-        { "url": "/klus/wandpaneel-laten-plaatsen", "icon": "fas fa-layer-group", "title": "Wandpaneel Laten Plaatsen", "description": "Creëer een stijlvolle accentmuur met (akoestische) panelen." }
+        { "url": "/klus/wandpaneel-laten-plaatsen", "icon": "fas fa-layer-group", "title": "Wandpaneel Laten Plaatsen", "description": "Creëer een stijlvolle accentmuur met (akoestische) panelen.", "price": "145", "pricePrefix": "Vanaf" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

@@ -108,7 +108,9 @@
                 <div class="bg-white/10 backdrop-blur-md rounded-3xl p-6 sm:p-8 border border-white/20 shadow-xl">
                     <div class="space-y-6">
                         <div class="text-center">
-                            <div class="text-4xl sm:text-5xl font-bold text-orange-400 mb-2">€{{pageData.price}}</div>
+                            <div class="text-4xl sm:text-5xl font-bold text-orange-400 mb-2">
+                                {{#if pageData.pricePrefix}}{{pageData.pricePrefix}} {{/if}}€{{pageData.price}}
+                            </div>
                             <div class="text-white/80 text-sm uppercase tracking-wider font-medium">
                                 {{pageData.priceCard.description}}</div>
                         </div>

@@ -64,7 +64,7 @@ module.exports = {
         }
     ],
     "relatedServices": [
-        { "url": "/klus/wandpaneel-laten-plaatsen", "icon": "fas fa-layer-group", "title": "Wandpaneel Laten Plaatsen", "description": "Creëer een stijlvolle accentmuur met (akoestische) panelen." },
+        { "url": "/klus/wandpaneel-laten-plaatsen", "icon": "fas fa-layer-group", "title": "Wandpaneel Laten Plaatsen", "description": "Creëer een stijlvolle accentmuur met (akoestische) panelen.", "price": "145", "pricePrefix": "Vanaf" },
         { "url": "/klus/lamp-laten-ophangen", "icon": "fas fa-lightbulb", "title": "Lamp Laten Ophangen", "description": "Veilige en vakkundige montage van uw nieuwe lamp." },
         { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Een koof kan het railsysteem van een schuifdeur netjes verbergen." }
     ],

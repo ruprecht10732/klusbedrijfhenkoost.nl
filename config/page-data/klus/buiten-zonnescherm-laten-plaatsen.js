@@ -4,9 +4,9 @@ module.exports = {
     "metaDescription": "Laat uw zonnescherm of uitvalscherm vakkundig monteren in Den Helder. Ik zorg voor een veilige en oersterke verankering aan uw gevel. Bekijk de kosten.",
     "canonicalPath": "/klus/buiten-zonnescherm-laten-plaatsen",
     "serviceName": "Buiten zonnescherm laten plaatsen",
-    "category": "Tuin & Buiten",
-    "cardDescription": "Geniet van de schaduw met een veilig gemonteerd zonnescherm. Ik zorg voor een oersterke verankering aan uw gevel in Den Helder.",
+    "category": "Tuin & Buiten", "cardDescription": "Geniet van de schaduw met een veilig gemonteerd zonnescherm. Ik zorg voor een oersterke verankering aan uw gevel in Den Helder.",
     "price": "245",
+    "pricePrefix": "Vanaf",
     "image": {
         "path": "/images/buiten-zonnescherm-laten-plaatsen.jpeg",
         "alt": "Vakman is een knikarmscherm aan het monteren aan een gevel in Den Helder."
@@ -41,22 +41,21 @@ module.exports = {
                 "location": "Den Helder"
             }
         ]
-    },
-    "priceCard": {
-        "description": "per stuk, incl. BTW & montage",
-        "benefits": ["Montage van knikarm- en uitvalschermen", "Inclusief chemische ankers en montage", "Advies over de beste positie"]
+    }, "priceCard": {
+        "description": "vanaf €245 per stuk, incl. BTW & montage",
+        "benefits": ["Montage aan een stevige bakstenen gevel", "Inclusief chemische ankers en montage", "Advies over de beste positie"]
     },
     "details": {
-        "included": ["Bepalen van de exacte montagepositie", "Boren van de gaten en plaatsen van de chemische ankers", "Monteren van de steunen en het scherm", "Elektrisch aansluiten (indien voorbereid) en afstellen"],
-        "not_included": [
+        "included": ["Bepalen van de exacte montagepositie", "Boren van de gaten en plaatsen van de chemische ankers", "Monteren van de steunen en het scherm", "Elektrisch aansluiten (indien voorbereid) en afstellen"], "not_included": [
             { "item": "Het zonnescherm zelf", "reason": "U kiest het scherm dat past bij uw wensen en gevel, ik zorg voor een veilige montage." },
             { "item": "Het aanleggen van een nieuw stroompunt", "reason": "Voor de veiligheid vereist dit werk een erkend elektricien. Ik kan het scherm wel aansluiten op een bestaand punt." },
-            { "item": "Montage op een zwakke of ongeschikte muur", "reason": "Veiligheid staat voorop. Ik inspecteer de muur altijd vooraf en adviseer over de mogelijkheden." }
+            { "item": "Montage op zwakkere of oudere muren", "reason": "Voor montage op muren die extra inspectie of versteviging vereisen geldt een meerprijs." },
+            { "item": "Extra verstevigingswerk aan de gevel", "reason": "Veiligheid staat voorop. Bij twijfel over de stevigheid adviseer ik over aanvullende maatregelen." }
         ]
     },
     "why": ["Neem geen enkel risico met een zware constructie die van de gevel kan vallen.", "Een correcte montage voorkomt schade aan uw gevel en het scherm zelf.", "Weet zeker dat het scherm soepel in- en uitrolt en perfect is afgesteld."],
     "faq": [
-        { "question": "Wat kost het om een zonnescherm te laten plaatsen?", "answer": "De kosten voor het monteren van een standaard knikarmscherm of uitvalscherm zijn €245. Dit is inclusief het gebruik van hoogwaardige chemische ankers voor een veilige verankering.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een zonnescherm te laten plaatsen?", "answer": "De montage van een zonnescherm kost vanaf €245. Deze prijs geldt voor montage aan een standaard, stevige bakstenen gevel met chemische ankers. Voor montage op zwakkere/oudere muren die extra inspectie of versteviging vereisen geldt een meerprijs.", "icon": "fas fa-question-circle" },
         { "question": "Is mijn muur wel sterk genoeg voor een zonnescherm?", "answer": "De meeste gemetselde muren zijn sterk genoeg. Ik inspecteer de muur altijd vooraf. Bij twijfel of bij zwakkere muren (bijv. houtskeletbouw) bespreken we de mogelijkheden en eventuele extra verstevigingen.", "icon": "fas fa-question-circle" },
         { "question": "Wat zijn chemische ankers en waarom zijn ze nodig?", "answer": "Een chemisch anker is een 2-componentenlijm die in het boorgat wordt gespoten, waarna de draadstang erin wordt geplaatst. Na uitharding vormt dit een oersterke, spanningsvrije verbinding die veel sterker is dan een normale plug. Dit is de enige veilige methode voor het monteren van een zwaar zonnescherm.", "icon": "fas fa-question-circle" }
     ],
@@ -70,7 +69,7 @@ module.exports = {
     ],
     "relatedServices": [
         { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren in een harde gevel?" },
-        { "url": "/klus/schutting-laten-plaatsen", "icon": "fas fa-tree", "title": "Schutting Laten Plaatsen", "description": "Maak uw tuin compleet met een nieuwe schutting." },
+        { "url": "/klus/schutting-laten-plaatsen", "icon": "fas fa-tree", "title": "Schutting Laten Plaatsen", "description": "Maak uw tuin compleet met een nieuwe schutting.", "price": "45", "pricePrefix": "Vanaf" },
         { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie en Onderhoud", "description": "Houd uw houtwerk en gevel in topconditie." }
     ],
     "processStepsKleineKlussen": {

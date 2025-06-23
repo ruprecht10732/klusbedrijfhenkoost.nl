@@ -3,9 +3,8 @@ module.exports = {
     "metaDescription": "Nieuwe opdekdeur laten afhangen in Den Helder? Ik zorg voor een perfect passende en soepel sluitende deur. Inclusief montage van paumelle scharnieren. Bekijk de kosten.",
     "canonicalPath": "/klus/opdekdeur-laten-afhangen",
     "serviceName": "Opdekdeur laten afhangen",
-    "category": "Deuren, Ramen & Toegang",
-    "cardDescription": "Een nieuwe opdekdeur laten afhangen in Den Helder? Ik zorg voor een snelle en perfect passende montage, zonder kieren of klemmen.",
-    "price": "80",
+    "category": "Deuren, Ramen & Toegang", "cardDescription": "Een nieuwe opdekdeur laten afhangen in Den Helder? Ik zorg voor een snelle en perfect passende montage, zonder kieren of klemmen.",
+    "price": "99",
     "image": { "path": "/images/opdekdeur-afhangen.jpg", "alt": "Vakman is een nieuwe opdekdeur aan het afhangen in een stalen kozijn in Den Helder." },
     "hero": {
         "subtitle": "Een snelle en perfecte montage van uw nieuwe deur",
@@ -67,7 +66,7 @@ module.exports = {
     "relatedServices": [
         { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Laat uw stompe deur perfect op maat afhangen." },
         { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in." },
-        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "De algemene service voor alle binnendeuren." }
+        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "De algemene service voor alle binnendeuren.", "price": "99", "pricePrefix": "Vanaf" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

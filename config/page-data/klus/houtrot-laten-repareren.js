@@ -67,7 +67,7 @@ module.exports = {
     "relatedServices": [
         { "url": "/klus/klemmend-raam-laten-maken", "icon": "fas fa-wind", "title": "Klemmend Raam Laten Maken", "description": "Laat uw klemmende raam weer soepel sluiten." },
         { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-toolbox", "title": "Reparatie & Onderhoud", "description": "Voor algemeen onderhoud en kleinere reparaties." },
-        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "Vervang een kozijn dat niet meer te redden is." }
+        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "Vervang een kozijn dat niet meer te redden is.", "price": "169", "pricePrefix": "Vanaf" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

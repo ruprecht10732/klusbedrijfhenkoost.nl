@@ -64,7 +64,7 @@ module.exports = {
         }
     ],
     "relatedServices": [
-        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe binnendeur." },
+        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe binnendeur.", "price": "169", "pricePrefix": "Vanaf" },
         { "url": "/klus/dakraam-laten-plaatsen", "icon": "fas fa-sun", "title": "Dakraam Laten Plaatsen", "description": "Zorg voor een perfect passend dakraam door vooraf in te meten." },
         { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Essentieel voor een naadloos schuifdeursysteem." }
     ],

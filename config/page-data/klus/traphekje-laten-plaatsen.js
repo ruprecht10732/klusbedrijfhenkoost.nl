@@ -63,11 +63,10 @@ module.exports = {
             "type": "p",
             "text": "Het plaatsen van een traphekje is een van de <a href='/woningaanpassingen-den-helder' class='text-[#F87516] hover:underline'>woningaanpassingen</a> die ik uitvoer om uw huis veiliger te maken."
         }
-    ],
-    "relatedServices": [
-        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en veiligheidsklussen." },
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in." },
-        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Voor een veilige en stevige verankering in elke muur." }
+    ], "relatedServices": [
+        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en veiligheidsklussen.", "price": "59" },
+        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.", "price": "59" },
+        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Voor een veilige en stevige verankering in elke muur.", "price": "45" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

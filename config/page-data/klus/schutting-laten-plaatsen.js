@@ -3,9 +3,9 @@ module.exports = {
     "metaDescription": "Laat uw nieuwe schutting professioneel plaatsen in Den Helder. Ik zorg voor een stevige en rechte plaatsing van uw houten of hout-beton schutting. Bekijk de kosten per meter.",
     "canonicalPath": "/klus/schutting-laten-plaatsen",
     "serviceName": "Schutting laten plaatsen",
-    "category": "Tuin & Buiten",
-    "cardDescription": "Een nieuwe schutting voor uw tuin in Den Helder? Ik zorg voor een kaarsrechte en stormvaste plaatsing waar u jarenlang plezier van heeft.",
+    "category": "Tuin & Buiten", "cardDescription": "Een nieuwe schutting voor uw tuin in Den Helder? Ik zorg voor een kaarsrechte en stormvaste plaatsing waar u jarenlang plezier van heeft.",
     "price": "45",
+    "pricePrefix": "Vanaf",
     "image": { "path": "/images/schutting-plaatsen.jpg", "alt": "Vakman is een nieuwe hout-beton schutting aan het plaatsen in een tuin in Den Helder." },
     "hero": {
         "subtitle": "Creëer privacy en een prachtige tuinafscheiding",
@@ -37,22 +37,21 @@ module.exports = {
                 "location": "Julianadorp"
             }
         ]
-    },
-    "priceCard": {
-        "description": "per meter, incl. BTW (excl. materiaal)",
-        "benefits": ["Plaatsen van de palen (in de grond of op betonpoeren)", "Monteren van de schuttingdelen", "Advies over de juiste materialen"]
+    }, "priceCard": {
+        "description": "vanaf €45 per meter, incl. BTW (excl. materiaal)",
+        "benefits": ["Plaatsing op een leeg, relatief vlak terrein", "Monteren van de schuttingdelen", "Advies over de juiste materialen"]
     },
     "details": {
-        "included": ["Uitzetten van de lijn", "Graven van de gaten voor de palen", "Waterpas stellen en vastzetten van de palen", "Monteren van de tuinschermen"],
-        "not_included": [
+        "included": ["Uitzetten van de lijn", "Graven van de gaten voor de palen", "Waterpas stellen en vastzetten van de palen", "Monteren van de tuinschermen"], "not_included": [
             { "item": "De schuttingmaterialen (palen, schermen, beton, etc.)", "reason": "U kiest de materialen die passen bij uw tuin en budget, ik zorg voor een vakkundige plaatsing." },
-            { "item": "Verwijderen en afvoeren van de oude schutting", "reason": "Dit kan tegen een meerprijs worden uitgevoerd. Geef dit aub vooraf aan." },
-            { "item": "Grondwerk of het egaliseren van de tuin", "reason": "Voor een rechte schutting is een relatief vlakke ondergrond nodig. Groot grondverzet is niet inbegrepen." }
+            { "item": "Verwijderen en afvoeren van oude schutting of heg", "reason": "Het vrijmaken van het terrein kan tegen meerprijs worden uitgevoerd." },
+            { "item": "Werken in puin- of wortelrijke grond", "reason": "Extra inspanning voor het graven in moeilijke grondsoorten wordt apart berekend." },
+            { "item": "Egaliseren van groot hoogteverschil", "reason": "Voor een rechte schutting is een relatief vlak terrein nodig. Groot grondverzet is niet inbegrepen." }
         ]
     },
     "why": ["Een correct geplaatste schutting is bestand tegen de Hollandse wind en storm.", "Een kaarsrechte schutting is een enorme upgrade voor de uitstraling van uw tuin.", "Bespaar uzelf het zware werk van het graven en het stellen van de palen."],
     "faq": [
-        { "question": "Wat zijn de kosten per meter voor het plaatsen van een schutting?", "answer": "De kosten voor de arbeid om een schutting te plaatsen zijn €45 per meter. Dit is exclusief de kosten voor de materialen zoals de schermen, palen en beton.", "icon": "fas fa-question-circle" },
+        { "question": "Wat zijn de kosten per meter voor het plaatsen van een schutting?", "answer": "De plaatsing van een schutting kost vanaf €45 per meter. Deze prijs geldt voor plaatsing op een leeg, relatief vlak terrein met standaard grond. Voor verwijderen van oude schutting/heg, werken in puin- of wortelrijke grond, of egaliseren van groot hoogteverschil geldt een meerprijs.", "icon": "fas fa-question-circle" },
         { "question": "Plaatsen jullie ook hout-beton schuttingen?", "answer": "Jazeker, ik heb ruime ervaring met het plaatsen van zowel traditionele houten schuttingen als de populaire en duurzame hout-beton schuttingen.", "icon": "fas fa-question-circle" },
         { "question": "Moeten de palen in het beton gestort worden?", "answer": "Voor een maximale levensduur en stevigheid is het sterk aan te raden de palen in een beetje snelbeton te zetten. Dit voorkomt dat ze na een paar jaar gaan verzakken of rotten en zorgt voor een stormvaste verankering.", "icon": "fas fa-question-circle" }
     ],
@@ -66,7 +65,7 @@ module.exports = {
     ],
     "relatedServices": [
         { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie en Onderhoud", "description": "Houd uw houtwerk in topconditie." },
-        { "url": "/klus/buiten-zonnescherm-laten-plaatsen", "icon": "fas fa-sun", "title": "Zonnescherm Laten Plaatsen", "description": "Een andere grote klus voor uw tuin en gevel." },
+        { "url": "/klus/buiten-zonnescherm-laten-plaatsen", "icon": "fas fa-sun", "title": "Zonnescherm Laten Plaatsen", "description": "Een andere grote klus voor uw tuin en gevel.", "price": "245", "pricePrefix": "Vanaf" },
         { "url": "/klus/timmerman-per-uur", "icon": "fas fa-toolbox", "title": "Timmerman per Uur", "description": "Voor maatwerk of reparaties aan uw tuinhout." }
     ],
     "processStepsKleineKlussen": {

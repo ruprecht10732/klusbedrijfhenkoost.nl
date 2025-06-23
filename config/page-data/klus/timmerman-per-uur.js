@@ -71,11 +71,10 @@ module.exports = {
                 { "strong": "Vakmanschap Gegarandeerd:", "text": " Ook voor de kleinste klus mag u de hoogste kwaliteit verwachten. Ik sta voor mijn werk en geef u de zekerheid van goed uitgevoerd timmerwerk." }
             ]
         }
-    ],
-    "relatedServices": [
-        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Een moderne en ruimtebesparende oplossing voor uw interieur." },
-        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie & Onderhoud", "description": "Voor het vakkundig herstellen van al uw houtwerk." },
-        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine klussen die geen specialistisch timmerwerk vereisen." }
+    ], "relatedServices": [
+        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Een moderne en ruimtebesparende oplossing voor uw interieur.", "price": "549", "pricePrefix": "Vanaf" },
+        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie & Onderhoud", "description": "Voor het vakkundig herstellen van al uw houtwerk.", "price": "59", "pricePrefix": "Vanaf" },
+        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine klussen die geen specialistisch timmerwerk vereisen.", "price": "59" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

@@ -2,9 +2,8 @@ module.exports = {
     "pageTitle": "Stompe Deur Laten Afhangen in Den Helder | Kosten & Vakwerk",
     "metaDescription": "Laat uw nieuwe stompe deur vakkundig afhangen in Den Helder. Inclusief scharnieren infrezen en slotgat frezen. Perfect passend en sluitend. Bekijk de kosten.",
     "canonicalPath": "/klus/stompe-deur-laten-afhangen",
-    "serviceName": "Stompe deur laten afhangen",
-    "cardDescription": "Een stompe deur afhangen is vakwerk. Ik zorg voor een perfect passende deur in Den Helder, inclusief het infrezen van scharnieren en slot.",
-    "price": "125",
+    "serviceName": "Stompe deur laten afhangen", "cardDescription": "Een stompe deur afhangen is vakwerk. Ik zorg voor een perfect passende deur in Den Helder, inclusief het infrezen van scharnieren en slot.",
+    "price": "135",
     "image": { "path": "/images/stompe-deur-afhangen.jpeg", "alt": "Vakman is scharnieren aan het infrezen in een stompe deur in Den Helder." },
     "hero": {
         "subtitle": "Het klassieke vakmanschap voor een perfecte deur",
@@ -65,7 +64,7 @@ module.exports = {
     ],
     "relatedServices": [
         { "url": "/klus/opdekdeur-laten-afhangen", "icon": "fas fa-door-open", "title": "Opdekdeur Laten Afhangen", "description": "Een snelle en perfecte montage van uw nieuwe opdekdeur." },
-        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe binnendeur." },
+        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe binnendeur.", "price": "169", "pricePrefix": "Vanaf" },
         { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Een moderne en ruimtebesparende oplossing voor uw interieur." }
     ],
     "processStepsKleineKlussen": {

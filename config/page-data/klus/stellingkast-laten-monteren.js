@@ -67,7 +67,7 @@ module.exports = {
     "relatedServices": [
         { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en reparatieklussen." },
         { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren voor de muurverankering?" },
-        { "url": "/klus/schutting-laten-plaatsen", "icon": "fas fa-tree", "title": "Schutting Laten Plaatsen", "description": "Ook voor het creëren van orde en structuur in de tuin." }
+        { "url": "/klus/schutting-laten-plaatsen", "icon": "fas fa-tree", "title": "Schutting Laten Plaatsen", "description": "Ook voor het creëren van orde en structuur in de tuin.", "price": "45", "pricePrefix": "Vanaf" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

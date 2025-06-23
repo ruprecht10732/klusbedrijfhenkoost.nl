@@ -69,7 +69,9 @@
                         <div class="flex justify-between items-center py-3 border-b border-gray-100">
                             <span class="text-gray-600">Prijs vanaf:</span>
                             <div class="text-right">
-                                <span class="text-xl sm:text-2xl font-bold text-orange-600">€{{pageData.price}}</span>
+                                <span class="text-xl sm:text-2xl font-bold text-orange-600">
+                                    {{#if pageData.pricePrefix}}{{pageData.pricePrefix}} {{/if}}€{{pageData.price}}
+                                </span>
                                 <p class="text-sm text-gray-500">{{pageData.priceCard.description}}</p>
                             </div>
                         </div>

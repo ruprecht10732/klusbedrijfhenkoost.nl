@@ -20,11 +20,18 @@
                             <div
                                 class="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
                                 <i class="{{this.icon}} text-white text-2xl"></i>
-                            </div>
-                            {{#if this.price}}
+                            </div> {{#if this.price}}
                             <div class="text-right">
-                                <div class="text-2xl font-bold text-orange-600">€{{this.price}}</div>
-                                <div class="text-xs text-gray-500 uppercase tracking-wide">Vanaf</div>
+                                <div class="text-2xl font-bold text-green-600">
+                                    {{#if this.pricePrefix}}{{this.pricePrefix}} {{/if}}€{{this.price}}
+                                </div>
+                                {{#unless this.pricePrefix}}
+                                <div class="text-xs text-gray-500 uppercase tracking-wide">Vaste prijs</div>
+                                {{/unless}}
+                            </div>
+                            {{else}}
+                            <div class="text-right">
+                                <div class="text-xs text-gray-500">Prijs op aanvraag</div>
                             </div>
                             {{/if}}
                         </div>

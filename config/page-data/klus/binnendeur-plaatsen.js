@@ -1,11 +1,11 @@
 const binnendeurPlaatsen = {
     "pageTitle": "Binnendeur Laten Plaatsen Den Helder | Kosten & Montage",
     "metaDescription": "Wilt u een binnendeur laten plaatsen in Den Helder? Ik zorg voor een perfecte montage van uw stompe of opdekdeur. Bekijk de kosten voor het afhangen van uw deur.",
-    "canonicalPath": "/klus/binnendeur-plaatsen",
-    "serviceName": "Binnendeur plaatsen",
+    "canonicalPath": "/klus/binnendeur-plaatsen", "serviceName": "Binnendeur plaatsen",
     "category": "Deuren, Ramen & Toegang",
     "cardDescription": "Een nieuwe binnendeur geeft uw interieur direct een upgrade. Ik zorg voor een perfecte, klemmvrije montage in de regio Den Helder.",
-    "price": "85",
+    "price": "99",
+    "pricePrefix": "Vanaf",
     "image": {
         "path": "/images/binnendeur-laten-plaatsen.jpeg",
         "alt": "Vakman is een stompe deur aan het afhangen in een woning in Den Helder."
@@ -40,9 +40,8 @@ const binnendeurPlaatsen = {
                 "location": "Anna Paulowna"
             }
         ]
-    },
-    "priceCard": {
-        "priceDescription": "per deur, incl. BTW & montage",
+    }, "priceCard": {
+        "priceDescription": "vanaf €99 per deur, incl. BTW & montage",
         "benefits": [
             "Inclusief montage van uw deurbeslag",
             "Geen voorrijkosten in Den Helder & Julianadorp",
@@ -55,14 +54,15 @@ const binnendeurPlaatsen = {
     },
     "why": ["Verhoog direct de uitstraling en waarde van uw interieur", "Geniet van het comfort van een soepel en stil sluitende deur", "Voorkom frustratie en schade door een slecht passende deur"],
     "faq": [
-        { "question": "Wat zijn de kosten voor het laten plaatsen van een binnendeur?", "answer": "De prijs voor het afhangen van een standaard binnendeur is €85. Dit is inclusief de montage van de deur en het deurbeslag dat u zelf aanlevert. Voor het afhangen van een stompe deur, wat meer werk is, geldt een ander tarief.", "icon": "fas fa-question-circle" },
+        { "question": "Wat zijn de kosten voor het laten plaatsen van een binnendeur?", "answer": "De prijs voor het afhangen van een binnendeur begint vanaf €99. Dit geldt voor een standaard opdekdeur. Voor een stompe deur, wat meer vakwerk vereist (infrezen van scharnieren), geldt een ander tarief. Alle prijzen zijn inclusief montage van het deurbeslag dat u zelf aanlevert.", "icon": "fas fa-question-circle" },
         { "question": "Plaatst u zowel opdek- als stompe deuren?", "answer": "Jazeker. Ik heb ruime ervaring met het afhangen van beide typen deuren. Of u nu een moderne stompe deur of een klassieke opdekdeur heeft, ik zorg voor een naadloze en professionele installatie.", "icon": "fas fa-question-circle" },
         { "question": "Kan een nieuwe deur in een bestaand kozijn geplaatst worden?", "answer": "Ja, in de meeste gevallen is dat geen enkel probleem. Ik meet de deur nauwkeurig in en schaaf deze perfect op maat voor uw bestaande kozijn, zelfs als dit niet helemaal recht meer is.", "icon": "fas fa-question-circle" },
         { "question": "Hoe lang duurt het plaatsen van een binnendeur?", "answer": "Gemiddeld ben ik 1,5 tot 2,5 uur bezig met het perfect afhangen van een binnendeur, afhankelijk van of het een opdek- of stompe deur is. Dit is inclusief het eventueel op maat maken en het monteren van al het beslag.", "icon": "fas fa-question-circle" }
-    ],
-    "mainContent": [
+    ], "mainContent": [
         { "type": "h2", "text": "Professionele Deurmontage in Den Helder" },
         { "type": "p", "text": "Een binnendeur is veel meer dan een praktische afscheiding. Het is een essentieel onderdeel van uw interieur. Een krakende of klemmende deur doet afbreuk aan de hele ruimte. Met mijn vakkundige montageservice in Den Helder zorg ik ervoor dat uw nieuwe deuren perfect functioneren. Of u nu een opdekdeur wilt laten afhangen of een stompe deur wilt laten monteren, ik neem het volledige proces uit handen." },
+        { "type": "h3", "text": "Duidelijke Prijzen per Deurtype" },
+        { "type": "p", "text": "De prijs voor het afhangen van een binnendeur hangt af van het type deur. Een <a href='/klus/opdekdeur-laten-afhangen' class='text-[#F87516] hover:underline'>opdekdeur afhangen</a> kost €99 en is relatief eenvoudig uit te voeren. Het <a href='/klus/stompe-deur-laten-afhangen' class='text-[#F87516] hover:underline'>afhangen van een stompe deur</a> vereist meer vakmanschap (infrezen van scharnieren) en kost daarom €135. Beide prijzen zijn inclusief montage van uw eigen deurbeslag." },
         { "type": "h3", "text": "Mijn Werkwijze: Van Inmeten tot Perfecte Sluiting" },
         {
             "type": "ul", "items": [

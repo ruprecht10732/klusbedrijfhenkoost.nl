@@ -111,10 +111,9 @@ const schuifdeurLatenPlaatsen = {
             ]
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Het traditionele alternatief voor een schuifdeur." },
-        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Plaatsen", "description": "Essentieel voor het inbouwen van een schuifdeur in de wand." },
-        { "url": "/klus/koof-laten-maken", "icon": "fas fa-eye-slash", "title": "Koof Laten Maken", "description": "Een strakke oplossing om het railsysteem weg te werken." }
+    "relatedServices": [{ "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Het traditionele alternatief voor een schuifdeur.", "price": "99", "pricePrefix": "Vanaf" },
+    { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Plaatsen", "description": "Essentieel voor het inbouwen van een schuifdeur in de wand.", "price": "169", "pricePrefix": "Vanaf" },
+    { "url": "/klus/koof-laten-maken", "icon": "fas fa-eye-slash", "title": "Koof Laten Maken", "description": "Een strakke oplossing om het railsysteem weg te werken." }
     ],
     "processSteps": {
         "title": "Van Idee tot Perfect Glijdende Deur",
