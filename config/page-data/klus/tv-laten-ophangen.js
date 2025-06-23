@@ -8,7 +8,7 @@ const tvLatenOphangen = {
     "price": "85",
     "pricePrefix": "Vanaf",
     "image": {
-        "path": "/images/tv-ophangen.jpeg",
+        "path": "/images/tv-ophangen.jpg",
         "alt": "Vakman is een grote televisie strak aan de muur aan het monteren in een woonkamer in Den Helder."
     },
     "hero": {

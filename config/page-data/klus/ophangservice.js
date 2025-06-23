@@ -7,7 +7,7 @@ const ophangservice = {
     "cardDescription": "Schilderijen, spiegels of planken perfect recht ophangen in Den Helder? Ik regel het snel en vakkundig voor u, zonder een muur vol gaten.",
     "price": "55",
     "image": {
-        "path": "/images/ophangservice.jpeg",
+        "path": "/images/ophangservice.png",
         "alt": "Vakman is een zware spiegel waterpas aan het ophangen in een hal in Den Helder."
     },
     "hero": {

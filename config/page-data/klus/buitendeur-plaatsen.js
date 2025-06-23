@@ -8,7 +8,7 @@ const buitendeurPlaatsen = {
     "price": "249",
     "pricePrefix": "Vanaf",
     "image": {
-        "path": "/images/buitendeur-plaatsen.jpeg",
+        "path": "/images/buitendeur-plaatsen.png",
         "alt": "Vakman is een nieuwe, veilige voordeur aan het afhangen in een woning in Den Helder."
     },
     "hero": {
