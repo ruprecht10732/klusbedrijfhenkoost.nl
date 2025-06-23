@@ -63,11 +63,6 @@ module.exports = {
             "text": "De inmeetservice is de eerste stap naar veel van onze <a href='/diensten' class='text-[#F87516] hover:underline'>diensten</a>, van kozijnen tot deuren."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe binnendeur.", "price": "169", "pricePrefix": "Vanaf" },
-        { "url": "/klus/dakraam-laten-plaatsen", "icon": "fas fa-sun", "title": "Dakraam Laten Plaatsen", "description": "Zorg voor een perfect passend dakraam door vooraf in te meten." },
-        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Essentieel voor een naadloos schuifdeursysteem." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

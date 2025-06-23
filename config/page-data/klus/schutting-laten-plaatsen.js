@@ -63,11 +63,6 @@ module.exports = {
             "text": "Een stevige schutting is een belangrijk onderdeel van <a href='/tuin-houtwerk-op-maat' class='text-[#F87516] hover:underline'>duurzaam tuin houtwerk</a>."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie en Onderhoud", "description": "Houd uw houtwerk in topconditie." },
-        { "url": "/klus/buiten-zonnescherm-laten-plaatsen", "icon": "fas fa-sun", "title": "Zonnescherm Laten Plaatsen", "description": "Een andere grote klus voor uw tuin en gevel.", "price": "245", "pricePrefix": "Vanaf" },
-        { "url": "/klus/timmerman-per-uur", "icon": "fas fa-toolbox", "title": "Timmerman per Uur", "description": "Voor maatwerk of reparaties aan uw tuinhout." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

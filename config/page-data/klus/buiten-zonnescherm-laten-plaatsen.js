@@ -67,11 +67,6 @@ module.exports = {
             "text": "Een zonnescherm is een prachtige toevoeging aan uw woning en valt onder het <a href='/tuin-houtwerk-op-maat' class='text-[#F87516] hover:underline'>tuin houtwerk op maat</a> dat ik lever."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren in een harde gevel?" },
-        { "url": "/klus/schutting-laten-plaatsen", "icon": "fas fa-tree", "title": "Schutting Laten Plaatsen", "description": "Maak uw tuin compleet met een nieuwe schutting.", "price": "45", "pricePrefix": "Vanaf" },
-        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-hammer", "title": "Reparatie en Onderhoud", "description": "Houd uw houtwerk en gevel in topconditie." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

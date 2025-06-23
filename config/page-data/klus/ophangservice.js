@@ -73,13 +73,7 @@ const ophangservice = {
         { "question": "Wat als ik meer dan 5 dingen wil ophangen?", "answer": "Geen probleem. De prijs van €55 dekt het eerste uur. Hebben we meer tijd nodig voor extra items, dan rekenen we daarna gewoon per kwartier af tegen het standaard klusjesman-uurtarief. Zo betaalt u nooit te veel.", "icon": "fas fa-question-circle" }
     ],
     "mainContent": [
-        { "type": "h2", "text": "De Finishing Touch voor uw Muren" },
-        { "type": "p", "text": "De juiste decoratie op de juiste plek maakt een huis een thuis. Maar het ophangen kan een hele klus zijn. Ik neem dit precisiewerk graag van u over. Met professioneel gereedschap en oog voor detail zorg ik ervoor dat alles perfect waterpas en op de door u gewenste hoogte komt te hangen. Snel, efficiënt en zonder rommel." }
-    ],
-    "relatedServices": [
-        { "url": "/klus/tv-laten-ophangen", "icon": "fas fa-tv", "title": "TV Laten Ophangen", "description": "Ook voor het veilig monteren van uw televisie." },
-        { "url": "/klus/lamp-laten-ophangen", "icon": "fas fa-lightbulb", "title": "Lamp Laten Ophangen", "description": "Maak de sfeer compleet met perfect gemonteerde verlichting." },
-        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "De basis voor elke stevige montage." }
+        { "type": "h2", "text": "De Finishing Touch voor uw Muren" }, { "type": "p", "text": "De juiste decoratie op de juiste plek maakt een huis een thuis. Maar het ophangen kan een hele klus zijn. Ik neem dit precisiewerk graag van u over. Met professioneel gereedschap en oog voor detail zorg ik ervoor dat alles perfect waterpas en op de door u gewenste hoogte komt te hangen. Snel, efficiënt en zonder rommel." }
     ],
     "processStepsKleineKlussen": {
         "steps": [

@@ -84,11 +84,6 @@ module.exports = {
             ]
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.", "price": "59" },
-        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Vakkundige montage van uw nieuwe binnendeur.", "price": "99", "pricePrefix": "Vanaf" },
-        { "url": "/klus/tochtstrips-laten-plaatsen", "icon": "fas fa-leaf", "title": "Tochtstrips Laten Plaatsen", "description": "Bespaar energie en verhoog uw comfort met tochtstrips.", "price": "29" }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

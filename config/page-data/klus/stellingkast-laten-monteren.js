@@ -64,11 +64,6 @@ module.exports = {
             "text": "Deze service is een vorm van <a href='/maatwerk-timmerwerk-den-helder' class='text-[#F87516] hover:underline'>maatwerk timmerwerk</a>, gericht op het creëren van functionele oplossingen."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en reparatieklussen." },
-        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren voor de muurverankering?" },
-        { "url": "/klus/schutting-laten-plaatsen", "icon": "fas fa-tree", "title": "Schutting Laten Plaatsen", "description": "Ook voor het creëren van orde en structuur in de tuin.", "price": "45", "pricePrefix": "Vanaf" }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

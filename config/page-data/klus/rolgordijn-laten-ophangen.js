@@ -65,11 +65,6 @@ module.exports = {
             "text": "Het ophangen van rolgordijnen is een van de vele klussen die vallen onder onze service voor <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a>."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/gordijnrail-laten-monteren", "icon": "fas fa-ruler-horizontal", "title": "Gordijnrail Laten Monteren", "description": "Laat uw gordijnrail strak en waterpas monteren." },
-        { "url": "/klus/vouwgordijn-laten-ophangen", "icon": "fas fa-ruler-combined", "title": "Vouwgordijn Laten Ophangen", "description": "Voor een luxe en sfeervolle uitstraling." },
-        { "url": "/klus/inmeetservice", "icon": "fas fa-ruler", "title": "Inmeetservice", "description": "Voorkom meetfouten en bestel met zekerheid." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

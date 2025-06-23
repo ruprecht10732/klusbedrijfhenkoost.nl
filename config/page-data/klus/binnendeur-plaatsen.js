@@ -73,11 +73,6 @@ const binnendeurPlaatsen = {
             ]
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Overweeg een modern en ruimtebesparend alternatief." },
-        { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Voor het klassieke, in het kozijn vallende deurwerk." },
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemt uw deur na het leggen van een nieuwe vloer?" }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

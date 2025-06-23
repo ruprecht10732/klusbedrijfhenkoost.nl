@@ -84,11 +84,6 @@ const klusjesmanPerUurBoeken = {
             ]
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren in een harde muur of plafond?" },
-        { "url": "/klus/lamp-laten-ophangen", "icon": "fas fa-lightbulb", "title": "Lamp Laten Ophangen", "description": "Veilige en vakkundige montage van uw nieuwe lamp." },
-        { "url": "/klus/stellingkast-laten-monteren", "icon": "fas fa-wrench", "title": "Stellingkast Laten Monteren", "description": "Snel en stevig uw stellingkast gemonteerd." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

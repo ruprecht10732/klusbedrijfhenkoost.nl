@@ -75,13 +75,7 @@ const tvLatenOphangen = {
     ],
     "mainContent": [
         { "type": "h2", "text": "Veilige en Strakke TV Montage" },
-        { "type": "p", "text": "Uw nieuwe televisie verdient de beste plek in huis. Een correcte montage aan de muur bespaart niet alleen ruimte, maar zorgt ook voor een moderne uitstraling en de ideale kijkhoogte. Ik zorg voor een vakkundige installatie, waarbij ik de TV-beugel met de juiste materialen robuust aan de muur veranker. Zo kunt u met een gerust hart genieten van uw favoriete films en series." }
-    ],
-    "relatedServices": [
-        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Hulp nodig met boren in een harde muur?" },
-        { "url": "/klus/wandpaneel-laten-plaatsen", "icon": "fas fa-layer-group", "title": "Wandpaneel Laten Plaatsen", "description": "Creëer een stijlvolle accentmuur achter uw TV." },
-        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-user-clock", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montageklussen in huis." }
-    ],
+        { "type": "p", "text": "Uw nieuwe televisie verdient de beste plek in huis. Een correcte montage aan de muur bespaart niet alleen ruimte, maar zorgt ook voor een moderne uitstraling en de ideale kijkhoogte. Ik zorg voor een vakkundige installatie, waarbij ik de TV-beugel met de juiste materialen robuust aan de muur veranker. Zo kunt u met een gerust hart genieten van uw favoriete films en series." }],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

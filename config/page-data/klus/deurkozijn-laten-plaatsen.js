@@ -64,11 +64,6 @@ module.exports = {
             "text": "Een stevig kozijn is de basis voor elke deur en een kernonderdeel van het <a href='/houten-kozijnen-plaatsen-renoveren' class='text-[#F87516] hover:underline'>plaatsen of renoveren van houten kozijnen</a>."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Vakkundige montage van uw nieuwe binnendeur.", "price": "99", "pricePrefix": "Vanaf" },
-        { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Laat uw stompe deur perfect op maat afhangen." },
-        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Perfect voor systemen die in de muur worden ingebouwd." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

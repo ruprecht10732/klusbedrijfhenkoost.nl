@@ -75,13 +75,7 @@ const buitendeurPlaatsen = {
         { "question": "Wat is een meerpuntssluiting?", "answer": "Een meerpuntssluiting is een slot dat de deur op meerdere punten tegelijk (meestal 3 of 5) in het kozijn vergrendelt. Dit maakt de deur aanzienlijk beter bestand tegen inbraak en is de standaard voor moderne buitendeuren.", "icon": "fas fa-question-circle" }
     ],
     "mainContent": [
-        { "type": "h2", "text": "Uw Entree: Veilig, Isolerend en Stijlvol" },
-        { "type": "p", "text": "De voordeur is het visitekaartje van uw huis, maar ook de belangrijkste barrière tegen inbrekers en weersinvloeden. Ik neem de installatie uiterst serieus. Met precisie schaaf ik de deur op maat, frees ik de uitsparingen voor het zware veiligheidsbeslag en zorg ik voor een sluiting die niet alleen soepel is, maar ook volledig tochtvrij. Investeer in een professionele montage voor gemoedsrust en comfort." }
-    ],
-    "relatedServices": [
-        { "url": "/klus/houtrot-laten-repareren", "icon": "fas fa-hammer", "title": "Houtrot Laten Repareren", "description": "Zorg dat uw kozijn in topstaat is voor de nieuwe deur." },
-        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-door-open", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe buitendeur." },
-        { "url": "/klus/tochtstrips-laten-plaatsen", "icon": "fas fa-leaf", "title": "Tochtstrips Laten Plaatsen", "description": "Maximaliseer de isolatie van al uw deuren en ramen." }
+        { "type": "h2", "text": "Uw Entree: Veilig, Isolerend en Stijlvol" }, { "type": "p", "text": "De voordeur is het visitekaartje van uw huis, maar ook de belangrijkste barrière tegen inbrekers en weersinvloeden. Ik neem de installatie uiterst serieus. Met precisie schaaf ik de deur op maat, frees ik de uitsparingen voor het zware veiligheidsbeslag en zorg ik voor een sluiting die niet alleen soepel is, maar ook volledig tochtvrij. Investeer in een professionele montage voor gemoedsrust en comfort." }
     ],
     "processSteps": {
         "title": "Van Idee tot Veilige Buitendeur",

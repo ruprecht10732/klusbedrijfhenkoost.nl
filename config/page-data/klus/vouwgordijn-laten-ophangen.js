@@ -60,13 +60,8 @@ module.exports = {
         { "type": "h2", "text": "Luxe Uitstraling door Perfecte Montage" },
         { "type": "p", "text": "De schoonheid van een vouwgordijn zit in de manier waarop de stof zich opvouwt. Dit effect wordt alleen bereikt als het ophangsysteem 100% waterpas en stevig is gemonteerd. Ik besteed hier de grootste zorg aan, zodat u kunt genieten van een sfeervol en perfect functionerend vouwgordijn. Laat uw vouwgordijn professioneel monteren voor het beste resultaat." },
         {
-            "type": "p",
-            "text": "Deze precieze montage is een kernonderdeel van mijn diensten in <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a>."
+            "type": "p", "text": "Deze precieze montage is een kernonderdeel van mijn diensten in <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a>."
         }
-    ], "relatedServices": [
-        { "url": "/klus/rolgordijn-laten-ophangen", "icon": "fas fa-ruler-horizontal", "title": "Rolgordijn Laten Ophangen", "description": "Laat uw rolgordijn strak en recht monteren.", "price": "39" },
-        { "url": "/klus/gordijn-laten-ophangen", "icon": "fas fa-swatchbook", "title": "Gordijn Laten Ophangen", "description": "Bespaar uzelf de moeite van het inhaken en ophangen.", "price": "29" },
-        { "url": "/klus/inmeetservice", "icon": "fas fa-ruler", "title": "Inmeetservice", "description": "Voorkom meetfouten en bestel met zekerheid.", "price": "39" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

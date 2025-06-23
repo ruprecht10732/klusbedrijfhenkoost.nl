@@ -63,11 +63,6 @@ module.exports = {
             "text": "Een koof is een perfect voorbeeld van <a href='/maatwerk-timmerwerk-den-helder' class='text-[#F87516] hover:underline'>maatwerk timmerwerk</a> om uw woning te verbeteren."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/wandpaneel-laten-plaatsen", "icon": "fas fa-layer-group", "title": "Wandpaneel Laten Plaatsen", "description": "Creëer een stijlvolle accentmuur met (akoestische) panelen.", "price": "145", "pricePrefix": "Vanaf" },
-        { "url": "/klus/lamp-laten-ophangen", "icon": "fas fa-lightbulb", "title": "Lamp Laten Ophangen", "description": "Veilige en vakkundige montage van uw nieuwe lamp." },
-        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Een koof kan het railsysteem van een schuifdeur netjes verbergen." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

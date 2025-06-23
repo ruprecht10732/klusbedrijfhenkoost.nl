@@ -63,11 +63,6 @@ module.exports = {
             "text": "Het plaatsen van wandpanelen is een vorm van <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a> die uw woning direct een upgrade geeft."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/koof-laten-maken", "icon": "fas fa-lightbulb", "title": "Koof Laten Maken", "description": "Een strakke koof voor het wegwerken van leidingen of spotjes." },
-        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en afwerkklussen." },
-        { "url": "/klus/inmeetservice", "icon": "fas fa-ruler", "title": "Inmeetservice", "description": "Zeker weten dat uw panelen perfect passen en uitkomen." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

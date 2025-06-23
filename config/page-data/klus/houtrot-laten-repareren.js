@@ -64,11 +64,6 @@ module.exports = {
             "text": "Deze service is een belangrijk onderdeel van ons aanbod in <a href='/onderhoud-en-reparatie-houtwerk' class='text-[#F87516] hover:underline'>onderhoud en reparatie van houtwerk</a>."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/klemmend-raam-laten-maken", "icon": "fas fa-wind", "title": "Klemmend Raam Laten Maken", "description": "Laat uw klemmende raam weer soepel sluiten." },
-        { "url": "/klus/reparatie-en-onderhoud-service", "icon": "fas fa-toolbox", "title": "Reparatie & Onderhoud", "description": "Voor algemeen onderhoud en kleinere reparaties." },
-        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "Vervang een kozijn dat niet meer te redden is.", "price": "169", "pricePrefix": "Vanaf" }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

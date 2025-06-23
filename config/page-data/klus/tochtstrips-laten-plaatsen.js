@@ -60,13 +60,8 @@ module.exports = {
         { "type": "h2", "text": "Een Simpele Oplossing met Groots Effect" },
         { "type": "p", "text": "Tochtwering aanbrengen is een van de meest effectieve manieren om uw huis energiezuiniger en comfortabeler te maken. Of het nu gaat om een tochtstrip voor uw voordeur of het tochtvrij maken van uw ramen, de juiste strip op de juiste plek zorgt voor een perfecte afdichting zonder dat de deur of het raam gaat klemmen. Ik zorg voor een professionele aanpak, van het kiezen van het materiaal tot de nauwkeurige plaatsing." },
         {
-            "type": "p",
-            "text": "Goed sluitende ramen en deuren zijn een belangrijk onderdeel van het <a href='/onderhoud-en-reparatie-houtwerk' class='text-[#F87516] hover:underline'>onderhoud aan uw houtwerk</a>."
+            "type": "p", "text": "Goed sluitende ramen en deuren zijn een belangrijk onderdeel van het <a href='/onderhoud-en-reparatie-houtwerk' class='text-[#F87516] hover:underline'>onderhoud aan uw houtwerk</a>."
         }
-    ], "relatedServices": [
-        { "url": "/klus/klemmend-raam-laten-maken", "icon": "fas fa-wind", "title": "Klemmend Raam Laten Maken", "description": "Laat uw klemmende raam weer soepel sluiten.", "price": "49" },
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Zorgt voor een goede sluiting voordat tochtstrips worden geplaatst.", "price": "59" },
-        { "url": "/klus/houtrot-laten-repareren", "icon": "fas fa-hammer", "title": "Houtrot Laten Repareren", "description": "Herstel eerst de schade, maak het daarna tochtvrij.", "price": "59", "pricePrefix": "Vanaf" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

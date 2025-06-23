@@ -63,11 +63,6 @@ module.exports = {
             "text": "Een perfect afgehangen opdekdeur is een belangrijk onderdeel van de service <a href='/deuren-en-puien-op-maat' class='text-[#F87516] hover:underline'>deuren en puien op maat</a>."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Laat uw stompe deur perfect op maat afhangen." },
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in." },
-        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "De algemene service voor alle binnendeuren.", "price": "99", "pricePrefix": "Vanaf" }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

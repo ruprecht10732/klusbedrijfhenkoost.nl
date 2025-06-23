@@ -64,11 +64,6 @@ module.exports = {
             "text": "Deze klus is een typisch voorbeeld van werk dat u kunt boeken via de <a href='/klus/klusjesman-per-uur-boeken' class='text-[#F87516] hover:underline'>Klusjesman per Uur</a> service."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/lamp-laten-ophangen", "icon": "fas fa-lightbulb", "title": "Lamp Laten Ophangen", "description": "Veilige en vakkundige montage van uw nieuwe lamp." },
-        { "url": "/klus/stellingkast-laten-monteren", "icon": "fas fa-wrench", "title": "Stellingkast Laten Monteren", "description": "Snel en stevig uw stellingkast gemonteerd." },
-        { "url": "/klus/gordijnrail-laten-monteren", "icon": "fas fa-ruler-horizontal", "title": "Gordijnrail Laten Monteren", "description": "Laat uw gordijnrail strak en waterpas monteren." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

@@ -64,11 +64,6 @@ module.exports = {
             "text": "Het afhangen van een stompe deur is klassiek vakmanschap en een kernservice binnen <a href='/deuren-en-puien-op-maat' class='text-[#F87516] hover:underline'>deuren en puien op maat</a>."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/opdekdeur-laten-afhangen", "icon": "fas fa-door-open", "title": "Opdekdeur Laten Afhangen", "description": "Een snelle en perfecte montage van uw nieuwe opdekdeur." },
-        { "url": "/klus/deurkozijn-laten-plaatsen", "icon": "fas fa-hammer", "title": "Deurkozijn Laten Plaatsen", "description": "De perfecte basis voor uw nieuwe binnendeur.", "price": "169", "pricePrefix": "Vanaf" },
-        { "url": "/klus/schuifdeur-laten-plaatsen", "icon": "fas fa-expand-arrows-alt", "title": "Schuifdeur Laten Plaatsen", "description": "Een moderne en ruimtebesparende oplossing voor uw interieur." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

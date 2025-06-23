@@ -86,11 +86,6 @@ module.exports = {
             ]
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/gordijn-laten-ophangen", "icon": "fas fa-swatchbook", "title": "Gordijn Laten Ophangen", "description": "Bespaar uzelf de moeite van het inhaken en ophangen." },
-        { "url": "/klus/rolgordijn-laten-ophangen", "icon": "fas fa-ruler-horizontal", "title": "Rolgordijn Laten Ophangen", "description": "Laat uw rolgordijn strak en recht monteren." },
-        { "url": "/klus/vouwgordijn-laten-ophangen", "icon": "fas fa-ruler-combined", "title": "Vouwgordijn Laten Ophangen", "description": "Voor een luxe en sfeervolle uitstraling." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

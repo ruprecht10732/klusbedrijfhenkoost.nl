@@ -60,13 +60,8 @@ module.exports = {
         { "type": "h2", "text": "Veiligheid Zonder Compromis" },
         { "type": "p", "text": "Een traphekje moet bestand zijn tegen duwen, trekken en rammelen. De montage is daarom van het grootste belang. Ik volg niet alleen de handleiding van de fabrikant, maar gebruik ook mijn ervaring om de meest solide bevestigingsmethode voor uw specifieke situatie te kiezen. Of het nu op een houten trappost of een stenen muur is, ik zorg voor een montage waarop u kunt vertrouwen." },
         {
-            "type": "p",
-            "text": "Het plaatsen van een traphekje is een van de <a href='/woningaanpassingen-den-helder' class='text-[#F87516] hover:underline'>woningaanpassingen</a> die ik uitvoer om uw huis veiliger te maken."
+            "type": "p", "text": "Het plaatsen van een traphekje is een van de <a href='/woningaanpassingen-den-helder' class='text-[#F87516] hover:underline'>woningaanpassingen</a> die ik uitvoer om uw huis veiliger te maken."
         }
-    ], "relatedServices": [
-        { "url": "/klus/klusjesman-per-uur-boeken", "icon": "fas fa-tools", "title": "Klusjesman per Uur", "description": "Voor diverse kleine montage- en veiligheidsklussen.", "price": "59" },
-        { "url": "/klus/deur-laten-inkorten", "icon": "fas fa-ruler", "title": "Deur Laten Inkorten", "description": "Klemmende deur na een nieuwe vloer? Ik kort hem splintervrij in.", "price": "59" },
-        { "url": "/klus/gaten-laten-boren", "icon": "fas fa-tools", "title": "Gaten Laten Boren", "description": "Voor een veilige en stevige verankering in elke muur.", "price": "45" }
     ],
     "processStepsKleineKlussen": {
         "steps": [

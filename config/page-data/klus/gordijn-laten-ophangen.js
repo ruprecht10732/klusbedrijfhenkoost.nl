@@ -64,11 +64,6 @@ module.exports = {
             "text": "Het ophangen van gordijnen is de finishing touch en onderdeel van mijn expertise in <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage en afwerking</a>."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/gordijnrail-laten-monteren", "icon": "fas fa-ruler-horizontal", "title": "Gordijnrail Laten Monteren", "description": "De basis voor perfect hangende gordijnen." },
-        { "url": "/klus/rolgordijn-laten-ophangen", "icon": "fas fa-ruler-horizontal", "title": "Rolgordijn Laten Ophangen", "description": "Een ander type raamdecoratie vakkundig gemonteerd." },
-        { "url": "/klus/inmeetservice", "icon": "fas fa-ruler", "title": "Inmeetservice", "description": "Zeker weten dat uw raamdecoratie perfect past." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

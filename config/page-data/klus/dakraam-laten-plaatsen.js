@@ -64,11 +64,6 @@ module.exports = {
             "text": "Een dakraam plaatsen is een waardevolle toevoeging en een vorm van <a href='/maatwerk-timmerwerk-den-helder' class='text-[#F87516] hover:underline'>maatwerk timmerwerk</a>."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/inmeetservice", "icon": "fas fa-ruler", "title": "Inmeetservice", "description": "Voorkom meetfouten en bestel met zekerheid." },
-        { "url": "/klus/koof-laten-maken", "icon": "fas fa-lightbulb", "title": "Koof Laten Maken", "description": "Voor een strakke afwerking van de binnenzijde." },
-        { "url": "/klus/timmerman-per-uur", "icon": "fas fa-toolbox", "title": "Timmerman per Uur", "description": "Voor de aftimmering of andere zolderklussen." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },

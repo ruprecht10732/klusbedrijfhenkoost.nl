@@ -16,6 +16,14 @@ const pageDataConfig = require('./config/pageData');
 const faqData = require('./config/faqData');
 const { escapeHTML } = require('./utils/sanitizeUtils');
 
+// Add this helper function for shuffling arrays (Fisher-Yates algorithm)
+function shuffleArray(array) {
+  for (let i = array.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [array[i], array[j]] = [array[j], array[i]];
+  }
+}
+
 let compiledContactTemplate, compiledBookingCustomerTemplate, compiledBookingAdminTemplate;
 try {
   const contactTemplatePath = path.join(__dirname, 'views', 'emails', 'contact-submission.handlebars');
@@ -759,8 +767,8 @@ app.get('/onderhoud-en-reparatie-houtwerk', (req, res) => {
 });
 
 app.get('/tuin-houtwerk-op-maat', (req, res) => {
-  const pageConfig = pageDataConfig.tuinHoutwerkOpMaat;
-  const pageFaqs = faqData.tuinBuitenHoutwerk || [];
+  const pageConfig = pageDataConfig.tuinHoutWerkOpMaat;
+  const pageFaqs = faqData.tuinBuitenHoutWerk || [];
 
   const seoData = generateBaseSeoData(pageConfig, req);
 
@@ -832,8 +840,89 @@ app.get('/klus/:slug', (req, res, next) => {
       pageTitle: '404 - Pagina Niet Gevonden',
       metaDescription: 'De opgevraagde pagina kon niet worden gevonden.'
     });
-  }
+  }  // ==================================================================
+  // START: NEW AUTOMATIC RELATED SERVICES LOGIC WITH FALLBACK
+  // ==================================================================
+  let relatedServicesData = [];
+  const numberOfRelatedServices = 3; // You can easily change this number
 
+  if (pageData.category) {
+    console.log(`Processing related services for category: ${pageData.category}, current slug: ${slug}`);
+
+    // 1. Get all service slugs and filter them by the current service's category.
+    const servicesInCategory = Object.keys(pageDataConfig.klus_pages).filter(key =>
+      pageDataConfig.klus_pages[key].category === pageData.category && key !== slug
+    );
+
+    console.log(`Found ${servicesInCategory.length} services in category "${pageData.category}":`, servicesInCategory);
+
+    // 2. If we don't have enough services in the same category, add services from other categories
+    let selectedSlugs = [...servicesInCategory];
+
+    if (selectedSlugs.length < numberOfRelatedServices) {
+      console.log(`Not enough services in category "${pageData.category}" (${selectedSlugs.length}/${numberOfRelatedServices}), adding from other categories`);
+
+      // Get services from other categories
+      const servicesFromOtherCategories = Object.keys(pageDataConfig.klus_pages).filter(key =>
+        pageDataConfig.klus_pages[key].category !== pageData.category && key !== slug
+      );
+
+      // Shuffle services from other categories
+      shuffleArray(servicesFromOtherCategories);
+
+      // Add enough services from other categories to reach our target
+      const additionalServices = servicesFromOtherCategories.slice(0, numberOfRelatedServices - selectedSlugs.length);
+      selectedSlugs = [...selectedSlugs, ...additionalServices];
+
+      console.log(`Added ${additionalServices.length} services from other categories:`, additionalServices);
+    }
+
+    // 3. Shuffle all selected services to mix same-category and other-category services
+    shuffleArray(selectedSlugs);
+
+    // 4. Take the first N services from the shuffled list.
+    const finalSlugs = selectedSlugs.slice(0, numberOfRelatedServices);
+
+    console.log(`Final selected ${finalSlugs.length} services:`, finalSlugs);
+
+    // 5. Map the selected slugs to the full data object the template needs.
+    relatedServicesData = finalSlugs.map(relatedSlug => {
+      const relatedService = pageDataConfig.klus_pages[relatedSlug];
+      return {
+        url: relatedService.canonicalPath,
+        icon: (relatedService.hero && relatedService.hero.highlights && relatedService.hero.highlights[0].icon) || 'fas fa-tools',
+        title: relatedService.serviceName,
+        description: relatedService.cardDescription,
+        price: relatedService.price,
+        pricePrefix: relatedService.pricePrefix
+      };
+    });
+
+    console.log(`Generated ${relatedServicesData.length} related services data objects`);
+  } else {
+    console.log(`No category found for service: ${slug}, selecting random services`);
+
+    // Fallback: if no category is found, just select random services
+    const allOtherServices = Object.keys(pageDataConfig.klus_pages).filter(key => key !== slug);
+    shuffleArray(allOtherServices);
+    const randomSlugs = allOtherServices.slice(0, numberOfRelatedServices);
+
+    relatedServicesData = randomSlugs.map(relatedSlug => {
+      const relatedService = pageDataConfig.klus_pages[relatedSlug];
+      return {
+        url: relatedService.canonicalPath,
+        icon: (relatedService.hero && relatedService.hero.highlights && relatedService.hero.highlights[0].icon) || 'fas fa-tools',
+        title: relatedService.serviceName,
+        description: relatedService.cardDescription,
+        price: relatedService.price,
+        pricePrefix: relatedService.pricePrefix
+      };
+    });
+
+    console.log(`Generated ${relatedServicesData.length} fallback related services`);
+  }  // ==================================================================
+  // END: NEW AUTOMATIC RELATED SERVICES LOGIC WITH FALLBACK
+  // ==================================================================
 
   const seoData = generateBaseSeoData(pageData);
 
@@ -842,7 +931,6 @@ app.get('/klus/:slug', (req, res, next) => {
     { label: "Diensten", url: "/diensten" },
     { label: pageData.serviceName },
   ];
-
 
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
   const faqSchema = pageData.faq ? generateFaqSchema(pageData.faq) : null;
@@ -858,20 +946,19 @@ app.get('/klus/:slug', (req, res, next) => {
   const articleSchema = pageData.mainContent ? generateArticleSchema(pageData) : null;
   const howToSchema = pageData.howTo ? generateHowToSchema(pageData) : null;
 
-
   const allSchemas = [breadcrumbSchema, serviceSchema, faqSchema, articleSchema, howToSchema].filter(Boolean);
   seoData.jsonLdSchema = generateJsonLdScript(allSchemas);
-
 
   const viewData = {
     ...seoData,
     pageData: {
       ...pageData,
-      isServicePage: true
+      isServicePage: true,
+      // Overwrite with our dynamically generated list
+      relatedServices: relatedServicesData
     },
     breadcrumbs: breadcrumbsData,
   };
-
 
   res.render('klus/service-page', viewData);
 });

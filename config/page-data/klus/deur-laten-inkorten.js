@@ -64,11 +64,6 @@ module.exports = {
             "text": "Deze klus is vaak nodig bij het plaatsen van nieuwe vloeren en is een essentieel onderdeel van het onderhoud aan <a href='/deuren-en-puien-op-maat' class='text-[#F87516] hover:underline'>deuren en puien</a>."
         }
     ],
-    "relatedServices": [
-        { "url": "/klus/binnendeur-plaatsen", "icon": "fas fa-door-open", "title": "Binnendeur Plaatsen", "description": "Vakkundige montage van uw nieuwe binnendeur.", "price": "99", "pricePrefix": "Vanaf" },
-        { "url": "/klus/opdekdeur-laten-afhangen", "icon": "fas fa-door-open", "title": "Opdekdeur Laten Afhangen", "description": "Een snelle en perfecte montage van uw nieuwe opdekdeur." },
-        { "url": "/klus/stompe-deur-laten-afhangen", "icon": "fas fa-hammer", "title": "Stompe Deur Laten Afhangen", "description": "Laat uw stompe deur perfect op maat afhangen." }
-    ],
     "processStepsKleineKlussen": {
         "steps": [
             { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },
