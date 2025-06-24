@@ -1330,9 +1330,8 @@ app.get('/klus/:slug', (req, res, next) => {
     { label: "Diensten", url: "/diensten" },
     { label: pageData.serviceName },
   ];
-
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
-  const faqSchema = pageData.faq ? generateFaqSchema(pageData.faq) : null;
+  const faqSchema = (pageData.faq && Array.isArray(pageData.faq)) ? generateFaqSchema(pageData.faq) : null;
 
   const serviceSchema = generateServiceSchema({
     serviceType: pageData.serviceName,
@@ -1384,28 +1383,17 @@ app.get("/kleine-klussen-den-helder", (req, res) => {
     };
   });
 
-
   const seoData = generateBaseSeoData(pageConfig, req);
 
+  // Generate JSON-LD using the utility functions
+  const breadcrumbsData = [
+    { label: "Home", url: "/" },
+    { label: "Kleine Klussen Den Helder" },
+  ];
 
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [{
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://klusbedrijfhenkoost.nl/"
-    }, {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Kleine Klussen Den Helder",
-      "item": "https://klusbedrijfhenkoost.nl/kleine-klussen-den-helder"
-    }]
-  };
+  const kleineKlussenBreadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
 
-
-  const itemListSchema = {
+  const kleineKlussenItemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "name": "Diensten voor Kleine Klussen",
@@ -1436,61 +1424,35 @@ app.get("/kleine-klussen-den-helder", (req, res) => {
     })
   };
 
-
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [{
-      "@type": "Question",
-      "name": "Wat kost een klusjesman voor kleine klussen in Den Helder?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Voor veelvoorkomende kleine klussen hanteer ik vaste, transparante prijzen. Zo weet u vooraf precies waar u aan toe bent, zonder verrassingen. Voor maatwerk of grotere projecten maak ik graag een vrijblijvende offerte."
-      }
-    }, {
-      "@type": "Question",
-      "name": "Rekent u voorrijkosten in Den Helder en omgeving?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nee, voor klussen binnen Den Helder, Julianadorp en directe omgeving reken ik geen voorrijkosten. Wel zo eerlijk."
-      }
-    }, {
-      "@type": "Question",
-      "name": "Hoe snel kunt u een kleine klus uitvoeren?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ik streef ernaar om kleine klussen zo snel mogelijk in te plannen. Vaak kan dit al binnen enkele dagen. Neem contact op om de actuele beschikbaarheid te bespreken."
-      }
-    }, {
-      "@type": "Question",
-      "name": "Krijg ik garantie op het uitgevoerde werk?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absoluut. Ik sta voor de kwaliteit van mijn werk. U krijgt standaard garantie op alle uitgevoerde klussen, zodat u verzekerd bent van een duurzaam en vakkundig resultaat."
-      }
-    }]
-  };
-
-
-  const finalSchema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      breadcrumbSchema,
-      itemListSchema,
-      faqSchema
-    ]
-  };
-
-
+  const kleineKlussenFaqSchema = generateFaqSchema([
+    {
+      question: "Wat kost een klusjesman voor kleine klussen in Den Helder?",
+      answer: "Voor veelvoorkomende kleine klussen hanteer ik vaste, transparante prijzen. Zo weet u vooraf precies waar u aan toe bent, zonder verrassingen. Voor maatwerk of grotere projecten maak ik graag een vrijblijvende offerte."
+    },
+    {
+      question: "Rekent u voorrijkosten in Den Helder en omgeving?",
+      answer: "Nee, voor klussen binnen Den Helder, Julianadorp en directe omgeving reken ik geen voorrijkosten. Wel zo eerlijk."
+    },
+    {
+      question: "Hoe snel kunt u een kleine klus uitvoeren?",
+      answer: "Ik streef ernaar om kleine klussen zo snel mogelijk in te plannen. Vaak kan dit al binnen enkele dagen. Neem contact op om de actuele beschikbaarheid te bespreken."
+    },
+    {
+      question: "Krijg ik garantie op het uitgevoerde werk?",
+      answer: "Absoluut. Ik sta voor de kwaliteit van mijn werk. U krijgt standaard garantie op alle uitgevoerde klussen, zodat u verzekerd bent van een duurzaam en vakkundig resultaat."
+    }
+  ]);
+  // Generate combined JSON-LD script
+  seoData.jsonLdSchema = generateJsonLdScript([kleineKlussenBreadcrumbSchema, kleineKlussenItemListSchema, kleineKlussenFaqSchema]);
   res.render("kleine-klussen-den-helder", {
     ...seoData,
     ogImage: '/images/logo.png',
     pageIdentifier: "page-kleine-klussen-overview",
     categories: categories,
+    breadcrumbs: breadcrumbsData,
     pageData: {
       processStepsKleineKlussen: pageDataConfig.processStepsKleineKlussen
-    },
-    schema: JSON.stringify(finalSchema, null, 2)
+    }
   });
 });
 
@@ -2087,23 +2049,42 @@ app.get('/klus/:serviceSlug/:locationSlug', (req, res, next) => {
     }
 
     const pageTitle = `${serviceData.serviceName} in ${locationData.plaats} | Klusbedrijf Henk Oost`;
-    const metaDescription = `Vakkundige ${serviceData.serviceName} in ${locationData.plaats} nodig? Klusbedrijf Henk Oost levert topkwaliteit en service. Vraag vandaag nog een offerte aan!`;
-
-    const seoData = generateBaseSeoData({
+    const metaDescription = `Vakkundige ${serviceData.serviceName} in ${locationData.plaats} nodig? Klusbedrijf Henk Oost levert topkwaliteit en service. Vraag vandaag nog een offerte aan!`; const seoData = generateBaseSeoData({
       pageTitle,
       metaDescription,
       canonicalPath: `/klus/${serviceSlug}/${locationSlug}`,
       ogImage: serviceData.image?.path || pageDataConfig.businessData.logo,
     });
 
+    // Generate JSON-LD schemas for hyper-local pages
+    const breadcrumbsData = [
+      { label: "Home", url: "/" },
+      { label: "Diensten", url: "/diensten" },
+      { label: serviceData.serviceName, url: `/klus/${serviceSlug}` },
+      { label: locationData.plaats },
+    ];
+
+    const hyperLocalBreadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+
+    const hyperLocalServiceSchema = generateServiceSchema({
+      serviceType: `${serviceData.serviceName} in ${locationData.plaats}`,
+      description: metaDescription,
+      price: serviceData.price,
+      pageUrl: `/klus/${serviceSlug}/${locationSlug}`,
+      image: serviceData.image,
+    });
+
+    const hyperLocalFaqSchema = (serviceData.faq && Array.isArray(serviceData.faq)) ? generateFaqSchema(serviceData.faq) : null;
+
+    const allHyperLocalSchemas = [hyperLocalBreadcrumbSchema, hyperLocalServiceSchema, hyperLocalFaqSchema].filter(Boolean);
+    seoData.jsonLdSchema = generateJsonLdScript(allHyperLocalSchemas);
+
     let stylesheetPath;
     if (process.env.NODE_ENV === 'production') {
       stylesheetPath = manifest['main.css'];
     } else {
       stylesheetPath = '/css/main.css';
-    }
-
-    const context = {
+    } const context = {
       ...seoData,
       pageData: {
         ...serviceData,
@@ -2111,6 +2092,7 @@ app.get('/klus/:serviceSlug/:locationSlug', (req, res, next) => {
         serviceName: `${serviceData.serviceName} in ${locationData.plaats}`,
       },
       locationData,
+      breadcrumbs: breadcrumbsData,
       stylesheetPath: stylesheetPath,
       layout: false
     };

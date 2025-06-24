@@ -125,7 +125,10 @@ function generateFaqSchema(faqData) {
       name: item.question,
       acceptedAnswer: {
         "@type": "Answer",
-        text: item.answer,
+        text: item.answer
+          .replace(/<[^>]*>/g, '') // Remove HTML tags
+          .replace(/\s+/g, ' ')    // Replace multiple whitespace with single space
+          .trim(),                 // Remove leading/trailing whitespace
       },
     })),
   };
@@ -202,12 +205,12 @@ function generateJsonLdScript(schemas) {
     return "";
   }
 
-  const combinedSchema = {
-    "@context": "https://schema.org",
-
-    ...(schemas.length === 1 ? schemas[0] : { "@graph": schemas }),
-  };
-
+  const combinedSchema = schemas.length === 1
+    ? schemas[0]
+    : {
+      "@context": "https://schema.org",
+      "@graph": schemas
+    };
 
   return `<script type="application/ld+json">${JSON.stringify(
     combinedSchema,
