@@ -212,6 +212,14 @@ const getHyperlocalKlusPage = (req, res, next) => {
         const allHyperLocalSchemas = [hyperLocalBreadcrumbSchema, hyperLocalServiceSchema, hyperLocalFaqSchema].filter(Boolean);
         seoData.jsonLdSchema = generateJsonLdScript(allHyperLocalSchemas);
 
+        let stylesheetPath;
+        if (process.env.NODE_ENV === 'production') {
+            const manifest = req.app.locals.manifest;
+            stylesheetPath = manifest['main.css'];
+        } else {
+            stylesheetPath = '/css/main.css';
+        }
+
         const context = {
             ...seoData,
             pageData: {
@@ -221,6 +229,7 @@ const getHyperlocalKlusPage = (req, res, next) => {
             locationData,
             breadcrumbs: breadcrumbsData,
             layout: false,
+            stylesheetPath,
             keywordLinkMap,
             sortedKeywords,
         };
