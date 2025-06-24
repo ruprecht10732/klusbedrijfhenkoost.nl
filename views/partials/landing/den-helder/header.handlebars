@@ -1,0 +1,22 @@
+<header class="py-16 text-center">
+    <div class="max-w-3xl mx-auto px-6">
+        <h1 class="font-grotesk text-4xl md:text-5xl font-bold tracking-tighter leading-tight mb-6">
+            {{#if pageData.header.title}}
+            {{pageData.header.title}}
+            {{else}}
+            {{pageData.serviceName}}
+            {{/if}}
+        </h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            {{#if pageData.header.subtitle}}
+            {{pageData.header.subtitle}}
+            {{else}}
+            {{pageData.heroText}}
+            {{/if}}
+        </p>
+        <a href="#contact"
+            class="inline-block bg-blue-600 text-white font-bold text-lg py-4 px-10 rounded-lg no-underline transition-colors hover:bg-orange-600 mt-8">Direct
+            Hulp voor uw Klus in {{locationData.plaats}}!</a>
+        <p class="mt-4 text-sm text-gray-500">Bel direct voor een gratis offerte</p>
+    </div>
+</header>

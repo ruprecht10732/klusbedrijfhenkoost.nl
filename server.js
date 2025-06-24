@@ -14,7 +14,10 @@ const cors = require('cors');
 const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generateBreadcrumbSchema, generateServiceSchema, generateOrganizationSchema, generateJsonLdScript, generateArticleSchema, generateHowToSchema } = require('./utils/seoUtils');
 const pageDataConfig = require('./config/pageData');
 const faqData = require('./config/faqData');
+const locationsData = require('./config/page-data/locations');
+const localSnippets = require('./config/page-data/local-snippets');
 const { escapeHTML } = require('./utils/sanitizeUtils');
+const servicesData = require('./config/page-data/services');
 
 // Add this helper function for shuffling arrays (Fisher-Yates algorithm)
 function shuffleArray(array) {
@@ -46,6 +49,25 @@ try {
 }
 
 const app = express();
+
+// Create a unified map of all services, keyed by their URL slug for efficient routing.
+const servicesBySlug = {};
+
+// Process primary services from services.js
+Object.values(servicesData).forEach(service => {
+  if (service && service.slug) {
+    servicesBySlug[service.slug] = service;
+  }
+});
+
+// Process klus_pages (small jobs) from pageData.js
+if (pageDataConfig.klus_pages) {
+  Object.entries(pageDataConfig.klus_pages).forEach(([slug, service]) => {
+    if (service) {
+      servicesBySlug[slug] = service;
+    }
+  });
+}
 
 
 const allowedOrigins = [
@@ -1361,7 +1383,7 @@ app.get('/klus/:slug', (req, res, next) => {
 
 
 app.get("/kleine-klussen-den-helder", (req, res) => {
-  const klussen = Object.values(pageDataConfig.klus_pages);
+  const klussen = Object.entries(pageDataConfig.klus_pages).map(([slug, klusData]) => ({ ...klusData, slug }));
   const pageConfig = pageDataConfig.kleineKlussen;
 
 
@@ -2043,6 +2065,81 @@ app.get("/cookie-beleid", (req, res) => {
   res.render("cookie-beleid", seoData);
 });
 
+app.get('/kleine-klussen/:plaats', (req, res, next) => {
+  const plaats = req.params.plaats;
+  const locationData = locationsData[plaats];
+
+  if (locationData) {
+    const seoData = generateBaseSeoData({
+      pageTitle: `Kleine Klussen in ${locationData.name} - Snel & Efficiënt`,
+      metaDescription: `Voor al uw kleine klussen in ${locationData.name} en omgeving. Klusbedrijf Henk Oost, uw betrouwbare klusjesman voor snelle en efficiënte service.`,
+      canonicalPath: `/kleine-klussen/${plaats}`
+    });
+
+    res.render('locaties/kleine-klussen-landing-page', {
+      ...seoData,
+      locationData,
+      klusjes: Object.values(pageDataConfig.klus_pages)
+    });
+  } else {
+    next();
+  }
+});
+
+app.get('/klus/:serviceSlug/:locationSlug', (req, res, next) => {
+  const { serviceSlug, locationSlug } = req.params;
+  const serviceData = servicesBySlug[serviceSlug];
+  const locationData = locationsData[locationSlug];
+
+  if (serviceData && locationData) {
+    const contentPath = path.join(__dirname, 'config', 'page-data', 'klus-content', `${serviceSlug}.js`);
+    if (fs.existsSync(contentPath)) {
+      try {
+        const locationSpecificContent = require(contentPath);
+        if (locationSpecificContent[locationSlug]) {
+          // Merge all location-specific content into serviceData
+          Object.assign(serviceData, locationSpecificContent[locationSlug]);
+        }
+      } catch (e) {
+        logger.error(`Error loading location-specific content for ${serviceSlug}:`, e);
+      }
+    }
+
+    const pageTitle = `${serviceData.serviceName} in ${locationData.plaats} | Klusbedrijf Henk Oost`;
+    const metaDescription = `Vakkundige ${serviceData.serviceName} in ${locationData.plaats} nodig? Klusbedrijf Henk Oost levert topkwaliteit en service. Vraag vandaag nog een offerte aan!`;
+
+    const seoData = generateBaseSeoData({
+      pageTitle,
+      metaDescription,
+      canonicalPath: `/klus/${serviceSlug}/${locationSlug}`,
+      ogImage: serviceData.image?.path || pageDataConfig.businessData.logo,
+    });
+
+    let stylesheetPath;
+    if (process.env.NODE_ENV === 'production') {
+      stylesheetPath = manifest['main.css'];
+    } else {
+      stylesheetPath = '/css/main.css';
+    }
+
+    const context = {
+      ...seoData,
+      pageData: {
+        ...serviceData,
+        // Combine service and location data for the main content area
+        serviceName: `${serviceData.serviceName} in ${locationData.plaats}`,
+      },
+      locationData,
+      stylesheetPath: stylesheetPath,
+      layout: false
+    };
+
+    res.render('locaties/klus-landing-page', context);
+  } else {
+    next();
+  }
+});
+
 
 app.use((err, req, res, next) => {
   logger.error(`Unhandled error: ${err.message}`, { stack: err.stack });
@@ -2055,6 +2152,11 @@ app.use((err, req, res, next) => {
   }
 });
 
-app.listen(PORT, () => {
-  logger.info(`Server listening on port ${PORT}`);
-});
+let server;
+if (require.main === module) {
+  server = app.listen(PORT, () => {
+    logger.info(`Server listening on port ${PORT}`);
+  });
+}
+
+module.exports = app;

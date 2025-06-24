@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{pageTitle}}</title>
+    <meta name="description" content="{{metaDescription}}">
+    <link rel="canonical" href="{{canonicalUrl}}">
+
+    {{{jsonLdSchema}}}
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Teko:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="{{stylesheetPath}}">
+</head>
+
+<body>
+    {{> landing/den-helder/header }}
+    {{> landing/den-helder/promise-section }}
+    {{> landing/den-helder/why-us-section }} {{> landing/den-helder/faq-section }}
+    <!-- Floating Contact Button -->
+    <button id="floating-contact-btn"
+        class="fixed bottom-6 left-6 right-6 bg-blue-600 hover:bg-orange-600 text-white font-bold py-4 px-8 rounded-xl shadow-lg transition-all duration-300 z-50 opacity-0 translate-y-4 pointer-events-none flex items-center justify-center">
+        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+            </path>
+        </svg>
+        Neem nu contact op
+    </button>
+
+    {{> landing/den-helder/contact-section }}
+    {{> landing/den-helder/footer }}
+
+    <script>
+        // Floating contact button functionality
+        const floatingBtn = document.getElementById('floating-contact-btn');
+        const header = document.querySelector('header');
+        const contactSection = document.getElementById('contact');
+
+        function updateFloatingButton() {
+            const headerRect = header.getBoundingClientRect();
+            const contactRect = contactSection.getBoundingClientRect();
+
+            // Show button when header is scrolled past
+            const headerPassed = headerRect.bottom < 0;
+
+            // Hide button when contact section is in view
+            const contactInView = contactRect.top <= window.innerHeight && contactRect.bottom >= 0;
+
+            if (headerPassed && !contactInView) {
+                floatingBtn.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+                floatingBtn.classList.add('opacity-100', 'translate-y-0');
+            } else {
+                floatingBtn.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+                floatingBtn.classList.remove('opacity-100', 'translate-y-0');
+            }
+        }
+
+        // Scroll to contact form when button is clicked
+        floatingBtn.addEventListener('click', function () {
+            contactSection.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        });
+
+        // Update button visibility on scroll
+        window.addEventListener('scroll', updateFloatingButton);
+
+        // Initial check
+        updateFloatingButton();
+    </script>
+</body>
+
+</html>

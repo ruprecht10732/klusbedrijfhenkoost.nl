@@ -1,0 +1,26 @@
+<section class="py-16 bg-white border-t border-gray-200">
+    <div class="max-w-3xl mx-auto px-6">
+        {{#if pageData.faq}}
+        <div class="text-center mb-16">
+            <h2 class="font-grotesk text-3xl md:text-4xl font-bold tracking-tighter leading-tight mb-6">
+                {{pageData.faq.title}}</h2>
+            {{#if pageData.faq.subtitle}}
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">{{pageData.faq.subtitle}}</p>
+            {{/if}}
+        </div>
+        <div class="max-w-2xl mx-auto space-y-4">
+            {{#each pageData.faq.questions}}
+            <div class="collapse collapse-plus border border-base-300 bg-base-100 rounded-box">
+                <input type="checkbox" class="peer" />
+                <div class="collapse-title text-xl font-medium">
+                    {{this.question}}
+                </div>
+                <div class="collapse-content">
+                    <p class="text-lg text-gray-700 leading-relaxed">{{this.answer}}</p>
+                </div>
+            </div>
+            {{/each}}
+        </div>
+        {{/if}}
+    </div>
+</section>

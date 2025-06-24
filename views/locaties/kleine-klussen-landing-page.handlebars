@@ -1,0 +1,25 @@
+<main>
+    <section class="bg-gray-50 py-12">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl font-bold text-gray-800">Kleine Klussen in {{locationData.plaats}}</h1>
+            <p class="mt-4 text-lg text-gray-600">Voor al uw kleine klussen in en om het huis in {{locationData.plaats}}
+                en omstreken.</p>
+        </div>
+    </section>
+
+    <section class="py-12">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {{#each klussen}}
+                {{> klus/card title=this.title description=this.shortDescription url=this.url image=this.image}}
+                {{/each}}
+            </div>
+        </div>
+    </section>
+
+    {{> klus/service-page/how-it-works}}
+
+    {{> klus/service-page/faq faqData=faqData}}
+
+    {{> shared/cta}}
+</main>

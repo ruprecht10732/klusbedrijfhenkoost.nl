@@ -1,0 +1,66 @@
+<section id="contact" class="py-16">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+        <h2 class="font-grotesk text-3xl md:text-4xl font-bold tracking-tighter leading-tight mb-6">Klaar om uw Klus in
+            {{locationData.plaats}} Snel te Laten Klaren?</h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-12">Vul het onderstaande formulier in. Ik bel u
+            persoonlijk en snel terug voor een vrijblijvende prijsopgave of om direct een afspraak te maken voor uw
+            klus.</p>
+
+        <div class="max-w-xl mx-auto mb-12">
+            <form id="contact-form" action="{{pageData.contactForm.action}}" method="POST" class="text-left">
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">Uw naam *</label>
+                        <input type="text" id="name" name="name" required
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors">
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-sm font-semibold text-gray-700 mb-2">Telefoonnummer
+                            *</label>
+                        <input type="tel" id="phone" name="phone" required
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors">
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">E-mailadres *</label>
+                    <input type="email" id="email" name="email" placeholder="uw.email@voorbeeld.nl" required
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors">
+                </div>
+
+                <div class="mb-6">
+                    <label for="description" class="block text-sm font-semibold text-gray-700 mb-2">Beschrijving van de
+                        klus *</label>
+                    <textarea id="description" name="message" rows="4"
+                        placeholder="Bijv. 'Lekkende kraan keuken', 'Plank ophangen woonkamer', 'Deurbel werkt niet meer', 'Algemene hulp klusjesman'..."
+                        required
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors resize-none"></textarea>
+                </div>
+
+                <button type="submit"
+                    class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-lg py-4 px-6 rounded-lg transition-colors duration-200">
+                    Verstuur aanvraag
+                </button>
+            </form>
+        </div>
+
+        <div class="space-y-6">
+            <p class="text-lg text-gray-600">Liever direct contact?</p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <a href="tel:{{pageData.bedrijfsgegevens.telefoon_link}}"
+                    class="flex items-center text-blue-600 hover:text-blue-700 font-semibold text-lg transition-colors">
+                    <i class="fas fa-phone mr-3 text-xl"></i>
+                    Bel Henk: {{pageData.bedrijfsgegevens.telefoon}}
+                </a>
+
+                <span class="hidden sm:block text-gray-400">|</span>
+
+                <a href="{{pageData.bedrijfsgegevens.whatsapp_link}}" target="_blank" rel="noopener noreferrer"
+                    class="flex items-center text-green-600 hover:text-green-700 font-semibold text-lg transition-colors">
+                    <i class="fab fa-whatsapp mr-3 text-xl"></i>
+                    WhatsApp Henk
+                </a>
+            </div>
+        </div>
+    </div>
+</section>

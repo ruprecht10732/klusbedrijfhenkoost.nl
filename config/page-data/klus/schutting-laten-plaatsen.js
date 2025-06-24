@@ -56,11 +56,11 @@ module.exports = {
         { "question": "Moeten de palen in het beton gestort worden?", "answer": "Voor een maximale levensduur en stevigheid is het sterk aan te raden de palen in een beetje snelbeton te zetten. Dit voorkomt dat ze na een paar jaar gaan verzakken of rotten en zorgt voor een stormvaste verankering.", "icon": "fas fa-question-circle" }
     ],
     "mainContent": [
-        { "type": "h2", "text": "Laat uw Schutting Professioneel Zetten" },
-        { "type": "p", "text": "Het geheim van een goede schutting zit onder de grond. De manier waarop de palen geplaatst en verankerd zijn, bepaalt de stevigheid en levensduur. Ik zorg ervoor dat de palen op de juiste diepte, op gelijke afstand en perfect in lijn worden geplaatst. Dit vormt de solide basis voor een schutting waar u tientallen jaren plezier van heeft." },
+        { "type": "h2", "text": "Laat uw Schutting Vakkundig Plaatsen" },
+        { "type": "p", "text": "De duurzaamheid van een schutting hangt af van de fundering. Een correcte plaatsing en verankering van de palen is cruciaal voor de stevigheid en levensduur. Ik garandeer dat de palen op de juiste diepte, met gelijke tussenruimte en perfect waterpas worden gezet. Dit legt de basis voor een erfafscheiding die jarenlang meegaat." },
         {
             "type": "p",
-            "text": "Een stevige schutting is een belangrijk onderdeel van <a href='/tuin-houtwerk-op-maat' class='text-[#F87516] hover:underline'>duurzaam tuin houtwerk</a>."
+            "text": "Een solide schutting is essentieel voor <a href='/tuin-houtwerk-op-maat' class='text-[#F87516] hover:underline'>kwalitatief tuin-timmerwerk</a>."
         }
     ],
     "processStepsKleineKlussen": {

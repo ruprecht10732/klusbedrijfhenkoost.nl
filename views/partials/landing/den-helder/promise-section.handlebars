@@ -1,0 +1,52 @@
+<section class="py-16 bg-white" aria-labelledby="promise-heading">
+    <div class="max-w-3xl mx-auto px-6">
+        {{#if pageData.promise}}
+        <!-- Promise -->
+        <div class="text-center mb-16">
+            <h2 id="promise-heading"
+                class="font-grotesk text-3xl md:text-4xl font-bold tracking-tighter leading-tight mb-6">
+                {{pageData.promise.title}}
+            </h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                {{pageData.promise.text}}
+            </p>
+        </div>
+        {{/if}}
+
+        {{#if pageData.mainContent}}
+        <!-- Content -->
+        <div class="space-y-8">
+            {{#each pageData.mainContent}}
+
+            {{#if (eq type "h2")}}
+            <h2 class="font-grotesk text-2xl md:text-3xl font-bold tracking-tighter leading-tight text-center mb-6">
+                {{text}}
+            </h2>
+            {{/if}}
+
+            {{#if (eq type "intro")}}
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto text-center mb-8">
+                {{text}}
+            </p>
+            {{/if}}
+
+            {{#if (eq type "p")}}
+            <p class="text-lg text-gray-700 leading-relaxed max-w-2xl mx-auto">
+                {{text}}
+            </p>
+            {{/if}} {{#if (eq type "highlight")}}
+            <div class="bg-gray-50 rounded-lg p-6 md:p-8 max-w-2xl mx-auto">
+                <h3 class="font-grotesk text-xl font-bold text-gray-900 mb-3">
+                    {{title}}
+                </h3>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    {{text}}
+                </p>
+            </div>
+            {{/if}}
+
+            {{/each}}
+        </div>
+        {{/if}}
+    </div>
+</section>
