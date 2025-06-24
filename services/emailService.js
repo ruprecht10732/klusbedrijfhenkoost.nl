@@ -1,25 +1,37 @@
 const Brevo = require('@getbrevo/brevo');
-const fs = require('fs').promises;
-
+const fs = require('fs');
+const path = require('path');
+const Handlebars = require('handlebars');
 
 const apiInstance = new Brevo.TransactionalEmailsApi();
-
 
 const apiKey = apiInstance.authentications['apiKey'];
 apiKey.apiKey = process.env.BREVO_API_KEY;
 
-/**
- * Sends a transactional email using the Brevo API.
- * @param {object} options - Email options.
- * @param {Array<{email: string, name?: string}>} options.to - Recipient(s).
- * @param {string} options.subject - Email subject.
- * @param {string} options.htmlContent - HTML content of the email.
- * @param {{name: string, email: string}} options.sender - Sender information.
- * @param {{name: string, email: string}} [options.replyTo] - Reply-to information.
- * @param {object} [options.params] - Parameters for personalization.
- * @param {Array<object>} [options.attachments] - File attachments. Each object should be a multer file object.
- * @returns {Promise<object>} - The result from the Brevo API.
- */
+let compiledContactTemplate, compiledBookingCustomerTemplate, compiledBookingAdminTemplate;
+
+const initEmailTemplates = () => {
+  try {
+    const contactTemplatePath = path.join(__dirname, '..', 'views', 'emails', 'contact-submission.handlebars');
+    const contactEmailTemplate = fs.readFileSync(contactTemplatePath, 'utf8');
+    compiledContactTemplate = Handlebars.compile(contactEmailTemplate);
+    console.log("Contact email template compiled successfully.");
+
+    const bookingCustomerPath = path.join(__dirname, '..', 'views', 'emails', 'booking-confirmation-customer.handlebars');
+    const bookingCustomerTemplate = fs.readFileSync(bookingCustomerPath, 'utf8');
+    compiledBookingCustomerTemplate = Handlebars.compile(bookingCustomerTemplate);
+    console.log("Booking confirmation customer template compiled successfully.");
+
+    const bookingAdminPath = path.join(__dirname, '..', 'views', 'emails', 'new-booking-admin.handlebars');
+    const bookingAdminTemplate = fs.readFileSync(bookingAdminPath, 'utf8');
+    compiledBookingAdminTemplate = Handlebars.compile(bookingAdminTemplate);
+    console.log("New booking admin template compiled successfully.");
+  } catch (err) {
+    console.error("FATAL ERROR: Could not load or compile an email template. Exiting.", err);
+    process.exit(1);
+  }
+};
+
 async function sendTransactionalEmail(options) {
   const { to, subject, htmlContent, sender, replyTo, params, attachments } = options;
 
@@ -43,7 +55,7 @@ async function sendTransactionalEmail(options) {
   if (attachments && attachments.length > 0) {
     sendSmtpEmail.attachment = await Promise.all(
       attachments.map(async (file) => {
-        const fileContent = await fs.readFile(file.path);
+        const fileContent = await fs.promises.readFile(file.path);
         return {
           name: file.originalname,
           content: fileContent.toString('base64'),
@@ -62,6 +74,14 @@ async function sendTransactionalEmail(options) {
   }
 }
 
+const getCompiledContactTemplate = () => compiledContactTemplate;
+const getCompiledBookingCustomerTemplate = () => compiledBookingCustomerTemplate;
+const getCompiledBookingAdminTemplate = () => compiledBookingAdminTemplate;
+
 module.exports = {
+  initEmailTemplates,
   sendTransactionalEmail,
+  getCompiledContactTemplate,
+  getCompiledBookingCustomerTemplate,
+  getCompiledBookingAdminTemplate,
 };

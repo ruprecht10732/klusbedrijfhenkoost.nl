@@ -1,0 +1,270 @@
+const {
+    sendTransactionalEmail,
+    getCompiledContactTemplate,
+    getCompiledBookingCustomerTemplate,
+    getCompiledBookingAdminTemplate
+} = require('../services/emailService');
+const { escapeHTML } = require('../utils/sanitizeUtils');
+const { generateBaseSeoData, generateBreadcrumbSchema, generateJsonLdScript } = require('../utils/seoUtils');
+const { pageData: pageDataConfig } = require('../config');
+const winston = require('winston');
+const multer = require('multer');
+const path = require('path');
+const fs = require('fs');
+
+const logger = winston.createLogger({
+    level: "info",
+    format: winston.format.combine(
+        winston.format.timestamp(),
+        winston.format.printf(({ timestamp, level, message }) => {
+            return `${timestamp} [${level}]: ${message}`;
+        })
+    ),
+    transports: [new winston.transports.Console()],
+});
+
+const handleContactForm = async (req, res) => {
+    const wantsJson = req.headers.accept && req.headers.accept.includes('application/json');
+
+    if (!req.body || Object.keys(req.body).length === 0) {
+        logger.error("POST /contact - Empty request body.");
+        if (wantsJson) {
+            return res.status(400).json({
+                success: false,
+                message: "Form data not received."
+            });
+        }
+        return res.redirect("/contact?message=error");
+    }
+
+    const { name, email, phone, message } = req.body;
+
+    if (!name || !email || !message) {
+        logger.warn(`POST /contact - Missing required fields.`);
+        if (wantsJson) {
+            return res.status(400).json({
+                success: false,
+                message: "Vul alstublieft alle verplichte velden in (naam, e-mail en bericht)."
+            });
+        }
+        const pageConfig = pageDataConfig.contact;
+        const breadcrumbsData = [{ label: "Home", url: "/" }, { label: "Contact" }];
+        const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+        const seoData = generateBaseSeoData(pageConfig, req);
+        seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema]);
+        seoData.breadcrumbs = breadcrumbsData;
+        seoData.layout = "main";
+        seoData.formData = req.body;
+        seoData.errorMessage = "Vul alstublieft alle verplichte velden in (naam, e-mail en bericht).";
+        return res.status(400).render("contact", seoData);
+    }
+
+    const htmlContent = getCompiledContactTemplate()({
+        name: escapeHTML(name),
+        email: email,
+        phone: escapeHTML(phone || 'Niet opgegeven'),
+        message: escapeHTML(message.replace(/\n/g, '<br>')),
+        logoUrl: `${process.env.BASE_URL || 'https://klusbedrijfhenkoost.nl'}/images/logo.png`
+    });
+
+    const emailOptions = {
+        to: [{ email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }],
+        subject: `Nieuwe aanvraag via website: ${name}`,
+        htmlContent: htmlContent,
+        sender: { name: 'Website Contactformulier', email: 'info@klusbedrijfhenkoost.nl' },
+        replyTo: { name: name, email: email }
+    };
+
+    try {
+        await sendTransactionalEmail(emailOptions);
+        logger.info(`POST /contact - Email sent successfully.`);
+        if (wantsJson) {
+            return res.json({
+                success: true,
+                message: "Bericht succesvol verzonden! We nemen spoedig contact met u op."
+            });
+        }
+        return res.redirect("/thank-you");
+    } catch (emailError) {
+        logger.error(`POST /contact - Error sending email: ${emailError.message}`, { error: emailError });
+        if (wantsJson) {
+            return res.status(500).json({
+                success: false,
+                message: "Er was een probleem bij het verzenden van uw bericht."
+            });
+        }
+        const pageConfig = pageDataConfig.contact;
+        const breadcrumbsData = [{ label: "Home", url: "/" }, { label: "Contact" }];
+        const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbsData);
+        const seoData = generateBaseSeoData(pageConfig, req);
+        seoData.jsonLdSchema = generateJsonLdScript([breadcrumbSchema]);
+        seoData.breadcrumbs = breadcrumbsData;
+        seoData.layout = "main";
+        seoData.formData = req.body;
+        seoData.errorMessage = "Er was een probleem bij het verzenden van uw bericht. Probeer het later opnieuw of neem direct contact op via telefoon.";
+        return res.status(500).render("contact", seoData);
+    }
+};
+
+const uploadDir = path.join(__dirname, '..', 'uploads');
+if (!fs.existsSync(uploadDir)) {
+    fs.mkdirSync(uploadDir);
+}
+const storage = multer.diskStorage({
+    destination: function (req, file, cb) {
+        cb(null, uploadDir)
+    },
+    filename: function (req, file, cb) {
+        cb(null, Date.now() + '-' + file.originalname)
+    }
+});
+
+const fileFilter = (req, file, cb) => {
+    const allowedTypes = ["image/jpeg", "image/png", "application/pdf"];
+    if (allowedTypes.includes(file.mimetype)) {
+        cb(null, true);
+    } else {
+        cb(new Error("Invalid file type. Only JPG, PNG, and PDF are allowed."), false);
+    }
+};
+
+const upload = multer({
+    storage: storage,
+    fileFilter: fileFilter,
+    limits: {
+        fileSize: 5 * 1024 * 1024,
+    },
+});
+
+const handleBookingForm = async (req, res) => {
+    try {
+        const {
+            "service-category": serviceCategory,
+            "service-type": serviceType,
+            name,
+            email,
+            phone,
+            address,
+            "postal-code": postalCode,
+            city,
+            date,
+            time,
+            comments,
+        } = req.body;
+
+        const errors = {};
+        if (!name) errors.name = "Naam is verplicht.";
+        if (!email) errors.email = "E-mailadres is verplicht.";
+        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
+            errors.email = "Voer een geldig e-mailadres in.";
+        if (!phone) errors.phone = "Telefoonnummer is verplicht.";
+        if (!address) errors.address = "Adres is verplicht.";
+        if (!postalCode) errors["postal-code"] = "Postcode is verplicht.";
+        if (!city) errors.city = "Woonplaats is verplicht.";
+        if (!date) errors.date = "Datum is verplicht.";
+        if (!time) errors.time = "Tijd is verplicht.";
+        if (!serviceCategory) errors.serviceCategory = "Dienst categorie is verplicht.";
+        if (!serviceType) errors.serviceType = "Dienst type is verplicht.";
+
+        if (Object.keys(errors).length > 0) {
+            logger.warn(`POST /boeken - Validation failed: ${JSON.stringify(errors)}`);
+            return res.status(400).json({ success: false, errors });
+        }
+
+        const sanitizedData = {
+            serviceCategory: escapeHTML(serviceCategory),
+            serviceType: escapeHTML(serviceType),
+            name: escapeHTML(name),
+            email: email,
+            phone: escapeHTML(phone),
+            address: escapeHTML(address),
+            postalCode: escapeHTML(postalCode),
+            city: escapeHTML(city),
+            date: escapeHTML(date),
+            time: escapeHTML(time),
+            comments: escapeHTML(comments || ''),
+        };
+
+        const files = req.files;
+        logger.info(`POST /boeken - Valid submission from: ${sanitizedData.name} (${sanitizedData.email}). Files uploaded: ${files.length}`);
+
+        try {
+            const customerHtmlContent = getCompiledBookingCustomerTemplate()({
+                customerName: sanitizedData.name,
+                service: `${sanitizedData.serviceCategory} - ${sanitizedData.serviceType}`,
+                address: sanitizedData.address,
+                city: sanitizedData.city,
+                date: sanitizedData.date,
+                time: sanitizedData.time,
+            });
+
+            await sendTransactionalEmail({
+                to: [{ email: sanitizedData.email, name: sanitizedData.name }],
+                subject: 'Bevestiging van uw afspraak aanvraag',
+                htmlContent: customerHtmlContent,
+                sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+                replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+            });
+
+            const adminHtmlContent = getCompiledBookingAdminTemplate()({
+                customerName: sanitizedData.name,
+                email: sanitizedData.email,
+                phone: sanitizedData.phone,
+                address: sanitizedData.address,
+                city: sanitizedData.city,
+                service: `${sanitizedData.serviceCategory} - ${sanitizedData.serviceType}`,
+                date: sanitizedData.date,
+                time: sanitizedData.time,
+                comments: sanitizedData.comments,
+            });
+
+            await sendTransactionalEmail({
+                to: [{ email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }],
+                subject: `Nieuwe boeking: ${sanitizedData.serviceType} voor ${sanitizedData.name}`,
+                htmlContent: adminHtmlContent,
+                sender: { name: 'Website Notificatie', email: 'info@klusbedrijfhenkoost.nl' },
+                replyTo: { name: sanitizedData.name, email: sanitizedData.email },
+                attachments: files,
+            });
+
+            logger.info(`Emails for booking by ${sanitizedData.name} sent successfully.`);
+
+            res.status(200).json({
+                success: true,
+                message: "Bedankt voor uw aanvraag! U ontvangt een bevestiging per e-mail. We nemen zo spoedig mogelijk contact met u op.",
+            });
+
+        } catch (emailError) {
+            logger.error(`POST /boeken - Failed to send emails: ${emailError.message}`, { error: emailError });
+            res.status(500).json({
+                success: false,
+                message: "Uw aanvraag is ontvangen, maar er is een fout opgetreden bij het verzenden van de bevestigingsmails. We nemen handmatig contact met u op."
+            });
+        } finally {
+            for (const file of files) {
+                try {
+                    await fs.promises.unlink(file.path);
+                    logger.info(`Successfully deleted temporary file: ${file.path}`);
+                } catch (cleanupError) {
+                    logger.error(`Failed to delete temporary file: ${file.path}`, { error: cleanupError });
+                }
+            }
+        }
+
+    } catch (error) {
+        logger.error(`POST /boeken - Error processing submission: ${error.message}`, { error });
+        if (error instanceof multer.MulterError) {
+            return res.status(400).json({ success: false, message: `File upload error: ${error.message}` });
+        }
+        res.status(500).json({
+            success: false,
+            message: "Er is een onverwachte fout opgetreden bij het verwerken van uw aanvraag. Probeer het later opnieuw.",
+        });
+    }
+};
+
+module.exports = {
+    handleContactForm,
+    handleBookingForm,
+    upload,
+};

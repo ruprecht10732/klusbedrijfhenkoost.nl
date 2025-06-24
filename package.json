@@ -8,7 +8,9 @@
     "dev": "concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
     "build": "node scripts/generate-sitemap.js && webpack --mode production && node scripts/generate-webp.js && node scripts/validate-manifest.js",
     "start": "npm run build && cross-env NODE_ENV=production node server.js",
-    "validate:manifest": "node scripts/validate-manifest.js"
+    "validate:manifest": "node scripts/validate-manifest.js",
+    "test:crawl": "node scripts/crawl.js",
+    "test:full-crawl": "concurrently --kill-others --success first \"node server.js\" \"wait-on http://localhost:3000 && node scripts/generate-route-list.js && node scripts/crawl.js\""
   },
   "keywords": [],
   "author": "",
@@ -36,6 +38,7 @@
     "autoprefixer": "^10.4.21",
     "axios": "^1.9.0",
     "babel-loader": "^10.0.0",
+    "cheerio": "^1.1.0",
     "concurrently": "^9.1.2",
     "copy-webpack-plugin": "^13.0.0",
     "cross-env": "^7.0.3",
@@ -54,6 +57,7 @@
     "supertest": "^7.1.1",
     "tailwindcss": "^4.1.3",
     "terser-webpack-plugin": "^5.3.14",
+    "wait-on": "^8.0.3",
     "webpack": "^5.98.0",
     "webpack-cli": "^6.0.1",
     "webpack-manifest-plugin": "^5.0.1",

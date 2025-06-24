@@ -1,0 +1,8 @@
+const express = require('express');
+const router = express.Router();
+const formController = require('../controllers/formController');
+
+router.post('/contact', formController.handleContactForm);
+router.post('/boeken', formController.upload.array("photos", 3), formController.handleBookingForm);
+
+module.exports = router;
