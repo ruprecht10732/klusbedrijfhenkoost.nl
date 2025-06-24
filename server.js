@@ -1,6 +1,7 @@
 require("dotenv").config();
 
 const express = require("express");
+const compression = require("compression");
 const path = require("path");
 const fs = require("fs");
 const winston = require("winston");
@@ -10,6 +11,7 @@ const createHandlebarsEngine = require('./config/handlebars');
 const mainRouter = require('./routes');
 
 const app = express();
+app.use(compression());
 const PORT = process.env.PORT || 3000;
 const isProduction = process.env.NODE_ENV === "production";
 
@@ -76,6 +78,21 @@ if (require.main === module) {
   server = app.listen(PORT, () => {
     logger.info(`Server listening on port ${PORT}`);
   });
+
+  // Keep the process alive
+  process.stdin.resume();
+
+  // Handle graceful shutdown
+  const gracefulShutdown = (signal) => {
+    logger.info(`${signal} received. Shutting down gracefully.`);
+    server.close(() => {
+      logger.info('HTTP server closed.');
+      process.exit(0);
+    });
+  };
+
+  process.on('SIGINT', () => gracefulShutdown('SIGINT'));
+  process.on('SIGTERM', () => gracefulShutdown('SIGTERM'));
 }
 
-module.exports = app;
+module.exports = { app, server };

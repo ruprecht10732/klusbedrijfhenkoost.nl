@@ -51,6 +51,7 @@ function registerMiddleware(app) {
                     "https://*.google-analytics.com",
                     "https://*.analytics.google.com",
                     "https://stats.g.doubleclick.net",
+                    "https://pagead2.googlesyndication.com",
                 ],
                 imgSrc: [
                     "'self'",
@@ -59,6 +60,7 @@ function registerMiddleware(app) {
                     "https://*.google-analytics.com",
                     "https://*.googletagmanager.com",
                     "https://www.gstatic.com",
+                    "https://pagead2.googlesyndication.com",
                 ],
                 fontSrc: [
                     "'self'",

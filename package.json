@@ -8,6 +8,7 @@
     "dev": "concurrently \"webpack --watch --mode development\" \"nodemon server.js\"",
     "build": "node scripts/generate-sitemap.js && webpack --mode production && node scripts/generate-webp.js && node scripts/validate-manifest.js",
     "start": "npm run build && cross-env NODE_ENV=production node server.js",
+    "audit": "concurrently --kill-others \"node server.js\" \"wait-on http://localhost:3000 && node lighthouse-audit.js\"",
     "validate:manifest": "node scripts/validate-manifest.js",
     "test:crawl": "node scripts/crawl.js",
     "test:full-crawl": "concurrently --kill-others --success first \"node server.js\" \"wait-on http://localhost:3000 && node scripts/generate-route-list.js && node scripts/crawl.js\""
@@ -21,6 +22,7 @@
   },
   "dependencies": {
     "@getbrevo/brevo": "^2.2.0",
+    "compression": "^1.8.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^5.1.0",
@@ -39,6 +41,7 @@
     "axios": "^1.9.0",
     "babel-loader": "^10.0.0",
     "cheerio": "^1.1.0",
+    "chrome-launcher": "^1.2.0",
     "concurrently": "^9.1.2",
     "copy-webpack-plugin": "^13.0.0",
     "cross-env": "^7.0.3",
@@ -49,6 +52,7 @@
     "imagemin-webp": "^8.0.0",
     "jest": "^30.0.2",
     "jest-environment-jsdom": "^30.0.2",
+    "lighthouse": "^12.6.1",
     "mini-css-extract-plugin": "^2.9.2",
     "nodemon": "^3.1.9",
     "postcss": "^8.5.3",
