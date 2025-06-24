@@ -1,6 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const serviceController = require('../controllers/serviceController');
+const formController = require('../controllers/formController');
 
 // Explicitly define each service route
 router.get('/houten-kozijnen-plaatsen-renoveren', (req, res) => {
@@ -41,6 +42,7 @@ router.get('/woningaanpassingen-den-helder', (req, res) => {
 router.get('/klus/:slug', serviceController.getKlusPage);
 
 // Hyperlocal pages
+router.post('/klus/:serviceSlug/:locationSlug', formController.handleContactForm);
 router.get('/klus/:serviceSlug/:locationSlug', serviceController.getHyperlocalKlusPage);
 
 module.exports = router;

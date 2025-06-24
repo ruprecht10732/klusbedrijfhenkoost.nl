@@ -70,19 +70,31 @@
     </div>
 
     <script>
-        // Floating contact button functionality
+        // --- Throttling function for performance ---
+        function throttle(func, limit) {
+            let inThrottle;
+            return function () {
+                const args = arguments;
+                const context = this;
+                if (!inThrottle) {
+                    func.apply(context, args);
+                    inThrottle = true;
+                    setTimeout(() => inThrottle = false, limit);
+                }
+            };
+        }
+
+        // --- Floating contact button functionality ---
         const floatingBtn = document.getElementById('floating-contact-btn');
         const header = document.querySelector('header');
         const contactSection = document.getElementById('contact');
 
         function updateFloatingButton() {
+            if (!header || !contactSection || !floatingBtn) return;
+
             const headerRect = header.getBoundingClientRect();
             const contactRect = contactSection.getBoundingClientRect();
-
-            // Show button when header is scrolled past
             const headerPassed = headerRect.bottom < 0;
-
-            // Hide button when contact section is in view
             const contactInView = contactRect.top <= window.innerHeight && contactRect.bottom >= 0;
 
             if (headerPassed && !contactInView) {
@@ -94,72 +106,110 @@
             }
         }
 
-        // Scroll to contact form when button is clicked
-        floatingBtn.addEventListener('click', function () {
-            contactSection.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
+        if (floatingBtn) {
+            floatingBtn.addEventListener('click', function () {
+                contactSection.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
             });
-        });
+            window.addEventListener('scroll', throttle(updateFloatingButton, 100));
+            updateFloatingButton(); // Initial check
+        }
 
-        // Update button visibility on scroll
-        window.addEventListener('scroll', updateFloatingButton);
 
-        // Initial check
-        updateFloatingButton();
-
-        // Exit Intent Popup functionality
+        // --- Exit Intent Popup functionality ---
         const exitIntentPopup = document.getElementById('exit-intent-popup');
         const closePopupBtn = document.getElementById('close-popup');
-        let exitIntentShown = false;
-        let mouseLeaveTimer;
 
-        function showExitIntentPopup() {
-            if (!exitIntentShown) {
-                exitIntentShown = true;
+        if (exitIntentPopup && closePopupBtn) {
+            let lastScrollY = window.scrollY;
+            let touchStartY = 0;
+            let fallbackTimer;
+
+            const showExitIntentPopup = () => {
+                const alreadyShown = sessionStorage.getItem('exitIntentShown');
+                if (alreadyShown) return;
+
                 exitIntentPopup.classList.remove('opacity-0', 'pointer-events-none');
-                exitIntentPopup.querySelector('.bg-white').classList.remove('scale-95');
-                exitIntentPopup.querySelector('.bg-white').classList.add('scale-100');
-            }
+                const popupContent = exitIntentPopup.querySelector('.bg-white');
+                if (popupContent) {
+                    popupContent.classList.remove('scale-95');
+                    popupContent.classList.add('scale-100');
+                }
+                sessionStorage.setItem('exitIntentShown', 'true');
+
+                // Clean up listeners to prevent re-triggering
+                document.removeEventListener('mouseleave', handleMouseLeave);
+                document.removeEventListener('scroll', throttledScrollHandler);
+                document.removeEventListener('touchstart', handleTouchStart);
+                document.removeEventListener('touchmove', handleTouchMove);
+                clearTimeout(fallbackTimer);
+            };
+
+            const hideExitIntentPopup = () => {
+                exitIntentPopup.classList.add('opacity-0', 'pointer-events-none');
+                const popupContent = exitIntentPopup.querySelector('.bg-white');
+                if (popupContent) {
+                    popupContent.classList.add('scale-95');
+                    popupContent.classList.remove('scale-100');
+                }
+            };
+
+            // Desktop: Mouse leaving viewport
+            const handleMouseLeave = (e) => {
+                if (e.clientY <= 0) {
+                    showExitIntentPopup();
+                }
+            };
+
+            // Mobile: Detect scrolling up towards the address bar
+            const handleScroll = () => {
+                if (window.scrollY < lastScrollY && lastScrollY > 150) { // Scrolled up from a certain point
+                    showExitIntentPopup();
+                }
+                lastScrollY = window.scrollY;
+            };
+            const throttledScrollHandler = throttle(handleScroll, 200);
+
+            // Mobile: Detect fast swipe up (alternative to scroll)
+            const handleTouchStart = (e) => {
+                touchStartY = e.touches[0].clientY;
+            };
+
+            const handleTouchMove = (e) => {
+                const touchEndY = e.touches[0].clientY;
+                if (touchStartY > touchEndY + 50) { // Swiped up by 50px
+                    showExitIntentPopup();
+                }
+            };
+
+            // Fallback timer
+            fallbackTimer = setTimeout(showExitIntentPopup, 30000);
+
+            // Attach event listeners
+            document.addEventListener('mouseleave', handleMouseLeave);
+            document.addEventListener('scroll', throttledScrollHandler);
+            document.addEventListener('touchstart', handleTouchStart, {
+                passive: true
+            });
+            document.addEventListener('touchmove', handleTouchMove, {
+                passive: true
+            });
+
+            // Close events
+            closePopupBtn.addEventListener('click', hideExitIntentPopup);
+            exitIntentPopup.addEventListener('click', (e) => {
+                if (e.target === exitIntentPopup) {
+                    hideExitIntentPopup();
+                }
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !exitIntentPopup.classList.contains('opacity-0')) {
+                    hideExitIntentPopup();
+                }
+            });
         }
-
-        function hideExitIntentPopup() {
-            exitIntentPopup.classList.add('opacity-0', 'pointer-events-none');
-            exitIntentPopup.querySelector('.bg-white').classList.add('scale-95');
-            exitIntentPopup.querySelector('.bg-white').classList.remove('scale-100');
-        }
-
-        // Detect mouse leaving the viewport (exit intent)
-        document.addEventListener('mouseleave', function (e) {
-            if (e.clientY <= 0 && !exitIntentShown) {
-                clearTimeout(mouseLeaveTimer);
-                mouseLeaveTimer = setTimeout(showExitIntentPopup, 100);
-            }
-        });
-
-        // Close popup when clicking the close button
-        closePopupBtn.addEventListener('click', hideExitIntentPopup);
-
-        // Close popup when clicking outside
-        exitIntentPopup.addEventListener('click', function (e) {
-            if (e.target === exitIntentPopup) {
-                hideExitIntentPopup();
-            }
-        });
-
-        // Close popup with Escape key
-        document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape' && !exitIntentPopup.classList.contains('opacity-0')) {
-                hideExitIntentPopup();
-            }
-        });
-
-        // Show popup after 30 seconds as fallback
-        setTimeout(function () {
-            if (!exitIntentShown) {
-                showExitIntentPopup();
-            }
-        }, 30000);
     </script>
 </body>
 
