@@ -38,6 +38,7 @@ function generateBaseSeoData(pageData) {
 
   return {
     title: title,
+    pageTitle: title,
     metaDescription: metaDescription,
     ogTitle: pageData?.ogTitle || title,
     ogDescription: metaDescription,
