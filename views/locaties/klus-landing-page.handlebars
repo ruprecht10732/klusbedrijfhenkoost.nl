@@ -123,13 +123,29 @@
         const closePopupBtn = document.getElementById('close-popup');
 
         if (exitIntentPopup && closePopupBtn) {
+            const GRACE_PERIOD_MS = 15000; // Don't show popup for the first 15 seconds.
+            const FALLBACK_TIMER_MS = 60000; // Show after 60s of inactivity.
+            const MOBILE_SWIPE_THRESHOLD_PX = 100; // Min swipe-up distance.
+
             let lastScrollY = window.scrollY;
             let touchStartY = 0;
             let fallbackTimer;
+            let timeOnPageTimer;
+            let canShowPopup = false;
+
+            // The popup can only be shown after the grace period.
+            timeOnPageTimer = setTimeout(() => {
+                canShowPopup = true;
+            }, GRACE_PERIOD_MS);
+
+            const resetFallbackTimer = () => {
+                clearTimeout(fallbackTimer);
+                fallbackTimer = setTimeout(showExitIntentPopup, FALLBACK_TIMER_MS);
+            };
 
             const showExitIntentPopup = () => {
                 const alreadyShown = sessionStorage.getItem('exitIntentShown');
-                if (alreadyShown) return;
+                if (alreadyShown || !canShowPopup) return;
 
                 exitIntentPopup.classList.remove('opacity-0', 'pointer-events-none');
                 const popupContent = exitIntentPopup.querySelector('.bg-white');
@@ -139,12 +155,8 @@
                 }
                 sessionStorage.setItem('exitIntentShown', 'true');
 
-                // Clean up listeners to prevent re-triggering
-                document.removeEventListener('mouseleave', handleMouseLeave);
-                document.removeEventListener('scroll', throttledScrollHandler);
-                document.removeEventListener('touchstart', handleTouchStart);
-                document.removeEventListener('touchmove', handleTouchMove);
-                clearTimeout(fallbackTimer);
+                // Clean up all triggers to prevent re-showing.
+                cleanupTriggers();
             };
 
             const hideExitIntentPopup = () => {
@@ -156,46 +168,51 @@
                 }
             };
 
-            // Desktop: Mouse leaving viewport
+            const cleanupTriggers = () => {
+                clearTimeout(fallbackTimer);
+                clearTimeout(timeOnPageTimer);
+                document.removeEventListener('mouseleave', handleMouseLeave);
+                window.removeEventListener('scroll', throttledScrollHandler);
+                document.removeEventListener('touchstart', handleTouchStart);
+                document.removeEventListener('touchmove', handleTouchMove);
+            };
+
+            // Desktop: Mouse leaving viewport towards the top.
             const handleMouseLeave = (e) => {
                 if (e.clientY <= 0) {
                     showExitIntentPopup();
                 }
             };
 
-            // Mobile: Detect scrolling up towards the address bar
+            // Mobile: Scrolling up towards the address bar.
             const handleScroll = () => {
-                if (window.scrollY < lastScrollY && lastScrollY > 150) { // Scrolled up from a certain point
+                resetFallbackTimer(); // User is active, reset the inactivity timer.
+                // A strong intent signal: scrolled past the first screen, now scrolling back up to the top.
+                if (window.scrollY < 100 && lastScrollY > window.innerHeight) {
                     showExitIntentPopup();
                 }
-                lastScrollY = window.scrollY;
+                lastScrollY = window.scrollY <= 0 ? 0 : window.scrollY; // For Mobile or negative scrolling
             };
             const throttledScrollHandler = throttle(handleScroll, 200);
 
-            // Mobile: Detect fast swipe up (alternative to scroll)
+            // Mobile: Detect significant swipe up.
             const handleTouchStart = (e) => {
                 touchStartY = e.touches[0].clientY;
+                resetFallbackTimer(); // User is active.
             };
 
             const handleTouchMove = (e) => {
                 const touchEndY = e.touches[0].clientY;
-                if (touchStartY > touchEndY + 50) { // Swiped up by 50px
+                if (touchStartY > touchEndY + MOBILE_SWIPE_THRESHOLD_PX) {
                     showExitIntentPopup();
                 }
             };
 
-            // Fallback timer
-            fallbackTimer = setTimeout(showExitIntentPopup, 30000);
-
             // Attach event listeners
             document.addEventListener('mouseleave', handleMouseLeave);
-            document.addEventListener('scroll', throttledScrollHandler);
-            document.addEventListener('touchstart', handleTouchStart, {
-                passive: true
-            });
-            document.addEventListener('touchmove', handleTouchMove, {
-                passive: true
-            });
+            window.addEventListener('scroll', throttledScrollHandler);
+            document.addEventListener('touchstart', handleTouchStart, { passive: true });
+            document.addEventListener('touchmove', handleTouchMove, { passive: true });
 
             // Close events
             closePopupBtn.addEventListener('click', hideExitIntentPopup);
@@ -209,6 +226,9 @@
                     hideExitIntentPopup();
                 }
             });
+
+            // Start the initial fallback timer.
+            resetFallbackTimer();
         }
     </script>
 </body>
