@@ -1,0 +1,124 @@
+<!-- Breadcrumb -->
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <ol class="flex items-center space-x-2 py-4 text-sm">
+            {{#each breadcrumbs}}
+            <li class="flex items-center">
+                {{#if @last}}
+                <span class="text-gray-500">{{this.label}}</span>
+                {{else}}
+                <a href="{{this.url}}" class="text-blue-600 hover:text-blue-700">{{this.label}}</a>
+                <svg class="w-4 h-4 text-gray-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd"
+                        d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                        clip-rule="evenodd"></path>
+                </svg>
+                {{/if}}
+            </li>
+            {{/each}}
+        </ol>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="bg-gradient-to-br from-blue-900 to-blue-700 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="max-w-3xl">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">
+                Alle Diensten in {{locationData.plaats}}
+            </h1>
+            <p class="text-xl md:text-2xl text-blue-100 mb-8">
+                Ontdek alle timmerwerk en klusdiensten van Klusbedrijf Henk Oost in {{locationData.plaats}}. Van grote
+                renovaties tot kleine klussen - uw lokale vakman staat klaar.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="/contact?locatie={{locationData.plaats}}"
+                    class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-lg font-semibold transition-colors text-center">
+                    Direct Contact Opnemen
+                </a>
+                <a href="/offerte-aanvragen?locatie={{locationData.plaats}}"
+                    class="border-2 border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3 rounded-lg font-semibold transition-colors text-center">
+                    Gratis Offerte Aanvragen
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Location Introduction -->
+{{#if locationData.localIntro}}
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Uw Timmerman in {{locationData.plaats}}</h2>
+            <p class="text-lg text-gray-600 leading-relaxed">{{locationData.localIntro}}</p>
+        </div>
+    </div>
+</section>
+{{/if}}
+
+<!-- Services Grid -->
+<section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Onze Diensten in {{locationData.plaats}}</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Van kleine reparaties tot complete renovaties - wij bieden een volledig scala aan timmerdiensten in
+                {{locationData.plaats}} en omgeving.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {{#each availableServices}}
+            <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden">
+                <div class="p-6">
+                    <div class="flex items-start justify-between mb-4">
+                        <h3 class="text-xl font-bold text-gray-900 leading-tight">{{this.title}}</h3>
+                        {{#if (eq this.type 'main')}}
+                        <span
+                            class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">Hoofddienst</span>
+                        {{else}}
+                        <span
+                            class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded">Klus</span>
+                        {{/if}}
+                    </div>
+                    <p class="text-gray-600 mb-4 line-clamp-3">{{this.description}}</p>
+                    <a href="{{this.url}}"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-700 font-semibold">
+                        Meer informatie
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            {{/each}}
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-16 bg-blue-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold mb-6">Klaar voor Uw Project in {{locationData.plaats}}?</h2>
+            <p class="text-xl text-blue-100 mb-8">
+                Neem vandaag nog contact op voor een vrijblijvende offerte. Ik kom graag langs om uw wensen te
+                bespreken.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+31629397687"
+                    class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-lg font-semibold transition-colors">
+                    <i class="fas fa-phone mr-2"></i>
+                    06 2939 7687
+                </a>
+                <a href="/contact?locatie={{locationData.plaats}}"
+                    class="border-2 border-white text-white hover:bg-white hover:text-blue-900 px-8 py-3 rounded-lg font-semibold transition-colors">
+                    <i class="fas fa-envelope mr-2"></i>
+                    Contact Formulier
+                </a>
+            </div>
+        </div>
+    </div>
+</section>

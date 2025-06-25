@@ -1,0 +1,42 @@
+<!-- Service Locations Section -->
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                Uw Vakman in Noord-Holland
+            </h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                Wij bieden professionele timmerdiensten in
+                {{#each topLocations}}
+                <a href="/locaties/{{this.slug}}"
+                    class="text-blue-600 hover:text-blue-700 font-semibold">{{this.name}}</a>{{#unless @last}}{{#if (eq
+                @index 3)}}, en {{else}}, {{/if}}{{/unless}}
+                {{/each}}.
+                Met meer dan 25 jaar ervaring zijn wij uw lokale specialist voor alle timmerklussen in de Kop van
+                Noord-Holland.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+            {{#each topLocations}}
+            <a href="/locaties/{{this.slug}}"
+                class="group bg-gray-50 hover:bg-blue-50 border border-gray-200 hover:border-blue-300 rounded-lg p-6 transition-all duration-300 text-center">
+                <div class="text-blue-600 text-2xl mb-3">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3 class="font-semibold text-gray-900 group-hover:text-blue-700">{{this.name}}</h3>
+                <p class="text-sm text-gray-600 mt-1">{{this.description}}</p>
+            </a>
+            {{/each}}
+        </div>
+
+        <div class="text-center mt-8">
+            <a href="/werkgebied" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-semibold">
+                Bekijk ons complete werkgebied
+                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+            </a>
+        </div>
+    </div>
+</section>

@@ -194,6 +194,13 @@ const createHandlebarsEngine = (app) => {
 
                 return new Handlebars.SafeString($.html());
             },
+            // Helper to generate SEO meta tags
+            generateSeoTags: function (seoData) {
+                return new handlebars.SafeString(seoData ? seoData : '');
+            },
+            year: function () {
+                return new Date().getFullYear();
+            },
         },
     });
 }

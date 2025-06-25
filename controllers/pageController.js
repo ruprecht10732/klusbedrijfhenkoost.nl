@@ -1,6 +1,7 @@
 const { generateBaseSeoData, generateFaqSchema, generateBusinessSchema, generateBreadcrumbSchema, generateServiceSchema, generateOrganizationSchema, generateJsonLdScript, generateArticleSchema, generateHowToSchema } = require('../utils/seoUtils');
 const { pageData: pageDataConfig, faqData } = require('../config');
 const { keywordLinkMap, sortedKeywords } = require('../config/data');
+const locationsData = require('../config/page-data/locations');
 
 const getHomePage = (req, res) => {
     const homeFaqs = faqData.home || [];
@@ -39,6 +40,15 @@ const getHomePage = (req, res) => {
 
     const allServices = [...mainServices, ...klusServices];
 
+    // Top locations for homepage
+    const topLocations = [
+        { name: 'Den Helder', slug: 'den-helder', description: 'Hoofdvestiging' },
+        { name: 'Alkmaar', slug: 'alkmaar', description: 'Kaasstad' },
+        { name: 'Schagen', slug: 'schagen', description: 'Centrum' },
+        { name: 'Julianadorp', slug: 'julianadorp', description: 'Badplaats' },
+        { name: 'Bergen', slug: 'bergen', description: 'Bos & Zee' }
+    ];
+
     const businessSchema = generateBusinessSchema(pageDataConfig.businessData);
     const faqSchema = generateFaqSchema(homeFaqs);
 
@@ -57,6 +67,7 @@ const getHomePage = (req, res) => {
     seoData.jsonLdSchema = generateJsonLdScript([businessSchema, faqSchema]);
     seoData.faqs = homeFaqs;
     seoData.allServices = allServices;
+    seoData.topLocations = topLocations;
     seoData.showLoadMoreButton = allServices.length > 4;
     seoData.canonicalPath = "/";
     seoData.keywordLinkMap = keywordLinkMap;
@@ -425,6 +436,164 @@ const getKleineKlussenDenHelderPage = (req, res) => {
     });
 };
 
+const getLocationHubPage = (req, res) => {
+    const { locationSlug } = req.params;
+
+    // Get location data
+    const locationData = locationsData[locationSlug];
+    if (!locationData) {
+        return res.status(404).render('404');
+    }
+
+    // Get all services available for this location
+    const mainServices = [
+        'houtenKozijnenPlaatsenRenoveren',
+        'tuinHoutwerkOpMaat',
+        'interieurMontageEnAfwerking',
+        'deurenEnPuienOpMaat',
+        'maatwerkTimmerwerkDenHelder',
+        'onderhoudEnReparatieHoutwerk'
+    ];
+
+    const klusServices = Object.keys(pageDataConfig.klus_pages);
+
+    // Build service links for this location
+    const availableServices = [];
+
+    // Add main services
+    mainServices.forEach(serviceKey => {
+        const service = pageDataConfig[serviceKey];
+        if (service) {
+            availableServices.push({
+                title: service.serviceName.replace('Den Helder', locationData.plaats),
+                description: service.serviceDescription,
+                url: service.canonicalPath,
+                type: 'main'
+            });
+        }
+    });
+
+    // Add klus services that have location-specific content
+    klusServices.forEach(serviceSlug => {
+        const service = pageDataConfig.klus_pages[serviceSlug];
+        if (service && service.canonicalPath) {
+            // Check if this service has location-specific content
+            const locationUrl = `/klus/${serviceSlug}/${locationSlug}`;
+            availableServices.push({
+                title: service.serviceName.replace('Den Helder', locationData.plaats),
+                description: service.metaDescription,
+                url: locationUrl,
+                type: 'klus'
+            });
+        }
+    });
+
+    const seoData = generateBaseSeoData({
+        pageTitle: `Alle Diensten in ${locationData.plaats} | Klusbedrijf Henk Oost`,
+        metaDescription: `Ontdek alle diensten van Klusbedrijf Henk Oost in ${locationData.plaats}. Van timmerwerk tot kleine klussen - uw lokale vakman voor alle klussen.`,
+        canonicalPath: `/locaties/${locationSlug}`,
+        ogTitle: `Klusbedrijf Henk Oost - Alle Diensten in ${locationData.plaats}`
+    });
+
+    const breadcrumbs = [
+        { label: 'Home', url: '/' },
+        { label: 'Locaties', url: '/werkgebied' },
+        { label: locationData.plaats }
+    ];
+
+    const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs);
+    const businessSchema = generateBusinessSchema();
+
+    const schemas = [businessSchema, breadcrumbSchema];
+    const jsonLdScript = generateJsonLdScript(schemas);
+
+    res.render('locaties/location-hub', {
+        seoData,
+        locationData,
+        availableServices,
+        breadcrumbs,
+        jsonLdScript
+    });
+};
+
+const getHtmlSitemapPage = (req, res) => {
+    // Get all locations
+    const allLocations = Object.keys(locationsData).map(slug => ({
+        slug,
+        name: locationsData[slug].plaats,
+        url: `/locaties/${slug}`
+    }));
+
+    // Get all main services
+    const mainServices = [
+        'houtenKozijnenPlaatsenRenoveren',
+        'tuinHoutwerkOpMaat',
+        'interieurMontageEnAfwerking',
+        'deurenEnPuienOpMaat',
+        'maatwerkTimmerwerkDenHelder',
+        'onderhoudEnReparatieHoutwerk'
+    ].map(serviceKey => {
+        const service = pageDataConfig[serviceKey];
+        return {
+            name: service.serviceName,
+            url: service.canonicalPath,
+            slug: service.slug
+        };
+    });
+
+    // Get all klus services
+    const klusServices = Object.keys(pageDataConfig.klus_pages).map(serviceSlug => {
+        const service = pageDataConfig.klus_pages[serviceSlug];
+        return {
+            name: service.serviceName,
+            url: service.canonicalPath,
+            slug: serviceSlug
+        };
+    });
+
+    // Generate all service-location combinations
+    const serviceLocationCombinations = [];
+
+    klusServices.forEach(service => {
+        allLocations.forEach(location => {
+            serviceLocationCombinations.push({
+                serviceName: service.name.replace('Den Helder', location.name),
+                locationName: location.name,
+                url: `/klus/${service.slug}/${location.slug}`,
+                serviceSlug: service.slug,
+                locationSlug: location.slug
+            });
+        });
+    });
+
+    const seoData = generateBaseSeoData({
+        pageTitle: 'Alle Locaties en Diensten | Klusbedrijf Henk Oost',
+        metaDescription: 'Overzicht van alle diensten van Klusbedrijf Henk Oost per locatie in Noord-Holland. Van Den Helder tot Alkmaar - uw lokale timmerman.',
+        canonicalPath: '/alle-locaties-en-diensten'
+    });
+
+    const breadcrumbs = [
+        { label: 'Home', url: '/' },
+        { label: 'Alle Locaties en Diensten' }
+    ];
+
+    const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs);
+    const businessSchema = generateBusinessSchema();
+
+    const schemas = [businessSchema, breadcrumbSchema];
+    const jsonLdScript = generateJsonLdScript(schemas);
+
+    res.render('sitemap', {
+        seoData,
+        allLocations,
+        mainServices,
+        klusServices,
+        serviceLocationCombinations,
+        breadcrumbs,
+        jsonLdScript
+    });
+};
+
 module.exports = {
     getHomePage,
     getDienstenPage,
@@ -438,4 +607,6 @@ module.exports = {
     getThankYouPage,
     getProjectenPage,
     getKleineKlussenDenHelderPage,
+    getLocationHubPage,
+    getHtmlSitemapPage
 };

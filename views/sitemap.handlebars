@@ -1,0 +1,144 @@
+<!-- Breadcrumb -->
+<nav class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <ol class="flex items-center space-x-2 py-4 text-sm">
+            {{#each breadcrumbs}}
+            <li class="flex items-center">
+                {{#if @last}}
+                <span class="text-gray-500">{{this.label}}</span>
+                {{else}}
+                <a href="{{this.url}}" class="text-blue-600 hover:text-blue-700">{{this.label}}</a>
+                <svg class="w-4 h-4 text-gray-400 mx-2" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd"
+                        d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                        clip-rule="evenodd"></path>
+                </svg>
+                {{/if}}
+            </li>
+            {{/each}}
+        </ol>
+    </div>
+</nav>
+
+<!-- Header -->
+<div class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <h1 class="text-3xl font-bold text-gray-900 mb-4">Alle Locaties en Diensten</h1>
+        <p class="text-lg text-gray-600 max-w-3xl">
+            Overzicht van alle diensten die Klusbedrijf Henk Oost aanbiedt per locatie in Noord-Holland.
+            Van Den Helder tot Alkmaar - ontdek alle mogelijkheden voor uw klus.
+        </p>
+    </div>
+</div>
+
+<!-- Location Hub Links -->
+<section class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-8">Alle Locaties</h2>
+
+        <div class="grid md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+            {{#each allLocations}}
+            <a href="{{this.url}}"
+                class="block bg-gray-50 hover:bg-blue-50 border border-gray-200 hover:border-blue-300 rounded-lg p-4 transition-colors">
+                <div class="text-center">
+                    <i class="fas fa-map-marker-alt text-blue-600 text-xl mb-2"></i>
+                    <h3 class="font-semibold text-gray-900">{{this.name}}</h3>
+                    <p class="text-sm text-gray-600 mt-1">Alle diensten</p>
+                </div>
+            </a>
+            {{/each}}
+        </div>
+    </div>
+</section>
+
+<!-- Main Services -->
+<section class="py-12 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-8">Hoofddiensten</h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {{#each mainServices}}
+            <a href="{{this.url}}"
+                class="block bg-white border border-gray-200 hover:border-blue-300 rounded-lg p-6 hover:shadow-md transition-all">
+                <h3 class="font-semibold text-gray-900 mb-2">{{this.name}}</h3>
+                <p class="text-sm text-gray-600">Beschikbaar in alle locaties</p>
+            </a>
+            {{/each}}
+        </div>
+    </div>
+</section>
+
+<!-- Service-Location Combinations Table -->
+<section class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-8">Alle Dienst-Locatie Combinaties</h2>
+        <p class="text-gray-600 mb-8">
+            Directe links naar alle specifieke diensten per locatie. Perfect voor zoekmachines om alle mogelijkheden te
+            indexeren.
+        </p>
+
+        <!-- Desktop Table -->
+        <div class="hidden lg:block overflow-x-auto">
+            <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                <thead class="bg-gray-50">
+                    <tr>
+                        <th
+                            class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider border-r border-gray-200">
+                            Dienst
+                        </th>
+                        <th
+                            class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider border-r border-gray-200">
+                            Locatie
+                        </th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
+                            Actie
+                        </th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200">
+                    {{#each serviceLocationCombinations}}
+                    <tr class="hover:bg-gray-50">
+                        <td class="px-6 py-4 text-sm text-gray-900 border-r border-gray-200">
+                            {{this.serviceName}}
+                        </td>
+                        <td class="px-6 py-4 text-sm text-gray-900 border-r border-gray-200">
+                            {{this.locationName}}
+                        </td>
+                        <td class="px-6 py-4">
+                            <a href="{{this.url}}" class="text-blue-600 hover:text-blue-700 text-sm font-medium">
+                                Bekijk dienst →
+                            </a>
+                        </td>
+                    </tr>
+                    {{/each}}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Mobile Card Layout -->
+        <div class="lg:hidden space-y-4">
+            {{#each serviceLocationCombinations}}
+            <div class="bg-white border border-gray-200 rounded-lg p-4">
+                <h3 class="font-medium text-gray-900 mb-1">{{this.serviceName}}</h3>
+                <p class="text-sm text-gray-600 mb-3">{{this.locationName}}</p>
+                <a href="{{this.url}}" class="text-blue-600 hover:text-blue-700 text-sm font-medium">
+                    Bekijk dienst →
+                </a>
+            </div>
+            {{/each}}
+        </div>
+    </div>
+</section>
+
+<!-- Note for Search Engines -->
+<section class="py-8 bg-gray-50 border-t border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+            <p class="text-sm text-gray-500">
+                Deze pagina bevat alle service-locatie combinaties voor optimale vindbaarheid in zoekmachines.
+                Voor meer informatie over onze diensten, bezoek onze <a href="/diensten"
+                    class="text-blue-600 hover:text-blue-700">hoofddienstenpagina</a>.
+            </p>
+        </div>
+    </div>
+</section>

@@ -15,4 +15,8 @@ router.get('/thank-you', pageController.getThankYouPage);
 router.get('/projecten', pageController.getProjectenPage);
 router.get('/kleine-klussen-den-helder', pageController.getKleineKlussenDenHelderPage);
 
+// New location hub routes
+router.get('/locaties/:locationSlug', pageController.getLocationHubPage);
+router.get('/alle-locaties-en-diensten', pageController.getHtmlSitemapPage);
+
 module.exports = router;
