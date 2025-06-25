@@ -29,6 +29,9 @@ function initHomepageContactForm() {
         successCardId: 'contact-success-card',
         resetButtonId: 'contact-send-another-message',
         submitEndpoint: '/contact',
+        onSuccess: () => {
+            gtag_report_conversion();
+        },
         fields: {
             'contact-name': {
                 errorId: 'contact-name-error',

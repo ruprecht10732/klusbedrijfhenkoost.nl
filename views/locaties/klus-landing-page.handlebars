@@ -40,6 +40,23 @@
 
         gtag('config', 'G-XLKQJ6MVPS');
     </script>
+    <!-- Event snippet for Submit lead form conversion page -->
+    <script>
+        function gtag_report_conversion(url) {
+            var callback = function () {
+                if (typeof (url) != 'undefined') {
+                    window.location = url;
+                }
+            };
+            gtag('event', 'conversion', {
+                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                'value': 1.0,
+                'currency': 'EUR',
+                'event_callback': callback
+            });
+            return false;
+        }
+    </script>
 </head>
 
 <body>
@@ -77,6 +94,7 @@
             <div class="space-y-3">
                 <a href="https://wa.me/31629397687?text=Hallo%20Henk%2C%20ik%20heb%20een%20vraag%20over%20mijn%20klus."
                     target="_blank" rel="noopener noreferrer"
+                    onclick="return gtag_report_conversion('https://wa.me/31629397687?text=Hallo%20Henk%2C%20ik%20heb%20een%20vraag%20over%20mijn%20klus.');"
                     class="block w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-6 rounded-lg transition-colors duration-200">
                     <svg class="w-5 h-5 inline-block mr-2" fill="currentColor" viewBox="0 0 24 24">
                         <path

@@ -12,6 +12,7 @@ class FormValidator {
      * @param {string} config.resetButtonId - The ID of the button to reset the form
      * @param {string} config.submitEndpoint - The endpoint to submit the form to
      * @param {Object} config.fields - Field configurations keyed by field ID
+     * @param {Function} [config.onSuccess] - Optional callback function to execute on successful form submission
      */
     constructor(config) {
         this.config = config;
@@ -20,6 +21,7 @@ class FormValidator {
         this.successCard = document.getElementById(config.successCardId);
         this.resetButton = document.getElementById(config.resetButtonId);
         this.submitEndpoint = config.submitEndpoint || '/contact';
+        this.onSuccessCallback = config.onSuccess || null;
 
         this.fields = {};
         this.fieldConfigs = config.fields || {};
@@ -258,6 +260,9 @@ class FormValidator {
 
 
                     this.showSuccessState();
+                    if (this.onSuccessCallback && typeof this.onSuccessCallback === 'function') {
+                        this.onSuccessCallback();
+                    }
                 } else {
                     this.showAlert('error', data.message || 'Er is een fout opgetreden bij het verzenden van het formulier.');
                 }
