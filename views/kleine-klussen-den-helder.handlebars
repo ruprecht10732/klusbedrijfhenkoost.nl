@@ -94,15 +94,7 @@
                 {{#each this.klussen}}
                 <div class="flex flex-col h-full">
                     {{> klus/card this}}
-                    <div class="p-4 bg-gray-100 rounded-b-2xl mt-auto">
-                        <h5 class="text-sm font-bold text-gray-600 mb-2">Ook beschikbaar in:</h5>
-                        <div class="flex flex-wrap gap-2">
-                            <a href="/klus/{{this.slug}}/julianadorp"
-                                class="text-sm text-orange-600 hover:underline">Julianadorp</a>
-                            <a href="/klus/{{this.slug}}/schagen"
-                                class="text-sm text-orange-600 hover:underline">Schagen</a>
-                        </div>
-                    </div>
+
                 </div>
                 {{/each}}
             </div>
