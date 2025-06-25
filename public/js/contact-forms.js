@@ -30,7 +30,11 @@ function initHomepageContactForm() {
         resetButtonId: 'contact-send-another-message',
         submitEndpoint: '/contact',
         onSuccess: () => {
-            gtag_report_conversion();
+            gtag('event', 'conversion', {
+                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                'value': 1.0,
+                'currency': 'EUR'
+            });
         },
         fields: {
             'contact-name': {
@@ -74,6 +78,13 @@ function initMainContactPageForm() {
         successCardId: 'contact-page-success-card',
         resetButtonId: 'contact-page-send-another-message',
         submitEndpoint: '/contact',
+        onSuccess: () => {
+            gtag('event', 'conversion', {
+                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                'value': 1.0,
+                'currency': 'EUR'
+            });
+        },
         fields: {
             'contact-page-name': {
                 errorId: 'contact-page-name-error',
@@ -132,6 +143,13 @@ function initServiceContactForms() {
                 successCardId: `success-card-${slug}`,
                 resetButtonId: `send-another-message-${slug}`,
                 submitEndpoint: '/contact',
+                onSuccess: () => {
+                    gtag('event', 'conversion', {
+                        'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                        'value': 1.0,
+                        'currency': 'EUR'
+                    });
+                },
                 fields: {
                     [`name-${slug}`]: {
                         errorId: `name-${slug}-error`,
