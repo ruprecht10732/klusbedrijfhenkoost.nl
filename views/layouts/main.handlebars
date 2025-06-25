@@ -39,8 +39,6 @@
   <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/nl.js"></script>
 
 
-  <script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
-    charset="UTF-8" async onload="initCookieConsent()"></script>
   <script type="text/javascript" charset="UTF-8">
     function initCookieConsent() {
       cookieconsent.run({
@@ -57,12 +55,13 @@
           onConsent: function (consent) {
             const hasTargetingConsent = consent && consent.categories && consent.categories.targeting;
             const consentState = hasTargetingConsent ? 'granted' : 'denied';
-            const consentState = hasTargetingConsent ? 'granted' : 'denied';
           }
         }
       });
     }
   </script>
+  <script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
+    charset="UTF-8" async onload="initCookieConsent()"></script>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLKQJ6MVPS"></script>

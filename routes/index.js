@@ -20,6 +20,10 @@ for (const [oldPath, newPath] of Object.entries(redirects)) {
     });
 }
 
+// Health check route
+router.get('/health', (req, res) => {
+    res.status(200).send('OK');
+});
 router.use('/', pageRoutes);
 router.use('/', serviceRoutes);
 router.use('/', formRoutes);
