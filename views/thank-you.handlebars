@@ -24,3 +24,21 @@
         </div>
     </div>
 </section>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // Check if the page is being viewed in an iframe
+        if (window.self !== window.top) {
+            // If in an iframe, hide the header and footer
+            const header = document.querySelector('header');
+            const footer = document.querySelector('footer');
+            if (header) header.style.display = 'none';
+            if (footer) footer.style.display = 'none';
+        }
+    });
+</script>
+
+<!-- Event snippet for Submit lead form conversion page -->
+<script>
+  gtag('event', 'conversion', {'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA'});
+</script>
