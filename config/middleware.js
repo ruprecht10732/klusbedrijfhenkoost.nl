@@ -50,6 +50,7 @@ function registerMiddleware(app) {
                     "https://www.googletagmanager.com",
                     "https://*.google-analytics.com",
                     "https://*.analytics.google.com",
+                    "https://www.google.com",
                     "https://stats.g.doubleclick.net",
                     "https://pagead2.googlesyndication.com",
                 ],
