@@ -17,7 +17,11 @@
   <title>{{#if pageTitle}}{{pageTitle}}{{else}}Klusbedrijf Henk Oost{{/if}}</title>
   <link rel="preconnect" href="https://ka-f.fontawesome.com" crossorigin>
   <meta name="description" content="{{ metaDescription }}">
+  {{#if noindex}}
+  <meta name="robots" content="noindex">
+  {{else}}
   <link rel="canonical" href="{{ page.url }}">
+  {{/if}}
 
   <meta name="keywords"
     content="{{#if metaKeywords}}{{metaKeywords}}{{else}}klusbedrijf, renovatie, onderhoud, Henk Oost, betrouwbaar{{/if}}">
@@ -47,6 +51,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
   <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
   <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/nl.js"></script>
+  <link rel="stylesheet" href="/css/conversational-form.css">
 
 
   <script type="text/javascript" charset="UTF-8">
@@ -73,7 +78,7 @@
   <script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
     charset="UTF-8" async onload="initCookieConsent()"></script>
 
-  <!-- Google tag (gtag.js) -->
+  <!-- Google tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLKQJ6MVPS"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -82,23 +87,33 @@
 
     gtag('config', 'G-XLKQJ6MVPS');
   </script>
-<!-- Event snippet for Click to call conversion page -->
-<script>
-  function gtag_report_conversion(url) {
-    var callback = function () {
-      if (typeof(url) != 'undefined') {
-        window.location = url;
-      }
-    };
-    gtag('event', 'conversion', {
+
+  <!-- Google tag (gtag.js) - Google Ads -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17238535982"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'AW-17238535982');
+  </script>
+  <!-- Event snippet for Click to call conversion page -->
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof (url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
         'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA',
         'value': 1.0,
         'currency': 'EUR',
         'event_callback': callback
-    });
-    return false;
-  }
-</script>
+      });
+      return false;
+    }
+  </script>
 </head>
 
 <body>
@@ -124,6 +139,9 @@
   {{#if pageData.isServicePage}}
   <script src="/js/service-page.js" defer></script>
   {{/if}}
+
+  {{> shared/conversational-form}}
+  <script src="/js/conversational-form.js" defer></script>
 </body>
 
 </html>

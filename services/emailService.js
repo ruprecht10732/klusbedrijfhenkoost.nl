@@ -8,7 +8,7 @@ const apiInstance = new Brevo.TransactionalEmailsApi();
 const apiKey = apiInstance.authentications['apiKey'];
 apiKey.apiKey = process.env.BREVO_API_KEY;
 
-let compiledContactTemplate, compiledBookingCustomerTemplate, compiledBookingAdminTemplate;
+let compiledContactTemplate, compiledBookingCustomerTemplate, compiledBookingAdminTemplate, compiledConversationalTemplate;
 
 const initEmailTemplates = () => {
   try {
@@ -26,6 +26,11 @@ const initEmailTemplates = () => {
     const bookingAdminTemplate = fs.readFileSync(bookingAdminPath, 'utf8');
     compiledBookingAdminTemplate = Handlebars.compile(bookingAdminTemplate);
     console.log("New booking admin template compiled successfully.");
+
+    const conversationalTemplatePath = path.join(__dirname, '..', 'views', 'emails', 'conversational-form-submission.handlebars');
+    const conversationalEmailTemplate = fs.readFileSync(conversationalTemplatePath, 'utf8');
+    compiledConversationalTemplate = Handlebars.compile(conversationalEmailTemplate);
+    console.log("Conversational form submission email template compiled successfully.");
   } catch (err) {
     console.error("FATAL ERROR: Could not load or compile an email template. Exiting.", err);
     process.exit(1);
@@ -77,6 +82,7 @@ async function sendTransactionalEmail(options) {
 const getCompiledContactTemplate = () => compiledContactTemplate;
 const getCompiledBookingCustomerTemplate = () => compiledBookingCustomerTemplate;
 const getCompiledBookingAdminTemplate = () => compiledBookingAdminTemplate;
+const getCompiledConversationalTemplate = () => compiledConversationalTemplate;
 
 module.exports = {
   initEmailTemplates,
@@ -84,4 +90,5 @@ module.exports = {
   getCompiledContactTemplate,
   getCompiledBookingCustomerTemplate,
   getCompiledBookingAdminTemplate,
+  getCompiledConversationalTemplate,
 };

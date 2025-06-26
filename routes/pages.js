@@ -18,5 +18,6 @@ router.get('/kleine-klussen-den-helder', pageController.getKleineKlussenDenHelde
 // New location hub routes
 router.get('/locaties/:locationSlug', pageController.getLocationHubPage);
 router.get('/alle-locaties-en-diensten', pageController.getHtmlSitemapPage);
+router.get('/alle-diensten', pageController.getPMaxLandingPage);
 
 module.exports = router;

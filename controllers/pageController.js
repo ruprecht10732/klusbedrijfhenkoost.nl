@@ -594,6 +594,50 @@ const getHtmlSitemapPage = (req, res) => {
     });
 };
 
+const getPMaxLandingPage = (req, res) => {
+    const allServices = Object.values(pageDataConfig).filter(item => item.serviceName && item.canonicalPath);
+    const klusServices = Object.values(pageDataConfig.klus_pages).map(service => ({
+        ...service,
+        serviceName: service.serviceName,
+        cardDescription: service.metaDescription,
+        ogImage: service.image ? service.image.path : '/images/other.png',
+        canonicalPath: service.canonicalPath
+    }));
+
+    const combinedServices = [...allServices, ...klusServices];
+
+    const seoData = generateBaseSeoData({
+        pageTitle: "Al uw klussen en timmerwerk | Klusbedrijf Henk Oost",
+        metaDescription: "Ontdek het complete aanbod van Klusbedrijf Henk Oost. Van timmerwerk tot kleine klussen, wij staan voor u klaar.",
+        canonicalPath: "/alle-diensten",
+        ogTitle: "Klusbedrijf Henk Oost - Al uw klussen en timmerwerk",
+        ogDescription: "Ontdek het complete aanbod van Klusbedrijf Henk Oost. Van timmerwerk tot kleine klussen, wij staan voor u klaar.",
+        ogImage: "/images/logo.png",
+        noindex: true
+    }, req);
+
+    const faqDataPMax = [
+        {
+            question: "Welke diensten biedt Klusbedrijf Henk Oost aan?",
+            answer: "Klusbedrijf Henk Oost biedt een breed scala aan diensten, waaronder het plaatsen en renoveren van houten kozijnen, maatwerk timmerwerk, interieurmontage, deuren en schuifpuien op maat, onderhoud en reparatie van houtwerk, en diverse kleine klussen."
+        },
+        {
+            question: "Werkt Klusbedrijf Henk Oost ook buiten Den Helder?",
+            answer: "Ja, Klusbedrijf Henk Oost is voornamelijk actief in Den Helder en omgeving, maar voor grotere projecten of specifieke aanvragen kunnen we ook daarbuiten werken. Neem contact op voor de mogelijkheden."
+        },
+        {
+            question: "Hoe kan ik een offerte aanvragen?",
+            answer: "U kunt eenvoudig een offerte aanvragen via het contactformulier op onze website, door ons te bellen, of een e-mail te sturen. We bespreken graag uw project en maken een vrijblijvende prijsopgave."
+        }
+    ];
+
+    seoData.faqData = faqDataPMax;
+    seoData.services = combinedServices;
+    seoData.isPMaxPage = true;
+
+    res.render("pmax-landing-page", seoData);
+};
+
 module.exports = {
     getHomePage,
     getDienstenPage,
@@ -608,5 +652,6 @@ module.exports = {
     getProjectenPage,
     getKleineKlussenDenHelderPage,
     getLocationHubPage,
-    getHtmlSitemapPage
+    getHtmlSitemapPage,
+    getPMaxLandingPage
 };

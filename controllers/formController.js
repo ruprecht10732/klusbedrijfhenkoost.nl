@@ -2,7 +2,8 @@ const {
     sendTransactionalEmail,
     getCompiledContactTemplate,
     getCompiledBookingCustomerTemplate,
-    getCompiledBookingAdminTemplate
+    getCompiledBookingAdminTemplate,
+    getCompiledConversationalTemplate
 } = require('../services/emailService');
 const { escapeHTML } = require('../utils/sanitizeUtils');
 const { generateBaseSeoData, generateBreadcrumbSchema, generateJsonLdScript } = require('../utils/seoUtils');
@@ -263,8 +264,56 @@ const handleBookingForm = async (req, res) => {
     }
 };
 
+const handleConversationalForm = async (req, res) => {
+    const { service, timeframe, budget, name, email, phone } = req.body;
+
+    if (!service || !timeframe || !budget || !name || !email || !phone) {
+        return res.status(400).json({
+            success: false,
+            message: "Alle velden zijn verplicht."
+        });
+    }
+
+    try {
+        const sanitizedData = {
+            service: escapeHTML(service),
+            timeframe: escapeHTML(timeframe),
+            budget: escapeHTML(budget),
+            name: escapeHTML(name),
+            email: email,
+            phone: escapeHTML(phone),
+        };
+
+        const htmlContent = getCompiledConversationalTemplate()(sanitizedData);
+
+        const emailOptions = {
+            to: [{ email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }],
+            subject: `Nieuwe conversatieformulier inzending: ${sanitizedData.name}`,
+            htmlContent: htmlContent,
+            sender: { name: 'Website Conversatieformulier', email: 'info@klusbedrijfhenkoost.nl' },
+            replyTo: { name: sanitizedData.name, email: sanitizedData.email }
+        };
+
+        await sendTransactionalEmail(emailOptions);
+        logger.info(`POST /api/contact-form - Email sent successfully.`);
+
+        res.status(200).json({
+            success: true,
+            redirectUrl: "/thank-you"
+        });
+
+    } catch (error) {
+        logger.error(`POST /api/contact-form - Error processing submission: ${error.message}`, { error });
+        res.status(500).json({
+            success: false,
+            message: "Er is een onverwachte fout opgetreden bij het verwerken van uw aanvraag."
+        });
+    }
+};
+
 module.exports = {
     handleContactForm,
     handleBookingForm,
     upload,
+    handleConversationalForm,
 };
