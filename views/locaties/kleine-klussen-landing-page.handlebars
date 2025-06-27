@@ -31,3 +31,36 @@
     gtag('config', 'G-XLKQJ6MVPS');
     gtag('config', 'AW-17238535982');
 </script>
+<!-- Event snippet for Submit lead form conversion page -->
+<script>
+    function gtag_report_conversion(url) {
+        var callback = function () {
+            if (typeof (url) != 'undefined') {
+                window.location = url;
+            }
+        };
+        gtag('event', 'conversion', {
+            'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+            'event_callback': callback
+        });
+        return false;
+    }
+</script>
+
+<!-- Event snippet for Click to call conversion page -->
+<script>
+    function gtag_report_phone_conversion(url) {
+        var callback = function () {
+            if (typeof (url) != 'undefined') {
+                window.location = url;
+            }
+        };
+        gtag('event', 'conversion', {
+            'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA',
+            'value': 1.0,
+            'currency': 'EUR',
+            'event_callback': callback
+        });
+        return false;
+    }
+</script>
