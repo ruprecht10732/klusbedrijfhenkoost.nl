@@ -78,7 +78,7 @@
   <script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
     charset="UTF-8" async onload="initCookieConsent()"></script>
 
-  <!-- Google tag (gtag.js) - Google Analytics -->
+  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLKQJ6MVPS"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -86,33 +86,7 @@
     gtag('js', new Date());
 
     gtag('config', 'G-XLKQJ6MVPS');
-  </script>
-
-  <!-- Google tag (gtag.js) - Google Ads -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17238535982"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
     gtag('config', 'AW-17238535982');
-  </script>
-  <!-- Event snippet for Click to call conversion page -->
-  <script>
-    function gtag_report_conversion(url) {
-      var callback = function () {
-        if (typeof (url) != 'undefined') {
-          window.location = url;
-        }
-      };
-      gtag('event', 'conversion', {
-        'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA',
-        'value': 1.0,
-        'currency': 'EUR',
-        'event_callback': callback
-      });
-      return false;
-    }
   </script>
 </head>
 
