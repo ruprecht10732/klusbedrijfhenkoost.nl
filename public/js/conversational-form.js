@@ -177,6 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const result = await response.json();
 
             if (response.ok && result.success) {
+                gtag_report_conversion();
                 window.location.href = result.redirectUrl;
             } else {
                 alert(result.message || 'Er is een fout opgetreden. Probeer het opnieuw.');

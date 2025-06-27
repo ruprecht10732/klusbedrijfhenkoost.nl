@@ -252,13 +252,6 @@ class FormValidator {
                 this.showLoadingState(false);
 
                 if (data.success) {
-
-
-
-
-
-
-
                     this.showSuccessState();
                     if (this.onSuccessCallback && typeof this.onSuccessCallback === 'function') {
                         this.onSuccessCallback();

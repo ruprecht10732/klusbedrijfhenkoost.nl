@@ -106,7 +106,7 @@
                         </div>
 
 
-                        <div class="pt-6"> <button type="submit" onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA'});"
+                        <div class="pt-6"> <button type="submit" onclick="return gtag_report_conversion();"
                                 class="w-full bg-gradient-to-r from-[#F87516] to-orange-500 text-white font-bold py-4 px-8 rounded-xl    transition-all duration-300 hover:scale-[1.02] hover:-translate-y-1 flex items-center justify-center text-lg">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none"
                                     viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
@@ -190,6 +190,7 @@
                                     <span
                                         class="text-sm font-bold uppercase text-[#F87516] tracking-wider mb-1 block">Contact</span>
                                     <a href="tel:06-29397687"
+                                        onclick="return gtag_report_conversion('tel:+31629397687');"
                                         class="text-gray-700 text-lg block hover:text-[#F87516] transition-colors duration-300">
                                         <i class="fas fa-phone mr-2"></i>06-29397687
                                     </a>
@@ -198,6 +199,7 @@
                                         <i class="fab fa-whatsapp mr-2"></i>WhatsApp
                                     </a>
                                     <a href="mailto:info@klusbedrijfhenkoost.nl"
+                                        onclick="return gtag_report_conversion('mailto:info@klusbedrijfhenkoost.nl');"
                                         class="text-gray-700 text-lg block hover:text-[#F87516] transition-colors duration-300">
                                         <i class="fas fa-envelope mr-2"></i>info@klusbedrijfhenkoost.nl
                                     </a>

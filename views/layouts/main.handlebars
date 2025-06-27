@@ -88,6 +88,22 @@
     gtag('config', 'G-XLKQJ6MVPS');
     gtag('config', 'AW-17238535982');
   </script>
+
+  <!-- Event snippet for Submit lead form conversion page -->
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof (url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+        'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+        'event_callback': callback
+      });
+      return false;
+    }
+  </script>
 </head>
 
 <body>
