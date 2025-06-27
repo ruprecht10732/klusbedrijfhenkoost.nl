@@ -67,6 +67,7 @@ function registerMiddleware(app) {
                     "https://www.gstatic.com",
                     "https://pagead2.googlesyndication.com",
                     "https://www.googleadservices.com",
+                    "https://googleads.g.doubleclick.net",
                 ],
                 fontSrc: [
                     "'self'",
