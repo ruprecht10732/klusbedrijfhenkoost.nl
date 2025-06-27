@@ -43,6 +43,7 @@ function registerMiddleware(app) {
                     "https://fonts.googleapis.com",
                     "https://cdn.jsdelivr.net",
                     "https://cdnjs.cloudflare.com",
+                    "https://www.googletagmanager.com",
                 ],
                 connectSrc: [
                     "'self'",
