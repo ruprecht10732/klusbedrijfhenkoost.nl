@@ -6,9 +6,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     initHomepageContactForm();
 
-
     initMainContactPageForm();
 
+    initOffertePageForm();
 
     initServiceContactForms();
 });
@@ -105,6 +105,55 @@ function initMainContactPageForm() {
             'contact-page-message': {
                 errorId: 'contact-page-message-error',
                 successIconId: 'contact-page-message-success-icon',
+                required: true
+            }
+        }
+    });
+}
+
+/**
+ * Initialize the offerte page contact form.
+ * Uses formIdBase: "offerte-page"
+ */
+function initOffertePageForm() {
+    const formId = 'offerte-page-form';
+    if (!document.getElementById(formId)) {
+        return;
+    }
+
+    new FormValidator({
+        formId: formId,
+        statusAlertId: 'offerte-page-form-status-alert',
+        successCardId: 'offerte-page-success-card',
+        resetButtonId: 'offerte-page-send-another-message',
+        submitEndpoint: '/contact',
+        onSuccess: () => {
+            gtag('event', 'conversion', {
+                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                'value': 1.0,
+                'currency': 'EUR'
+            });
+        },
+        fields: {
+            'offerte-page-name': {
+                errorId: 'offerte-page-name-error',
+                successIconId: 'offerte-page-name-success-icon',
+                required: true
+            },
+            'offerte-page-email': {
+                errorId: 'offerte-page-email-error',
+                successIconId: 'offerte-page-email-success-icon',
+                required: true,
+                validator: FormValidator.validateEmail
+            },
+            'offerte-page-phone': {
+                successIconId: 'offerte-page-phone-success-icon',
+                required: false,
+                validator: FormValidator.validatePhone
+            },
+            'offerte-page-message': {
+                errorId: 'offerte-page-message-error',
+                successIconId: 'offerte-page-message-success-icon',
                 required: true
             }
         }
