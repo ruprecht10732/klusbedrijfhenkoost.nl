@@ -217,6 +217,9 @@ document.addEventListener('DOMContentLoaded', function () {
                 if (typeof gtag_event === 'function') {
                     gtag_event('generate_lead');
                 }
+                if (typeof gtag_report_conversion === 'function') {
+                    gtag_report_conversion();
+                }
 
                 bookingForm.reset();
                 document.getElementById('photo-preview').innerHTML = '';

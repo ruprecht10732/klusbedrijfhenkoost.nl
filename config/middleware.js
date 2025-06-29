@@ -68,6 +68,8 @@ function registerMiddleware(app) {
                     "https://pagead2.googlesyndication.com",
                     "https://www.googleadservices.com",
                     "https://googleads.g.doubleclick.net",
+                    "https://www.google.com",
+                    "https://www.google.nl",
                 ],
                 fontSrc: [
                     "'self'",
