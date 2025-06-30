@@ -3,7 +3,8 @@ const {
     getCompiledContactTemplate,
     getCompiledBookingCustomerTemplate,
     getCompiledBookingAdminTemplate,
-    getCompiledConversationalTemplate
+    getCompiledConversationalTemplate,
+    getCompiledContactConfirmationTemplate
 } = require('../services/emailService');
 const { escapeHTML } = require('../utils/sanitizeUtils');
 const { generateBaseSeoData, generateBreadcrumbSchema, generateJsonLdScript } = require('../utils/seoUtils');
@@ -78,6 +79,21 @@ const handleContactForm = async (req, res) => {
 
     try {
         await sendTransactionalEmail(emailOptions);
+
+        const userHtmlContent = getCompiledContactConfirmationTemplate()({
+            name: escapeHTML(name),
+        });
+
+        const userEmailOptions = {
+            to: [{ email: email, name: name }],
+            subject: 'Bevestiging van uw contactverzoek',
+            htmlContent: userHtmlContent,
+            sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+            replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' }
+        };
+
+        await sendTransactionalEmail(userEmailOptions);
+
         logger.info(`POST /contact - Email sent successfully.`);
         if (wantsJson) {
             return res.json({
