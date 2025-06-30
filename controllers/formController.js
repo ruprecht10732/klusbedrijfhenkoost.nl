@@ -233,51 +233,75 @@ const handleBookingForm = async (req, res) => {
         logger.info(`POST /boeken - Valid submission from: ${sanitizedData.name} (${sanitizedData.email}). Files uploaded: ${files.length}`);
 
         try {
-            const customerHtmlContent = getCompiledBookingCustomerTemplate()({
-                customerName: sanitizedData.name,
-                service: `${sanitizedData.serviceCategory} - ${sanitizedData.serviceType}`,
-                address: sanitizedData.address,
-                city: sanitizedData.city,
-                date: sanitizedData.date,
-                time: sanitizedData.time,
-            });
+            // Send confirmation email to customer first
+            let customerEmailSent = false;
+            try {
+                const customerHtmlContent = getCompiledBookingCustomerTemplate()({
+                    customerName: sanitizedData.name,
+                    service: `${sanitizedData.serviceCategory} - ${sanitizedData.serviceType}`,
+                    address: sanitizedData.address,
+                    city: sanitizedData.city,
+                    date: sanitizedData.date,
+                    time: sanitizedData.time,
+                });
 
-            await sendTransactionalEmail({
-                to: [{ email: sanitizedData.email, name: sanitizedData.name }],
-                subject: 'Bevestiging van uw afspraak aanvraag',
-                htmlContent: customerHtmlContent,
-                sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
-                replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
-            });
+                await sendTransactionalEmail({
+                    to: [{ email: sanitizedData.email, name: sanitizedData.name }],
+                    subject: 'Bevestiging van uw afspraak aanvraag',
+                    htmlContent: customerHtmlContent,
+                    sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+                    replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+                });
+                customerEmailSent = true;
+                logger.info(`POST /boeken - Customer confirmation email sent successfully to ${sanitizedData.email}`);
+            } catch (customerEmailError) {
+                logger.error(`POST /boeken - Error sending customer email: ${customerEmailError.message}`, { error: customerEmailError });
+            }
 
-            const adminHtmlContent = getCompiledBookingAdminTemplate()({
-                customerName: sanitizedData.name,
-                email: sanitizedData.email,
-                phone: sanitizedData.phone,
-                address: sanitizedData.address,
-                city: sanitizedData.city,
-                service: `${sanitizedData.serviceCategory} - ${sanitizedData.serviceType}`,
-                date: sanitizedData.date,
-                time: sanitizedData.time,
-                comments: sanitizedData.comments,
-            });
+            // Send notification email to admin/business
+            let adminEmailSent = false;
+            try {
+                const adminHtmlContent = getCompiledBookingAdminTemplate()({
+                    customerName: sanitizedData.name,
+                    email: sanitizedData.email,
+                    phone: sanitizedData.phone,
+                    address: sanitizedData.address,
+                    city: sanitizedData.city,
+                    service: `${sanitizedData.serviceCategory} - ${sanitizedData.serviceType}`,
+                    date: sanitizedData.date,
+                    time: sanitizedData.time,
+                    comments: sanitizedData.comments,
+                });
 
-            await sendTransactionalEmail({
-                to: [{ email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }],
-                subject: `Nieuwe boeking: ${sanitizedData.serviceType} voor ${sanitizedData.name}`,
-                htmlContent: adminHtmlContent,
-                sender: { name: 'Website Notificatie', email: 'info@klusbedrijfhenkoost.nl' },
-                replyTo: { name: sanitizedData.name, email: sanitizedData.email },
-                attachments: files,
-            });
+                const adminEmail = process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl';
+                logger.info(`POST /boeken - Attempting to send admin email to: ${adminEmail}`);
 
-            logger.info(`Emails for booking by ${sanitizedData.name} sent successfully.`);
+                await sendTransactionalEmail({
+                    to: [{ email: adminEmail, name: 'Klusbedrijf Henk Oost' }],
+                    subject: `Nieuwe boeking: ${sanitizedData.serviceType} voor ${sanitizedData.name}`,
+                    htmlContent: adminHtmlContent,
+                    sender: { name: 'Website Notificatie', email: 'info@klusbedrijfhenkoost.nl' },
+                    replyTo: { name: sanitizedData.name, email: sanitizedData.email },
+                    attachments: files,
+                });
+                adminEmailSent = true;
+                logger.info(`POST /boeken - Admin notification email sent successfully to ${adminEmail}`);
+            } catch (adminEmailError) {
+                logger.error(`POST /boeken - Error sending admin email: ${adminEmailError.message}`, { error: adminEmailError });
+            }
 
-            res.status(200).json({
-                success: true,
-                message: "Bedankt voor uw aanvraag! U ontvangt een bevestiging per e-mail. We nemen zo spoedig mogelijk contact met u op.",
-                redirectUrl: "/thank-you"
-            });
+            // Check if at least one email was sent successfully
+            if (customerEmailSent || adminEmailSent) {
+                logger.info(`POST /boeken - Email processing completed. Customer: ${customerEmailSent}, Admin: ${adminEmailSent}`);
+                res.status(200).json({
+                    success: true,
+                    message: "Bedankt voor uw aanvraag! U ontvangt een bevestiging per e-mail. We nemen zo spoedig mogelijk contact met u op.",
+                    redirectUrl: "/thank-you"
+                });
+            } else {
+                // Both emails failed
+                throw new Error('Both customer and admin emails failed to send');
+            }
 
         } catch (emailError) {
             logger.error(`POST /boeken - Failed to send emails: ${emailError.message}`, { error: emailError });
@@ -338,13 +362,53 @@ const handleConversationalForm = async (req, res) => {
             replyTo: { name: sanitizedData.name, email: sanitizedData.email }
         };
 
-        await sendTransactionalEmail(emailOptions);
-        logger.info(`POST /api/contact-form - Email sent successfully.`);
+        // Log email configuration for debugging
+        logger.info(`POST /api/contact-form - Attempting to send business email to: ${emailOptions.to[0].email}`);
+        logger.info(`POST /api/contact-form - CONTACT_EMAIL env var: ${process.env.CONTACT_EMAIL || 'not set'}`);
 
-        res.status(200).json({
-            success: true,
-            redirectUrl: "/thank-you"
-        });
+        // Send email to business owner
+        let businessEmailSent = false;
+        try {
+            await sendTransactionalEmail(emailOptions);
+            businessEmailSent = true;
+            logger.info(`POST /api/contact-form - Business email sent successfully to ${emailOptions.to[0].email}`);
+        } catch (businessEmailError) {
+            logger.error(`POST /api/contact-form - Error sending business email: ${businessEmailError.message}`, { error: businessEmailError });
+        }
+
+        // Send confirmation email to user
+        let userEmailSent = false;
+        try {
+            const userHtmlContent = getCompiledContactConfirmationTemplate()({
+                name: sanitizedData.name,
+            });
+
+            const userEmailOptions = {
+                to: [{ email: sanitizedData.email, name: sanitizedData.name }],
+                subject: 'Bevestiging van uw contactverzoek',
+                htmlContent: userHtmlContent,
+                sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+                replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' }
+            };
+
+            await sendTransactionalEmail(userEmailOptions);
+            userEmailSent = true;
+            logger.info(`POST /api/contact-form - User confirmation email sent successfully to ${sanitizedData.email}`);
+        } catch (userEmailError) {
+            logger.error(`POST /api/contact-form - Error sending user confirmation email: ${userEmailError.message}`, { error: userEmailError });
+        }
+
+        // Check if at least one email was sent successfully
+        if (businessEmailSent || userEmailSent) {
+            logger.info(`POST /api/contact-form - Email processing completed. Business: ${businessEmailSent}, User: ${userEmailSent}`);
+            res.status(200).json({
+                success: true,
+                redirectUrl: "/thank-you"
+            });
+        } else {
+            // Both emails failed
+            throw new Error('Both business and user emails failed to send');
+        }
 
     } catch (error) {
         logger.error(`POST /api/contact-form - Error processing submission: ${error.message}`, { error });
