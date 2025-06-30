@@ -98,7 +98,8 @@ const handleContactForm = async (req, res) => {
         if (wantsJson) {
             return res.json({
                 success: true,
-                message: "Bericht succesvol verzonden! We nemen spoedig contact met u op."
+                message: "Bericht succesvol verzonden! We nemen spoedig contact met u op.",
+                redirectUrl: "/thank-you"
             });
         }
         return res.redirect("/thank-you");
@@ -249,6 +250,7 @@ const handleBookingForm = async (req, res) => {
             res.status(200).json({
                 success: true,
                 message: "Bedankt voor uw aanvraag! U ontvangt een bevestiging per e-mail. We nemen zo spoedig mogelijk contact met u op.",
+                redirectUrl: "/thank-you"
             });
 
         } catch (emailError) {

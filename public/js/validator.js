@@ -256,6 +256,11 @@ class FormValidator {
                     if (this.onSuccessCallback && typeof this.onSuccessCallback === 'function') {
                         this.onSuccessCallback();
                     }
+                    // Redirect to thank-you page after a short delay for consistent behavior
+                    setTimeout(() => {
+                        const redirectUrl = data.redirectUrl || '/thank-you';
+                        window.location.href = redirectUrl;
+                    }, 2000);
                 } else {
                     this.showAlert('error', data.message || 'Er is een fout opgetreden bij het verzenden van het formulier.');
                 }

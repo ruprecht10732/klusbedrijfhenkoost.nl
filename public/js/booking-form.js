@@ -227,6 +227,9 @@ document.addEventListener('DOMContentLoaded', function () {
                     showStep(1);
                     messagesDiv.innerHTML = '';
                     closeModal();
+                    // Redirect to thank-you page for consistent user experience
+                    const redirectUrl = result.redirectUrl || '/thank-you';
+                    window.location.href = redirectUrl;
                 }, 3000);
             } else {
                 let errorMsg = result.message || 'Er is een onbekende fout opgetreden.';
