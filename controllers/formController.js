@@ -77,32 +77,58 @@ const handleContactForm = async (req, res) => {
         replyTo: { name: name, email: email }
     };
 
+    // Log email configuration for debugging
+    logger.info(`POST /contact - Attempting to send business email to: ${emailOptions.to[0].email}`);
+    logger.info(`POST /contact - CONTACT_EMAIL env var: ${process.env.CONTACT_EMAIL || 'not set'}`);
+
     try {
-        await sendTransactionalEmail(emailOptions);
-
-        const userHtmlContent = getCompiledContactConfirmationTemplate()({
-            name: escapeHTML(name),
-        });
-
-        const userEmailOptions = {
-            to: [{ email: email, name: name }],
-            subject: 'Bevestiging van uw contactverzoek',
-            htmlContent: userHtmlContent,
-            sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
-            replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' }
-        };
-
-        await sendTransactionalEmail(userEmailOptions);
-
-        logger.info(`POST /contact - Email sent successfully.`);
-        if (wantsJson) {
-            return res.json({
-                success: true,
-                message: "Bericht succesvol verzonden! We nemen spoedig contact met u op.",
-                redirectUrl: "/thank-you"
-            });
+        // Send email to business owner
+        let businessEmailSent = false;
+        try {
+            await sendTransactionalEmail(emailOptions);
+            businessEmailSent = true;
+            logger.info(`POST /contact - Business email sent successfully to ${emailOptions.to[0].email}`);
+        } catch (businessEmailError) {
+            logger.error(`POST /contact - Error sending business email: ${businessEmailError.message}`, { error: businessEmailError });
         }
-        return res.redirect("/thank-you");
+
+        // Send confirmation email to user
+        let userEmailSent = false;
+        try {
+            const userHtmlContent = getCompiledContactConfirmationTemplate()({
+                name: escapeHTML(name),
+            });
+
+            const userEmailOptions = {
+                to: [{ email: email, name: name }],
+                subject: 'Bevestiging van uw contactverzoek',
+                htmlContent: userHtmlContent,
+                sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+                replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' }
+            };
+
+            await sendTransactionalEmail(userEmailOptions);
+            userEmailSent = true;
+            logger.info(`POST /contact - User confirmation email sent successfully to ${email}`);
+        } catch (userEmailError) {
+            logger.error(`POST /contact - Error sending user confirmation email: ${userEmailError.message}`, { error: userEmailError });
+        }
+
+        // Check if at least one email was sent successfully
+        if (businessEmailSent || userEmailSent) {
+            logger.info(`POST /contact - Email processing completed. Business: ${businessEmailSent}, User: ${userEmailSent}`);
+            if (wantsJson) {
+                return res.json({
+                    success: true,
+                    message: "Bericht succesvol verzonden! We nemen spoedig contact met u op.",
+                    redirectUrl: "/thank-you"
+                });
+            }
+            return res.redirect("/thank-you");
+        } else {
+            // Both emails failed
+            throw new Error('Both business and user emails failed to send');
+        }
     } catch (emailError) {
         logger.error(`POST /contact - Error sending email: ${emailError.message}`, { error: emailError });
         if (wantsJson) {

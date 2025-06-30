@@ -19,7 +19,8 @@ document.addEventListener('DOMContentLoaded', () => {
             email: '',
             phone: ''
         },
-        currentStep: 0
+        currentStep: 0,
+        isSubmitting: false // Add flag to prevent double submissions
     };
 
     const steps = [
@@ -67,6 +68,7 @@ document.addEventListener('DOMContentLoaded', () => {
         modal.classList.add('hidden');
         document.body.classList.remove('modal-open');
         formState.currentStep = 0; // Reset on close
+        formState.isSubmitting = false; // Reset submission flag when modal closes
     };
 
     const renderStep = () => {
@@ -134,7 +136,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 <button id="submit-form" type="button" class="w-full mt-6 p-3 bg-green-500 text-white rounded-lg hover:bg-green-600">Verstuur Aanvraag</button>
             `;
             stepDiv.innerHTML = summaryHtml;
-            stepDiv.querySelector('#submit-form').addEventListener('click', submitForm);
+            // Remove any existing event listeners before adding new one
+            const submitBtn = stepDiv.querySelector('#submit-form');
+            submitBtn.addEventListener('click', submitForm, { once: true }); // Use once option to prevent multiple listeners
         }
 
         form.appendChild(stepDiv);
@@ -154,7 +158,17 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const submitForm = async () => {
+        // Prevent double submissions using formState flag
+        if (formState.isSubmitting) {
+            return;
+        }
+
         const submitButton = document.getElementById('submit-form');
+        if (!submitButton || submitButton.disabled) {
+            return;
+        }
+
+        formState.isSubmitting = true;
         submitButton.disabled = true;
         submitButton.textContent = 'Bezig met versturen...';
 
@@ -177,16 +191,30 @@ document.addEventListener('DOMContentLoaded', () => {
             const result = await response.json();
 
             if (response.ok && result.success) {
-                gtag_report_conversion();
-                window.location.href = result.redirectUrl;
+                // Show success state briefly before redirect for consistency
+                submitButton.textContent = 'Succesvol verzonden!';
+                submitButton.classList.remove('bg-green-500', 'hover:bg-green-600');
+                submitButton.classList.add('bg-green-600');
+
+                if (typeof gtag_report_conversion === 'function') {
+                    gtag_report_conversion();
+                }
+
+                // Redirect after brief delay for consistent user experience
+                setTimeout(() => {
+                    const redirectUrl = result.redirectUrl || '/thank-you';
+                    window.location.href = redirectUrl;
+                }, 1500);
             } else {
                 alert(result.message || 'Er is een fout opgetreden. Probeer het opnieuw.');
+                formState.isSubmitting = false; // Reset flag on error
                 submitButton.disabled = false;
                 submitButton.textContent = 'Verstuur Aanvraag';
             }
         } catch (error) {
             console.error('Submission error:', error);
             alert('Er is een netwerkfout opgetreden. Controleer uw verbinding.');
+            formState.isSubmitting = false; // Reset flag on error
             submitButton.disabled = false;
             submitButton.textContent = 'Verstuur Aanvraag';
         }

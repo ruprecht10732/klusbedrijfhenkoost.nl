@@ -27,6 +27,7 @@ class FormValidator {
         this.fieldConfigs = config.fields || {};
 
         this.formStarted = false;
+        this.isSubmitting = false; // Add flag to prevent double submissions
 
         this.initialize();
     }
@@ -200,6 +201,10 @@ class FormValidator {
      * Handle form submission
      */
     handleSubmit() {
+        // Prevent double submissions
+        if (this.isSubmitting) {
+            return;
+        }
 
         if (this.statusAlert) {
             this.statusAlert.innerHTML = '';
@@ -214,6 +219,8 @@ class FormValidator {
             return;
         }
 
+        // Set submitting flag
+        this.isSubmitting = true;
 
         this.showLoadingState(true);
 
@@ -250,6 +257,7 @@ class FormValidator {
             })
             .then(data => {
                 this.showLoadingState(false);
+                this.isSubmitting = false; // Reset flag
 
                 if (data.success) {
                     this.showSuccessState();
@@ -267,6 +275,7 @@ class FormValidator {
             })
             .catch(error => {
                 this.showLoadingState(false);
+                this.isSubmitting = false; // Reset flag on error
                 this.showAlert('error', 'Er is een fout opgetreden bij het verzenden van het formulier.');
                 console.error('Form submission error:', error);
             });

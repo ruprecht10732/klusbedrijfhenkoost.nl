@@ -62,10 +62,12 @@ document.addEventListener('DOMContentLoaded', function () {
     const submitBtn = document.getElementById('submit-btn');
     const messagesDiv = document.getElementById('form-messages');
     let currentStep = 1;
+    let isSubmitting = false; // Add flag to prevent double submissions
 
     const resetSubmitButton = () => {
         submitBtn.disabled = false;
         submitBtn.innerHTML = 'Aanvraag Versturen';
+        isSubmitting = false; // Reset flag
     };
 
 
@@ -183,8 +185,13 @@ document.addEventListener('DOMContentLoaded', function () {
 
     bookingForm.addEventListener('submit', async (e) => {
         e.preventDefault();
-        if (!validateStep(currentStep)) return;
 
+        // Prevent double submissions
+        if (isSubmitting || !validateStep(currentStep)) {
+            return;
+        }
+
+        isSubmitting = true;
         submitBtn.disabled = true;
         submitBtn.innerHTML = '<span class="loading loading-spinner"></span> Verzenden...';
         messagesDiv.innerHTML = '';
