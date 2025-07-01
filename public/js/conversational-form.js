@@ -196,9 +196,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 submitButton.classList.remove('bg-green-500', 'hover:bg-green-600');
                 submitButton.classList.add('bg-green-600');
 
-                if (typeof gtag_report_conversion === 'function') {
-                    gtag_report_conversion();
-                }
+                // Conversion tracking is handled on the thank-you page
+                // to ensure proper tracking regardless of form submission method
 
                 // Redirect after brief delay for consistent user experience
                 setTimeout(() => {

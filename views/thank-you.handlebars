@@ -35,5 +35,38 @@
             if (header) header.style.display = 'none';
             if (footer) footer.style.display = 'none';
         }
+
+        // Fire conversion tracking when thank you page loads
+        // This ensures conversions are tracked even when forms redirect to this page
+        let conversionAttempts = 0;
+        const maxAttempts = 50; // 5 seconds max (50 * 100ms)
+
+        function fireConversion() {
+            conversionAttempts++;
+
+            if (typeof gtag === 'function') {
+                gtag('event', 'conversion', {
+                    'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                    'value': 1.0,
+                    'currency': 'EUR'
+                });
+
+                // Optional: Track as a Google Analytics event as well for reporting
+                gtag('event', 'form_submission', {
+                    'event_category': 'engagement',
+                    'event_label': 'contact_form_completed'
+                });
+
+                console.log('✅ Conversion tracking fired on thank-you page');
+            } else if (conversionAttempts < maxAttempts) {
+                // If gtag isn't ready yet, try again in 100ms (up to 5 seconds)
+                setTimeout(fireConversion, 100);
+            } else {
+                console.warn('⚠️ Conversion tracking failed: gtag not available after 5 seconds');
+            }
+        }
+
+        // Start trying to fire conversion immediately
+        fireConversion();
     });
 </script>

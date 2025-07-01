@@ -30,11 +30,8 @@ function initHomepageContactForm() {
         resetButtonId: 'contact-send-another-message',
         submitEndpoint: '/contact',
         onSuccess: () => {
-            gtag('event', 'conversion', {
-                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
-                'value': 1.0,
-                'currency': 'EUR'
-            });
+            // Conversion tracking is handled on the thank-you page
+            // to ensure proper tracking regardless of form submission method
         },
         fields: {
             'contact-name': {
@@ -79,11 +76,8 @@ function initMainContactPageForm() {
         resetButtonId: 'contact-page-send-another-message',
         submitEndpoint: '/contact',
         onSuccess: () => {
-            gtag('event', 'conversion', {
-                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
-                'value': 1.0,
-                'currency': 'EUR'
-            });
+            // Conversion tracking is handled on the thank-you page
+            // to ensure proper tracking regardless of form submission method
         },
         fields: {
             'contact-page-name': {
@@ -128,11 +122,8 @@ function initOffertePageForm() {
         resetButtonId: 'offerte-page-send-another-message',
         submitEndpoint: '/contact',
         onSuccess: () => {
-            gtag('event', 'conversion', {
-                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
-                'value': 1.0,
-                'currency': 'EUR'
-            });
+            // Conversion tracking is handled on the thank-you page
+            // to ensure proper tracking regardless of form submission method
         },
         fields: {
             'offerte-page-name': {
@@ -193,11 +184,8 @@ function initServiceContactForms() {
                 resetButtonId: `send-another-message-${slug}`,
                 submitEndpoint: '/contact',
                 onSuccess: () => {
-                    gtag('event', 'conversion', {
-                        'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
-                        'value': 1.0,
-                        'currency': 'EUR'
-                    });
+                    // Conversion tracking is handled on the thank-you page
+                    // to ensure proper tracking regardless of form submission method
                 },
                 fields: {
                     [`name-${slug}`]: {

@@ -220,12 +220,10 @@ document.addEventListener('DOMContentLoaded', function () {
             if (response.ok) {
                 messagesDiv.innerHTML = `<div class="alert alert-success">${result.message}</div>`;
 
-
+                // Conversion tracking is handled on the thank-you page
+                // to ensure proper tracking regardless of form submission method
                 if (typeof gtag_event === 'function') {
                     gtag_event('generate_lead');
-                }
-                if (typeof gtag_report_conversion === 'function') {
-                    gtag_report_conversion();
                 }
 
                 bookingForm.reset();
