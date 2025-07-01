@@ -29,9 +29,28 @@ function initHomepageContactForm() {
         successCardId: 'contact-success-card',
         resetButtonId: 'contact-send-another-message',
         submitEndpoint: '/contact',
-        onSuccess: () => {
-            // Conversion tracking is handled on the thank-you page
-            // to ensure proper tracking regardless of form submission method
+        onSuccess: async (formData) => {
+            const email = formData['contact-email'];
+            const phone = formData['contact-phone'];
+            const name = formData['contact-name'];
+
+            const enhancedConversionData = {};
+            if (email) {
+                enhancedConversionData.email = await FormValidator.hashSha256(email);
+            }
+            if (phone) {
+                enhancedConversionData.phone_number = await FormValidator.hashSha256(phone);
+            }
+            if (name) {
+                enhancedConversionData.first_name = await FormValidator.hashSha256(name);
+            }
+
+            gtag('event', 'conversion', {
+                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                'value': 1.0,
+                'currency': 'EUR',
+                'enhanced_conversion_data': enhancedConversionData
+            });
         },
         fields: {
             'contact-name': {
@@ -75,9 +94,28 @@ function initMainContactPageForm() {
         successCardId: 'contact-page-success-card',
         resetButtonId: 'contact-page-send-another-message',
         submitEndpoint: '/contact',
-        onSuccess: () => {
-            // Conversion tracking is handled on the thank-you page
-            // to ensure proper tracking regardless of form submission method
+        onSuccess: async (formData) => {
+            const email = formData['contact-page-email'];
+            const phone = formData['contact-page-phone'];
+            const name = formData['contact-page-name'];
+
+            const enhancedConversionData = {};
+            if (email) {
+                enhancedConversionData.email = await FormValidator.hashSha256(email);
+            }
+            if (phone) {
+                enhancedConversionData.phone_number = await FormValidator.hashSha256(phone);
+            }
+            if (name) {
+                enhancedConversionData.first_name = await FormValidator.hashSha256(name);
+            }
+
+            gtag('event', 'conversion', {
+                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                'value': 1.0,
+                'currency': 'EUR',
+                'enhanced_conversion_data': enhancedConversionData
+            });
         },
         fields: {
             'contact-page-name': {
@@ -121,9 +159,28 @@ function initOffertePageForm() {
         successCardId: 'offerte-page-success-card',
         resetButtonId: 'offerte-page-send-another-message',
         submitEndpoint: '/contact',
-        onSuccess: () => {
-            // Conversion tracking is handled on the thank-you page
-            // to ensure proper tracking regardless of form submission method
+        onSuccess: async (formData) => {
+            const email = formData['offerte-page-email'];
+            const phone = formData['offerte-page-phone'];
+            const name = formData['offerte-page-name'];
+
+            const enhancedConversionData = {};
+            if (email) {
+                enhancedConversionData.email = await FormValidator.hashSha256(email);
+            }
+            if (phone) {
+                enhancedConversionData.phone_number = await FormValidator.hashSha256(phone);
+            }
+            if (name) {
+                enhancedConversionData.first_name = await FormValidator.hashSha256(name);
+            }
+
+            gtag('event', 'conversion', {
+                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                'value': 1.0,
+                'currency': 'EUR',
+                'enhanced_conversion_data': enhancedConversionData
+            });
         },
         fields: {
             'offerte-page-name': {
@@ -183,9 +240,28 @@ function initServiceContactForms() {
                 successCardId: `success-card-${slug}`,
                 resetButtonId: `send-another-message-${slug}`,
                 submitEndpoint: '/contact',
-                onSuccess: () => {
-                    // Conversion tracking is handled on the thank-you page
-                    // to ensure proper tracking regardless of form submission method
+                onSuccess: async (formData) => {
+                    const email = formData[`email-${slug}`];
+                    const phone = formData[`phone-${slug}`];
+                    const name = formData[`name-${slug}`];
+
+                    const enhancedConversionData = {};
+                    if (email) {
+                        enhancedConversionData.email = await FormValidator.hashSha256(email);
+                    }
+                    if (phone) {
+                        enhancedConversionData.phone_number = await FormValidator.hashSha256(phone);
+                    }
+                    if (name) {
+                        enhancedConversionData.first_name = await FormValidator.hashSha256(name);
+                    }
+
+                    gtag('event', 'conversion', {
+                        'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
+                        'value': 1.0,
+                        'currency': 'EUR',
+                        'enhanced_conversion_data': enhancedConversionData
+                    });
                 },
                 fields: {
                     [`name-${slug}`]: {

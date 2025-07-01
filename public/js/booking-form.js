@@ -226,16 +226,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     gtag_event('generate_lead');
                 }
 
-                bookingForm.reset();
-                document.getElementById('photo-preview').innerHTML = '';
-                setTimeout(() => {
-                    showStep(1);
-                    messagesDiv.innerHTML = '';
-                    closeModal();
-                    // Redirect to thank-you page for consistent user experience
-                    const redirectUrl = result.redirectUrl || '/thank-you';
-                    window.location.href = redirectUrl;
-                }, 3000);
+                window.location.href = '/thank-you';
             } else {
                 let errorMsg = result.message || 'Er is een onbekende fout opgetreden.';
                 if (result.errors) {

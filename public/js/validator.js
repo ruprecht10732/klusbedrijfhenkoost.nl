@@ -262,7 +262,8 @@ class FormValidator {
                 if (data.success) {
                     this.showSuccessState();
                     if (this.onSuccessCallback && typeof this.onSuccessCallback === 'function') {
-                        this.onSuccessCallback();
+                        const formData = this.getFormData();
+                        this.onSuccessCallback(formData);
                     }
                     // Redirect to thank-you page after a short delay for consistent behavior
                     setTimeout(() => {
@@ -279,6 +280,19 @@ class FormValidator {
                 this.showAlert('error', 'Er is een fout opgetreden bij het verzenden van het formulier.');
                 console.error('Form submission error:', error);
             });
+    }
+
+    /**
+     * Collects all form data into a plain object.
+     * @returns {Object} - An object containing form field names and their values.
+     */
+    getFormData() {
+        const data = {};
+        const formData = new FormData(this.form);
+        for (let [key, value] of formData.entries()) {
+            data[key] = value;
+        }
+        return data;
     }
 
     /**
@@ -415,10 +429,25 @@ class FormValidator {
         }
 
 
-        const regex = /^((\+|00(\s|\s?\-\s?)?)31(\s|\s?\-\s?)?(\(0\)[\-\s]?)?|0)[1-9]((\s|\s?\-\s?)?[0-9]){8}$/; return {
+        const regex = /^((\+|00(\s|\s?\-\s?)?)31(\s|\s?\-\s?)?(\(0\)[\-\s]?)?|0)[1-9]((\s|\s?\-\s?)?[0-9]){8}$/;
+        return {
             valid: regex.test(phone),
             message: regex.test(phone) ? '' : 'Voer een geldig telefoonnummer in'
         };
+    }
+
+    /**
+     * Hashes a string using SHA256 algorithm.
+     * @param {string} value - The string to hash.
+     * @returns {Promise<string>} - A promise that resolves with the SHA256 hash.
+     */
+    static async hashSha256(value) {
+        const textEncoder = new TextEncoder();
+        const data = textEncoder.encode(value.toLowerCase().trim());
+        const hashBuffer = await crypto.subtle.digest('SHA-256', data);
+        const hashArray = Array.from(new Uint8Array(hashBuffer));
+        const hexHash = hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+        return hexHash;
     }
 }
 
