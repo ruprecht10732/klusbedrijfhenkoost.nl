@@ -27,4 +27,10 @@ router.get('/deuren-en-ramen-specialist', (req, res) => {
     });
 });
 
+router.get('/montage-service-den-helder', (req, res) => {
+    res.sendFile('montage-service-den-helder.html', {
+        root: path.join(__dirname, '../public')
+    });
+});
+
 module.exports = router;
