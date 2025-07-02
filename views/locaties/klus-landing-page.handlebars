@@ -2,16 +2,7 @@
 <html lang="nl">
 
 <head>
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-KNJ5Q9VD');</script>
-    <!-- End Google Tag Manager -->
+    
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{pageTitle}}</title>
@@ -32,16 +23,9 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="{{stylesheetPath}}">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLKQJ6MVPS"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-XLKQJ6MVPS');
-        gtag('config', 'AW-17238535982');
-    </script>
+    
+    {{> shared/cookie-consent }}
+    {{> shared/tracking-scripts }}
     
 </head>
 
