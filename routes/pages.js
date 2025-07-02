@@ -22,9 +22,9 @@ router.get('/alle-locaties-en-diensten', pageController.getHtmlSitemapPage);
 
 // Standalone HTML pages (no layout)
 router.get('/deuren-en-ramen-specialist', (req, res) => {
-  res.sendFile('deuren-en-ramen-specialist.html', { 
-    root: path.join(__dirname, '../public') 
-  });
+    res.sendFile('deuren-en-ramen-specialist.html', {
+        root: path.join(__dirname, '../public')
+    });
 });
 
 module.exports = router;
