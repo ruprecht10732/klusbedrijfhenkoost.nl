@@ -85,6 +85,17 @@
         tailwind.config = {
             theme: {
                 extend: {
+                    colors: {
+                        'brand-orange': {
+                            500: '#ea580c',
+                            600: '#c2410c',
+                            700: '#9a3412',
+                        },
+                        'brand-dark': {
+                            800: '#1f2937',
+                            900: '#111827',
+                        }
+                    },
                     fontFamily: {
                         'grotesk': ['Roboto', 'sans-serif'],
                     }
@@ -183,7 +194,7 @@
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- Header -->
-    <header class="bg-white shadow-xl border-b-2 border-blue-100">
+    <header class="bg-white shadow-xl border-b-2 border-brand-orange-500">
         <div class="max-w-7xl mx-auto px-6 py-4">
             <div class="flex items-center justify-between">
                 <!-- Logo Section -->
@@ -196,10 +207,10 @@
                     <!-- Phone (Always visible) -->
                     <a href="tel:+31629397687"
                         onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="flex items-center text-blue-600 hover:text-blue-800 font-semibold text-sm sm:text-base transition-colors group">
+                        class="flex items-center text-brand-dark-800 hover:text-brand-orange-600 font-semibold text-sm sm:text-base transition-colors group">
                         <div
-                            class="flex items-center justify-center w-8 h-8 bg-blue-100 rounded-full mr-2 group-hover:bg-blue-200 transition-colors">
-                            <i class="fas fa-phone text-sm"></i>
+                            class="flex items-center justify-center w-8 h-8 bg-brand-orange-100 rounded-full mr-2 group-hover:bg-brand-orange-200 transition-colors">
+                            <i class="fas fa-phone text-sm text-brand-orange-600"></i>
                         </div>
                         <span class="hidden sm:inline">+31 6 29397687</span>
                         <span class="sm:hidden">Bel</span>
@@ -220,7 +231,7 @@
             <!-- Mobile-friendly specialty text -->
             <div class="mt-3 sm:hidden text-center">
                 <p class="text-sm text-gray-600">
-                    <span class="font-semibold text-blue-600">Specialist in Deuren & Ramen</span> • Den Helder
+                    <span class="font-semibold text-brand-orange-600">Specialist in Deuren & Ramen</span> • Den Helder
                 </p>
             </div>
         </div>
@@ -232,62 +243,64 @@
             <div class="grid lg:grid-cols-2 gap-16 items-center">
                 <div class="space-y-8">
                     <!-- Trust indicators -->
-                    <div class="flex flex-wrap items-center gap-6 text-sm">
-                        <div class="flex items-center text-green-600 font-semibold">
-                            <i class="fas fa-shield-check mr-2"></i>
-                            25 jaar ervaring
+                    <div class="space-y-3 sm:space-y-0 sm:flex sm:flex-wrap sm:items-center sm:gap-6">
+                        <div class="flex items-center text-brand-orange-600 font-semibold bg-orange-50 px-3 py-2 rounded-lg">
+                            <i class="fas fa-shield-check mr-2 text-base"></i>
+                            <span class="text-sm">25 jaar ervaring</span>
                         </div>
-                        <div class="flex items-center text-blue-600 font-semibold">
-                            <i class="fas fa-star mr-1"></i>
-                            <i class="fas fa-star mr-1"></i>
-                            <i class="fas fa-star mr-1"></i>
-                            <i class="fas fa-star mr-1"></i>
-                            <i class="fas fa-star mr-2"></i>
-                            5.0 Google Reviews
+                        <div class="flex items-center text-blue-600 font-semibold bg-blue-50 px-3 py-2 rounded-lg">
+                            <div class="flex mr-2">
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                                <i class="fas fa-star text-yellow-400 text-xs"></i>
+                            </div>
+                            <span class="text-sm">5.0 Google Reviews</span>
                         </div>
-                        <div class="flex items-center text-orange-600 font-semibold">
-                            <i class="fas fa-euro-sign mr-2"></i>
-                            Voordelige prijzen
+                        <div class="flex items-center text-brand-orange-600 font-semibold bg-orange-50 px-3 py-2 rounded-lg">
+                            <i class="fas fa-euro-sign mr-2 text-base"></i>
+                            <span class="text-sm">Voordelige prijzen</span>
                         </div>
                     </div>
 
                     <!-- Main headline -->
                     <div>
                         <h1 class="font-grotesk text-5xl lg:text-6xl font-bold tracking-tight leading-none mb-6">
-                            <span class="text-gray-900">Uw deuren & ramen</span>
-                            <span class="block text-blue-600">weer perfect in orde</span>
+                            <span class="text-brand-dark-900">Uw deuren & ramen</span>
+                            <span class="block text-brand-orange-600">weer perfect in orde</span>
                             <span class="block text-2xl lg:text-3xl text-gray-600 font-normal mt-2">vakkundig geholpen
                                 in Den Helder</span>
                         </h1>
 
                         <!-- Key benefits -->
-                        <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-blue-100">
+                        <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-brand-orange-200">
                             <div class="grid sm:grid-cols-2 gap-4">
                                 <div class="flex items-center text-gray-700">
                                     <div
-                                        class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
-                                        <i class="fas fa-check text-green-600 text-sm"></i>
+                                        class="w-8 h-8 bg-brand-orange-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                                        <i class="fas fa-check text-brand-orange-600 text-sm"></i>
                                     </div>
                                     <span class="font-medium">Prijsopgave vooraf</span>
                                 </div>
                                 <div class="flex items-center text-gray-700">
                                     <div
-                                        class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
-                                        <i class="fas fa-check text-green-600 text-sm"></i>
+                                        class="w-8 h-8 bg-brand-orange-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                                        <i class="fas fa-check text-brand-orange-600 text-sm"></i>
                                     </div>
                                     <span class="font-medium">Geen voorrijkosten</span>
                                 </div>
                                 <div class="flex items-center text-gray-700">
                                     <div
-                                        class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
-                                        <i class="fas fa-check text-green-600 text-sm"></i>
+                                        class="w-8 h-8 bg-brand-orange-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                                        <i class="fas fa-check text-brand-orange-600 text-sm"></i>
                                     </div>
                                     <span class="font-medium">Garantie op werk</span>
                                 </div>
                                 <div class="flex items-center text-gray-700">
                                     <div
-                                        class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
-                                        <i class="fas fa-check text-green-600 text-sm"></i>
+                                        class="w-8 h-8 bg-brand-orange-100 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
+                                        <i class="fas fa-check text-brand-orange-600 text-sm"></i>
                                     </div>
                                     <span class="font-medium">Vriendelijke service</span>
                                 </div>
@@ -311,7 +324,7 @@
                         <div class="flex gap-3">
                             <a href="tel:+31629397687"
                                 onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                                class="flex-1 group bg-white hover:bg-blue-50 border-2 border-blue-600 text-blue-600 hover:text-blue-700 font-bold py-5 px-6 rounded-2xl text-lg transition-all duration-300 text-center shadow-md hover:shadow-lg transform hover:-translate-y-1">
+                                class="flex-1 group bg-white hover:bg-brand-orange-50 border-2 border-brand-orange-600 text-brand-orange-600 hover:text-brand-orange-700 font-bold py-5 px-6 rounded-2xl text-lg transition-all duration-300 text-center shadow-md hover:shadow-lg transform hover:-translate-y-1">
                                 <i class="fas fa-phone mr-2"></i>
                                 <span class="hidden sm:inline">Bel voor advies</span>
                                 <span class="sm:hidden">Bellen</span>
@@ -331,7 +344,7 @@
                     <!-- Quick contact info -->
                     <div class="text-center sm:text-left">
                         <p class="text-lg text-gray-600 mb-2">
-                            <i class="fas fa-phone mr-2 text-blue-600"></i>
+                            <i class="fas fa-phone mr-2 text-brand-orange-600"></i>
                             <strong class="text-gray-800">+31 6 29397687</strong>
                         </p>
                         <p class="text-sm text-gray-500">
@@ -489,7 +502,7 @@
             <div class="space-y-12">
                 <div class="py-8 border-b border-gray-200">
                     <h3 class="font-grotesk text-xl font-bold mb-4">
-                        <i class="fas fa-user-check mr-2 text-blue-600"></i>
+                        <i class="fas fa-user-check mr-2 text-brand-orange-600"></i>
                         Eén ervaren vakman
                     </h3>
                     <p class="text-lg text-gray-700 leading-relaxed">
@@ -500,7 +513,7 @@
                 </div>
                 <div class="py-8 border-b border-gray-200">
                     <h3 class="font-grotesk text-xl font-bold mb-4">
-                        <i class="fas fa-euro-sign mr-2 text-blue-600"></i>
+                        <i class="fas fa-euro-sign mr-2 text-brand-orange-600"></i>
                         Duidelijkheid vooraf
                     </h3>
                     <p class="text-lg text-gray-700 leading-relaxed">
@@ -510,7 +523,7 @@
                 </div>
                 <div class="py-8">
                     <h3 class="font-grotesk text-xl font-bold mb-4">
-                        <i class="fas fa-map-marker-alt mr-2 text-blue-600"></i>
+                        <i class="fas fa-map-marker-alt mr-2 text-brand-orange-600"></i>
                         Geen voorrijkosten
                     </h3>
                     <p class="text-lg text-gray-700 leading-relaxed">
@@ -725,7 +738,7 @@
                 <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
                     <a href="tel:+31629397687"
                         onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="flex items-center text-blue-600 hover:text-blue-700 font-semibold text-lg transition-colors">
+                        class="flex items-center text-brand-orange-600 hover:text-brand-orange-700 font-semibold text-lg transition-colors">
                         <i class="fas fa-phone mr-3 text-xl"></i>
                         Bel Henk: +31 6 29397687
                     </a>
@@ -745,7 +758,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-12">
+    <footer class="bg-brand-dark-900 text-white py-12">
         <div class="max-w-6xl mx-auto px-6">
             <div class="grid md:grid-cols-3 gap-8">
                 <div>
@@ -754,7 +767,7 @@
                             class="h-10 w-auto filter brightness-0 invert">
                         <div>
                             <h3 class="font-bold text-xl">Henk Oost</h3>
-                            <p class="text-blue-400 text-sm">Klusbedrijf</p>
+                            <p class="text-brand-orange-400 text-sm">Klusbedrijf</p>
                         </div>
                     </div>
                     <p class="text-gray-300 mb-4">
@@ -764,7 +777,7 @@
                     <div class="flex space-x-4">
                         <a href="tel:+31629397687"
                             onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                            class="text-blue-400 hover:text-blue-300 transition-colors">
+                            class="text-brand-orange-400 hover:text-brand-orange-300 transition-colors">
                             <i class="fas fa-phone text-xl"></i>
                         </a>
                         <a href="https://wa.me/31629397687"
