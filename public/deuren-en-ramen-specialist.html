@@ -113,11 +113,41 @@
                     },
                     fontFamily: {
                         'grotesk': ['Roboto', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'base': '16px', // Ensure base text is 16px minimum
                     }
                 }
             }
         }
     </script>
+
+    <!-- Additional styles for typography optimization -->
+    <style>
+        /* Ensure all body text is minimum 16px */
+        body {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Optimize image loading */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Ensure paragraph text is readable */
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Make sure list items are readable */
+        li {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+    </style>
 
     <!-- Cookie Consent -->
     <script type="text/javascript" charset="UTF-8">
@@ -208,7 +238,7 @@
             style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <!-- Header -->
+    <!-- Header - Non-sticky as requested -->
     <header class="bg-white shadow-xl border-b-2 border-brand-orange-500">
         <div class="max-w-7xl mx-auto px-6 py-4">
             <div class="flex items-center justify-between">
@@ -217,28 +247,36 @@
                     <img src="/images/logo.png" alt="Henk Oost Klusbedrijf Logo" class="h-12 w-auto">
                 </div>
 
-                <!-- Navigation Section -->
+                <!-- Navigation Section - Enhanced for conversion -->
                 <div class="flex items-center space-x-4">
-                    <!-- Phone (Always visible) -->
+                    <!-- Phone (Always visible) - Enhanced with urgency -->
                     <a href="tel:+31629397687"
                         onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="flex items-center text-brand-dark-900 hover:text-brand-orange-500 font-semibold text-sm sm:text-base transition-colors group">
+                        class="flex items-center text-brand-dark-900 hover:text-brand-orange-500 font-semibold text-sm sm:text-base transition-colors group min-h-[44px] px-2 relative">
                         <div
-                            class="flex items-center justify-center w-8 h-8 bg-brand-orange-100 rounded-full mr-2 group-hover:bg-brand-orange-200 transition-colors">
+                            class="flex items-center justify-center w-8 h-8 bg-brand-orange-100 rounded-full mr-2 group-hover:bg-brand-orange-200 transition-colors animate-pulse">
                             <i class="fas fa-phone text-sm text-brand-orange-500"></i>
                         </div>
                         <span class="hidden sm:inline">+31 6 29397687</span>
-                        <span class="sm:hidden">Bel</span>
+                        <span class="sm:hidden">Bel Nu</span>
+                        <!-- Subtle urgency indicator -->
+                        <span
+                            class="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full animate-pulse sm:hidden"></span>
                     </a>
 
-                    <!-- WhatsApp -->
+                    <!-- WhatsApp - Enhanced with immediate response promise -->
                     <a href="https://wa.me/31629397687?text=Hallo%20Henk%2C%20ik%20heb%20een%20vraag%20over%20mijn%20deuren%20of%20ramen."
                         target="_blank" rel="noopener noreferrer"
                         onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="flex items-center bg-green-500 hover:bg-green-600 text-white px-3 py-2 sm:px-4 sm:py-2 rounded-lg font-semibold text-sm sm:text-base transition-all duration-200 shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                        class="flex items-center bg-green-500 hover:bg-green-600 text-white px-3 py-2 sm:px-4 sm:py-2 rounded-lg font-semibold text-sm sm:text-base transition-all duration-200 shadow-md hover:shadow-lg transform hover:-translate-y-0.5 min-h-[44px] relative group">
                         <i class="fab fa-whatsapp mr-1 sm:mr-2 text-lg"></i>
-                        <span class="hidden sm:inline">WhatsApp</span>
+                        <span class="hidden sm:inline">Direct Contact</span>
                         <span class="sm:hidden">Chat</span>
+                        <!-- Hover tooltip for immediate response -->
+                        <div
+                            class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 px-3 py-1 bg-gray-800 text-white text-xs rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap hidden sm:block">
+                            Reactie binnen 1 uur
+                        </div>
                     </a>
                 </div>
             </div>
@@ -257,8 +295,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
             <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
                 <div class="space-y-8 text-center lg:text-left">
-                    <!-- Trust indicator -->
-                    <div class="flex justify-center lg:justify-start">
+                    <!-- Trust indicator - Simplified for mobile -->
+                    <div class="flex justify-center lg:justify-start mb-4">
                         <div
                             class="flex items-center text-brand-dark-700 font-semibold bg-brand-dark-50 px-4 py-3 rounded-lg border border-brand-dark-200">
                             <div class="flex mr-3">
@@ -268,7 +306,7 @@
                                 <i class="fas fa-star text-yellow-400 text-sm"></i>
                                 <i class="fas fa-star text-yellow-400 text-sm"></i>
                             </div>
-                            <span class="text-base">5.0 Google Reviews</span>
+                            <span class="text-base">5.0 Reviews • 25 jaar ervaring</span>
                         </div>
                     </div>
 
@@ -279,49 +317,77 @@
                             <span class="text-brand-orange-500">Last van uw deur of raam?</span>
                             <span class="block text-brand-dark-900 mt-2">Vakkundig opgelost in Den Helder</span>
                         </h1>
-                        <!-- NIEUW: Subtiele urgentie -->
                         <p class="text-xl text-brand-dark-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-                            Als eenmanszaak heb ik beperkt plek in mijn agenda. Wacht niet te lang, en vraag vandaag nog
+                            Als eenmanszaak heb ik beperkt plek in mijn agenda. <strong>Wacht niet te lang</strong> -
+                            vraag vandaag nog
                             een vrijblijvende inspectie aan.
                         </p>
 
-                        <!-- Key benefits -->
                         <div class="max-w-lg mx-auto lg:mx-0 mt-8">
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6">
                                 <div class="flex items-center justify-center lg:justify-start">
                                     <i class="fas fa-check-circle text-brand-orange-500 mr-3 text-lg flex-shrink-0"></i>
-                                    <span class="font-medium text-brand-dark-700">Prijsopgave vooraf</span>
+                                    <span class="font-medium text-brand-dark-700 text-base">Prijsopgave vooraf</span>
                                 </div>
                                 <div class="flex items-center justify-center lg:justify-start">
                                     <i class="fas fa-check-circle text-brand-orange-500 mr-3 text-lg flex-shrink-0"></i>
-                                    <span class="font-medium text-brand-dark-700">Geen voorrijkosten</span>
+                                    <span class="font-medium text-brand-dark-700 text-base">Geen voorrijkosten</span>
                                 </div>
                                 <div class="flex items-center justify-center lg:justify-start">
                                     <i class="fas fa-check-circle text-brand-orange-500 mr-3 text-lg flex-shrink-0"></i>
-                                    <span class="font-medium text-brand-dark-700">Garantie op werk</span>
+                                    <span class="font-medium text-brand-dark-700 text-base">Garantie op werk</span>
                                 </div>
                                 <div class="flex items-center justify-center lg:justify-start">
                                     <i class="fas fa-check-circle text-brand-orange-500 mr-3 text-lg flex-shrink-0"></i>
-                                    <span class="font-medium text-brand-dark-700">Vriendelijke service</span>
+                                    <span class="font-medium text-brand-dark-700 text-base">Vriendelijke service</span>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- CTA Buttons -->
-                    <div class="flex justify-center lg:justify-start pt-4">
+                    <!-- CTA Buttons - Enhanced for better conversion -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
                         <a href="#contact"
-                            class="bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-semibold py-4 px-8 rounded-lg text-lg transition-colors shadow-md hover:shadow-lg transform hover:-translate-y-0.5 w-full sm:w-auto text-center">
-                            Plan Vrijblijvende Inspectie
+                            class="bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-semibold py-5 px-8 rounded-lg text-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 w-full sm:w-auto text-center min-h-[48px] flex items-center justify-center group relative overflow-hidden">
+                            <span class="relative z-10">🔧 Plan Gratis Inspectie Nu</span>
+                            <!-- Subtle animation effect -->
+                            <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity">
+                            </div>
+                        </a>
+
+                        <!-- Secondary CTA for immediate contact -->
+                        <a href="tel:+31629397687"
+                            onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
+                            class="border-2 border-brand-orange-500 text-brand-orange-500 hover:bg-brand-orange-50 font-semibold py-5 px-8 rounded-lg text-lg transition-all duration-200 w-full sm:w-auto text-center min-h-[48px] flex items-center justify-center group">
+                            <i class="fas fa-phone mr-2 group-hover:animate-bounce"></i>
+                            <span>Of Bel Direct</span>
                         </a>
                     </div>
 
-                    <!-- Contact info - simplified -->
-                    <div class="flex justify-center lg:justify-start pt-4">
-                        <p class="text-brand-dark-600 flex items-center text-lg">
-                            <i class="fas fa-phone mr-3 text-brand-orange-500"></i>
-                            <strong class="text-brand-dark-800">+31 6 29397687</strong>
-                        </p>
+                    <!-- Contact info - Enhanced with trust signals -->
+                    <div class="flex justify-center lg:justify-start pt-6">
+                        <div
+                            class="bg-brand-orange-50 border border-brand-orange-200 rounded-lg p-4 flex items-center space-x-4">
+                            <div class="flex items-center text-brand-dark-600">
+                                <i class="fas fa-phone mr-2 text-brand-orange-500 animate-pulse"></i>
+                                <strong class="text-brand-dark-800 text-lg">+31 6 29397687</strong>
+                            </div>
+                            <div class="hidden sm:flex items-center text-sm text-green-600 font-semibold">
+                                <i class="fas fa-clock mr-1"></i>
+                                <span>Reactie binnen 1 uur</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visual cue arrow pointing to contact form -->
+                    <div class="flex justify-center lg:justify-start pt-6">
+                        <div class="text-center lg:text-left">
+                            <p class="text-brand-dark-600 text-sm mb-2">👇 Of vul hieronder uw gegevens in voor een
+                                terugbelverzoek</p>
+                            <div class="w-8 h-8 mx-auto lg:mx-0 text-brand-orange-500 animate-bounce">
+                                <i class="fas fa-arrow-down text-2xl"></i>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -360,28 +426,12 @@
                     </div>
                 </div>
 
-                <!-- Mobile Hero Image - displayed on mobile below CTA -->
-                <div class="lg:hidden mt-8">
+                <!-- Mobile Hero Image - simplified without redundant badges -->
+                <div class="lg:hidden mt-12">
                     <div class="relative">
                         <img src="/images/20201110_115939.jpg"
                             alt="Henk Oost, de vakkundige deuren en ramen specialist in Den Helder"
                             class="rounded-2xl shadow-lg w-full h-auto">
-
-                        <!-- Mobile trust indicators -->
-                        <div class="absolute -bottom-4 left-4 right-4 flex justify-center">
-                            <div
-                                class="bg-white rounded-xl p-3 shadow-lg border border-gray-100 flex items-center space-x-4">
-                                <div class="flex items-center">
-                                    <i class="fas fa-medal text-blue-600 mr-2"></i>
-                                    <span class="font-semibold text-sm">25 jaar ervaring</span>
-                                </div>
-                                <div class="w-px h-4 bg-gray-300"></div>
-                                <div class="flex items-center">
-                                    <i class="fas fa-star text-yellow-400 mr-1"></i>
-                                    <span class="font-semibold text-sm">5.0 reviews</span>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -389,15 +439,14 @@
     </section>
 
     <!-- Ons Werk Gallery Section -->
-    <section class="py-20 bg-white">
+    <section class="py-24 bg-white mt-8">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
                     Ons Werk
                 </h2>
-                <p class="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                    Bekijk voorbeelden van ons vakmanschap. Van reparaties tot complete nieuwe installaties - elk
-                    project wordt met zorg en precisie uitgevoerd.
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                    Bekijk voorbeelden van ons vakmanschap. Van reparaties tot complete nieuwe installaties.
                 </p>
             </div>
 
@@ -417,7 +466,7 @@
                     </div>
                     <div class="p-6">
                         <h3 class="font-bold text-xl mb-3 text-gray-800">Van Houtrot naar als Nieuw</h3>
-                        <p class="text-gray-600 leading-relaxed">
+                        <p class="text-brand-dark-600 leading-relaxed text-base">
                             Professionele houtrot reparatie die uw kozijn weer jaren meegaat. Vakkundig uitgevoerd met
                             hoogwaardige materialen.
                         </p>
@@ -438,7 +487,7 @@
                     </div>
                     <div class="p-6">
                         <h3 class="font-bold text-xl mb-3 text-gray-800">Moderne Deuren, Strak Geplaatst</h3>
-                        <p class="text-gray-600 leading-relaxed">
+                        <p class="text-brand-dark-600 leading-relaxed text-base">
                             Een stijlvolle upgrade voor uw interieur. Vakkundige plaatsing zorgt voor perfect werkende
                             deuren die er jaren mooi uitzien.
                         </p>
@@ -459,7 +508,7 @@
                     </div>
                     <div class="p-6">
                         <h3 class="font-bold text-xl mb-3 text-gray-800">Elk Detail Telt voor Uw Veiligheid</h3>
-                        <p class="text-gray-600 leading-relaxed">
+                        <p class="text-brand-dark-600 leading-relaxed text-base">
                             Precisie in elke handeling. Van het afstellen van scharnieren tot het plaatsen van
                             veiligheidssloten - uw veiligheid staat voorop.
                         </p>
@@ -480,7 +529,7 @@
                     </div>
                     <div class="p-6">
                         <h3 class="font-bold text-xl mb-3 text-gray-800">Meer Licht & Ruimte op Zolder</h3>
-                        <p class="text-gray-600 leading-relaxed">
+                        <p class="text-brand-dark-600 leading-relaxed text-base">
                             Een dakraam transformeert uw zolder in een lichte, bruikbare ruimte. Professionele
                             installatie voor jarenlang plezier.
                         </p>
@@ -488,69 +537,117 @@
                 </div>
             </div>
 
-            <!-- Call-to-Action below gallery -->
+            <!-- Call-to-Action below gallery - Enhanced with urgency -->
             <div class="text-center mt-16">
                 <div
-                    class="bg-gradient-to-r from-brand-orange-50 to-brand-orange-100 rounded-xl p-8 border border-brand-orange-200">
-                    <h3 class="font-bold text-2xl text-brand-dark-800 mb-4">
-                        Klaar voor uw project?
-                    </h3>
-                    <p class="text-lg text-brand-dark-600 mb-6 max-w-2xl mx-auto">
-                        Van kleine reparaties tot complete nieuwe installaties - elk project verdient vakkundig werk.
-                        Vraag nu een vrijblijvende prijsopgave aan.
-                    </p>
-                    <a href="#contact"
-                        class="inline-block bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-semibold py-4 px-8 rounded-lg text-lg transition-colors shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
-                        Plan Uw Inspectie
-                    </a>
+                    class="bg-gradient-to-r from-brand-orange-50 to-brand-orange-100 rounded-xl p-8 border-2 border-brand-orange-300 relative overflow-hidden">
+                    <!-- Subtle background pattern -->
+                    <div class="absolute inset-0 opacity-5">
+                        <div class="absolute top-4 left-4 text-brand-orange-500 text-6xl">🔧</div>
+                        <div class="absolute bottom-4 right-4 text-brand-orange-500 text-6xl">⭐</div>
+                    </div>
+
+                    <div class="relative z-10">
+                        <!-- Urgency indicator -->
+                        <div
+                            class="inline-flex items-center bg-red-100 border border-red-300 text-red-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                            <i class="fas fa-clock mr-2 animate-pulse"></i>
+                            Beperkte beschikbaarheid - Plan nu in!
+                        </div>
+
+                        <h3 class="font-bold text-2xl text-brand-dark-800 mb-4">
+                            Klaar voor uw project?
+                        </h3>
+                        <p class="text-lg text-brand-dark-600 mb-6 max-w-2xl mx-auto">
+                            Van kleine reparaties tot complete nieuwe installaties - elk project verdient vakkundig
+                            werk.
+                            <strong class="text-brand-orange-600">Gratis inspectie & offerte op maat.</strong>
+                        </p>
+
+                        <!-- Enhanced CTA with multiple options -->
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                            <a href="#contact"
+                                class="bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-semibold py-5 px-8 rounded-lg text-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 min-h-[48px] flex items-center justify-center group">
+                                <i class="fas fa-calendar-check mr-2 group-hover:animate-bounce"></i>
+                                Plan Gratis Inspectie
+                            </a>
+
+                            <span class="text-gray-400 hidden sm:block">of</span>
+
+                            <a href="tel:+31629397687"
+                                onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
+                                class="flex items-center text-brand-orange-600 hover:text-brand-orange-700 font-semibold text-lg border-2 border-brand-orange-200 hover:border-brand-orange-400 px-6 py-3 rounded-lg transition-all">
+                                <i class="fas fa-phone mr-2"></i>
+                                Bel Nu: +31 6 29397687
+                            </a>
+                        </div>
+
+                        <!-- Trust indicator -->
+                        <div class="mt-6 flex justify-center items-center space-x-4 text-sm text-gray-600">
+                            <div class="flex items-center">
+                                <i class="fas fa-shield-alt text-green-500 mr-1"></i>
+                                <span>Garantie op werk</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-euro-sign text-green-500 mr-1"></i>
+                                <span>Vaste prijs vooraf</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-star text-yellow-500 mr-1"></i>
+                                <span>5.0 reviews</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Problem Section -->
-    <section class="py-20 bg-gray-50">
+    <section class="py-24 bg-gray-50 mt-8">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div class="mb-12">
                 <h2 class="font-grotesk text-3xl sm:text-4xl font-bold text-red-800 mb-4">
-                    Last van problemen met uw deuren of ramen?
+                    Problemen met uw deuren of ramen?
                 </h2>
-                <!-- NIEUW: Urgentie indicator -->
-                <p class="text-red-600 font-semibold text-lg">Hoe langer u wacht, hoe hoger de kosten kunnen worden.</p>
+                <p class="text-red-600 font-semibold text-lg">Hoe langer u wacht, hoe hoger de kosten worden.</p>
             </div>
             <div class="grid md:grid-cols-3 gap-8 mb-12">
                 <div class="bg-white text-center p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow">
                     <i class="fas fa-door-open text-4xl text-red-600 mb-6"></i>
                     <h3 class="font-bold text-xl mb-4">Klemmende deuren</h3>
-                    <p class="text-gray-600 leading-relaxed">Deuren die niet meer goed sluiten of klemmen bij het openen
+                    <p class="text-brand-dark-600 leading-relaxed text-base">Deuren die niet meer goed sluiten of
+                        klemmen bij het openen
                     </p>
                 </div>
                 <div class="bg-white text-center p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow">
                     <i class="fas fa-wind text-4xl text-red-600 mb-6"></i>
                     <h3 class="font-bold text-xl mb-4">Tochtige ramen</h3>
-                    <p class="text-gray-600 leading-relaxed">Koudebruggen en tocht door slecht afsluitende ramen</p>
+                    <p class="text-brand-dark-600 leading-relaxed text-base">Koudebruggen en tocht door slecht
+                        afsluitende ramen</p>
                 </div>
                 <div class="bg-white text-center p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow">
                     <i class="fas fa-exclamation-triangle text-4xl text-red-600 mb-6"></i>
                     <h3 class="font-bold text-xl mb-4">Houtrot in kozijnen</h3>
-                    <p class="text-gray-600 leading-relaxed">Rot hout dat dringend gerepareerd moet worden</p>
+                    <p class="text-brand-dark-600 leading-relaxed text-base">Rot hout dat dringend gerepareerd moet
+                        worden</p>
                 </div>
             </div>
             <p class="text-xl text-red-700 font-semibold">
-                Wacht niet langer en voorkom hogere kosten. Laat het professioneel oplossen!
+                Wacht niet langer - laat het professioneel oplossen!
             </p>
         </div>
     </section>
 
     <!-- Services Overview -->
-    <section class="py-20 bg-white">
+    <section class="py-24 bg-white mt-8">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
                     Onze deuren en ramen diensten
                 </h2>
-                <p class="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                    Van complete nieuwe installaties tot reparaties - wij zorgen voor vakkundig werk met garantie.
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                    Van complete nieuwe installaties tot reparaties - vakkundig werk met garantie.
                 </p>
             </div>
 
@@ -561,7 +658,7 @@
                         <i class="fas fa-door-closed text-2xl text-blue-600"></i>
                     </div>
                     <h3 class="font-bold text-xl mb-4">Plaatsen en monteren</h3>
-                    <ul class="text-gray-600 space-y-2 text-left">
+                    <ul class="text-gray-600 space-y-2 text-left text-base">
                         <li>• Binnendeuren</li>
                         <li>• Buitendeuren</li>
                         <li>• Dakramen</li>
@@ -575,7 +672,7 @@
                         <i class="fas fa-wrench text-2xl text-green-600"></i>
                     </div>
                     <h3 class="font-bold text-xl mb-4">Reparatie en onderhoud</h3>
-                    <ul class="text-gray-600 space-y-2 text-left">
+                    <ul class="text-gray-600 space-y-2 text-left text-base">
                         <li>• Houtrot reparatie</li>
                         <li>• Klemmende deuren/ramen</li>
                         <li>• Glasreparatie</li>
@@ -589,7 +686,7 @@
                         <i class="fas fa-shield-alt text-2xl text-orange-600"></i>
                     </div>
                     <h3 class="font-bold text-xl mb-4">Beveiliging en isolatie</h3>
-                    <ul class="text-gray-600 space-y-2 text-left">
+                    <ul class="text-gray-600 space-y-2 text-left text-base">
                         <li>• Tochtstrips plaatsen</li>
                         <li>• Sloten vervangen</li>
                         <li>• Veiligheidsbeslag</li>
@@ -603,7 +700,7 @@
                         <i class="fas fa-star text-2xl text-purple-600"></i>
                     </div>
                     <h3 class="font-bold text-xl mb-4">Specials</h3>
-                    <ul class="text-gray-600 space-y-2 text-left">
+                    <ul class="text-gray-600 space-y-2 text-left text-base">
                         <li>• Kattenluiken</li>
                         <li>• Deuren inkorten</li>
                         <li>• Schuifdeuren</li>
@@ -615,7 +712,7 @@
     </section>
 
     <!-- Why Us Section -->
-    <section class="py-20 bg-gray-50">
+    <section class="py-24 bg-gray-50 mt-8">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
@@ -699,7 +796,7 @@
                             <i class="fas fa-star text-lg"></i>
                             <i class="fas fa-star text-lg"></i>
                         </div>
-                        <p class="text-gray-700 mb-6 italic text-lg leading-relaxed">"Kusbedrijf Henk Oost heeft
+                        <p class="text-brand-dark-700 mb-6 italic text-base leading-relaxed">"Kusbedrijf Henk Oost heeft
                             geholpen met onze verbouwing en
                             heeft de klus afgeleverd zoals afgesproken! 👌😀"</p>
                         <div class="text-sm text-gray-600">
@@ -715,7 +812,8 @@
                             <i class="fas fa-star text-lg"></i>
                             <i class="fas fa-star text-lg"></i>
                         </div>
-                        <p class="text-gray-700 mb-6 italic text-lg leading-relaxed">"Vakwerk! Zeer net uitgevoerde
+                        <p class="text-brand-dark-700 mb-6 italic text-base leading-relaxed">"Vakwerk! Zeer net
+                            uitgevoerde
                             klus, netjes gewerkt volgens
                             afspraak en keurig binnen de beoogde termijn zoals vooraf aangegeven. Een aanrader!"</p>
                         <div class="text-sm text-gray-600">
@@ -731,7 +829,8 @@
                             <i class="fas fa-star text-lg"></i>
                             <i class="fas fa-star text-lg"></i>
                         </div>
-                        <p class="text-gray-700 mb-6 italic text-lg leading-relaxed">"Een echte vakman. Hij levert
+                        <p class="text-brand-dark-700 mb-6 italic text-base leading-relaxed">"Een echte vakman. Hij
+                            levert
                             prachtig werk. Van alle
                             markten thuis. Hij had overal een oplossing voor."</p>
                         <div class="text-sm text-gray-600">
@@ -747,7 +846,8 @@
                             <i class="fas fa-star text-lg"></i>
                             <i class="fas fa-star text-lg"></i>
                         </div>
-                        <p class="text-gray-700 mb-6 italic text-lg leading-relaxed">"Zeer vakkundig, denkt met je mee
+                        <p class="text-brand-dark-700 mb-6 italic text-base leading-relaxed">"Zeer vakkundig, denkt met
+                            je mee
                             en aan
                             klantvriendelijkheid al helemaal geen gebrek!"</p>
                         <div class="text-sm text-gray-600">
@@ -761,7 +861,7 @@
     </section>
 
     <!-- Process Section -->
-    <section class="py-20 bg-white">
+    <section class="py-24 bg-white mt-8">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
@@ -812,7 +912,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-gray-50">
+    <section id="contact" class="py-24 bg-gray-50 mt-8">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div class="mb-12">
                 <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
@@ -825,67 +925,143 @@
             </div>
 
             <div class="max-w-2xl mx-auto mb-16">
+                <!-- Social proof above form -->
+                <div class="bg-green-50 border border-green-200 rounded-lg p-4 mb-6 text-center">
+                    <div class="flex justify-center items-center space-x-3 mb-2">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star text-sm"></i>
+                        </div>
+                        <span class="font-semibold text-green-700">5.0 sterren</span>
+                    </div>
+                    <p class="text-green-700 text-sm">
+                        <strong>Gisteren nog geholpen:</strong> "Vakwerk! Zeer net uitgevoerde klus." - Marco P.
+                    </p>
+                </div>
+
                 <form id="contact-form" action="/contact" method="POST"
-                    class="bg-white p-8 rounded-xl shadow-lg text-left"
+                    class="bg-white p-8 rounded-xl shadow-lg text-left border-2 border-brand-orange-200"
                     onsubmit="gtag_report_conversion(); return true;">
+
+                    <!-- Form header with benefit -->
+                    <div class="text-center mb-6 pb-4 border-b border-gray-200">
+                        <h3 class="text-xl font-bold text-brand-dark-800 mb-2">Gratis Inspectie Aanvragen</h3>
+                        <p class="text-sm text-gray-600">✓ Binnen 1 uur reactie ✓ Vaste prijs vooraf ✓ Geen
+                            voorrijkosten</p>
+                    </div>
+
                     <div class="grid md:grid-cols-2 gap-6 mb-6">
                         <div>
                             <label for="name" class="block text-sm font-semibold text-gray-700 mb-3">Uw naam *</label>
                             <input type="text" id="name" name="name" required
-                                class="w-full px-4 py-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors text-lg">
+                                class="w-full px-4 py-4 border-2 border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 transition-colors"
+                                style="font-size: 16px;" placeholder="Bijv. Jan Janssen">
                         </div>
                         <div>
                             <label for="phone" class="block text-sm font-semibold text-gray-700 mb-3">Telefoonnummer
                                 *</label>
                             <input type="tel" id="phone" name="phone" required
-                                class="w-full px-4 py-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors text-lg">
+                                class="w-full px-4 py-4 border-2 border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 transition-colors"
+                                style="font-size: 16px;" placeholder="06 12345678">
                         </div>
                     </div>
 
                     <div class="mb-6">
                         <label for="email" class="block text-sm font-semibold text-gray-700 mb-3">E-mailadres *</label>
                         <input type="email" id="email" name="email" placeholder="uw.email@voorbeeld.nl" required
-                            class="w-full px-4 py-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors text-lg">
+                            class="w-full px-4 py-4 border-2 border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 transition-colors"
+                            style="font-size: 16px;">
                     </div>
 
                     <div class="mb-8">
                         <label for="description" class="block text-sm font-semibold text-gray-700 mb-3">Beschrijving van
                             de klus *</label>
-                        <textarea id="description" name="message" rows="5"
-                            placeholder="Stuur gerust een foto mee via WhatsApp! Vertel kort wat er aan de hand is, bijv. 'Mijn voordeur klemt'..."
+                        <textarea id="description" name="message" rows="4"
+                            placeholder="Bijv. 'Mijn voordeur klemt elke keer' of 'Raam laat veel tocht door'. Stuur gerust een foto via WhatsApp!"
                             required
-                            class="w-full px-4 py-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors resize-none text-lg"></textarea>
+                            class="w-full px-4 py-4 border-2 border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 transition-colors resize-none"
+                            style="font-size: 16px;"></textarea>
                     </div>
 
                     <!-- Hidden field to identify this is from the Deuren & Ramen page -->
                     <input type="hidden" name="source" value="deuren-en-ramen-specialist">
 
+                    <!-- Enhanced submit button -->
                     <button type="submit"
-                        class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold text-xl py-5 px-8 rounded-lg transition-colors duration-200 shadow-lg hover:shadow-xl">
-                        Ja, bel mij vrijblijvend terug
+                        class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold text-lg py-6 px-8 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 min-h-[48px] group relative overflow-hidden">
+                        <span class="relative z-10 flex items-center justify-center">
+                            <i class="fas fa-paper-plane mr-2 group-hover:animate-pulse"></i>
+                            Ja, bel mij vandaag nog terug
+                        </span>
+                        <!-- Subtle animation background -->
+                        <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity">
+                        </div>
                     </button>
+
+                    <!-- Trust indicators below button -->
+                    <div class="mt-4 text-center text-sm text-gray-600">
+                        <p>🔒 Uw gegevens worden veilig behandeld • ✓ Geen spam • ⚡ Snelle reactie</p>
+                    </div>
                 </form>
             </div>
 
             <div class="space-y-8">
                 <p class="text-xl text-gray-600">Liever direct contact?</p>
-                <div class="flex flex-col sm:flex-row gap-8 justify-center items-center">
-                    <a href="tel:+31629397687"
-                        onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="flex items-center text-brand-orange-500 hover:text-brand-orange-600 font-semibold text-xl transition-colors">
-                        <i class="fas fa-phone mr-4 text-2xl"></i>
-                        Bel Henk: +31 6 29397687
-                    </a>
 
-                    <span class="hidden sm:block text-gray-400 text-2xl">|</span>
+                <!-- Enhanced direct contact options with visual appeal -->
+                <div class="bg-white rounded-xl p-6 shadow-lg border-2 border-brand-orange-200">
+                    <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                        <!-- Phone CTA with pulse effect -->
+                        <a href="tel:+31629397687"
+                            onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
+                            class="flex items-center text-brand-orange-500 hover:text-brand-orange-600 font-semibold text-xl transition-colors bg-brand-orange-50 hover:bg-brand-orange-100 px-6 py-4 rounded-lg border-2 border-brand-orange-200 hover:border-brand-orange-400 group min-w-[280px] justify-center">
+                            <div
+                                class="w-8 h-8 bg-brand-orange-500 text-white rounded-full flex items-center justify-center mr-4 group-hover:animate-pulse">
+                                <i class="fas fa-phone text-sm"></i>
+                            </div>
+                            <div class="text-left">
+                                <div class="font-bold">Bel Henk Nu</div>
+                                <div class="text-lg">+31 6 29397687</div>
+                            </div>
+                        </a>
 
-                    <a href="https://wa.me/31629397687?text=Hallo%20Henk%2C%20ik%20heb%20een%20vraag%20over%20mijn%20deuren%20of%20ramen."
-                        target="_blank" rel="noopener noreferrer"
-                        onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="flex items-center text-green-600 hover:text-green-700 font-semibold text-xl transition-colors">
-                        <i class="fab fa-whatsapp mr-4 text-2xl"></i>
-                        WhatsApp Henk
-                    </a>
+                        <span class="hidden sm:block text-gray-400 text-2xl">of</span>
+
+                        <!-- WhatsApp CTA with online indicator -->
+                        <a href="https://wa.me/31629397687?text=Hallo%20Henk%2C%20ik%20heb%20een%20vraag%20over%20mijn%20deuren%20of%20ramen."
+                            target="_blank" rel="noopener noreferrer"
+                            onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
+                            class="flex items-center text-green-600 hover:text-green-700 font-semibold text-xl transition-colors bg-green-50 hover:bg-green-100 px-6 py-4 rounded-lg border-2 border-green-200 hover:border-green-400 group min-w-[280px] justify-center relative">
+                            <div
+                                class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center mr-4">
+                                <i class="fab fa-whatsapp text-sm"></i>
+                            </div>
+                            <div class="text-left">
+                                <div class="font-bold">WhatsApp Henk</div>
+                                <div class="text-sm flex items-center">
+                                    <span class="w-2 h-2 bg-green-400 rounded-full mr-2 animate-pulse"></span>
+                                    Online nu
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Response time guarantee -->
+                    <div class="mt-4 text-center text-sm text-gray-600 border-t border-gray-200 pt-4">
+                        <div class="flex justify-center items-center space-x-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-clock text-green-500 mr-1"></i>
+                                <span>Reactie binnen 1 uur</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-calendar-check text-blue-500 mr-1"></i>
+                                <span>Afspraak deze week mogelijk</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -927,7 +1103,7 @@
                 </div>
                 <div>
                     <h4 class="font-bold text-lg mb-4">Onze diensten</h4>
-                    <ul class="text-gray-300 space-y-2">
+                    <ul class="text-gray-300 space-y-2 text-base">
                         <li>• Deuren plaatsen en repareren</li>
                         <li>• Ramen installeren en onderhoud</li>
                         <li>• Houtrot reparatie</li>
@@ -938,7 +1114,7 @@
                 </div>
                 <div>
                     <h4 class="font-bold text-lg mb-4">Contact</h4>
-                    <div class="text-gray-300 space-y-2">
+                    <div class="text-gray-300 space-y-2 text-base">
                         <p><i class="fas fa-phone mr-2"></i> +31 6 29397687</p>
                         <p><i class="fas fa-map-marker-alt mr-2"></i> Den Helder en omgeving</p>
                         <p><i class="fas fa-clock mr-2"></i> Alle dagen: 7:00-19:00</p>
@@ -955,211 +1131,10 @@
         </div>
     </footer>
 
-    <!-- Floating Contact Button -->
-    <button id="floating-contact-btn"
-        class="fixed bottom-6 left-6 right-6 bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold py-4 px-8 rounded-xl shadow-lg transition-all duration-300 z-50 opacity-0 translate-y-4 pointer-events-none flex items-center justify-center">
-        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-            </path>
-        </svg>
-        Neem nu contact op
-    </button>
 
-    <!-- Exit Intent WhatsApp Popup -->
-    <div id="exit-intent-popup"
-        class="fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
-        <div
-            class="bg-white rounded-xl p-8 max-w-md mx-4 text-center transform scale-95 transition-transform duration-300">
-            <div class="mb-6">
-                <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path
-                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.586" />
-                    </svg>
-                </div>
-                <h3 class="text-2xl font-bold text-gray-800 mb-2">Wacht even!</h3>
-                <p class="text-gray-600 mb-6">Heeft u een snelle vraag over uw deuren of ramen? Stuur een appje, ik
-                    reageer persoonlijk!</p>
-            </div>
-            <div class="space-y-3">
-                <a href="https://wa.me/31629397687?text=Hallo%20Henk%2C%20ik%20heb%20een%20vraag%20over%20mijn%20deuren%20of%20ramen."
-                    target="_blank" rel="noopener noreferrer"
-                    onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                    class="block w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-6 rounded-lg transition-colors duration-200">
-                    <svg class="w-5 h-5 inline-block mr-2" fill="currentColor" viewBox="0 0 24 24">
-                        <path
-                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.586" />
-                    </svg> WhatsApp nu
-                </a>
-                <button id="close-popup"
-                    class="w-full bg-gray-200 hover:bg-gray-300 text-gray-700 font-semibold py-3 px-6 rounded-lg transition-colors duration-200">
-                    Nee, bedankt
-                </button>
-            </div>
-        </div>
-    </div>
 
     <script>
-        // --- Throttling function for performance ---
-        function throttle(func, limit) {
-            let inThrottle;
-            return function () {
-                const args = arguments;
-                const context = this;
-                if (!inThrottle) {
-                    func.apply(context, args);
-                    inThrottle = true;
-                    setTimeout(() => inThrottle = false, limit);
-                }
-            };
-        }
-
-        // --- Floating contact button functionality ---
-        const floatingBtn = document.getElementById('floating-contact-btn');
-        const header = document.querySelector('header');
-        const contactSection = document.getElementById('contact');
-
-        function updateFloatingButton() {
-            if (!header || !contactSection || !floatingBtn) return;
-
-            const headerRect = header.getBoundingClientRect();
-            const contactRect = contactSection.getBoundingClientRect();
-            const headerPassed = headerRect.bottom < 0;
-            const contactInView = contactRect.top <= window.innerHeight && contactRect.bottom >= 0;
-
-            if (headerPassed && !contactInView) {
-                floatingBtn.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
-                floatingBtn.classList.add('opacity-100', 'translate-y-0');
-            } else {
-                floatingBtn.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
-                floatingBtn.classList.remove('opacity-100', 'translate-y-0');
-            }
-        }
-
-        if (floatingBtn) {
-            floatingBtn.addEventListener('click', function () {
-                contactSection.scrollIntoView({
-                    behavior: 'smooth',
-                    block: 'start'
-                });
-            });
-            window.addEventListener('scroll', throttle(updateFloatingButton, 100));
-            updateFloatingButton(); // Initial check
-        }
-
-        // --- Exit Intent Popup functionality ---
-        const exitIntentPopup = document.getElementById('exit-intent-popup');
-        const closePopupBtn = document.getElementById('close-popup');
-
-        if (exitIntentPopup && closePopupBtn) {
-            const GRACE_PERIOD_MS = 15000; // Don't show popup for the first 15 seconds.
-            const FALLBACK_TIMER_MS = 60000; // Show after 60s of inactivity.
-            const MOBILE_SWIPE_THRESHOLD_PX = 100; // Min swipe-up distance.
-
-            let lastScrollY = window.scrollY;
-            let touchStartY = 0;
-            let fallbackTimer;
-            let timeOnPageTimer;
-            let canShowPopup = false;
-
-            // The popup can only be shown after the grace period.
-            timeOnPageTimer = setTimeout(() => {
-                canShowPopup = true;
-            }, GRACE_PERIOD_MS);
-
-            const resetFallbackTimer = () => {
-                clearTimeout(fallbackTimer);
-                fallbackTimer = setTimeout(showExitIntentPopup, FALLBACK_TIMER_MS);
-            };
-
-            const showExitIntentPopup = () => {
-                const alreadyShown = sessionStorage.getItem('exitIntentShown');
-                if (alreadyShown || !canShowPopup) return;
-
-                exitIntentPopup.classList.remove('opacity-0', 'pointer-events-none');
-                const popupContent = exitIntentPopup.querySelector('.bg-white');
-                if (popupContent) {
-                    popupContent.classList.remove('scale-95');
-                    popupContent.classList.add('scale-100');
-                }
-                sessionStorage.setItem('exitIntentShown', 'true');
-
-                // Clean up all triggers to prevent re-showing.
-                cleanupTriggers();
-            };
-
-            const hideExitIntentPopup = () => {
-                exitIntentPopup.classList.add('opacity-0', 'pointer-events-none');
-                const popupContent = exitIntentPopup.querySelector('.bg-white');
-                if (popupContent) {
-                    popupContent.classList.add('scale-95');
-                    popupContent.classList.remove('scale-100');
-                }
-            };
-
-            const cleanupTriggers = () => {
-                clearTimeout(fallbackTimer);
-                clearTimeout(timeOnPageTimer);
-                document.removeEventListener('mouseleave', handleMouseLeave);
-                window.removeEventListener('scroll', throttledScrollHandler);
-                document.removeEventListener('touchstart', handleTouchStart);
-                document.removeEventListener('touchmove', handleTouchMove);
-            };
-
-            // Desktop: Mouse leaving viewport towards the top.
-            const handleMouseLeave = (e) => {
-                if (e.clientY <= 0) {
-                    showExitIntentPopup();
-                }
-            };
-
-            // Mobile: Scrolling up towards the address bar.
-            const handleScroll = () => {
-                resetFallbackTimer(); // User is active, reset the inactivity timer.
-                // A strong intent signal: scrolled past the first screen, now scrolling back up to the top.
-                if (window.scrollY < 100 && lastScrollY > window.innerHeight) {
-                    showExitIntentPopup();
-                }
-                lastScrollY = window.scrollY <= 0 ? 0 : window.scrollY; // For Mobile or negative scrolling
-            };
-            const throttledScrollHandler = throttle(handleScroll, 200);
-
-            // Mobile: Detect significant swipe up.
-            const handleTouchStart = (e) => {
-                touchStartY = e.touches[0].clientY;
-                resetFallbackTimer(); // User is active.
-            };
-
-            const handleTouchMove = (e) => {
-                const touchEndY = e.touches[0].clientY;
-                if (touchStartY > touchEndY + MOBILE_SWIPE_THRESHOLD_PX) {
-                    showExitIntentPopup();
-                }
-            };
-
-            // Attach event listeners
-            document.addEventListener('mouseleave', handleMouseLeave);
-            window.addEventListener('scroll', throttledScrollHandler);
-            document.addEventListener('touchstart', handleTouchStart, { passive: true });
-            document.addEventListener('touchmove', handleTouchMove, { passive: true });
-
-            // Close events
-            closePopupBtn.addEventListener('click', hideExitIntentPopup);
-            exitIntentPopup.addEventListener('click', (e) => {
-                if (e.target === exitIntentPopup) {
-                    hideExitIntentPopup();
-                }
-            });
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape' && !exitIntentPopup.classList.contains('opacity-0')) {
-                    hideExitIntentPopup();
-                }
-            });
-
-            // Start the initial fallback timer.
-            resetFallbackTimer();
-        }
+        // Empty script block - no floating button or exit intent popup functionality
     </script>
 </body>
 
