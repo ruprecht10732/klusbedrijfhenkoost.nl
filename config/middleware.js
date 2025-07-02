@@ -23,6 +23,7 @@ function registerMiddleware(app) {
                     "https://www.termsfeed.com",
                     "https://cdn.jsdelivr.net",
                     "https://unpkg.com",
+                    "https://cdn.tailwindcss.com",
                     "'unsafe-inline'",
                 ],
                 scriptSrcElem: [
@@ -32,6 +33,7 @@ function registerMiddleware(app) {
                     "https://www.termsfeed.com",
                     "https://cdn.jsdelivr.net",
                     "https://unpkg.com",
+                    "https://cdn.tailwindcss.com",
                     "'unsafe-inline'",
                     "'unsafe-eval'",
                 ],

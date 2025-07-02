@@ -1,4 +1,5 @@
 const express = require('express');
+const path = require('path');
 const router = express.Router();
 const pageController = require('../controllers/pageController');
 
@@ -19,5 +20,11 @@ router.get('/kleine-klussen-den-helder', pageController.getKleineKlussenDenHelde
 router.get('/locaties/:locationSlug', pageController.getLocationHubPage);
 router.get('/alle-locaties-en-diensten', pageController.getHtmlSitemapPage);
 
+// Standalone HTML pages (no layout)
+router.get('/deuren-en-ramen-specialist', (req, res) => {
+  res.sendFile('deuren-en-ramen-specialist.html', { 
+    root: path.join(__dirname, '../public') 
+  });
+});
 
 module.exports = router;
