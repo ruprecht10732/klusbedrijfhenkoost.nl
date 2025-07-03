@@ -8,7 +8,7 @@ const apiInstance = new Brevo.TransactionalEmailsApi();
 const apiKey = apiInstance.authentications['apiKey'];
 apiKey.apiKey = process.env.BREVO_API_KEY;
 
-let compiledContactTemplate, compiledBookingCustomerTemplate, compiledBookingAdminTemplate, compiledConversationalTemplate, compiledContactConfirmationTemplate;
+let compiledContactTemplate, compiledBookingCustomerTemplate, compiledBookingAdminTemplate, compiledConversationalTemplate, compiledContactConfirmationTemplate, compiledMultiStepQuoteTemplate;
 
 const initEmailTemplates = () => {
   try {
@@ -36,6 +36,11 @@ const initEmailTemplates = () => {
     const contactConfirmationEmailTemplate = fs.readFileSync(contactConfirmationTemplatePath, 'utf8');
     compiledContactConfirmationTemplate = Handlebars.compile(contactConfirmationEmailTemplate);
     console.log("Contact confirmation email template compiled successfully.");
+    
+    const multiStepQuoteTemplatePath = path.join(__dirname, '..', 'views', 'emails', 'multi-step-quote.handlebars');
+    const multiStepQuoteEmailTemplate = fs.readFileSync(multiStepQuoteTemplatePath, 'utf8');
+    compiledMultiStepQuoteTemplate = Handlebars.compile(multiStepQuoteEmailTemplate);
+    console.log("Multi-step quote email template compiled successfully.");
   } catch (err) {
     console.error("FATAL ERROR: Could not load or compile an email template. Exiting.", err);
     process.exit(1);
@@ -89,6 +94,7 @@ const getCompiledBookingCustomerTemplate = () => compiledBookingCustomerTemplate
 const getCompiledBookingAdminTemplate = () => compiledBookingAdminTemplate;
 const getCompiledConversationalTemplate = () => compiledConversationalTemplate;
 const getCompiledContactConfirmationTemplate = () => compiledContactConfirmationTemplate;
+const getCompiledMultiStepQuoteTemplate = () => compiledMultiStepQuoteTemplate;
 
 module.exports = {
   initEmailTemplates,
@@ -98,4 +104,5 @@ module.exports = {
   getCompiledBookingAdminTemplate,
   getCompiledConversationalTemplate,
   getCompiledContactConfirmationTemplate,
+  getCompiledMultiStepQuoteTemplate,
 };

@@ -4,7 +4,8 @@ const {
     getCompiledBookingCustomerTemplate,
     getCompiledBookingAdminTemplate,
     getCompiledConversationalTemplate,
-    getCompiledContactConfirmationTemplate
+    getCompiledContactConfirmationTemplate,
+    getCompiledMultiStepQuoteTemplate
 } = require('../services/emailService');
 const { escapeHTML } = require('../utils/sanitizeUtils');
 const { generateBaseSeoData, generateBreadcrumbSchema, generateJsonLdScript } = require('../utils/seoUtils');
@@ -419,9 +420,114 @@ const handleConversationalForm = async (req, res) => {
     }
 };
 
+const handleMultiStepQuote = async (req, res) => {
+    try {
+        const { 
+            service_clicked, 
+            job_type, 
+            timeline, 
+            street, 
+            city, 
+            description, 
+            name, 
+            phone, 
+            email 
+        } = req.body;
+
+        // Basic validation
+        if (!service_clicked || !job_type || !timeline || !street || !city || !name || !phone || !email) {
+            return res.status(400).json({
+                success: false,
+                message: "Alle verplichte velden moeten worden ingevuld."
+            });
+        }
+
+        // Sanitize data
+        const sanitizedData = {
+            service_clicked: escapeHTML(service_clicked),
+            job_type: escapeHTML(job_type),
+            timeline: escapeHTML(timeline),
+            street: escapeHTML(street),
+            city: escapeHTML(city),
+            description: escapeHTML(description || 'Geen beschrijving gegeven'),
+            name: escapeHTML(name),
+            email: email,
+            phone: escapeHTML(phone),
+            currentYear: new Date().getFullYear()
+        };
+
+        // Prepare email content
+        const htmlContent = getCompiledMultiStepQuoteTemplate()(sanitizedData);
+
+        const emailOptions = {
+            to: [{ email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }],
+            subject: `Nieuwe Offerte-aanvraag: ${sanitizedData.service_clicked}`,
+            htmlContent: htmlContent,
+            sender: { name: 'Website Offerte Formulier', email: 'info@klusbedrijfhenkoost.nl' },
+            replyTo: { name: sanitizedData.name, email: sanitizedData.email }
+        };
+
+        // Log email configuration
+        logger.info(`POST /api/multi-step-quote - Attempting to send business email to: ${emailOptions.to[0].email}`);
+
+        // Send email to business
+        let businessEmailSent = false;
+        try {
+            await sendTransactionalEmail(emailOptions);
+            businessEmailSent = true;
+            logger.info(`POST /api/multi-step-quote - Business email sent successfully to ${emailOptions.to[0].email}`);
+        } catch (businessEmailError) {
+            logger.error(`POST /api/multi-step-quote - Error sending business email: ${businessEmailError.message}`, { error: businessEmailError });
+        }
+
+        // Send confirmation email to customer
+        let userEmailSent = false;
+        try {
+            const userHtmlContent = getCompiledContactConfirmationTemplate()({
+                name: sanitizedData.name,
+            });
+
+            const userEmailOptions = {
+                to: [{ email: sanitizedData.email, name: sanitizedData.name }],
+                subject: 'Bevestiging van uw offerte-aanvraag',
+                htmlContent: userHtmlContent,
+                sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+                replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' }
+            };
+
+            await sendTransactionalEmail(userEmailOptions);
+            userEmailSent = true;
+            logger.info(`POST /api/multi-step-quote - User confirmation email sent successfully to ${sanitizedData.email}`);
+        } catch (userEmailError) {
+            logger.error(`POST /api/multi-step-quote - Error sending user confirmation email: ${userEmailError.message}`, { error: userEmailError });
+        }
+
+        // Check if at least one email was sent successfully
+        if (businessEmailSent || userEmailSent) {
+            logger.info(`POST /api/multi-step-quote - Email processing completed. Business: ${businessEmailSent}, User: ${userEmailSent}`);
+            return res.status(200).json({
+                success: true,
+                message: "Uw offerte-aanvraag is succesvol verzonden. We nemen zo spoedig mogelijk contact met u op.",
+                redirectUrl: "/thank-you"
+            });
+        } else {
+            // Both emails failed
+            throw new Error('Both business and user emails failed to send');
+        }
+
+    } catch (error) {
+        logger.error(`POST /api/multi-step-quote - Error processing submission: ${error.message}`, { error });
+        return res.status(500).json({
+            success: false,
+            message: "Er is een onverwachte fout opgetreden bij het verwerken van uw aanvraag. Probeer het later opnieuw."
+        });
+    }
+};
+
 module.exports = {
     handleContactForm,
     handleBookingForm,
     upload,
     handleConversationalForm,
+    handleMultiStepQuote,
 };
