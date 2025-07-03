@@ -23,1118 +23,498 @@
         "description": "Specialist in deuren en ramen in Den Helder. Vakkundige plaatsing, reparatie en onderhoud.",
         "url": "https://klusbedrijfhenkoost.nl/deuren-en-ramen-specialist",
         "telephone": "+31629397687",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Den Helder",
-            "addressCountry": "NL"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "52.9544",
-            "longitude": "4.7638"
-        },
+        "address": { "@type": "PostalAddress", "addressLocality": "Den Helder", "addressCountry": "NL" },
+        "geo": { "@type": "GeoCoordinates", "latitude": "52.9544", "longitude": "4.7638" },
         "openingHours": "Mo-Fr 08:00-18:00, Sa 08:00-17:00",
-        "serviceArea": {
-            "@type": "GeoCircle",
-            "geoMidpoint": {
-                "@type": "GeoCoordinates",
-                "latitude": "52.9544",
-                "longitude": "4.7638"
-            },
-            "geoRadius": "25000"
-        },
+        "serviceArea": { "@type": "GeoCircle", "geoMidpoint": { "@type": "GeoCoordinates", "latitude": "52.9544", "longitude": "4.7638" }, "geoRadius": "25000" },
         "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Deuren en Ramen Diensten",
+            "@type": "OfferCatalog", "name": "Deuren en Ramen Diensten",
             "itemListElement": [
-                {
-                    "@type": "Offer",
-                    "name": "Deur plaatsen en monteren",
-                    "description": "Professionele plaatsing van binnen- en buitendeuren"
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Raam installatie",
-                    "description": "Vakkundige installatie van ramen en dakramen"
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Houtrot reparatie",
-                    "description": "Reparatie van houtrot in kozijnen en deuren"
-                },
-                {
-                    "@type": "Offer",
-                    "name": "Kozijn onderhoud",
-                    "description": "Onderhoud en reparatie van kozijnen"
-                }
+                { "@type": "Offer", "name": "Deur plaatsen en monteren", "description": "Professionele plaatsing van binnen- en buitendeuren" },
+                { "@type": "Offer", "name": "Raam installatie", "description": "Vakkundige installatie van ramen en dakramen" },
+                { "@type": "Offer", "name": "Houtrot reparatie", "description": "Reparatie van houtrot in kozijnen en deuren" },
+                { "@type": "Offer", "name": "Kozijn onderhoud", "description": "Onderhoud en reparatie van kozijnen" }
             ]
         }
     }
     </script>
 
+    <!-- Fonts and Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <!-- Tailwind CSS CDN -->
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        'brand-orange': {
-                            50: '#fff7ed',
-                            100: '#ffedd5',
-                            200: '#fed7aa',
-                            300: '#fdba74',
-                            400: '#fb923c',
-                            500: '#F87517',
-                            600: '#ea580c',
-                            700: '#c2410c',
-                            800: '#9a3412',
-                            900: '#7c2d12'
-                        },
-                        'brand-dark': {
-                            50: '#f8fafc',
-                            100: '#f1f5f9',
-                            200: '#e2e8f0',
-                            300: '#cbd5e1',
-                            400: '#94a3b8',
-                            500: '#64748b',
-                            600: '#475569',
-                            700: '#334155',
-                            800: '#1e293b',
-                            900: '#0f172a'
-                        }
+                        'brand-orange': { 50: '#fff7ed', 100: '#ffedd5', 200: '#fed7aa', 300: '#fdba74', 400: '#fb923c', 500: '#F87517', 600: '#ea580c', 700: '#c2410c', 800: '#9a3412', 900: '#7c2d12' },
+                        'brand-dark': { 50: '#f8fafc', 100: '#f1f5f9', 200: '#e2e8f0', 300: '#cbd5e1', 400: '#94a3b8', 500: '#64748b', 600: '#475569', 700: '#334155', 800: '#1e293b', 900: '#0f172a' }
                     },
                     fontFamily: {
-                        'grotesk': ['Roboto', 'sans-serif'],
+                        'sans': ['Poppins', 'sans-serif'],
                     },
-                    fontSize: {
-                        'base': '16px', // Ensure base text is 16px minimum
-                    }
                 }
             }
         }
     </script>
-
-    <!-- Additional styles for typography optimization -->
     <style>
-        /* Ensure all body text is minimum 16px */
         body {
-            font-size: 16px;
-            line-height: 1.6;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
         }
 
-        /* Optimize image loading */
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-
-        /* Ensure paragraph text is readable */
-        p {
-            font-size: 16px;
-            line-height: 1.6;
-        }
-
-        /* Make sure list items are readable */
-        li {
-            font-size: 16px;
-            line-height: 1.5;
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.9)), url('/images/20201110_115939.jpg');
+            background-size: cover;
+            background-position: center;
         }
     </style>
 
     <!-- Cookie Consent -->
     <script type="text/javascript" charset="UTF-8">
-        function initCookieConsent() {
-            cookieconsent.run({
-                "notice_banner_type": "simple",
-                "consent_type": "express",
-                "palette": "light",
-                "language": "nl",
-                "page_load_consent_levels": ["strictly-necessary"],
-                "notice_banner_reject_button_hide": false,
-                "preferences_center_close_button_hide": false,
-                "page_refresh_confirmation_buttons": false,
-                "website_name": "https://klusbedrijfhenkoost.nl",
-                "callbacks": {
-                    onConsent: function (consent) {
-                        const hasTargetingConsent = consent && consent.categories && consent.categories.targeting;
-                        const consentState = hasTargetingConsent ? 'granted' : 'denied';
-                    }
-                }
-            });
-        }
+        function initCookieConsent() { cookieconsent.run({ "notice_banner_type": "simple", "consent_type": "express", "palette": "light", "language": "nl", "page_load_consent_levels": ["strictly-necessary"], "notice_banner_reject_button_hide": false, "preferences_center_close_button_hide": false, "page_refresh_confirmation_buttons": false, "website_name": "https://klusbedrijfhenkoost.nl" }); }
     </script>
     <script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
         charset="UTF-8" async onload="initCookieConsent()"></script>
 
     <!-- Tracking Scripts -->
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-KNJ5Q9VD');</script>
-    <!-- End Google Tag Manager -->
-
-    <!-- Google tag (gtag.js) -->
+    <script>(function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-KNJ5Q9VD');</script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLKQJ6MVPS"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
+    <script> window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-XLKQJ6MVPS'); gtag('config', 'AW-17238535982');</script>
+    <script> function gtag_report_conversion(url) { var callback = function () { if (typeof (url) != 'undefined') { window.location = url; } }; gtag('event', 'conversion', { 'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA', 'event_callback': callback }); return false; } </script>
+    <script> function gtag_report_phone_conversion(url) { var callback = function () { if (typeof (url) != 'undefined') { window.location = url; } }; gtag('event', 'conversion', { 'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA', 'value': 1.0, 'currency': 'EUR', 'event_callback': callback }); return false; } </script>
 
-        gtag('config', 'G-XLKQJ6MVPS');
-        gtag('config', 'AW-17238535982');
-    </script>
-
-    <!-- Event snippet for Submit lead form conversion page -->
-    <script>
-        function gtag_report_conversion(url) {
-            var callback = function () {
-                if (typeof (url) != 'undefined') {
-                    window.location = url;
-                }
-            };
-            gtag('event', 'conversion', {
-                'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA',
-                'event_callback': callback
-            });
-            return false;
-        }
-    </script>
-
-    <!-- Event snippet for Click to call conversion page -->
-    <script>
-        function gtag_report_phone_conversion(url) {
-            var callback = function () {
-                if (typeof (url) != 'undefined') {
-                    window.location = url;
-                }
-            };
-            gtag('event', 'conversion', {
-                'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA',
-                'value': 1.0,
-                'currency': 'EUR',
-                'event_callback': callback
-            });
-            return false;
-        }
-    </script>
 </head>
 
-<body>
+<body class="bg-slate-50">
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KNJ5Q9VD" height="0" width="0"
             style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
 
-    <!-- Header - Flat, minimal design -->
-    <header class="bg-white border-b-2 border-brand-orange-500">
-        <div class="max-w-7xl mx-auto px-6 py-4">
-            <div class="flex items-center justify-between">
-                <!-- Logo Section -->
-                <div class="flex items-center">
-                    <img src="/images/logo.png" alt="Henk Oost Klusbedrijf Logo" class="h-12 w-auto">
+    <!-- Header & Hero Section -->
+    <header class="hero-bg text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="flex justify-between items-center mb-12">
+                <div class="bg-white p-2 rounded-lg shadow-sm">
+                    <img src="/images/logo.png" alt="Henk Oost Klusbedrijf Logo" class="h-10">
                 </div>
-
-                <!-- Navigation Section - Enhanced for conversion -->
-                <div class="flex items-center space-x-4">
-                    <!-- Phone (Always visible) - Enhanced with urgency -->
-                    <a href="tel:+31629397687"
-                        onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="flex items-center text-brand-dark-900 hover:text-brand-orange-500 font-semibold text-sm sm:text-base transition-colors group min-h-[44px] px-2 relative">
-                        <div
-                            class="flex items-center justify-center w-8 h-8 bg-brand-orange-100 rounded-full mr-2 group-hover:bg-brand-orange-200 transition-colors">
-                            <i class="fas fa-phone text-sm text-brand-orange-500"></i>
-                        </div>
-                        <span class="hidden sm:inline">+31 6 29397687</span>
-                        <span class="sm:hidden">Bel Nu</span>
-                        <!-- Subtle urgency indicator -->
-                        <span
-                            class="absolute -top-1 -right-1 w-3 h-3 bg-red-500 rounded-full animate-pulse sm:hidden"></span>
-                    </a>
-
-                    <!-- WhatsApp - Enhanced with immediate response promise -->
-                    <a href="https://wa.me/31629397687?text=Hallo%20Henk%2C%20ik%20heb%20een%20vraag%20over%20mijn%20deuren%20of%20ramen."
-                        target="_blank" rel="noopener noreferrer"
-                        onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="flex items-center bg-green-500 hover:bg-green-600 text-white px-3 py-2 sm:px-4 sm:py-2 font-semibold text-sm sm:text-base transition-all duration-200 min-h-[44px] relative group">
-                        <i class="fab fa-whatsapp mr-1 sm:mr-2 text-lg"></i>
-                        <span class="hidden sm:inline">Direct Contact</span>
-                        <span class="sm:hidden">Chat</span>
-                        <!-- Hover tooltip for immediate response -->
-                        <div
-                            class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 px-3 py-1 bg-gray-800 text-white text-xs rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap hidden sm:block">
-                            Reactie binnen 1 uur
-                        </div>
-                    </a>
-                </div>
+                <a href="tel:+31629397687" onclick="gtag_report_phone_conversion();"
+                    class="font-semibold text-sm sm:text-base flex items-center space-x-2">
+                    <span class="hidden md:inline">Bel direct:</span>
+                    <span>06 29397687</span>
+                    <i class="fa-solid fa-phone-volume text-brand-orange-500 text-xl ml-1"></i>
+                </a>
             </div>
-
-            <!-- Mobile-friendly specialty text -->
-            <div class="mt-3 sm:hidden text-center">
-                <p class="text-sm text-gray-600">
-                    <span class="font-semibold text-brand-orange-500">Specialist in Deuren en Ramen</span> • Den Helder
-                </p>
+            <div class="text-center py-10">
+                <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+                    Uw Deur & Raam Specialist<br> in Den Helder
+                </h1>
+                <p class="mt-6 text-xl sm:text-2xl font-light max-w-2xl mx-auto">Vakkundig herstel en montage voor
+                    klemmende deuren, tochtige ramen, houtrot en meer.</p>
+                <p class="mt-8 text-lg font-semibold">Waarmee kan ik u helpen?</p>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="bg-white py-16 sm:py-20 lg:py-24 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-                <div class="space-y-8 text-center lg:text-left">
-                    <!-- Trust indicator - Simplified for mobile -->
-                    <div class="flex justify-center lg:justify-start mb-4">
-                        <div
-                            class="flex items-center text-brand-dark-700 font-semibold bg-brand-dark-50 px-4 py-3 rounded-lg border border-brand-dark-200">
-                            <div class="flex mr-3">
-                                <i class="fas fa-star text-yellow-400 text-sm"></i>
-                                <i class="fas fa-star text-yellow-400 text-sm"></i>
-                                <i class="fas fa-star text-yellow-400 text-sm"></i>
-                                <i class="fas fa-star text-yellow-400 text-sm"></i>
-                                <i class="fas fa-star text-yellow-400 text-sm"></i>
-                            </div>
-                            <span class="text-base">5.0 Reviews • 25 jaar ervaring</span>
-                        </div>
-                    </div>
-
-                    <!-- Main headline -->
-                    <div class="space-y-6">
-                        <h1
-                            class="font-grotesk text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
-                            <span class="text-brand-orange-500">Last van uw deur of raam?</span>
-                            <span class="block text-brand-dark-900 mt-2">Vakkundig opgelost in Den Helder</span>
-                        </h1>
-                        <p class="text-xl text-brand-dark-600 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-                            U krijgt altijd de expertise van mij, Henk. Daarom is mijn agenda snel vol. <strong>Wacht
-                                niet te lang</strong> en vraag vrijblijvend informatie aan.
-                        </p>
-                    </div>
-
-                    <!-- CTA Buttons - Simplified with clear primary action -->
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
-                        <!-- Primary CTA - Made even more prominent -->
-                        <a href="#contact"
-                            class="bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-semibold py-5 px-8 text-lg transition-all duration-200 w-full sm:w-auto text-center min-h-[48px] flex items-center justify-center group relative overflow-hidden">
-                            <span class="relative z-10">� Vrijblijvende Informatie</span>
-                            <!-- Subtle animation effect -->
-                            <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity">
-                            </div>
-                        </a>
-
-                        <!-- Secondary CTA - Visually de-emphasized -->
-                        <a href="tel:+31629397687"
-                            onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                            class="text-brand-orange-500 hover:text-brand-orange-600 font-medium py-2 px-4 text-base transition-all duration-200 w-full sm:w-auto text-center flex items-center justify-center">
-                            <i class="fas fa-phone mr-2"></i>
-                            <span>Of Bel Direct</span>
-                        </a>
-                    </div>
-
-                    <!-- Value propositions moved below CTA buttons to reinforce decision after primary action -->
-                    <div class="max-w-lg mx-auto lg:mx-0 mt-8">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6">
-                            <div class="flex items-center justify-center lg:justify-start">
-                                <i class="fas fa-check-circle text-brand-orange-500 mr-3 text-lg flex-shrink-0"></i>
-                                <span class="font-medium text-brand-dark-700 text-base">Prijsopgave vooraf</span>
-                            </div>
-                            <div class="flex items-center justify-center lg:justify-start">
-                                <i class="fas fa-check-circle text-brand-orange-500 mr-3 text-lg flex-shrink-0"></i>
-                                <span class="font-medium text-brand-dark-700 text-base">Geen voorrijkosten</span>
-                            </div>
-                            <div class="flex items-center justify-center lg:justify-start">
-                                <i class="fas fa-check-circle text-brand-orange-500 mr-3 text-lg flex-shrink-0"></i>
-                                <span class="font-medium text-brand-dark-700 text-base">Garantie op werk</span>
-                            </div>
-                            <div class="flex items-center justify-center lg:justify-start">
-                                <i class="fas fa-check-circle text-brand-orange-500 mr-3 text-lg flex-shrink-0"></i>
-                                <span class="font-medium text-brand-dark-700 text-base">Vriendelijke service</span>
-                            </div>
-                        </div>
-                    </div>
+    <main>
+        <!-- Service Cards -->
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group">
+                    <img src="/images/deur-nieuw.png" alt="Nieuw geplaatste moderne deur"
+                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <p class="font-bold text-slate-800 py-4 text-lg">Deuren Plaatsen</p>
                 </div>
-
-                <!-- Hero Image -->
-                <div class="relative hidden lg:block">
-                    <div class="relative z-10">
-                        <img src="/images/20201110_115939.jpg"
-                            alt="Henk Oost, de vakkundige deuren en ramen specialist in Den Helder"
-                            class="w-full h-auto transform hover:scale-105 transition-transform duration-300">
-
-                        <!-- Image overlay badges -->
-                        <div
-                            class="absolute -bottom-6 -left-6 bg-white p-4 border-t-2 border-brand-orange-500">
-                            <div class="flex items-center space-x-3">
-                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
-                                    <i class="fas fa-medal text-blue-600 text-xl"></i>
-                                </div>
-                                <div>
-                                    <p class="font-bold text-gray-800">25 jaar</p>
-                                    <p class="text-sm text-gray-600">Ervaring</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="absolute -top-6 -right-6 bg-green-500 text-white rounded-2xl p-4 shadow-xl">
-                            <div class="text-center">
-                                <p class="font-bold text-lg">100%</p>
-                                <p class="text-sm">Tevreden</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Background decoration -->
-                    <div
-                        class="absolute inset-0 bg-gradient-to-tr from-blue-200 to-transparent rounded-3xl transform rotate-3 scale-105 opacity-20">
-                    </div>
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group">
+                    <img src="/images/dakraam-landing.png" alt="Nieuw geplaatst dakraam"
+                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <p class="font-bold text-slate-800 py-4 text-lg">Ramen & Dakramen</p>
                 </div>
-
-                <!-- Mobile Hero Image - simplified without redundant badges -->
-                <div class="lg:hidden mt-12">
-                    <div class="relative">
-                        <img src="/images/20201110_115939.jpg"
-                            alt="Henk Oost, de vakkundige deuren en ramen specialist in Den Helder"
-                            class="w-full h-auto">
-                    </div>
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group">
+                    <img src="/images/houtrot-voor-na.png" alt="Voor en na foto van houtrot reparatie"
+                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <p class="font-bold text-slate-800 py-4 text-lg">Houtrot Herstel</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group">
+                    <img src="/images/safety door.png" alt="Vakman die een deurscharnier afstelt"
+                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <p class="font-bold text-slate-800 py-4 text-lg">Overige Reparaties</p>
                 </div>
             </div>
         </div>
-    </section>
 
-    <!-- Ons Werk Gallery Section -->
-    <section class="py-24 bg-white mt-8">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
-                    Ons Werk
-                </h2>
-                <p class="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                    Bekijk voorbeelden van ons vakmanschap. Van reparaties tot complete nieuwe installaties.
-                </p>
-            </div>
-
-            <!-- Gallery Grid - 2x3 on desktop, single column on mobile -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12">
-                <!-- 1. Voor en Na Deuren Transformatie - NEW FEATURED ITEM -->
-                <div class="bg-white md:col-span-2 lg:col-span-1">
-                    <div class="relative">
-                        <img src="/images/voor-na-deuren.png"
-                            alt="Voor en na foto van een complete deuren transformatie project"
-                            class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
-                        <div
-                            class="absolute top-4 left-4 bg-purple-600 text-white px-3 py-1 text-sm font-semibold">
-                            Transformatie
-                        </div>
-                    </div>
-                    <div class="pt-4">
-                        <h3 class="font-bold text-xl mb-3 text-gray-800">Complete Deurtransformatie</h3>
-                        <p class="text-brand-dark-600 leading-relaxed text-base">
-                            Van verouderd naar modern en stijlvol. Een volledige transformatie die laat zien wat
-                            vakmanschap kan bereiken.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 2. Houtrot Reparatie - Voor/Na -->
-                <div class="bg-white">
-                    <div class="relative">
-                        <img src="/images/houtrot-voor-na.png"
-                            alt="Voor en na foto van een vakkundige houtrot reparatie aan een kozijn"
-                            class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
-                        <div
-                            class="absolute top-4 left-4 bg-red-600 text-white px-3 py-1 text-sm font-semibold">
-                            Reparatie
-                        </div>
-                    </div>
-                    <div class="pt-4">
-                        <h3 class="font-bold text-xl mb-3 text-gray-800">Van Houtrot naar als Nieuw</h3>
-                        <p class="text-brand-dark-600 leading-relaxed text-base">
-                            Professionele houtrot reparatie die uw kozijn weer jaren meegaat. Vakkundig uitgevoerd met
-                            hoogwaardige materialen.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 3. Moderne Deur Geplaatst -->
-                <div class="bg-white">
-                    <div class="relative">
-                        <img src="/images/deur-nieuw.png"
-                            alt="Een modern, strak afgehangen binnendeur, geplaatst door Henk Oost"
-                            class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
-                        <div
-                            class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 text-sm font-semibold">
-                            Nieuw
-                        </div>
-                    </div>
-                    <div class="pt-4">
-                        <h3 class="font-bold text-xl mb-3 text-gray-800">Moderne Deuren, Strak Geplaatst</h3>
-                        <p class="text-brand-dark-600 leading-relaxed text-base">
-                            Een stijlvolle upgrade voor uw interieur. Vakkundige plaatsing zorgt voor perfect werkende
-                            deuren die er jaren mooi uitzien.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 4. Precisie Montage -->
-                <div class="bg-white">
-                    <div class="relative">
-                        <img src="/images/safety door.png"
-                            alt="Vakman Henk Oost stelt met precisie een deurscharnier af voor optimale veiligheid"
-                            class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
-                        <div
-                            class="absolute top-4 left-4 bg-green-600 text-white px-3 py-1 text-sm font-semibold">
-                            Veiligheid
-                        </div>
-                    </div>
-                    <div class="pt-4">
-                        <h3 class="font-bold text-xl mb-3 text-gray-800">Elk Detail Telt voor Uw Veiligheid</h3>
-                        <p class="text-brand-dark-600 leading-relaxed text-base">
-                            Precisie in elke handeling. Van het afstellen van scharnieren tot het plaatsen van
-                            veiligheidssloten - uw veiligheid staat voorop.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 5. Dakraam - Meer Licht & Ruimte -->
-                <div class="bg-white">
-                    <div class="relative">
-                        <img src="/images/dakraam-landing.png"
-                            alt="Een lichte zolderruimte na de plaatsing van een nieuw dakraam"
-                            class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
-                        <div
-                            class="absolute top-4 left-4 bg-orange-600 text-white px-3 py-1 text-sm font-semibold">
-                            Upgrade
-                        </div>
-                    </div>
-                    <div class="pt-4">
-                        <h3 class="font-bold text-xl mb-3 text-gray-800">Meer Licht & Ruimte op Zolder</h3>
-                        <p class="text-brand-dark-600 leading-relaxed text-base">
-                            Een dakraam transformeert uw zolder in een lichte, bruikbare ruimte. Professionele
-                            installatie voor jarenlang plezier.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Problem Section -->
-    <section class="py-24 bg-gray-50 mt-8">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="mb-12">
-                <h2 class="font-grotesk text-3xl sm:text-4xl font-bold text-red-800 mb-4">
-                    Problemen met uw deuren of ramen?
-                </h2>
-                <p class="text-red-600 font-semibold text-lg">Hoe langer u wacht, hoe hoger de kosten worden.</p>
-            </div>
-            <div class="grid md:grid-cols-3 gap-8 mb-12">
-                <div class="bg-white text-center p-8">
-                    <i class="fas fa-door-open text-4xl text-red-600 mb-6"></i>
-                    <h3 class="font-bold text-xl mb-4">Klemmende deuren</h3>
-                    <p class="text-brand-dark-600 leading-relaxed text-base">Deuren die niet meer goed sluiten of
-                        klemmen bij het openen
-                    </p>
-                </div>
-                <div class="bg-white text-center p-8">
-                    <i class="fas fa-wind text-4xl text-red-600 mb-6"></i>
-                    <h3 class="font-bold text-xl mb-4">Tochtige ramen</h3>
-                    <p class="text-brand-dark-600 leading-relaxed text-base">Koudebruggen en tocht door slecht
-                        afsluitende ramen</p>
-                </div>
-                <div class="bg-white text-center p-8">
-                    <i class="fas fa-exclamation-triangle text-4xl text-red-600 mb-6"></i>
-                    <h3 class="font-bold text-xl mb-4">Houtrot in kozijnen</h3>
-                    <p class="text-brand-dark-600 leading-relaxed text-base">Rot hout dat dringend gerepareerd moet
-                        worden</p>
-                </div>
-            </div>
-            <p class="text-xl text-gray-700 font-medium">
-                Herkenbaar? Wij bieden de oplossing.
-            </p>
-        </div>
-    </section>
-
-    <!-- Services Overview -->
-    <section class="py-24 bg-white mt-8">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
-                    Onze deuren en ramen diensten
-                </h2>
-                <p class="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                    Van complete nieuwe installaties tot reparaties - vakkundig werk met garantie.
-                </p>
-            </div>
-
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="text-center p-8 bg-white border-t-2 border-blue-600">
-                    <div class="w-16 h-16 bg-blue-100 flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-door-closed text-2xl text-blue-600"></i>
-                    </div>
-                    <h3 class="font-bold text-xl mb-4">Plaatsen en monteren</h3>
-                    <ul class="text-gray-600 space-y-2 text-left text-base">
-                        <li>• Binnendeuren</li>
-                        <li>• Buitendeuren</li>
-                        <li>• Dakramen</li>
-                        <li>• Kozijnen</li>
-                    </ul>
-                </div>
-
-                <div class="text-center p-8 bg-white border-t-2 border-green-600">
-                    <div class="w-16 h-16 bg-green-100 flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-wrench text-2xl text-green-600"></i>
-                    </div>
-                    <h3 class="font-bold text-xl mb-4">Reparatie en onderhoud</h3>
-                    <ul class="text-gray-600 space-y-2 text-left text-base">
-                        <li>• Houtrot reparatie</li>
-                        <li>• Klemmende deuren/ramen</li>
-                        <li>• Glasreparatie</li>
-                        <li>• Beslag vervangen</li>
-                    </ul>
-                </div>
-
-                <div class="text-center p-8 bg-white border-t-2 border-orange-600">
-                    <div class="w-16 h-16 bg-orange-100 flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-shield-alt text-2xl text-orange-600"></i>
-                    </div>
-                    <h3 class="font-bold text-xl mb-4">Beveiliging en isolatie</h3>
-                    <ul class="text-gray-600 space-y-2 text-left text-base">
-                        <li>• Tochtstrips plaatsen</li>
-                        <li>• Sloten vervangen</li>
-                        <li>• Veiligheidsbeslag</li>
-                        <li>• Isolatie verbeteren</li>
-                    </ul>
-                </div>
-
-                <div class="text-center p-8 bg-white border-t-2 border-purple-600">
-                    <div class="w-16 h-16 bg-purple-100 flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-star text-2xl text-purple-600"></i>
-                    </div>
-                    <h3 class="font-bold text-xl mb-4">Specials</h3>
-                    <ul class="text-gray-600 space-y-2 text-left text-base">
-                        <li>• Kattenluiken</li>
-                        <li>• Deuren inkorten</li>
-                        <li>• Schuifdeuren</li>
-                        <li>• Maatwerk oplossingen</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Us Section - Visual chapter with distinctive background -->
-    <section class="py-24 bg-brand-orange-50 mt-8">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
-                    Waarom Henk Oost voor uw deuren en ramen?
-                </h2>
-                <p class="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                    25 jaar ervaring in vakkundig deur- en raamwerk in Den Helder en omgeving.
-                </p>
-            </div>
-            <div class="space-y-12">
-                <div class="bg-white p-8 border-l-4 border-brand-orange-500">
-                    <h3 class="font-grotesk text-xl font-bold mb-4 flex items-center">
-                        <i class="fas fa-user-check mr-3 text-brand-orange-500"></i>
-                        Eén ervaren vakman
-                    </h3>
-                    <p class="text-lg text-brand-dark-700 leading-relaxed">
-                        <strong>U spreekt altijd met mij, Henk.</strong> Geen tussenpersonen, <strong>geen
-                            miscommunicatie</strong>. Ik
-                        neem de klus op, geef persoonlijk advies en voer het werk <strong>zelf uit</strong>. Zo weet u
-                        zeker dat u de
-                        kwaliteit krijgt die is beloofd.
-                    </p>
-                </div>
-                <div class="bg-white p-8 border-l-4 border-brand-orange-500">
-                    <h3 class="font-grotesk text-xl font-bold mb-4 flex items-center">
-                        <i class="fas fa-euro-sign mr-3 text-brand-orange-500"></i>
-                        Duidelijkheid vooraf
-                    </h3>
-                    <p class="text-lg text-brand-dark-700 leading-relaxed">
-                        <strong>Vaste prijs</strong> voor de meeste deur- en raamklussen. <strong>Geen verrassingen
-                            achteraf</strong>, gewoon eerlijke
-                        prijzen voor vakkundig werk met garantie.
-                    </p>
-                </div>
-                <div class="bg-white p-8 border-l-4 border-brand-orange-500">
-                    <h3 class="font-grotesk text-xl font-bold mb-4 flex items-center">
-                        <i class="fas fa-map-marker-alt mr-3 text-brand-orange-500"></i>
-                        Geen voorrijkosten
-                    </h3>
-                    <p class="text-lg text-brand-dark-700 leading-relaxed">
-                        <strong>Eerlijk en transparant</strong> in Den Helder en omgeving. <strong>Wat u betaalt is voor
-                            het vakkundige werk</strong>,
-                        niet voor de reis erheen.
-                    </p>
-                </div>
-            </div>
-
-            <!-- Testimonials -->
-            <div class="mt-20">
-                <div class="text-center mb-12">
-                    <h3 class="font-grotesk text-2xl sm:text-3xl font-bold tracking-tighter leading-tight mb-6">
-                        Wat klanten zeggen
-                    </h3>
-                    <div class="flex items-center justify-center mb-6">
-                        <svg class="w-6 h-6 mr-2" viewBox="0 0 24 24">
-                            <path fill="#4285F4"
-                                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
-                            <path fill="#34A853"
-                                d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
-                            <path fill="#FBBC05"
-                                d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
-                            <path fill="#EA4335"
-                                d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
-                        </svg>
-                        <span class="text-lg font-semibold text-gray-700 mr-3">Google Reviews</span>
-                        <div class="flex text-yellow-400">
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                            <i class="fas fa-star"></i>
-                        </div>
-                    </div>
-                    <a href="https://g.co/kgs/J2VGb3x" target="_blank" rel="noopener noreferrer"
-                        class="inline-block text-blue-600 hover:text-blue-800 font-semibold text-sm underline">
-                        Bekijk alle reviews op Google →
+        <!-- Social Proof & Certifications Section -->
+        <section class="py-16">
+            <div
+                class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-center items-center gap-8 md:gap-12">
+                <div class="flex flex-col items-center">
+                    <div class="flex text-yellow-400 text-3xl"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="mt-2 font-semibold text-slate-700">5/5 beoordeeld door klanten</p>
+                    <a href="https://g.co/kgs/J2VGb3x" target="_blank" rel="noopener noreferrer">
+                        <img src="https://i.imgur.com/HqY1T8c.png" alt="Google logo" class="h-6 mt-1">
                     </a>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <div class="bg-white text-center p-8 border-t-2 border-yellow-400">
-                        <div class="flex justify-center text-yellow-400 mb-6">
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                        </div>
-                        <p class="text-brand-dark-700 mb-6 italic text-base leading-relaxed">"Kusbedrijf Henk Oost heeft
-                            geholpen met onze verbouwing en
-                            heeft de klus afgeleverd zoals afgesproken! 👌😀"</p>
-                        <div class="text-sm text-gray-600 flex items-center justify-center">
-                            <i class="fas fa-user-circle text-gray-400 mr-2 text-lg"></i>
-                            <strong>- Ragnarok10737</strong>
-                            <span class="ml-1">Google Review</span>
-                        </div>
+                <div class="flex items-center gap-8 text-brand-dark-700 font-semibold">
+                    <div class="text-center"><i class="fa-solid fa-medal text-brand-orange-500 text-3xl"></i>
+                        <p class="text-sm mt-2">25+ Jaar Ervaring</p>
                     </div>
-                    <div class="bg-white text-center p-8 border-t-2 border-yellow-400">
-                        <div class="flex justify-center text-yellow-400 mb-6">
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                        </div>
-                        <p class="text-brand-dark-700 mb-6 italic text-base leading-relaxed">"Vakwerk! Zeer net
-                            uitgevoerde
-                            klus, netjes gewerkt volgens
-                            afspraak en keurig binnen de beoogde termijn zoals vooraf aangegeven. Een aanrader!"</p>
-                        <div class="text-sm text-gray-600 flex items-center justify-center">
-                            <i class="fas fa-user-circle text-gray-400 mr-2 text-lg"></i>
-                            <strong>- Marco Pas</strong>
-                            <span class="ml-1">Google Review</span>
-                        </div>
+                    <div class="text-center"><i
+                            class="fa-solid fa-file-invoice-dollar text-brand-orange-500 text-3xl"></i>
+                        <p class="text-sm mt-2">Vaste Prijs Vooraf</p>
                     </div>
-                    <div class="bg-white text-center p-8 border-t-2 border-yellow-400">
-                        <div class="flex justify-center text-yellow-400 mb-6">
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                        </div>
-                        <p class="text-brand-dark-700 mb-6 italic text-base leading-relaxed">"Een echte vakman. Hij
-                            levert
-                            prachtig werk. Van alle
-                            markten thuis. Hij had overal een oplossing voor."</p>
-                        <div class="text-sm text-gray-600 flex items-center justify-center">
-                            <i class="fas fa-user-circle text-gray-400 mr-2 text-lg"></i>
-                            <strong>- Linda Bellinga</strong>
-                            <span class="ml-1">Google Review</span>
-                        </div>
-                    </div>
-                    <div class="bg-white text-center p-8 border-t-2 border-yellow-400">
-                        <div class="flex justify-center text-yellow-400 mb-6">
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                            <i class="fas fa-star text-lg"></i>
-                        </div>
-                        <p class="text-brand-dark-700 mb-6 italic text-base leading-relaxed">"Zeer vakkundig, denkt met
-                            je mee
-                            en aan
-                            klantvriendelijkheid al helemaal geen gebrek!"</p>
-                        <div class="text-sm text-gray-600 flex items-center justify-center">
-                            <i class="fas fa-user-circle text-gray-400 mr-2 text-lg"></i>
-                            <strong>- Yoeri Wentel</strong>
-                            <span class="ml-1">Google Review</span>
-                        </div>
+                    <div class="text-center"><i class="fa-solid fa-thumbs-up text-brand-orange-500 text-3xl"></i>
+                        <p class="text-sm mt-2">Garantie op Werk</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Process Section - Visual chapter with distinctive background -->
-    <section class="py-24 bg-brand-dark-50 mt-8">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
-                    Zo simpel werkt het
-                </h2>
-                <p class="text-xl text-gray-600 leading-relaxed">In 3 eenvoudige stappen naar perfect werkende deuren en
-                    ramen</p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-12">
+        <!-- USP Section -->
+        <section class="py-16 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center">
-                    <div
-                        class="w-20 h-20 bg-brand-orange-500 text-white rounded-full flex items-center justify-center mx-auto mb-8 text-2xl font-bold shadow-lg">
-                        1
-                    </div>
-                    <h3 class="font-bold text-xl mb-6 text-brand-dark-800">Vraag aan</h3>
-                    <p class="text-brand-dark-600 leading-relaxed text-lg">
-                        U beschrijft de klus via het formulier, telefoon of WhatsApp.
-                        Ik kom bij u langs voor een vrijblijvende inspectie.
-                    </p>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-dark">Henk Oost: Uw Huis, Mijn Vakmanschap
+                    </h2>
+                    <p class="mt-4 text-lg text-slate-600">Betrouwbare oplossingen voor elke deur- en raamklus.</p>
                 </div>
-
-                <div class="text-center">
-                    <div
-                        class="w-20 h-20 bg-brand-orange-500 text-white rounded-full flex items-center justify-center mx-auto mb-8 text-2xl font-bold shadow-lg">
-                        2
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+                    <div class="flex items-start space-x-4">
+                        <i class="fa-solid fa-check text-brand-orange-500 text-3xl pt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-bold text-brand-dark">Vertrouwd van start tot finish</h3>
+                            <p class="mt-1 text-slate-600">U krijgt één aanspreekpunt: mij, Henk. Ik neem de klus op,
+                                geef advies en voer het werk zelf uit. Zo bent u verzekerd van kwaliteit.</p>
+                        </div>
                     </div>
-                    <h3 class="font-bold text-xl mb-6 text-brand-dark-800">Vaste prijs</h3>
-                    <p class="text-brand-dark-600 leading-relaxed text-lg">
-                        Ik geef u een duidelijke prijsopgave met alle kosten.
-                        Geen verrassingen, gewoon eerlijke prijzen.
-                    </p>
-                </div>
-
-                <div class="text-center">
-                    <div
-                        class="w-20 h-20 bg-brand-orange-500 text-white rounded-full flex items-center justify-center mx-auto mb-8 text-2xl font-bold shadow-lg">
-                        3
+                    <div class="flex items-start space-x-4">
+                        <i class="fa-solid fa-check text-brand-orange-500 text-3xl pt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-bold text-brand-dark">Duidelijke & Eerlijke Tarieven</h3>
+                            <p class="mt-1 text-slate-600">U ontvangt altijd een vaste prijsopgave vooraf. Geen
+                                verrassingen achteraf en geen voorrijkosten in Den Helder en omgeving.</p>
+                        </div>
                     </div>
-                    <h3 class="font-bold text-xl mb-6 text-brand-dark-800">Perfect resultaat</h3>
-                    <p class="text-brand-dark-600 leading-relaxed text-lg">
-                        Ik voer de klus vakkundig voor u uit met garantie op het werk.
-                        Tevreden klanten zijn mijn beste reclame.
-                    </p>
+                    <div class="flex items-start space-x-4">
+                        <i class="fa-solid fa-check text-brand-orange-500 text-3xl pt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-bold text-brand-dark">Kwaliteit en Garantie</h3>
+                            <p class="mt-1 text-slate-600">Met meer dan 25 jaar ervaring werk ik met zorg en precisie. U
+                                krijgt garantie op al het uitgevoerde werk. Dat scheelt fouten en frustratie.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fa-solid fa-check text-brand-orange-500 text-3xl pt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-bold text-brand-dark">Geen Gedoe, Geen Overlast</h3>
+                            <p class="mt-1 text-slate-600">Ik werk snel en netjes, met respect voor uw woning. Uw huis
+                                blijft leefbaar tijdens de montage en ik laat alles schoon achter.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-24 bg-gray-50 mt-8">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="mb-12">
-                <h2 class="font-grotesk text-3xl sm:text-4xl font-bold tracking-tighter leading-tight mb-6">
-                    Vragen over uw deuren of ramen?
-                </h2>
-                <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-12 leading-relaxed">
-                    Vul onderstaande gegevens in voor vrijblijvende informatie of advies.
-                </p>
+        <!-- CTA Section -->
+        <section class="py-20 bg-slate-100">
+            <div class="text-center max-w-2xl mx-auto px-4">
+                <h2 class="text-4xl font-extrabold text-brand-dark">Vraag nu een vrijblijvende offerte aan</h2>
+                <p class="mt-4 text-lg text-slate-600">Wilt u meer informatie of een vrijblijvende offerte? Bel of vul
+                    nu het contactformulier in.</p>
+                <a href="#contact"
+                    class="mt-8 inline-block bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold py-4 px-10 rounded-lg transition-colors text-lg shadow-lg">
+                    Gratis Offerte Aanvragen
+                </a>
             </div>
+        </section>
 
-            <div class="max-w-2xl mx-auto mb-16">
-                <!-- Simpler social proof above form -->
-                <div class="bg-green-50 border border-green-200 rounded-lg p-4 mb-6 text-center">
-                    <div class="flex justify-center items-center space-x-3">
+        <!-- Detailed Services Section -->
+        <section class="py-16 sm:py-24 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <img src="/images/20201110_115939.jpg" alt="Vakman repareert een raamkozijn"
+                        class="rounded-lg shadow-lg w-full h-auto object-cover">
+                    <div>
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-brand-orange-500">Ramen & Kozijnen
+                        </h3>
+                        <h2 class="mt-2 text-3xl font-extrabold text-brand-dark">Reparatie en Comfort</h2>
+                        <p class="mt-4 text-lg text-slate-600">Last van tocht, klemmende ramen of houtrot? Ik zorg voor
+                            een vakkundige reparatie die uw wooncomfort verhoogt en energiekosten verlaagt.</p>
+                        <div class="mt-8 space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
+                                        class="fa-solid fa-wind text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Tochtvrij en Isolerend</h4>
+                                    <p class="text-slate-600">Perfect afgestelde ramen en nieuwe tochtstrips voor warme
+                                        winters en koele zomers.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
+                                        class="fa-solid fa-hammer text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Duurzaam Houtrot Herstel</h4>
+                                    <p class="text-slate-600">Ik repareer aangetast hout vakkundig, zodat uw kozijnen
+                                        weer jaren meegaan.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="md:order-last">
+                        <img src="/images/voor-na-deuren.png" alt="Voor en na transformatie van een voordeur"
+                            class="rounded-lg shadow-lg w-full h-auto object-cover">
+                    </div>
+                    <div class="md:order-first">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-brand-orange-500">Deuren</h3>
+                        <h2 class="mt-2 text-3xl font-extrabold text-brand-dark">Transformatie van uw entree</h2>
+                        <p class="mt-4 text-lg text-slate-600">Een nieuwe deur geeft uw woning direct een frisse en
+                            moderne uitstraling. Of u nu kiest voor een eigentijds ontwerp of juist een klassieke
+                            uitvoering - een goed geïnstalleerde deur verhoogt niet alleen de esthetische waarde maar
+                            ook de energie-efficiëntie en veiligheid van uw woning.</p>
+                        <div class="mt-8 space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
+                                        class="fa-solid fa-shield-halved text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Sterk en Veilig</h4>
+                                    <p class="text-slate-600">Vakkundige montage van deuren, sloten en veiligheidsbeslag
+                                        voor optimale inbraakbeveiliging.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
+                                        class="fa-solid fa-ruler-combined text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Perfect op Maat</h4>
+                                    <p class="text-slate-600">Of het nu gaat om een moderne of klassieke uitstraling, ik
+                                        lever maatwerk voor elke situatie.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="md:order-last md:order-first">
+                        <img src="/images/safety door.png" alt="Precieze installatie van een deurscharnier"
+                            class="rounded-lg shadow-lg w-full h-auto object-cover">
+                    </div>
+                    <div class="md:order-first md:order-last">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-brand-orange-500">Professionele
+                            Afwerking</h3>
+                        <h2 class="mt-2 text-3xl font-extrabold text-brand-dark">Vakkundige montage & afstelling</h2>
+                        <p class="mt-4 text-lg text-slate-600">Met de juiste kennis en gereedschappen zorg ik voor een
+                            perfecte installatie van uw deuren. De sleutel tot een goed functionerende deur ligt in de
+                            details: van de juiste afstelling van de scharnieren tot het passend maken van het
+                            sluitwerk.</p>
+                        <div class="mt-8 space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
+                                        class="fa-solid fa-screwdriver-wrench text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Nauwkeurige afstelling</h4>
+                                    <p class="text-slate-600">Klemmende deuren en kieren behoren tot het verleden door
+                                        nauwkeurig ingestelde scharnieren en sluitingen.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
+                                        class="fa-solid fa-star text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Afwerking tot in detail</h4>
+                                    <p class="text-slate-600">Ook alle randafwerking zoals kozijnen, architraven en
+                                        tochtstrips worden met aandacht voor detail afgewerkt.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="bg-brand-orange-500 text-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+                <h2 class="text-3xl font-extrabold">Klaar om uw klus aan te pakken?</h2>
+                <p class="mt-4 text-lg opacity-90 max-w-2xl mx-auto">Vertel me meer over uw plannen en u ontvangt een
+                    vrijblijvend, op maat gemaakt advies.</p>
+                <a href="#contact"
+                    class="mt-8 inline-block bg-white hover:bg-slate-200 text-brand-orange-600 font-bold py-4 px-10 rounded-lg transition-colors text-lg shadow-lg">
+                    Gratis Offerte Aanvragen
+                </a>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section class="py-16 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-brand-dark">Wat tevreden klanten zeggen</h2>
+                    <div class="mt-4 flex items-center justify-center">
+                        <span class="text-lg font-semibold text-gray-700 mr-3">Google Reviews</span>
                         <div class="flex text-yellow-400">
-                            <i class="fas fa-star text-sm"></i>
-                            <i class="fas fa-star text-sm"></i>
-                            <i class="fas fa-star text-sm"></i>
-                            <i class="fas fa-star text-sm"></i>
-                            <i class="fas fa-star text-sm"></i>
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
                         </div>
-                        <span class="font-semibold text-green-700">5.0 sterren op Google</span>
                     </div>
                 </div>
-
-                <form id="contact-form" action="/contact" method="POST"
-                    class="bg-white p-8 rounded-xl shadow-lg text-left border-2 border-brand-orange-200">
-
-                    <!-- Form header with benefit -->
-                    <div class="text-center mb-6 pb-4 border-b border-gray-200">
-                        <h3 class="text-xl font-bold text-brand-dark-800">Vrijblijvende Informatie Aanvragen</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-slate-50 p-8 rounded-lg border-l-4 border-brand-orange-500">
+                        <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-slate-600 mb-4 italic">"Kusbedrijf Henk Oost heeft geholpen met onze verbouwing
+                            en heeft de klus afgeleverd zoals afgesproken! 👌😀"</p>
+                        <p class="font-bold text-slate-800">- Ragnarok10737</p>
                     </div>
+                    <div class="bg-slate-50 p-8 rounded-lg border-l-4 border-brand-orange-500">
+                        <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-slate-600 mb-4 italic">"Vakwerk! Zeer net uitgevoerde klus, netjes gewerkt
+                            volgens afspraak en keurig binnen de beoogde termijn zoals vooraf aangegeven. Een aanrader!"
+                        </p>
+                        <p class="font-bold text-slate-800">- Marco Pas</p>
+                    </div>
+                    <div class="bg-slate-50 p-8 rounded-lg border-l-4 border-brand-orange-500">
+                        <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-slate-600 mb-4 italic">"Een echte vakman. Hij levert prachtig werk. Van alle
+                            markten thuis. Hij had overal een oplossing voor."</p>
+                        <p class="font-bold text-slate-800">- Linda Bellinga</p>
+                    </div>
+                    <div class="bg-slate-50 p-8 rounded-lg border-l-4 border-brand-orange-500">
+                        <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-slate-600 mb-4 italic">"Zeer vakkundig, denkt met je mee en aan
+                            klantvriendelijkheid al helemaal geen gebrek!"</p>
+                        <p class="font-bold text-slate-800">- Yoeri Wentel</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 sm:py-24 bg-slate-100">
+            <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-brand-dark">Vragen over uw deuren
+                        of ramen?</h2>
+                    <p class="mt-4 text-lg text-slate-600">Vul onderstaande gegevens in voor vrijblijvende informatie of
+                        advies.</p>
+                </div>
+                <form id="contact-form" action="/contact" method="POST"
+                    class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-brand-orange-500">
                     <div class="grid md:grid-cols-2 gap-6 mb-6">
                         <div>
-                            <label for="name" class="block text-sm font-semibold text-gray-700 mb-3">Uw naam *</label>
+                            <label for="name" class="block text-sm font-semibold text-brand-dark-700 mb-2">Uw naam
+                                *</label>
                             <input type="text" id="name" name="name" required
-                                class="w-full px-4 py-4 border-2 border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 transition-colors"
-                                style="font-size: 16px;" placeholder="Bijv. Jan Janssen">
+                                class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500"
+                                placeholder="Bijv. Jan Janssen">
                         </div>
                         <div>
-                            <label for="phone" class="block text-sm font-semibold text-gray-700 mb-3">Telefoonnummer
-                                *</label>
+                            <label for="phone"
+                                class="block text-sm font-semibold text-brand-dark-700 mb-2">Telefoonnummer *</label>
                             <input type="tel" id="phone" name="phone" required
-                                class="w-full px-4 py-4 border-2 border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 transition-colors"
-                                style="font-size: 16px;" placeholder="06 12345678">
+                                class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500"
+                                placeholder="06 12345678">
                         </div>
                     </div>
-
                     <div class="mb-6">
-                        <label for="email" class="block text-sm font-semibold text-gray-700 mb-3">E-mailadres *</label>
+                        <label for="email" class="block text-sm font-semibold text-brand-dark-700 mb-2">E-mailadres
+                            *</label>
                         <input type="email" id="email" name="email" placeholder="uw.email@voorbeeld.nl" required
-                            class="w-full px-4 py-4 border-2 border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 transition-colors"
-                            style="font-size: 16px;">
+                            class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500">
                     </div>
-
                     <div class="mb-8">
-                        <label for="description" class="block text-sm font-semibold text-gray-700 mb-3">Beschrijving van
-                            de klus *</label>
+                        <label for="description"
+                            class="block text-sm font-semibold text-brand-dark-700 mb-2">Beschrijving van de klus
+                            *</label>
                         <textarea id="description" name="message" rows="4"
                             placeholder="Bijv. 'Mijn voordeur klemt elke keer' of 'Raam laat veel tocht door'. Stuur gerust een foto via WhatsApp!"
                             required
-                            class="w-full px-4 py-4 border-2 border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 transition-colors resize-none"
-                            style="font-size: 16px;"></textarea>
+                            class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500"></textarea>
                     </div>
-
-                    <!-- Hidden field to identify this is from the Deuren & Ramen page -->
                     <input type="hidden" name="source" value="deuren-en-ramen-specialist">
-
-                    <!-- Enhanced submit button -->
                     <button type="submit"
-                        class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold text-lg py-6 px-8 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 min-h-[48px] group relative overflow-hidden">
-                        <span class="relative z-10 flex items-center justify-center">
-                            <i class="fas fa-paper-plane mr-2 group-hover:animate-pulse"></i>
-                            Informatie Aanvragen - Vrijblijvend
-                        </span>
-                        <!-- Subtle animation background -->
-                        <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-10 transition-opacity">
-                        </div>
+                        class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold text-lg py-4 px-8 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl">
+                        <i class="fas fa-paper-plane mr-2"></i> Informatie Aanvragen - Vrijblijvend
                     </button>
-
-                    <!-- Trust indicators below button -->
-                    <div class="mt-4 text-center text-sm text-gray-600">
+                    <div class="mt-4 text-center text-sm text-slate-600">
                         <p>🔒 Uw gegevens worden veilig behandeld</p>
                     </div>
                 </form>
             </div>
+        </section>
 
-            <div class="space-y-4 mt-8">
-                <p class="text-xl text-gray-600 mb-2">Liever direct bellen of appen?</p>
-
-                <!-- Simplified direct contact options -->
-                <p class="text-lg text-gray-700">
-                    Bel ons op
-                    <a href="tel:+31629397687"
-                        onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="text-brand-orange-500 hover:text-brand-orange-600 font-semibold">
-                        <i class="fas fa-phone mr-1"></i>+31 6 29397687
-                    </a>
-                    of stuur een bericht via
-                    <a href="https://wa.me/31629397687?text=Hallo%20Henk%2C%20ik%20heb%20een%20vraag%20over%20mijn%20deuren%20of%20ramen."
-                        target="_blank" rel="noopener noreferrer"
-                        onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                        class="text-green-600 hover:text-green-700 font-semibold">
-                        <i class="fab fa-whatsapp mr-1"></i>WhatsApp
-                    </a>
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-brand-dark-900 text-white py-12">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="grid md:grid-cols-3 gap-8">
-                <div>
-                    <div class="flex items-center space-x-3 mb-4">
-                        <img src="/images/logo.png" alt="Henk Oost Klusbedrijf Logo"
-                            class="h-10 w-auto filter brightness-0 invert">
+        <!-- Footer -->
+        <footer class="bg-white pt-16 pb-8">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                    <div class="mb-6 md:mb-0">
+                        <h2 class="text-2xl font-bold text-brand-dark">Henk Oost Klusbedrijf</h2>
+                        <p class="text-slate-600">Uw Deur & Raam Specialist</p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <i class="fa-solid fa-phone text-slate-400 text-2xl"></i>
                         <div>
-                            <h3 class="font-bold text-xl">Henk Oost</h3>
-                            <p class="text-brand-orange-400 text-sm">Klusbedrijf</p>
+                            <p class="font-semibold text-brand-dark">Telefoonnummer</p>
+                            <a href="tel:+31629397687" onclick="gtag_report_phone_conversion();"
+                                class="text-brand-orange-500 hover:underline">06 29397687</a>
                         </div>
                     </div>
-                    <p class="text-gray-300 mb-4">
-                        Uw betrouwbare deuren en ramen specialist in Den Helder en omgeving.
-                        Vakkundig werk met garantie.
-                    </p>
-                    <div class="flex space-x-4">
-                        <a href="tel:+31629397687"
-                            onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                            class="text-brand-orange-400 hover:text-brand-orange-300 transition-colors">
-                            <i class="fas fa-phone text-xl"></i>
-                        </a>
-                        <a href="https://wa.me/31629397687"
-                            onclick="gtag('event', 'conversion', {'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA'});"
-                            class="text-green-400 hover:text-green-300 transition-colors">
-                            <i class="fab fa-whatsapp text-xl"></i>
-                        </a>
-                        <a href="https://g.co/kgs/J2VGb3x" target="_blank" rel="noopener noreferrer"
-                            class="text-yellow-400 hover:text-yellow-300 transition-colors">
-                            <i class="fab fa-google text-xl"></i>
-                        </a>
+                    <div class="flex items-center space-x-4 mt-4 md:mt-0">
+                        <i class="fa-solid fa-location-dot text-slate-400 text-2xl"></i>
+                        <div>
+                            <p class="font-semibold text-brand-dark">Locatie</p>
+                            <p class="text-slate-600">Den Helder en omgeving</p>
+                        </div>
                     </div>
                 </div>
-                <div>
-                    <h4 class="font-bold text-lg mb-4">Onze diensten</h4>
-                    <ul class="text-gray-300 space-y-2 text-base">
-                        <li>• Deuren plaatsen en repareren</li>
-                        <li>• Ramen installeren en onderhoud</li>
-                        <li>• Houtrot reparatie</li>
-                        <li>• Kozijn werkzaamheden</li>
-                        <li>• Tochtstrips & isolatie</li>
-                        <li>• Sloten & beslag</li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="font-bold text-lg mb-4">Contact</h4>
-                    <div class="text-gray-300 space-y-2 text-base">
-                        <p><i class="fas fa-phone mr-2"></i> +31 6 29397687</p>
-                        <p><i class="fas fa-map-marker-alt mr-2"></i> Den Helder en omgeving</p>
-                        <p><i class="fas fa-clock mr-2"></i> Alle dagen: 7:00-19:00</p>
-                    </div>
+                <div class="border-t border-slate-200 mt-8 pt-6 text-center text-slate-500 text-sm">
+                    <p>© 2024 Henk Oost Klusbedrijf. Alle rechten voorbehouden.</p>
                 </div>
             </div>
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2025 Klusbedrijf Henk Oost . Alle rechten voorbehouden.</p>
-                <div class="mt-4 space-x-4">
-                    <a href="/privacybeleid" class="hover:text-white transition-colors">Privacybeleid</a>
-                    <a href="/algemene-voorwaarden" class="hover:text-white transition-colors">Algemene voorwaarden</a>
-                </div>
-            </div>
-        </div>
-    </footer>
+        </footer>
 
+    </main>
 
-
+    <!-- Form Submission & Chatwoot Scripts -->
     <script>
-        // Form submission handling with success feedback
         document.addEventListener('DOMContentLoaded', function () {
             const contactForm = document.getElementById('contact-form');
-            const formContainer = contactForm.parentElement;
-
             if (contactForm) {
                 contactForm.addEventListener('submit', function (e) {
-                    // Let the form submit normally for server processing
-                    // But we'll show a success message after submission
-
-                    // Store original form action and method
-                    const formAction = contactForm.getAttribute('action');
-                    const formMethod = contactForm.getAttribute('method');
-
-                    // Create success message element
+                    const formContainer = contactForm.parentElement;
                     const successMessage = document.createElement('div');
                     successMessage.className = 'bg-green-100 border-l-4 border-green-500 text-green-700 p-8 rounded-lg text-center';
-                    successMessage.innerHTML = `
-                        <h3 class="font-bold text-xl mb-4">Bedankt voor uw aanvraag!</h3>
-                        <p class="text-lg mb-4">Henk neemt zo spoedig mogelijk contact met u op.</p>
-                        <p class="text-base">U ontvangt een bevestigingsmail op het opgegeven e-mailadres.</p>
-                        <div class="mt-6">
-                            <i class="fas fa-check-circle text-green-500 text-5xl animate-pulse"></i>
-                        </div>
-                    `;
-
-                    // Submit the actual form data to the server using fetch API
+                    successMessage.innerHTML = `<h3 class="font-bold text-xl mb-4">Bedankt voor uw aanvraag!</h3><p class="text-lg mb-4">Henk neemt zo spoedig mogelijk contact met u op.</p><div class="mt-6"><i class="fas fa-check-circle text-green-500 text-5xl animate-pulse"></i></div>`;
                     e.preventDefault();
-
-                    fetch(formAction, {
-                        method: formMethod,
-                        body: new FormData(contactForm)
-                    })
-                        .then(response => {
-                            // Replace form with success message
-                            formContainer.innerHTML = '';
-                            formContainer.appendChild(successMessage);
-
-                            // Report conversion to Google Analytics
-                            gtag_report_conversion();
-
-                            // Scroll to the success message
-                            successMessage.scrollIntoView({ behavior: 'smooth' });
-                        })
-                        .catch(error => {
-                            // In case of error, still show success (form will have been submitted via normal HTML)
-                            formContainer.innerHTML = '';
-                            formContainer.appendChild(successMessage);
-                        });
+                    fetch(contactForm.getAttribute('action'), { method: 'POST', body: new FormData(contactForm) })
+                        .then(() => { formContainer.innerHTML = ''; formContainer.appendChild(successMessage); gtag_report_conversion(); successMessage.scrollIntoView({ behavior: 'smooth' }); })
+                        .catch(() => { formContainer.innerHTML = ''; formContainer.appendChild(successMessage); });
                 });
             }
         });
     </script>
-
-    <!-- Chatwoot Live Chat -->
     <script>
         (function (d, t) {
-            var BASE_URL = "https://chatwoot.madebyrobin.nl";
-            var g = d.createElement(t), s = d.getElementsByTagName(t)[0];
-            g.src = BASE_URL + "/packs/js/sdk.js";
-            g.defer = true;
-            g.async = true;
-            s.parentNode.insertBefore(g, s);
+            var BASE_URL = "https://chatwoot.madebyrobin.nl"; var g = d.createElement(t), s = d.getElementsByTagName(t)[0]; g.src = BASE_URL + "/packs/js/sdk.js"; g.defer = true; g.async = true; s.parentNode.insertBefore(g, s);
             g.onload = function () {
-                window.chatwootSDK.run({
-                    websiteToken: '2VE9raGte452wojE7draou4g',
-                    baseUrl: BASE_URL
-                });
-
-                // Apply custom styling after Chatwoot is loaded
-                setTimeout(function () {
-                    // Add CSS to position the Chatwoot widget higher than mobile drawer
-                    const style = document.createElement('style');
-                    style.textContent = `
-                        .woot-widget-bubble {
-                            bottom: 70px !important; /* Position a little lower than before */
-                            z-index: 9999 !important; /* Ensure it has a higher z-index than mobile drawer */
-                        }
-                        
-                        /* Make sure the expanded chat window is also above other elements */
-                        .woot-widget-holder {
-                            z-index: 9999 !important;
-                        }
-                    `;
-                    document.head.appendChild(style);
-
-                    // Alternative approach to directly modify the element when it appears
-                    const applyStyles = function () {
-                        const widgetBubble = document.querySelector('.woot-widget-bubble');
-                        const widgetHolder = document.querySelector('.woot-widget-holder');
-
-                        if (widgetBubble) {
-                            widgetBubble.style.bottom = '70px';
-                            widgetBubble.style.zIndex = '9999';
-                        }
-
-                        if (widgetHolder) {
-                            widgetHolder.style.zIndex = '9999';
-                        }
-                    };
-
-                    // Apply initially and then check periodically for 10 seconds
-                    applyStyles();
-                    let attempts = 0;
-                    const interval = setInterval(function () {
-                        applyStyles();
-                        attempts++;
-                        if (attempts >= 20) { // Check for 10 seconds (20 x 500ms)
-                            clearInterval(interval);
-                        }
-                    }, 500);
-                }, 1000); // Wait 1 second after Chatwoot loads
+                window.chatwootSDK.run({ websiteToken: '2VE9raGte452wojE7draou4g', baseUrl: BASE_URL });
+                setTimeout(function () { const style = document.createElement('style'); style.textContent = `.woot-widget-bubble { bottom: 70px !important; z-index: 9999 !important; } .woot-widget-holder { z-index: 9999 !important; }`; document.head.appendChild(style); }, 1000);
             }
         })(document, "script");
     </script>
+
 </body>
 
 </html>

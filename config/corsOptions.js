@@ -19,8 +19,6 @@ if (process.env.NODE_ENV === 'development' || process.env.NODE_ENV !== 'producti
 
 const corsOptions = {
     origin: function (origin, callback) {
-        console.log('CORS Origin check:', { origin, allowedOrigins, nodeEnv: process.env.NODE_ENV });
-
         // Allow requests with no origin (like mobile apps or curl requests)
         if (!origin) {
             return callback(null, true);
