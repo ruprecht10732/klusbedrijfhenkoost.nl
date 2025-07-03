@@ -127,25 +127,41 @@
         <!-- Service Cards -->
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group">
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group hover:shadow-2xl transition-all duration-300"
+                    style="cursor: pointer;">
                     <img src="/images/deur-nieuw.png" alt="Nieuw geplaatste moderne deur"
                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                    <p class="font-bold text-slate-800 py-4 text-lg">Deuren Plaatsen</p>
+                    <div class="py-4 px-2">
+                        <p class="font-bold text-slate-800 text-lg">Deuren Plaatsen</p>
+                        <p class="text-sm text-brand-orange-600 mt-1">Klik voor details</p>
+                    </div>
                 </div>
-                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group">
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group hover:shadow-2xl transition-all duration-300"
+                    style="cursor: pointer;">
                     <img src="/images/dakraam-landing.png" alt="Nieuw geplaatst dakraam"
                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                    <p class="font-bold text-slate-800 py-4 text-lg">Ramen & Dakramen</p>
+                    <div class="py-4 px-2">
+                        <p class="font-bold text-slate-800 text-lg">Ramen & Dakramen</p>
+                        <p class="text-sm text-brand-orange-600 mt-1">Klik voor details</p>
+                    </div>
                 </div>
-                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group">
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group hover:shadow-2xl transition-all duration-300"
+                    style="cursor: pointer;">
                     <img src="/images/houtrot-voor-na.png" alt="Voor en na foto van houtrot reparatie"
                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                    <p class="font-bold text-slate-800 py-4 text-lg">Houtrot Herstel</p>
+                    <div class="py-4 px-2">
+                        <p class="font-bold text-slate-800 text-lg">Houtrot Herstel</p>
+                        <p class="text-sm text-brand-orange-600 mt-1">Klik voor details</p>
+                    </div>
                 </div>
-                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group">
+                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group hover:shadow-2xl transition-all duration-300"
+                    style="cursor: pointer;">
                     <img src="/images/safety door.png" alt="Vakman die een deurscharnier afstelt"
                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                    <p class="font-bold text-slate-800 py-4 text-lg">Overige Reparaties</p>
+                    <div class="py-4 px-2">
+                        <p class="font-bold text-slate-800 text-lg">Overige Reparaties</p>
+                        <p class="text-sm text-brand-orange-600 mt-1">Klik voor details</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -159,7 +175,7 @@
                             class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
                     <p class="mt-2 font-semibold text-slate-700">5/5 beoordeeld door klanten</p>
                     <a href="https://g.co/kgs/J2VGb3x" target="_blank" rel="noopener noreferrer">
-                        <img src="https://i.imgur.com/HqY1T8c.png" alt="Google logo" class="h-6 mt-1">
+                        <img src="/images/google-logo.png" alt="Google logo" class="h-6 mt-1">
                     </a>
                 </div>
                 <div class="flex items-center gap-8 text-brand-dark-700 font-semibold">
@@ -644,7 +660,14 @@
         (function (d, t) {
             var BASE_URL = "https://chatwoot.madebyrobin.nl"; var g = d.createElement(t), s = d.getElementsByTagName(t)[0]; g.src = BASE_URL + "/packs/js/sdk.js"; g.defer = true; g.async = true; s.parentNode.insertBefore(g, s);
             g.onload = function () {
-                window.chatwootSDK.run({ websiteToken: '2VE9raGte452wojE7draou4g', baseUrl: BASE_URL });
+                window.chatwootSDK.run({
+                    websiteToken: '2VE9raGte452wojE7draou4g',
+                    baseUrl: BASE_URL,
+                    cookieOptions: {
+                        sameSite: 'None', // Allows cross-site cookies with proper security
+                        secure: true      // Ensures cookies are only sent over HTTPS
+                    }
+                });
                 setTimeout(function () { const style = document.createElement('style'); style.textContent = `.woot-widget-bubble { bottom: 70px !important; z-index: 9999 !important; } .woot-widget-holder { z-index: 9999 !important; }`; document.head.appendChild(style); }, 1000);
             }
         })(document, "script");
