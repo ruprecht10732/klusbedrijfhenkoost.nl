@@ -27,6 +27,12 @@ router.get('/deuren-en-ramen-specialist', (req, res) => {
     });
 });
 
+router.get('/klusbedrijf-henk-oost-vakwerk', (req, res) => {
+    res.sendFile('klusbedrijf-henk-oost-vakwerk.html', {
+        root: path.join(__dirname, '../public')
+    });
+});
+
 router.get('/montage-service-den-helder', (req, res) => {
     res.sendFile('montage-service-den-helder.html', {
         root: path.join(__dirname, '../public')
