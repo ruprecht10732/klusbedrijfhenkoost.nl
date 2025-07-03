@@ -36,7 +36,7 @@ const initEmailTemplates = () => {
     const contactConfirmationEmailTemplate = fs.readFileSync(contactConfirmationTemplatePath, 'utf8');
     compiledContactConfirmationTemplate = Handlebars.compile(contactConfirmationEmailTemplate);
     console.log("Contact confirmation email template compiled successfully.");
-    
+
     const multiStepQuoteTemplatePath = path.join(__dirname, '..', 'views', 'emails', 'multi-step-quote.handlebars');
     const multiStepQuoteEmailTemplate = fs.readFileSync(multiStepQuoteTemplatePath, 'utf8');
     compiledMultiStepQuoteTemplate = Handlebars.compile(multiStepQuoteEmailTemplate);

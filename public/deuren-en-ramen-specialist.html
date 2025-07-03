@@ -488,14 +488,18 @@
     </main>
 
     <!-- Multi-Step Form Modal -->
-    <div id="multi-step-modal" class="fixed inset-0 bg-brand-dark-900 bg-opacity-80 z-50 hidden items-center justify-center p-4" onclick="closeModal(event)">
-        <div id="multi-step-container" class="bg-white rounded-xl shadow-2xl w-full max-w-lg mx-auto overflow-hidden transform transition-all">
+    <div id="multi-step-modal"
+        class="fixed inset-0 bg-brand-dark-900 bg-opacity-80 z-50 hidden items-center justify-center p-4"
+        onclick="closeModal(event)">
+        <div id="multi-step-container"
+            class="bg-white rounded-xl shadow-2xl w-full max-w-lg mx-auto overflow-hidden transform transition-all">
             <!-- Hidden input to store which service was clicked -->
             <input type="hidden" id="service-clicked-input" name="service_clicked">
 
             <!-- Step 1: Type of Work -->
             <div id="form-step-1" class="form-step p-6 sm:p-8">
-                <h2 class="text-2xl sm:text-3xl font-bold text-center text-brand-dark-800">Wat voor soort klus is het?</h2>
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-brand-dark-800">Wat voor soort klus is het?
+                </h2>
                 <p class="text-center text-slate-600 mt-2">Maak een keuze</p>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
                     <button class="step-choice-btn" data-value="Reparatie / Onderhoud">
@@ -527,7 +531,9 @@
                         <span class="font-semibold">Nader te bepalen</span>
                     </button>
                 </div>
-                <button onclick="goToStep(1)" class="w-full text-center mt-6 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga terug</button>
+                <button onclick="goToStep(1)"
+                    class="w-full text-center mt-6 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga
+                    terug</button>
             </div>
 
             <!-- Step 3: Address & Details -->
@@ -537,10 +543,15 @@
                 <div class="space-y-4 mt-8">
                     <input type="text" id="street-input" placeholder="Straat + huisnummer *" class="form-input-style">
                     <input type="text" id="city-input" placeholder="Plaatsnaam *" class="form-input-style">
-                    <textarea id="description-input" placeholder="Korte omschrijving (optioneel)" rows="3" class="form-input-style"></textarea>
+                    <textarea id="description-input" placeholder="Korte omschrijving (optioneel)" rows="3"
+                        class="form-input-style"></textarea>
                 </div>
-                <button onclick="nextStep(4)" class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold py-3 px-6 rounded-lg mt-6 transition-colors">Ga verder</button>
-                <button onclick="goToStep(2)" class="w-full text-center mt-4 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga terug</button>
+                <button onclick="nextStep(4)"
+                    class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold py-3 px-6 rounded-lg mt-6 transition-colors">Ga
+                    verder</button>
+                <button onclick="goToStep(2)"
+                    class="w-full text-center mt-4 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga
+                    terug</button>
             </div>
 
             <!-- Step 4: Contact Info -->
@@ -552,15 +563,20 @@
                     <input type="tel" id="phone-input" placeholder="Telefoonnummer *" class="form-input-style">
                     <input type="email" id="email-input" placeholder="E-mailadres *" class="form-input-style">
                 </div>
-                <button onclick="submitForm()" id="submit-btn" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg mt-6 transition-colors">Vrijblijvende Offerte Aanvragen</button>
-                <button onclick="goToStep(3)" class="w-full text-center mt-4 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga terug</button>
+                <button onclick="submitForm()" id="submit-btn"
+                    class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg mt-6 transition-colors">Vrijblijvende
+                    Offerte Aanvragen</button>
+                <button onclick="goToStep(3)"
+                    class="w-full text-center mt-4 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga
+                    terug</button>
             </div>
-            
+
             <!-- Success Message -->
             <div id="form-success" class="p-8 text-center hidden">
                 <i class="fas fa-check-circle text-green-500 text-6xl animate-pulse"></i>
                 <h2 class="text-2xl font-bold text-brand-dark-800 mt-6">Bedankt!</h2>
-                <p class="text-slate-600 mt-2 text-lg">Uw aanvraag is verzonden. Henk neemt zo spoedig mogelijk contact met u op.</p>
+                <p class="text-slate-600 mt-2 text-lg">Uw aanvraag is verzonden. Henk neemt zo spoedig mogelijk contact
+                    met u op.</p>
             </div>
         </div>
     </div>
@@ -579,12 +595,14 @@
             cursor: pointer;
             text-align: center;
         }
+
         .step-choice-btn:hover {
             border-color: #F87517;
             background-color: #fff7ed;
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
         }
+
         .form-input-style {
             width: 100%;
             padding: 0.75rem 1rem;
@@ -592,11 +610,13 @@
             border-radius: 0.5rem;
             transition: border-color 0.2s, box-shadow 0.2s;
         }
+
         .form-input-style:focus {
             outline: none;
             border-color: #F87517;
             box-shadow: 0 0 0 3px rgba(248, 117, 23, 0.3);
         }
+
         .form-input-style.border-red-500 {
             border-color: #ef4444;
         }
@@ -637,7 +657,7 @@
         const multiStepContainer = document.getElementById('multi-step-container');
         const steps = document.querySelectorAll('.form-step');
         const serviceCards = document.querySelectorAll('.grid.grid-cols-1.sm\\:grid-cols-2.lg\\:grid-cols-4.gap-6 > div');
-        
+
         let currentStep = 1;
         const formData = {
             service_clicked: '',
@@ -690,14 +710,14 @@
                 const streetInput = document.getElementById('street-input');
                 const cityInput = document.getElementById('city-input');
                 let isValid = true;
-                
+
                 if (!streetInput.value.trim()) {
                     streetInput.classList.add('border-red-500');
                     isValid = false;
                 } else {
                     streetInput.classList.remove('border-red-500');
                 }
-                
+
                 if (!cityInput.value.trim()) {
                     cityInput.classList.add('border-red-500');
                     isValid = false;
@@ -736,7 +756,7 @@
                     input.classList.remove('border-red-500');
                 }
             });
-            
+
             // Simple email validation
             if (emailInput.value.trim() && !/\S+@\S+\.\S+/.test(emailInput.value)) {
                 emailInput.classList.add('border-red-500');
@@ -772,7 +792,7 @@
                 // Show success message
                 steps.forEach(step => step.classList.add('hidden'));
                 document.getElementById('form-success').classList.remove('hidden');
-                
+
                 // Trigger conversion tracking
                 if (typeof gtag_report_conversion === 'function') {
                     gtag_report_conversion();

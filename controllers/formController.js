@@ -422,16 +422,16 @@ const handleConversationalForm = async (req, res) => {
 
 const handleMultiStepQuote = async (req, res) => {
     try {
-        const { 
-            service_clicked, 
-            job_type, 
-            timeline, 
-            street, 
-            city, 
-            description, 
-            name, 
-            phone, 
-            email 
+        const {
+            service_clicked,
+            job_type,
+            timeline,
+            street,
+            city,
+            description,
+            name,
+            phone,
+            email
         } = req.body;
 
         // Basic validation

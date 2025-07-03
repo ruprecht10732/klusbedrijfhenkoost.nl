@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,24 +13,29 @@
             max-width: 600px;
             margin: 0 auto;
         }
+
         .header {
             background-color: #F87517;
             color: white;
             padding: 20px;
             text-align: center;
         }
+
         .content {
             padding: 20px;
         }
+
         .section {
             margin-bottom: 20px;
             padding-bottom: 20px;
             border-bottom: 1px solid #eee;
         }
+
         .label {
             font-weight: bold;
             margin-bottom: 5px;
         }
+
         .footer {
             text-align: center;
             font-size: 12px;
@@ -38,6 +44,7 @@
         }
     </style>
 </head>
+
 <body>
     <div class="header">
         <h1>Nieuwe Offerte-aanvraag</h1>
@@ -46,28 +53,28 @@
         <div class="section">
             <p>Er is een nieuwe offerte-aanvraag binnengekomen via het multi-step formulier op de website.</p>
         </div>
-        
+
         <div class="section">
             <div class="label">Klant Interesse:</div>
             <p>{{service_clicked}}</p>
-            
+
             <div class="label">Type Klus:</div>
             <p>{{job_type}}</p>
-            
+
             <div class="label">Gewenste Start:</div>
             <p>{{timeline}}</p>
         </div>
-        
+
         <div class="section">
             <div class="label">Adres:</div>
             <p>{{street}}<br>{{city}}</p>
         </div>
-        
+
         <div class="section">
             <div class="label">Klusomschrijving:</div>
             <p>{{description}}</p>
         </div>
-        
+
         <div class="section">
             <div class="label">Contactgegevens:</div>
             <p>
@@ -81,4 +88,5 @@
         <p>© {{currentYear}} Klusbedrijf Henk Oost. Alle rechten voorbehouden.</p>
     </div>
 </body>
+
 </html>
