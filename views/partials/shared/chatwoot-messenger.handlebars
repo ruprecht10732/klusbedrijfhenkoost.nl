@@ -1,0 +1,60 @@
+<script>
+    (function (d, t) {
+        var BASE_URL = "https://chatwoot.madebyrobin.nl";
+        var g = d.createElement(t), s = d.getElementsByTagName(t)[0];
+        g.src = BASE_URL + "/packs/js/sdk.js";
+        g.defer = true;
+        g.async = true;
+        s.parentNode.insertBefore(g, s);
+        g.onload = function () {
+            window.chatwootSDK.run({
+                websiteToken: '2VE9raGte452wojE7draou4g',
+                baseUrl: BASE_URL
+            });
+
+            // Apply custom styling after Chatwoot is loaded
+            setTimeout(function () {
+                // Add CSS to position the Chatwoot widget higher than mobile drawer
+                const style = document.createElement('style');
+                style.textContent = `
+                    .woot-widget-bubble {
+                        bottom: 70px !important; /* Position a little lower than before */
+                        z-index: 9999 !important; /* Ensure it has a higher z-index than mobile drawer */
+                    }
+                    
+                    /* Make sure the expanded chat window is also above other elements */
+                    .woot-widget-holder {
+                        z-index: 9999 !important;
+                    }
+                `;
+                document.head.appendChild(style);
+
+                // Alternative approach to directly modify the element when it appears
+                const applyStyles = function () {
+                    const widgetBubble = document.querySelector('.woot-widget-bubble');
+                    const widgetHolder = document.querySelector('.woot-widget-holder');
+
+                    if (widgetBubble) {
+                        widgetBubble.style.bottom = '70px';
+                        widgetBubble.style.zIndex = '9999';
+                    }
+
+                    if (widgetHolder) {
+                        widgetHolder.style.zIndex = '9999';
+                    }
+                };
+
+                // Apply initially and then check periodically for 10 seconds
+                applyStyles();
+                let attempts = 0;
+                const interval = setInterval(function () {
+                    applyStyles();
+                    attempts++;
+                    if (attempts >= 20) { // Check for 10 seconds (20 x 500ms)
+                        clearInterval(interval);
+                    }
+                }, 500);
+            }, 1000); // Wait 1 second after Chatwoot loads
+        }
+    })(document, "script");
+</script>

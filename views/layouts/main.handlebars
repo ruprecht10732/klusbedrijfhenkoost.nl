@@ -2,7 +2,7 @@
 <html lang="en" style="color-scheme: light;">
 
 <head>
-  
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{#if pageTitle}}{{pageTitle}}{{else}}Klusbedrijf Henk Oost{{/if}}</title>
@@ -77,8 +77,10 @@
   <script src="/js/service-page.js" defer></script>
   {{/if}}
 
-  {{> shared/conversational-form}}
-  <script src="/js/conversational-form.js" defer></script>
+  {{!-- {{> shared/conversational-form}}
+  <script src="/js/conversational-form.js" defer></script> --}}
+
+  {{> shared/chatwoot-messenger}}
 </body>
 
 </html>
