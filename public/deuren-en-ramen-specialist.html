@@ -739,7 +739,7 @@
                     successMessage.className = 'bg-green-100 border-l-4 border-green-500 text-green-700 p-8 rounded-lg text-center';
                     successMessage.innerHTML = `<h3 class="font-bold text-xl mb-4">Bedankt voor uw aanvraag!</h3><p class="text-lg mb-4">Henk neemt zo spoedig mogelijk contact met u op.</p><div class="mt-6"><i class="fas fa-check-circle text-green-500 text-5xl animate-pulse"></i></div>`;
                     e.preventDefault();
-                    
+
                     // Create a proper FormData object and append form fields
                     const formData = new FormData();
                     formData.append('name', document.getElementById('name').value);
@@ -747,22 +747,22 @@
                     formData.append('phone', document.getElementById('phone').value);
                     formData.append('message', document.getElementById('description').value);
                     formData.append('source', 'deuren-en-ramen-specialist');
-                    
-                    fetch(contactForm.getAttribute('action'), { 
-                        method: 'POST', 
-                        body: formData 
+
+                    fetch(contactForm.getAttribute('action'), {
+                        method: 'POST',
+                        body: formData
                     })
-                    .then(response => {
-                        formContainer.innerHTML = '';
-                        formContainer.appendChild(successMessage);
-                        gtag_report_conversion();
-                        successMessage.scrollIntoView({ behavior: 'smooth' });
-                    })
-                    .catch(error => {
-                        console.error('Form submission error:', error);
-                        formContainer.innerHTML = '';
-                        formContainer.appendChild(successMessage);
-                    });
+                        .then(response => {
+                            formContainer.innerHTML = '';
+                            formContainer.appendChild(successMessage);
+                            gtag_report_conversion();
+                            successMessage.scrollIntoView({ behavior: 'smooth' });
+                        })
+                        .catch(error => {
+                            console.error('Form submission error:', error);
+                            formContainer.innerHTML = '';
+                            formContainer.appendChild(successMessage);
+                        });
                 });
             }
         });
