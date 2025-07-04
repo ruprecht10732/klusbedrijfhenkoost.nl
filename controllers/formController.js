@@ -29,6 +29,10 @@ const logger = winston.createLogger({
 const handleContactForm = async (req, res) => {
     const wantsJson = req.headers.accept && req.headers.accept.includes('application/json');
 
+    // Log request details for debugging
+    logger.info(`POST /contact - Request received with Content-Type: ${req.headers['content-type']}`);
+    logger.info(`POST /contact - Request body: ${JSON.stringify(req.body || {})}`);
+
     if (!req.body || Object.keys(req.body).length === 0) {
         logger.error("POST /contact - Empty request body.");
         if (wantsJson) {

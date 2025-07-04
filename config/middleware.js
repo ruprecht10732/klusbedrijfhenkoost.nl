@@ -134,6 +134,16 @@ function registerMiddleware(app) {
     app.use(express.json());
     app.use(express.urlencoded({ extended: true }));
 
+    // Debug middleware for form submissions
+    app.use((req, res, next) => {
+        if (req.method === 'POST' && req.path === '/contact') {
+            console.log('POST /contact request received:');
+            console.log('Headers:', req.headers);
+            console.log('Body:', req.body);
+        }
+        next();
+    });
+
     // Static Assets
     app.use(express.static(path.join(__dirname, "..", "dist")));
     app.use("/processed_images", express.static(path.join(__dirname, "..", "public/processed_images")));
