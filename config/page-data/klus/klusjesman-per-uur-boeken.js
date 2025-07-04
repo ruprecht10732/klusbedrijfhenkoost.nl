@@ -1,10 +1,10 @@
 const klusjesmanPerUurBoeken = {
-    "pageTitle": "Klusjesman per Uur Boeken in Den Helder | Kosten & Info",
-    "metaDescription": "Wilt u een klusjesman boeken in Den Helder? Bekijk wat een klusjesman per uur kost en huur direct een vakman in voor al uw kleine klussen in huis.",
+    "pageTitle": "Klusjesman per Uur Inhuren in Den Helder | Kosten & Info",
+    "metaDescription": "Op zoek naar een klusjesman in Den Helder? Bekijk wat een klusjesman per uur kost en vraag vrijblijvend een offerte aan voor al uw kleine klussen in huis.",
     "canonicalPath": "/klus/klusjesman-per-uur-boeken",
-    "serviceName": "Klusjesman per uur boeken",
+    "serviceName": "Klusjesman per uur inhuren",
     "category": "Algemeen Kluswerk & Advies",
-    "cardDescription": "Heeft u diverse kleine klusjes in huis? Boek een vakkundige klusjesman per uur in Den Helder voor een snelle en efficiënte oplossing.",
+    "cardDescription": "Heeft u diverse kleine klusjes in huis? Vraag vrijblijvend een offerte aan voor een vakkundige klusjesman per uur in Den Helder voor een snelle en efficiënte oplossing.",
     "price": "55",
     "image": {
         "path": "/images/klusjesman-per-uur.jpeg",
@@ -13,7 +13,7 @@ const klusjesmanPerUurBoeken = {
     "hero": {
         "subtitle": "Voor al uw kleine klussen in en om het huis",
         "description1": "Een lijst met <strong>kleine, vervelende klusjes</strong> die maar blijven liggen? Geen tijd of het juiste gereedschap? Een klusjesman inhuren in Den Helder is de oplossing.",
-        "description2": "Boek een vakkundige klusjesman per uur en zie uw to-do lijst snel krimpen.",
+        "description2": "Vraag een vrijblijvende offerte aan voor een vakkundige klusjesman per uur en zie uw to-do lijst snel krimpen.",
         "highlights": [
             { "title": "Efficiënt", "subtitle": "Meerdere klusjes in één afspraak", "icon": "fas fa-rocket" },
             { "title": "Flexibel", "subtitle": "U bepaalt de prioriteiten", "icon": "fas fa-user-clock" },
@@ -68,8 +68,8 @@ const klusjesmanPerUurBoeken = {
     ],
     "faq": [
         { "question": "Wat kost een klusjesman per uur in Den Helder?", "answer": "Het uurtarief voor het boeken van een klusjesman is €55 inclusief BTW. Dit is een transparante prijs voor een breed scala aan kleine klussen in en om het huis.", "icon": "fas fa-question-circle" },
-        { "question": "Voor welke klussen kan ik een klusjesman boeken?", "answer": "U kunt mij inhuren voor allerlei kleine klussen. Denk aan het ophangen van een schilderij of lamp, het monteren van meubels, kleine reparaties zoals een lekkende kraan, of het vastzetten van een trapleuning.", "icon": "fas fa-question-circle" },
-        { "question": "Hoe weet ik hoeveel uur ik moet boeken?", "answer": "U kunt het beste een lijstje maken van de klussen. Tijdens het boeken kunt u dit beschrijven. Ik kan dan een goede inschatting maken. We kunnen ook starten met een uur en ter plekke overleggen of er meer tijd nodig is.", "icon": "fas fa-question-circle" }
+        { "question": "Voor welke klussen kan ik een klusjesman inhuren?", "answer": "U kunt mij inhuren voor allerlei kleine klussen. Denk aan het ophangen van een schilderij of lamp, het monteren van meubels, kleine reparaties zoals een lekkende kraan, of het vastzetten van een trapleuning.", "icon": "fas fa-question-circle" },
+        { "question": "Hoe weet ik hoeveel uur ik nodig heb?", "answer": "U kunt het beste een lijstje maken van de klussen. Tijdens het aanvragen van informatie kunt u dit beschrijven. Ik kan dan een goede inschatting maken. We kunnen ook starten met een uur en ter plekke overleggen of er meer tijd nodig is.", "icon": "fas fa-question-circle" }
     ],
     "mainContent": [
         { "type": "h2", "text": "Waarom een Klusjesman Inhuren per Uur?" },
@@ -86,8 +86,8 @@ const klusjesmanPerUurBoeken = {
     ],
     "processStepsKleineKlussen": {
         "steps": [
-            { "icon": "fa-solid fa-list-check", "title": "Kies uw Klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },
-            { "icon": "fa-solid fa-calendar-days", "title": "Plan Direct In", "description": "Voor veel klussen ziet u direct een vaste prijs. U kunt online een afspraak inplannen op een moment dat u uitkomt." },
+            { "icon": "fa-solid fa-list-check", "title": "Beschrijf uw klus", "description": "Bekijk ons overzicht van kleine klussen en kies de dienst die u nodig heeft. Staat uw klus er niet bij? Neem gerust contact op." },
+            { "icon": "fa-solid fa-calendar-days", "title": "Vrijblijvend contact", "description": "Voor veel klussen ziet u direct een vaste prijs. U kunt vrijblijvend informatie aanvragen op een moment dat het u uitkomt." },
             { "icon": "fa-solid fa-toolbox", "title": "Vakkundige Uitvoering", "description": "Ik kom op de afgesproken tijd bij u in Den Helder langs en voer de klus netjes en efficiënt voor u uit." },
             { "icon": "fa-solid fa-star", "title": "Oplevering & Tevredenheid", "description": "We lopen het werk samen na. Ik ga pas weg als u 100% tevreden bent met het resultaat." }
         ]
