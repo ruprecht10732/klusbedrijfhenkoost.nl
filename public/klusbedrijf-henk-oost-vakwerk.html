@@ -852,7 +852,25 @@
                 if (!response.ok) { throw new Error('Server response was not ok.'); }
                 steps.forEach(step => step.classList.add('hidden'));
                 document.getElementById('form-success').classList.remove('hidden');
-                if (typeof gtag_report_conversion === 'function') { gtag_report_conversion(); }
+
+                // Track the conversion in Google Ads
+                if (typeof gtag_report_conversion === 'function') {
+                    gtag_report_conversion();
+                } else if (typeof gtag === 'function') {
+                    gtag('event', 'conversion', {
+                        'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA'
+                    });
+                }
+
+                // Track the event in Google Analytics
+                if (typeof gtag === 'function') {
+                    gtag('event', 'form_submission', {
+                        'event_category': 'Forms',
+                        'event_label': 'Multi-Step Quote Form',
+                        'value': 1
+                    });
+                }
+
                 setTimeout(() => { multiStepModal.style.display = 'none'; document.body.style.overflow = 'auto'; }, 4000);
             } catch (error) {
                 console.error('Form submission error:', error);
