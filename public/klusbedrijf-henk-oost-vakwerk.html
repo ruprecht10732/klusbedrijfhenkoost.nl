@@ -75,6 +75,19 @@
             background-size: cover;
             background-position: center;
         }
+
+        /* Floating CTA styles */
+        .shadow-3xl {
+            box-shadow: 0 35px 60px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        #floating-cta button {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        #floating-cta button:hover {
+            transform: translateY(-2px) scale(1.05);
+        }
     </style>
 
     <!-- Cookie Consent -->
@@ -112,14 +125,93 @@
                     <i class="fa-solid fa-phone-volume text-brand-orange-500 text-xl ml-1"></i>
                 </a>
             </div>
-            <div class="text-center py-10">
-                <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
-                    Vakmanschap in Hout<br>Dat Generaties Meegaat
-                </h1>
-                <p class="mt-6 text-xl sm:text-2xl font-light max-w-3xl mx-auto"><span
-                        class="text-brand-orange-400 font-semibold">25+ jaar ervaring</span> in timmerwerk op maat in
-                    Den Helder. Geen aannemer met wisselende krachten, maar <span class="text-white font-semibold">één
-                        vaste vakman</span> met <span class="text-white font-semibold">10 jaar garantie</span>.</p>
+            <div class="grid md:grid-cols-2 gap-12 items-center py-10">
+                <!-- Left Column: Hero Text -->
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+                        Vakmanschap in Hout<br>Dat Generaties Meegaat
+                    </h1>
+                    <p class="mt-6 text-xl sm:text-2xl font-light"><span class="text-brand-orange-400 font-semibold">25+
+                            jaar ervaring</span> in timmerwerk op maat in
+                        Den Helder. Geen aannemer met wisselende krachten, maar <span
+                            class="text-white font-semibold">één
+                            vaste vakman</span> met <span class="text-white font-semibold">10 jaar garantie</span>.</p>
+
+                    <!-- Social Proof in Hero -->
+                    <div class="mt-8 flex items-center justify-center md:justify-start gap-6">
+                        <div class="flex flex-col items-center md:items-start">
+                            <div class="flex text-yellow-400 text-xl">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="text-sm font-semibold text-white mt-1">5/5 op Google</p>
+                        </div>
+                        <div class="text-center md:text-left">
+                            <p class="text-white font-semibold text-lg">350+ Tevreden Klanten</p>
+                            <p class="text-brand-orange-300 text-sm">in de Kop van Noord-Holland</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Hero Form -->
+                <div
+                    class="bg-white bg-opacity-95 backdrop-blur-sm rounded-xl shadow-2xl p-6 sm:p-8 border-t-4 border-brand-orange-500">
+                    <div class="text-center mb-6">
+                        <h2 class="text-2xl font-bold text-brand-dark-800">Gratis Offerte Aanvragen</h2>
+                        <p class="text-slate-600 mt-2">Inspectie binnen 5 werkdagen</p>
+                        <div
+                            class="mt-2 bg-brand-orange-100 text-brand-orange-700 py-1 px-3 rounded-lg inline-block text-sm">
+                            <i class="fa-solid fa-bolt mr-1"></i> Direct persoonlijk contact
+                        </div>
+                    </div>
+
+                    <form id="hero-contact-form" action="/contact" method="POST"
+                        enctype="application/x-www-form-urlencoded" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <input type="text" id="hero-name" name="name" required
+                                    class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 placeholder-slate-400 text-slate-800 bg-white"
+                                    placeholder="Uw naam *">
+                            </div>
+                            <div>
+                                <input type="tel" id="hero-phone" name="phone" required
+                                    class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 placeholder-slate-400 text-slate-800 bg-white"
+                                    placeholder="Telefoonnummer *">
+                            </div>
+                        </div>
+                        <div>
+                            <input type="email" id="hero-email" name="email" required
+                                class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 placeholder-slate-400 text-slate-800 bg-white"
+                                placeholder="E-mailadres *">
+                        </div>
+                        <div>
+                            <textarea id="hero-description" name="message" rows="3" required
+                                class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 placeholder-slate-400 text-slate-800 bg-white"
+                                placeholder="Beschrijf uw klus (kozijnen, deuren, kleine klussen, etc.) *"></textarea>
+                        </div>
+                        <input type="hidden" name="source" value="hero-form-klusbedrijf-henk-oost-vakwerk">
+                        <button type="submit"
+                            class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold text-lg py-4 px-6 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl">
+                            <i class="fas fa-paper-plane mr-2"></i> Vraag Nu Gratis Offerte Aan
+                        </button>
+
+                        <!-- Trust Indicators -->
+                        <div class="grid grid-cols-3 gap-2 text-center text-xs text-slate-600 mt-4">
+                            <div class="flex flex-col items-center p-2">
+                                <i class="fas fa-lock text-brand-orange-500 mb-1"></i>
+                                <p>Veilig & privé</p>
+                            </div>
+                            <div class="flex flex-col items-center p-2">
+                                <i class="fas fa-clock text-brand-orange-500 mb-1"></i>
+                                <p>Reactie < 24u</p>
+                            </div>
+                            <div class="flex flex-col items-center p-2">
+                                <i class="fas fa-euro-sign text-brand-orange-500 mb-1"></i>
+                                <p>Vrijblijvend</p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
             </div>
         </div>
     </header>
@@ -623,6 +715,17 @@
 
     </main>
 
+    <!-- Floating CTA Button -->
+    <div id="floating-cta"
+        class="fixed bottom-6 right-6 z-40 transition-all duration-300 transform translate-y-0 opacity-100">
+        <button onclick="scrollToContact()"
+            class="bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold py-4 px-6 rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 flex items-center space-x-3 group animate-pulse hover:animate-none">
+            <i class="fas fa-paper-plane text-xl group-hover:rotate-12 transition-transform duration-300"></i>
+            <span class="hidden sm:inline">Gratis Offerte</span>
+            <span class="sm:hidden">Offerte</span>
+        </button>
+    </div>
+
     <!-- Multi-Step Form Modal (unchanged logic, only minor text tweaks if needed) -->
     <div id="multi-step-modal"
         class="fixed inset-0 bg-brand-dark-900 bg-opacity-80 z-50 hidden items-center justify-center p-4"
@@ -745,59 +848,126 @@
     <!-- Form Submission & Chatwoot Scripts -->
     <script>
         document.addEventListener('DOMContentLoaded', function () {
+            // Handle main contact form
             const contactForm = document.getElementById('contact-form');
             if (contactForm) {
                 contactForm.addEventListener('submit', function (e) {
-                    const formContainer = contactForm.parentElement;
-                    const successMessage = document.createElement('div');
-                    successMessage.className = 'bg-green-100 border-l-4 border-green-500 text-green-700 p-8 rounded-lg text-center';
-                    successMessage.innerHTML = `<h3 class="font-bold text-xl mb-4">Bedankt voor uw aanvraag!</h3><p class="text-lg mb-4">Henk neemt zo spoedig mogelijk contact met u op.</p><div class="mt-6"><i class="fas fa-check-circle text-green-500 text-5xl animate-pulse"></i></div>`;
-                    e.preventDefault();
-
-                    const formData = new URLSearchParams();
-                    formData.append('name', document.getElementById('name').value);
-                    formData.append('email', document.getElementById('email').value);
-                    formData.append('phone', document.getElementById('phone').value);
-                    formData.append('message', document.getElementById('description').value);
-                    formData.append('source', 'klusbedrijf-henk-oost-vakwerk');
-
-                    fetch(contactForm.getAttribute('action'), {
-                        method: 'POST',
-                        headers: {
-                            'Content-Type': 'application/x-www-form-urlencoded'
-                        },
-                        body: formData
-                    })
-                        .then(response => {
-                            formContainer.innerHTML = '';
-                            formContainer.appendChild(successMessage);
-                            gtag_report_conversion();
-                            successMessage.scrollIntoView({ behavior: 'smooth' });
-                        })
-                        .catch(error => {
-                            console.error('Form submission error:', error);
-                            formContainer.innerHTML = '';
-                            formContainer.appendChild(successMessage);
-                        });
+                    handleFormSubmission(e, contactForm);
                 });
+            }
+
+            // Handle hero contact form
+            const heroContactForm = document.getElementById('hero-contact-form');
+            if (heroContactForm) {
+                heroContactForm.addEventListener('submit', function (e) {
+                    handleFormSubmission(e, heroContactForm);
+                });
+            }
+
+            // Floating CTA behavior
+            const floatingCta = document.getElementById('floating-cta');
+            const heroSection = document.querySelector('header');
+
+            function handleScroll() {
+                if (!floatingCta || !heroSection) return;
+
+                const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+                const scrollPosition = window.pageYOffset;
+
+                // Show floating CTA when user scrolls past the hero section
+                if (scrollPosition > heroBottom) {
+                    floatingCta.style.transform = 'translateY(0)';
+                    floatingCta.style.opacity = '1';
+                } else {
+                    floatingCta.style.transform = 'translateY(100px)';
+                    floatingCta.style.opacity = '0';
+                }
+            }
+
+            // Add scroll event listener with throttling for performance
+            let ticking = false;
+            window.addEventListener('scroll', function () {
+                if (!ticking) {
+                    requestAnimationFrame(function () {
+                        handleScroll();
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            });
+
+            // Initial check
+            handleScroll();
+
+            function handleFormSubmission(e, form) {
+                e.preventDefault();
+
+                const formContainer = form.parentElement;
+                const successMessage = document.createElement('div');
+                successMessage.className = 'bg-green-100 border-l-4 border-green-500 text-green-700 p-6 rounded-lg text-center';
+                successMessage.innerHTML = `
+                    <div class="flex items-center justify-center mb-4">
+                        <i class="fas fa-check-circle text-green-500 text-4xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Bedankt voor uw aanvraag!</h3>
+                    <p class="text-lg">Henk neemt zo spoedig mogelijk contact met u op.</p>
+                `;
+
+                const formData = new URLSearchParams();
+                const nameField = form.querySelector('input[name="name"]');
+                const emailField = form.querySelector('input[name="email"]');
+                const phoneField = form.querySelector('input[name="phone"]');
+                const messageField = form.querySelector('textarea[name="message"]');
+                const sourceField = form.querySelector('input[name="source"]');
+
+                formData.append('name', nameField.value);
+                formData.append('email', emailField.value);
+                formData.append('phone', phoneField.value);
+                formData.append('message', messageField.value);
+                formData.append('source', sourceField.value);
+
+                fetch(form.getAttribute('action'), {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded'
+                    },
+                    body: formData
+                })
+                    .then(response => {
+                        formContainer.innerHTML = '';
+                        formContainer.appendChild(successMessage);
+                        gtag_report_conversion();
+                        successMessage.scrollIntoView({ behavior: 'smooth' });
+                    })
+                    .catch(error => {
+                        console.error('Form submission error:', error);
+                        formContainer.innerHTML = '';
+                        formContainer.appendChild(successMessage);
+                    });
             }
         });
-    </script>
-    <script>
-        (function (d, t) {
-            var BASE_URL = "https://chatwoot.madebyrobin.nl"; var g = d.createElement(t), s = d.getElementsByTagName(t)[0]; g.src = BASE_URL + "/packs/js/sdk.js"; g.defer = true; g.async = true; s.parentNode.insertBefore(g, s);
-            g.onload = function () {
-                window.chatwootSDK.run({
-                    websiteToken: '2VE9raGte452wojE7draou4g',
-                    baseUrl: BASE_URL,
-                    cookieOptions: {
-                        sameSite: 'None', // Allows cross-site cookies with proper security
-                        secure: true      // Ensures cookies are only sent over HTTPS
-                    }
+
+        // Scroll to contact function for floating CTA
+        function scrollToContact() {
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
                 });
-                setTimeout(function () { const style = document.createElement('style'); style.textContent = `.woot-widget-bubble { bottom: 70px !important; z-index: 9999 !important; } .woot-widget-holder { z-index: 9999 !important; }`; document.head.appendChild(style); }, 1000);
+
+                // Add a small bounce effect to the form after scrolling
+                setTimeout(() => {
+                    const contactForm = contactSection.querySelector('form');
+                    if (contactForm) {
+                        contactForm.style.transform = 'scale(1.02)';
+                        setTimeout(() => {
+                            contactForm.style.transform = 'scale(1)';
+                        }, 200);
+                    }
+                }, 500);
             }
-        })(document, "script");
+        }
     </script>
 
     <!-- Multi-Step Form Logic -->
