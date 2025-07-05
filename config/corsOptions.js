@@ -2,7 +2,11 @@ const allowedOrigins = [
     'https://klusbedrijfhenkoost.nl',
     'https://www.klusbedrijfhenkoost.nl',
     'https://klussenbedrijfdenhelder.nl',
-    'https://www.klussenbedrijfdenhelder.nl'
+    'https://www.klussenbedrijfdenhelder.nl',
+    'http://kozijnen-kopvannoordholland.nl',
+    'https://kozijnen-kopvannoordholland.nl',
+    'http://www.kozijnen-kopvannoordholland.nl',
+    'https://www.kozijnen-kopvannoordholland.nl'
 ];
 
 // Add development origins
