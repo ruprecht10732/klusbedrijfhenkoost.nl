@@ -528,10 +528,118 @@ const handleMultiStepQuote = async (req, res) => {
     }
 };
 
+const handleQuickQuote = async (req, res) => {
+    try {
+        const {
+            service,
+            name,
+            phone,
+            email,
+            description,
+            source
+        } = req.body;
+
+        // Basic validation
+        if (!service || !name || !phone || !email) {
+            return res.status(400).json({
+                success: false,
+                message: "Alle verplichte velden moeten worden ingevuld."
+            });
+        }
+
+        // Sanitize data
+        const sanitizedData = {
+            service: escapeHTML(service),
+            name: escapeHTML(name),
+            email: email,
+            phone: escapeHTML(phone),
+            description: escapeHTML(description || 'Geen specifieke beschrijving gegeven'),
+            source: escapeHTML(source || 'hero-quick-form'),
+            currentYear: new Date().getFullYear()
+        };
+
+        // Create message for quick quote
+        const message = `Snelle offerte aanvraag voor: ${sanitizedData.service}\n\nKlant: ${sanitizedData.name}\nTelefoon: ${sanitizedData.phone}\nE-mail: ${sanitizedData.email}\nBeschrijving: ${sanitizedData.description}\n\nBron: ${sanitizedData.source}`;
+
+        // Prepare email content using existing contact template
+        const htmlContent = getCompiledContactTemplate()({
+            name: sanitizedData.name,
+            email: sanitizedData.email,
+            phone: sanitizedData.phone,
+            message: message.replace(/\n/g, '<br>'),
+            logoUrl: `${process.env.BASE_URL || 'https://klusbedrijfhenkoost.nl'}/images/logo.png`
+        });
+
+        const emailOptions = {
+            to: [{ email: process.env.CONTACT_EMAIL || 'info@klusbedrijfhenkoost.nl', name: 'Klusbedrijf Henk Oost' }],
+            subject: `URGENT: Snelle Offerte - ${sanitizedData.service} | ${sanitizedData.name}`,
+            htmlContent: htmlContent,
+            sender: { name: 'Website Quick Quote', email: 'info@klusbedrijfhenkoost.nl' },
+            replyTo: { name: sanitizedData.name, email: sanitizedData.email }
+        };
+
+        // Log email configuration
+        logger.info(`POST /api/quick-quote - Attempting to send business email to: ${emailOptions.to[0].email}`);
+
+        // Send email to business
+        let businessEmailSent = false;
+        try {
+            await sendTransactionalEmail(emailOptions);
+            businessEmailSent = true;
+            logger.info(`POST /api/quick-quote - Business email sent successfully to ${emailOptions.to[0].email}`);
+        } catch (businessEmailError) {
+            logger.error(`POST /api/quick-quote - Error sending business email: ${businessEmailError.message}`, { error: businessEmailError });
+        }
+
+        // Send confirmation email to customer
+        let userEmailSent = false;
+        try {
+            const userHtmlContent = getCompiledContactConfirmationTemplate()({
+                name: sanitizedData.name,
+            });
+
+            const userEmailOptions = {
+                to: [{ email: sanitizedData.email, name: sanitizedData.name }],
+                subject: 'Bevestiging van uw snelle offerte-aanvraag',
+                htmlContent: userHtmlContent,
+                sender: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' },
+                replyTo: { name: 'Klusbedrijf Henk Oost', email: 'info@klusbedrijfhenkoost.nl' }
+            };
+
+            await sendTransactionalEmail(userEmailOptions);
+            userEmailSent = true;
+            logger.info(`POST /api/quick-quote - User confirmation email sent successfully to ${sanitizedData.email}`);
+        } catch (userEmailError) {
+            logger.error(`POST /api/quick-quote - Error sending user confirmation email: ${userEmailError.message}`, { error: userEmailError });
+        }
+
+        // Check if at least one email was sent successfully
+        if (businessEmailSent || userEmailSent) {
+            logger.info(`POST /api/quick-quote - Email processing completed. Business: ${businessEmailSent}, User: ${userEmailSent}`);
+            return res.status(200).json({
+                success: true,
+                message: "Uw snelle offerte-aanvraag is succesvol verzonden. We nemen zo spoedig mogelijk contact met u op.",
+                redirectUrl: "/thank-you"
+            });
+        } else {
+            // Both emails failed
+            throw new Error('Both business and user emails failed to send');
+        }
+
+    } catch (error) {
+        logger.error(`POST /api/quick-quote - Error processing submission: ${error.message}`, { error });
+        return res.status(500).json({
+            success: false,
+            message: "Er is een onverwachte fout opgetreden bij het verwerken van uw aanvraag. Probeer het later opnieuw."
+        });
+    }
+};
+
 module.exports = {
     handleContactForm,
     handleBookingForm,
     upload,
     handleConversationalForm,
     handleMultiStepQuote,
+    handleQuickQuote,
 };
