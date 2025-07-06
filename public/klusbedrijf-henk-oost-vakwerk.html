@@ -130,12 +130,42 @@
     <script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
         charset="UTF-8" async onload="initCookieConsent()"></script>
 
-    <!-- Tracking Scripts -->
-    <script>(function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-KNJ5Q9VD');</script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLKQJ6MVPS"></script>
-    <script> window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-XLKQJ6MVPS'); gtag('config', 'AW-17238535982');</script>
-    <script> function gtag_report_conversion(url) { var callback = function () { if (typeof (url) != 'undefined') { window.location = url; } }; gtag('event', 'conversion', { 'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA', 'event_callback': callback }); return false; } </script>
-    <script> function gtag_report_phone_conversion(url) { var callback = function () { if (typeof (url) != 'undefined') { window.location = url; } }; gtag('event', 'conversion', { 'send_to': 'AW-17238535982/WGExCNef-eIaEK7e_JtA', 'value': 1.0, 'currency': 'EUR', 'event_callback': callback }); return false; } </script>
+    <!-- Google Tag Manager -->
+    <script>
+        // Initialize dataLayer before GTM
+        window.dataLayer = window.dataLayer || [];
+
+        // GTM initialization
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KNJ5Q9VD');
+
+        // Helper functions for conversion tracking (to be called from GTM)
+        function pushFormSubmission(formType, serviceType, location) {
+            window.dataLayer.push({
+                'event': 'form_submission',
+                'form_type': formType || 'contact_form',
+                'service_type': serviceType || 'general',
+                'customer_location': location || 'unknown',
+                'conversion_value': 50, // Estimate lead value in EUR
+                'currency': 'EUR'
+            });
+        }
+
+        function pushPhoneClick(location) {
+            window.dataLayer.push({
+                'event': 'phone_click',
+                'click_location': location || 'unknown',
+                'conversion_value': 25, // Phone click value
+                'currency': 'EUR'
+            });
+        }
+    </script>
 
 </head>
 
@@ -153,7 +183,7 @@
                     <div class="bg-white p-2 rounded-lg shadow-sm">
                         <img src="/images/logo.png" alt="Klusbedrijf Henk Oost Logo" class="h-10">
                     </div>
-                    <a href="tel:+31629397687" onclick="gtag_report_phone_conversion();"
+                    <a href="tel:+31629397687" onclick="pushPhoneClick('hero_header');"
                         class="font-semibold text-sm sm:text-base flex items-center space-x-2 bg-brand-orange-500 hover:bg-brand-orange-600 px-4 py-2 rounded-lg transition-colors urgency-pulse">
                         <span class="hidden md:inline">🔥 Bel nu direct:</span>
                         <span class="md:hidden">📞</span>
@@ -346,12 +376,12 @@
                                     <div class="mb-4">
                                         <i class="fas fa-check-circle text-green-500 text-4xl animate-pulse"></i>
                                     </div>
-                                    <h3 class="text-lg font-bold text-slate-800 mb-2">Perfect! Uw aanvraag is verzonden
+                                    <h3 class="text-lg font-bold text-slate-800 mb-2">Gelukt! Uw aanvraag is ontvangen
                                     </h3>
-                                    <p class="text-slate-600 text-sm mb-4">Henk neemt vandaag nog contact met u op.</p>
+                                    <p class="text-slate-600 text-sm mb-4">Henk belt u zo snel mogelijk terug.</p>
                                     <div class="bg-brand-orange-100 p-3 rounded-lg">
-                                        <p class="text-brand-orange-700 text-sm font-medium">📞 Verwacht onze bel binnen
-                                            4 uur (werkdagen)</p>
+                                        <p class="text-brand-orange-700 text-sm font-medium">📞 Meestal binnen 4 uur op
+                                            werkdagen</p>
                                     </div>
                                 </div>
 
@@ -829,7 +859,7 @@
                     <!-- Column 2: Contact -->
                     <div class="space-y-4">
                         <h3 class="text-xl font-bold text-white">Direct contact</h3>
-                        <a href="tel:+31629397687" onclick="gtag_report_phone_conversion();"
+                        <a href="tel:+31629397687" onclick="pushPhoneClick('footer');"
                             class="flex items-center space-x-3 group">
                             <i class="fa-solid fa-phone text-brand-orange-400 text-xl"></i>
                             <span class="group-hover:text-white transition-colors">06 29397687</span>
@@ -1123,10 +1153,8 @@
                         // Hide trust indicators on success
                         document.getElementById('hero-trust-indicators').style.display = 'none';
 
-                        // Track conversion
-                        if (typeof gtag_report_conversion === 'function') {
-                            gtag_report_conversion();
-                        }
+                        // Track conversion with enhanced data
+                        pushFormSubmission('hero_multistep', heroSelectedService, formData.description);
                     } else {
                         throw new Error(data.message || 'Submission failed');
                     }
@@ -1269,7 +1297,11 @@
                     .then(response => {
                         formContainer.innerHTML = '';
                         formContainer.appendChild(successMessage);
-                        gtag_report_conversion();
+
+                        // Track conversion with form data
+                        const selectedService = form.querySelector('input[name="selected-service"]');
+                        pushFormSubmission('main_contact_form', selectedService?.value || 'general', messageField.value);
+
                         successMessage.scrollIntoView({ behavior: 'smooth' });
                     })
                     .catch(error => {
@@ -1379,14 +1411,8 @@
                 steps.forEach(step => step.classList.add('hidden'));
                 document.getElementById('form-success').classList.remove('hidden');
 
-                // Track the conversion in Google Ads
-                if (typeof gtag_report_conversion === 'function') {
-                    gtag_report_conversion();
-                } else if (typeof gtag === 'function') {
-                    gtag('event', 'conversion', {
-                        'send_to': 'AW-17238535982/Nt9xCNqykd8aEK7e_JtA'
-                    });
-                }
+                // Track the conversion with enhanced data
+                pushFormSubmission('multistep_modal', formData.job_type, formData.description);
 
                 // Track the event in Google Analytics
                 if (typeof gtag === 'function') {
