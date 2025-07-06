@@ -242,27 +242,5 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 
-    const photoInput = document.getElementById('photos');
-    const photoPreview = document.getElementById('photo-preview');
-    photoInput.addEventListener('change', () => {
-        photoPreview.innerHTML = '';
-        if (photoInput.files.length > 5) {
-            alert('U kunt maximaal 5 foto\'s uploaden.');
-            photoInput.value = '';
-            return;
-        }
-        Array.from(photoInput.files).forEach(file => {
-            const reader = new FileReader();
-            reader.onload = (e) => {
-                const div = document.createElement('div');
-                div.className = 'relative w-full h-24';
-                div.innerHTML = `<img src="${e.target.result}" class="w-full h-full object-cover rounded-lg border">`;
-                photoPreview.appendChild(div);
-            };
-            reader.readAsDataURL(file);
-        });
-    });
-
-
     showStep(1);
 });

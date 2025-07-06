@@ -3,7 +3,7 @@
     <ul class="steps steps-vertical sm:steps-horizontal w-full mb-8" id="form-steps">
         <li class="step step-primary text-xs sm:text-sm" data-step-id="1">Afspraaklocatie</li>
         <li class="step text-xs sm:text-sm" data-step-id="2">Datum & Tijd</li>
-        <li class="step text-xs sm:text-sm" data-step-id="3">Details & Foto's</li>
+        <li class="step text-xs sm:text-sm" data-step-id="3">Details</li>
         <li class="step text-xs sm:text-sm" data-step-id="4">Bevestiging</li>
     </ul>
 
@@ -75,24 +75,15 @@
             </div>
         </div>
 
-        {{!-- Step 3: Details & Photos --}}
+        {{!-- Step 3: Details --}}
         <div data-step="3" class="form-step hidden transition-all duration-300">
-            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 3: Details & Foto's</h2>
+            <h2 class="text-xl sm:text-2xl font-bold mb-4 sm:mb-6 text-gray-800">Stap 3: Details</h2>
             <div class="form-control mb-4 sm:mb-6">
                 <label class="label" for="details"><span class="label-text font-medium">Aanvullende
                         details</span></label>
                 <textarea id="details" name="comments"
                     class="textarea textarea-bordered h-24 sm:h-32 focus:textarea-primary transition-colors w-full resize-none"
                     placeholder="Beschrijf hier de klus of uw specifieke wensen..."></textarea>
-            </div>
-            <div class="form-control">
-                <label class="label" for="photos"><span class="label-text font-medium">Foto's uploaden</span></label>
-                <input type="file" id="photos" name="photos"
-                    class="file-input file-input-bordered w-full focus:file-input-primary transition-colors text-sm"
-                    multiple accept="image/jpeg,image/png,application/pdf">
-                <label class="label"><span class="label-text-alt text-gray-500 text-xs sm:text-sm">Optioneel - max. 3
-                        bestanden (JPG, PNG, PDF)</span></label>
-                <div id="photo-preview" class="grid grid-cols-2 sm:grid-cols-3 gap-2 mt-4"></div>
             </div>
         </div>
 

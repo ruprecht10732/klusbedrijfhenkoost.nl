@@ -234,8 +234,8 @@ const handleBookingForm = async (req, res) => {
             comments: escapeHTML(comments || ''),
         };
 
-        const files = req.files;
-        logger.info(`POST /boeken - Valid submission from: ${sanitizedData.name} (${sanitizedData.email}). Files uploaded: ${files.length}`);
+        const files = [];
+        logger.info(`POST /boeken - Valid submission from: ${sanitizedData.name} (${sanitizedData.email}).`);
 
         try {
             // Send confirmation email to customer first
@@ -287,7 +287,6 @@ const handleBookingForm = async (req, res) => {
                     htmlContent: adminHtmlContent,
                     sender: { name: 'Website Notificatie', email: 'info@klusbedrijfhenkoost.nl' },
                     replyTo: { name: sanitizedData.name, email: sanitizedData.email },
-                    attachments: files,
                 });
                 adminEmailSent = true;
                 logger.info(`POST /boeken - Admin notification email sent successfully to ${adminEmail}`);
