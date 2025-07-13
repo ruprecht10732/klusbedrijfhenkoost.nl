@@ -187,6 +187,18 @@ const upload = multer({
 
 const handleBookingForm = async (req, res) => {
     try {
+        // Log request details for debugging
+        logger.info(`POST /boeken - Request received with Content-Type: ${req.headers['content-type']}`);
+        logger.info(`POST /boeken - Request body: ${JSON.stringify(req.body || {})}`);
+
+        if (!req.body || Object.keys(req.body).length === 0) {
+            logger.error("POST /boeken - Empty request body.");
+            return res.status(400).json({
+                success: false,
+                message: "Form data not received."
+            });
+        }
+
         const {
             "service-category": serviceCategory,
             "service-type": serviceType,

@@ -136,8 +136,8 @@ function registerMiddleware(app) {
 
     // Debug middleware for form submissions
     app.use((req, res, next) => {
-        if (req.method === 'POST' && req.path === '/contact') {
-            console.log('POST /contact request received:');
+        if (req.method === 'POST' && (req.path === '/contact' || req.path === '/boeken')) {
+            console.log(`POST ${req.path} request received:`);
             console.log('Headers:', req.headers);
             console.log('Body:', req.body);
         }
