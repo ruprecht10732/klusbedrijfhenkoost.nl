@@ -37,7 +37,7 @@ const businessData = {
         postalCode: '1782 SP',
         addressCountry: 'NL'
     },
-    telephone: '+31629397687',
+    telephone: '+31619330634',
     email: 'info@klusbedrijfhenkoost.nl',
     areaServed: [
         {

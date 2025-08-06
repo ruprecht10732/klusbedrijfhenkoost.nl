@@ -12,7 +12,7 @@ const DEFAULT_ADDRESS = {
   addressRegion: "Noord-Holland",
   addressCountry: "NL",
 };
-const DEFAULT_TELEPHONE = "+31629397687";
+const DEFAULT_TELEPHONE = "+31619330634";
 
 /**
  * Generates the base SEO data object.
