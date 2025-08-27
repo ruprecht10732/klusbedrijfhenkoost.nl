@@ -815,23 +815,5 @@ const locationsData = {
             location: "Oterleek"
         },
         localSeoKeywords: ["timmerman Oterleek", "klusbedrijf Oterleek"]
-    },
-    "stompetoren": {
-        pageTitle: "Timmerman Stompetoren | Klusbedrijf Henk Oost",
-        metaDescription: "Op zoek naar een betrouwbare timmerman in Stompetoren? Klusbedrijf Henk Oost is uw lokale specialist.",
-        plaats: "Stompetoren",
-        localIntro: "Voor al uw timmerwerk in Stompetoren en omgeving.",
-        specificProjectExample: {
-            title: "Project in de kijker: Voorbeeldproject in Stompetoren",
-            description: "Een voorbeeld van een recentelijk uitgevoerd project in deze regio, om de veelzijdigheid van ons werk te tonen.",
-            imageUrl: "/images/portfolio/voorbeeld-project.jpg"
-        },
-        testimonial: {
-            quote: "Zeer tevreden over het geleverde werk. Professioneel, vriendelijk en binnen de afgesproken tijd.",
-            name: "Een tevreden klant",
-            location: "Stompetoren"
-        },
-        localSeoKeywords: ["timmerman Stompetoren", "klusbedrijf Stompetoren"]
-    }
-};
+    }};
 module.exports = locationsData;
