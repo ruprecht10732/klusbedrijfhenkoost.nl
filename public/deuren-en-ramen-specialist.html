@@ -727,7 +727,7 @@
         }
     </style>
 
-    <!-- Form Submission & Chatwoot Scripts -->
+    <!-- Form Submission Scripts -->
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             const contactForm = document.getElementById('contact-form');
@@ -767,22 +767,6 @@
                 });
             }
         });
-    </script>
-    <script>
-        (function (d, t) {
-            var BASE_URL = "https://chatwoot.madebyrobin.nl"; var g = d.createElement(t), s = d.getElementsByTagName(t)[0]; g.src = BASE_URL + "/packs/js/sdk.js"; g.defer = true; g.async = true; s.parentNode.insertBefore(g, s);
-            g.onload = function () {
-                window.chatwootSDK.run({
-                    websiteToken: '2VE9raGte452wojE7draou4g',
-                    baseUrl: BASE_URL,
-                    cookieOptions: {
-                        sameSite: 'None', // Allows cross-site cookies with proper security
-                        secure: true      // Ensures cookies are only sent over HTTPS
-                    }
-                });
-                setTimeout(function () { const style = document.createElement('style'); style.textContent = `.woot-widget-bubble { bottom: 70px !important; z-index: 9999 !important; } .woot-widget-holder { z-index: 9999 !important; }`; document.head.appendChild(style); }, 1000);
-            }
-        })(document, "script");
     </script>
 
     <!-- Multi-Step Form Logic -->

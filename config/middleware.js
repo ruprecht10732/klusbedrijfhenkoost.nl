@@ -24,7 +24,6 @@ function registerMiddleware(app) {
                     "https://cdn.jsdelivr.net",
                     "https://unpkg.com",
                     "https://cdn.tailwindcss.com",
-                    "https://chatwoot.madebyrobin.nl",
                     "'unsafe-inline'",
                 ],
                 scriptSrcElem: [
@@ -35,7 +34,6 @@ function registerMiddleware(app) {
                     "https://cdn.jsdelivr.net",
                     "https://unpkg.com",
                     "https://cdn.tailwindcss.com",
-                    "https://chatwoot.madebyrobin.nl",
                     "'unsafe-inline'",
                     "'unsafe-eval'",
                 ],
@@ -48,7 +46,6 @@ function registerMiddleware(app) {
                     "https://cdn.jsdelivr.net",
                     "https://cdnjs.cloudflare.com",
                     "https://www.googletagmanager.com",
-                    "https://chatwoot.madebyrobin.nl",
                 ],
                 connectSrc: [
                     "'self'",
@@ -62,7 +59,6 @@ function registerMiddleware(app) {
                     "https://www.googleadservices.com",
                     "https://stats.g.doubleclick.net",
                     "https://pagead2.googlesyndication.com",
-                    "https://chatwoot.madebyrobin.nl",
                 ],
                 imgSrc: [
                     "'self'",
@@ -76,7 +72,6 @@ function registerMiddleware(app) {
                     "https://googleads.g.doubleclick.net",
                     "https://www.google.com",
                     "https://www.google.nl",
-                    "https://chatwoot.madebyrobin.nl",
                 ],
                 fontSrc: [
                     "'self'",
@@ -88,7 +83,6 @@ function registerMiddleware(app) {
                     "'self'",
                     "https://snazzymaps.com",
                     "https://www.googletagmanager.com",
-                    "https://chatwoot.madebyrobin.nl",
                 ],
             },
         })
