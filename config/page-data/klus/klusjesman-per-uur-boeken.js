@@ -5,7 +5,7 @@ const klusjesmanPerUurBoeken = {
     "serviceName": "Klusjesman per uur inhuren",
     "category": "Algemeen Kluswerk & Advies",
     "cardDescription": "Heeft u diverse kleine klusjes in huis? Vraag vrijblijvend een offerte aan voor een vakkundige klusjesman per uur in Den Helder voor een snelle en efficiënte oplossing.",
-    "price": "55",
+    "price": "65",
     "image": {
         "path": "/images/klusjesman-per-uur.jpeg",
         "alt": "Vakkundige klusjesman per uur geboekt voor kleine klussen in huis in Den Helder."
@@ -67,7 +67,7 @@ const klusjesmanPerUurBoeken = {
         "Vertrouw op een lokale vakman die uw huis met respect behandelt."
     ],
     "faq": [
-        { "question": "Wat kost een klusjesman per uur in Den Helder?", "answer": "Het uurtarief voor het boeken van een klusjesman is €55 inclusief BTW. Dit is een transparante prijs voor een breed scala aan kleine klussen in en om het huis.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost een klusjesman per uur in Den Helder?", "answer": "Het uurtarief voor het boeken van een klusjesman is €65 inclusief BTW. Dit is een transparante prijs voor een breed scala aan kleine klussen in en om het huis.", "icon": "fas fa-question-circle" },
         { "question": "Voor welke klussen kan ik een klusjesman inhuren?", "answer": "U kunt mij inhuren voor allerlei kleine klussen. Denk aan het ophangen van een schilderij of lamp, het monteren van meubels, kleine reparaties zoals een lekkende kraan, of het vastzetten van een trapleuning.", "icon": "fas fa-question-circle" },
         { "question": "Hoe weet ik hoeveel uur ik nodig heb?", "answer": "U kunt het beste een lijstje maken van de klussen. Tijdens het aanvragen van informatie kunt u dit beschrijven. Ik kan dan een goede inschatting maken. We kunnen ook starten met een uur en ter plekke overleggen of er meer tijd nodig is.", "icon": "fas fa-question-circle" }
     ],

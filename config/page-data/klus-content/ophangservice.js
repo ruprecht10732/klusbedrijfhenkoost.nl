@@ -21,8 +21,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur in een flat is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Geen voorrijkosten in Den Helder."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Geen voorrijkosten in Den Helder."
                 }
             ]
         },
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Den Helder?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -98,8 +98,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur in een nieuwbouwhuis is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Geen voorrijkosten in Julianadorp."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Geen voorrijkosten in Julianadorp."
                 }
             ]
         },
@@ -108,7 +108,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Julianadorp?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -175,8 +175,8 @@ module.exports =
                     "text": "Of het nu een oude muur in het centrum is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -185,7 +185,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Schagen?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -252,8 +252,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -262,7 +262,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Huisduinen?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -329,8 +329,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -339,7 +339,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Breezand?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -406,8 +406,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -416,7 +416,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Van Ewijcksluis?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -483,8 +483,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -493,7 +493,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in 't Zand?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -560,8 +560,8 @@ module.exports =
                     "text": "Of het nu een oude muur in een karakteristiek pand is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -570,7 +570,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen op Texel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -637,8 +637,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur in een appartement is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -647,7 +647,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen op Texel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -714,8 +714,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -724,7 +724,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen op Texel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -791,8 +791,8 @@ module.exports =
                     "text": "Of het nu een oude muur in een karakteristiek pand is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -801,7 +801,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen op Texel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -868,8 +868,8 @@ module.exports =
                     "text": "Of het nu een oude muur in een karakteristiek pand is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -878,7 +878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen op Texel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -945,8 +945,8 @@ module.exports =
                     "text": "Of het nu een oude muur in een vissershuisje is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -955,7 +955,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen op Texel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1022,8 +1022,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -1032,7 +1032,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen op Texel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1099,8 +1099,8 @@ module.exports =
                     "text": "Of het nu een oude muur in een karakteristiek pand is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -1109,7 +1109,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen op Texel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1176,8 +1176,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1186,7 +1186,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Anna Paulowna?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1253,8 +1253,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1263,7 +1263,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Wieringerwaard?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1330,8 +1330,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1340,7 +1340,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in 't Veld?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1407,8 +1407,8 @@ module.exports =
                     "text": "Of het nu een oude muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1417,7 +1417,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Oudesluis?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1484,8 +1484,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1494,7 +1494,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Waardland?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1561,8 +1561,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1571,7 +1571,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Callantsoog?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1638,8 +1638,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1648,7 +1648,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Petten?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1715,8 +1715,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur in een appartement is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1725,7 +1725,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Bergen aan Zee?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1792,8 +1792,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur in een appartement is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1802,7 +1802,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Egmond aan Zee?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1869,8 +1869,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1879,7 +1879,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Groote Keeten?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -1946,8 +1946,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1956,7 +1956,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Schagerbrug?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2023,8 +2023,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2033,7 +2033,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Sint Maarten?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2100,8 +2100,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2110,7 +2110,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Warmenhuizen?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2177,8 +2177,8 @@ module.exports =
                     "text": "Of het nu een oude muur in een karakteristiek pand is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2187,7 +2187,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Kolhorn?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2254,8 +2254,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2264,7 +2264,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Middenmeer?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2331,8 +2331,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2341,7 +2341,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Wieringerwerf?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2408,8 +2408,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2418,7 +2418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Slootdorp?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2485,8 +2485,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2495,7 +2495,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Den Oever?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2562,8 +2562,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2572,7 +2572,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Hippolytushoef?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2639,8 +2639,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2649,7 +2649,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Westerland?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2716,8 +2716,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur in een nieuwbouwhuis is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2726,7 +2726,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Heerhugowaard?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2793,8 +2793,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2803,7 +2803,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Broek op Langedijk?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2870,8 +2870,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2880,7 +2880,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Oudkarspel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -2947,8 +2947,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2957,7 +2957,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Winkel?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -3024,8 +3024,8 @@ module.exports =
                     "text": "Of het nu een oude muur in de binnenstad is of een betonnen muur in een nieuwbouwwijk, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3034,7 +3034,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Alkmaar?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -3101,8 +3101,8 @@ module.exports =
                     "text": "Of het nu een oude muur in een karakteristieke villa is of een gipswand, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3111,7 +3111,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Bergen?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel of kunstwerk ophangen?",
@@ -3178,8 +3178,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3188,7 +3188,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Schoorl?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -3255,8 +3255,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3265,7 +3265,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Heiloo?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -3332,8 +3332,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3342,7 +3342,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Opmeer?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -3409,8 +3409,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3419,7 +3419,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Hoogwoud?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -3486,8 +3486,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3496,7 +3496,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Hensbroek?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -3563,8 +3563,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3573,7 +3573,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Obdam?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -3640,8 +3640,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3650,7 +3650,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Oterleek?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",
@@ -3717,8 +3717,8 @@ module.exports =
                     "text": "Of het nu een betonnen muur of een gipswand is, ik gebruik de juiste pluggen voor een rotsvaste montage."
                 },
                 {
-                    "title": "Vaste Prijs: €55",
-                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €55. Een eerlijke prijs voor vakwerk."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor het eerste uur, waarin ik tot 5 items kan ophangen, betaalt u een vaste prijs van €65. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3727,7 +3727,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om iets te laten ophangen in Stompetoren?",
-                    "answer": "De service kost €55 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
+                    "answer": "De service kost €65 voor het eerste uur. In dit uur kan ik tot 5 standaard items voor u ophangen. Daarna wordt per kwartier afgerekend."
                 },
                 {
                     "question": "Kunt u ook een hele zware spiegel ophangen?",

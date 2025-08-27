@@ -5,7 +5,7 @@ const ophangservice = {
     "serviceName": "Professionele ophangservice",
     "category": "Montage & Ophangwerk",
     "cardDescription": "Schilderijen, spiegels of planken perfect recht ophangen in Den Helder? Ik regel het snel en vakkundig voor u, zonder een muur vol gaten.",
-    "price": "55",
+    "price": "65",
     "image": {
         "path": "/images/ophangservice.png",
         "alt": "Vakman is een zware spiegel waterpas aan het ophangen in een hal in Den Helder."
@@ -68,9 +68,9 @@ const ophangservice = {
         "Geniet direct van een prachtig afgewerkte muur, precies zoals u het voor ogen had."
     ],
     "faq": [
-        { "question": "Wat valt er precies onder de ophangservice?", "answer": "Deze service is bedoeld voor het ophangen van diverse objecten aan de muur. Denk aan spiegels, schilderijen, fotolijsten, boekenplanken, kapstokken en andere wanddecoratie. Voor €55 kom ik een uur langs en hang ik tot 5 items voor u op.", "icon": "fas fa-question-circle" },
+        { "question": "Wat valt er precies onder de ophangservice?", "answer": "Deze service is bedoeld voor het ophangen van diverse objecten aan de muur. Denk aan spiegels, schilderijen, fotolijsten, boekenplanken, kapstokken en andere wanddecoratie. Voor €65 kom ik een uur langs en hang ik tot 5 items voor u op.", "icon": "fas fa-question-circle" },
         { "question": "Ik wil een heel zware spiegel ophangen, kan dat ook?", "answer": "Jazeker. Ik analyseer uw muur en gebruik speciale, extra sterke pluggen en schroeven om te garanderen dat ook zware objecten absoluut veilig en stevig hangen.", "icon": "fas fa-question-circle" },
-        { "question": "Wat als ik meer dan 5 dingen wil ophangen?", "answer": "Geen probleem. De prijs van €55 dekt het eerste uur. Hebben we meer tijd nodig voor extra items, dan rekenen we daarna gewoon per kwartier af tegen het standaard klusjesman-uurtarief. Zo betaalt u nooit te veel.", "icon": "fas fa-question-circle" }
+        { "question": "Wat als ik meer dan 5 dingen wil ophangen?", "answer": "Geen probleem. De prijs van €65 dekt het eerste uur. Hebben we meer tijd nodig voor extra items, dan rekenen we daarna gewoon per kwartier af tegen het standaard klusjesman-uurtarief. Zo betaalt u nooit te veel.", "icon": "fas fa-question-circle" }
     ],
     "mainContent": [
         { "type": "h2", "text": "De Finishing Touch voor uw Muren" }, { "type": "p", "text": "De juiste decoratie op de juiste plek maakt een huis een thuis. Maar het ophangen kan een hele klus zijn. Ik neem dit precisiewerk graag van u over. Met professioneel gereedschap en oog voor detail zorg ik ervoor dat alles perfect waterpas en op de door u gewenste hoogte komt te hangen. Snel, efficiënt en zonder rommel." }
