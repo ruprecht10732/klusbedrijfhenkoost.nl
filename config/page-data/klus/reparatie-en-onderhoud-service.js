@@ -5,7 +5,7 @@ module.exports = {
     "serviceName": "Reparatie en onderhoud-service",
     "category": "Reparatie & Klein Onderhoud",
     "cardDescription": "Een klemmende deur of een beschadigd kozijn in Den Helder? Wacht niet tot het erger wordt. Ik los kleine houtproblemen snel en vakkundig voor u op.",
-    "price": "58",
+    "price": "65",
     "image": { "path": "/images/reparatie-onderhoud.jpeg", "alt": "Vakkundige houtreparatie aan een kozijn in Den Helder." },
     "hero": {
         "subtitle": "Voorkom problemen, verleng de levensduur",

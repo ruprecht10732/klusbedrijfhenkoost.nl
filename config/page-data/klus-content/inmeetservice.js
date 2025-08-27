@@ -110,7 +110,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice in Den Helder?",
-                    "answer": "De kosten voor een inmeting bedragen €50, inclusief BTW. Dit bedrag wordt voor 50% verrekend als u de montage ook door mij laat uitvoeren."
+                    "answer": "De kosten voor een inmeting bedragen €65, inclusief BTW. Dit bedrag wordt voor 50% verrekend als u de montage ook door mij laat uitvoeren."
                 },
                 {
                     "question": "Meet u ook voor renovatieprojecten bij de Oude Rijkswerf?",
@@ -148,7 +148,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Voorkom dure fouten",
-                "text": "Een verkeerd besteld kozijn of een te kleine deur kost veel geld en frustratie. Met mijn professionele inmeetservice van €50 investeert u in zekerheid en een vlekkeloos verloop van uw project."
+                "text": "Een verkeerd besteld kozijn of een te kleine deur kost veel geld en frustratie. Met mijn professionele inmeetservice van €65 investeert u in zekerheid en een vlekkeloos verloop van uw project."
             }
         ]
     },
@@ -225,7 +225,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een kleine investering die problemen voorkomt",
-                "text": "Voor slechts €50 krijgt u de zekerheid van 100% correcte maten. Hiermee voorkomt u de hoge kosten en het ongemak van een verkeerde bestelling en geniet u straks van een perfect eindresultaat."
+                "text": "Voor slechts €65 krijgt u de zekerheid van 100% correcte maten. Hiermee voorkomt u de hoge kosten en het ongemak van een verkeerde bestelling en geniet u straks van een perfect eindresultaat."
             }
         ]
     },
@@ -260,7 +260,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Ik heb een oude stolpboerderij. Is de prijs dan hoger?",
-                    "answer": "Nee, de prijs voor de inmeetservice is een vast bedrag van €50 per project, ongeacht of het een moderne woning of een complexe stolpboerderij betreft."
+                    "answer": "Nee, de prijs voor de inmeetservice is een vast bedrag van €65 per project, ongeacht of het een moderne woning of een complexe stolpboerderij betreft."
                 },
                 {
                     "question": "Hoe gaat u om met monumentale panden?",
@@ -301,7 +301,7 @@ module.exports = {
             },
             {
                 "type": "highlight",
-                "title": "100% zekerheid voor €50",
+                "title": "100% zekerheid voor €65",
                 "text": "Voorkom kostbare fouten bij het bestellen van deuren of kozijnen. Mijn inmeetservice geeft u de garantie van correcte maten, met 50% korting op de montage als u die ook door mij laat uitvoeren."
             }
         ]
@@ -341,7 +341,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten?",
-                    "answer": "De kosten zijn €50 inclusief BTW. Kiest u ervoor dat ik ook de montage doe, dan krijgt u de helft van dit bedrag als korting op de montagefactuur."
+                    "answer": "De kosten zijn €65 inclusief BTW. Kiest u ervoor dat ik ook de montage doe, dan krijgt u de helft van dit bedrag als korting op de montagefactuur."
                 },
                 {
                     "question": "Mijn huis staat op de dijk, is dat een probleem?",
@@ -379,7 +379,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voordat u bestelt",
-                "text": "Een kleine meetfout kan grote financiële gevolgen hebben. Voor €50 neem ik die zorg volledig uit handen. U krijgt een 100% correct meetrapport en de zekerheid van een perfecte pasvorm."
+                "text": "Een kleine meetfout kan grote financiële gevolgen hebben. Voor €65 neem ik die zorg volledig uit handen. U krijgt een 100% correct meetrapport en de zekerheid van een perfecte pasvorm."
             }
         ]
     },
@@ -418,7 +418,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor het inmeten?",
-                    "answer": "De kosten voor een professionele inmeting bedragen €50, inclusief BTW. Laat u de montage ook door mij uitvoeren, dan krijgt u de helft van dit bedrag terug als korting."
+                    "answer": "De kosten voor een professionele inmeting bedragen €65, inclusief BTW. Laat u de montage ook door mij uitvoeren, dan krijgt u de helft van dit bedrag terug als korting."
                 },
                 {
                     "question": "Mijn huis heeft wat verzakkingen, is dat een probleem?",
@@ -456,7 +456,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een vaste prijs",
-                "text": "Investeer €50 in een professionele inmeetservice en voorkom de stress en hoge kosten van een verkeerde bestelling. U krijgt 100% zekerheid en een helder meetrapport voor uw leverancier."
+                "text": "Investeer €65 in een professionele inmeetservice en voorkom de stress en hoge kosten van een verkeerde bestelling. U krijgt 100% zekerheid en een helder meetrapport voor uw leverancier."
             }
         ]
     },
@@ -495,7 +495,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor uw service?",
-                    "answer": "De inmeetservice kost €50, inclusief BTW en een gedetailleerd rapport. Als ik ook de montage voor u mag verzorgen, wordt de helft van dit bedrag verrekend."
+                    "answer": "De inmeetservice kost €65, inclusief BTW en een gedetailleerd rapport. Als ik ook de montage voor u mag verzorgen, wordt de helft van dit bedrag verrekend."
                 },
                 {
                     "question": "Mijn woning is al wat ouder. Is dat een probleem?",
@@ -533,7 +533,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Voorkom kostbare fouten",
-                "text": "Een verkeerde maat is een dure fout. Met mijn inmeetservice van €50 investeert u in zekerheid. U krijgt een professioneel rapport en de garantie van een perfecte pasvorm."
+                "text": "Een verkeerde maat is een dure fout. Met mijn inmeetservice van €65 investeert u in zekerheid. U krijgt een professioneel rapport en de garantie van een perfecte pasvorm."
             }
         ]
     },
@@ -572,7 +572,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat kost de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd meetrapport. De helft van dit bedrag krijgt u terug als korting op de montage."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd meetrapport. De helft van dit bedrag krijgt u terug als korting op de montage."
                 },
                 {
                     "question": "Meet u ook voor dakkapellen of schuifpuien?",
@@ -610,7 +610,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Investeer in zekerheid",
-                "text": "De kleine investering van €50 voor een professionele inmeting weegt niet op tegen de hoge kosten van een product met de verkeerde afmetingen. Kies voor zekerheid en vakmanschap."
+                "text": "De kleine investering van €65 voor een professionele inmeting weegt niet op tegen de hoge kosten van een product met de verkeerde afmetingen. Kies voor zekerheid en vakmanschap."
             }
         ]
     },
@@ -1188,7 +1188,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast bedrag van €50 kom ik bij u langs voor een complete meting. Dit is inclusief BTW en een digitaal rapport. De helft van dit bedrag krijgt u terug als korting op montagewerk."
+                    "answer": "Voor een vast bedrag van €65 kom ik bij u langs voor een complete meting. Dit is inclusief BTW en een digitaal rapport. De helft van dit bedrag krijgt u terug als korting op montagewerk."
                 },
                 {
                     "question": "Meet u ook in de omliggende dorpen zoals Breezand of Wieringerwaard?",
@@ -1226,7 +1226,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering in perfectie",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn professionele service geeft u 100% zekerheid en wordt voor de helft verrekend als u de montage ook door mij laat doen."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn professionele service geeft u 100% zekerheid en wordt voor de helft verrekend als u de montage ook door mij laat doen."
             }
         ]
     },
@@ -1265,7 +1265,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor het inmeten van een boerderij?",
-                    "answer": "Mijn tarief is een vaste prijs van €50, ongeacht de complexiteit van de woning. Dit bedrag wordt voor 50% verrekend als ik ook de montage mag verzorgen."
+                    "answer": "Mijn tarief is een vaste prijs van €65, ongeacht de complexiteit van de woning. Dit bedrag wordt voor 50% verrekend als ik ook de montage mag verzorgen."
                 },
                 {
                     "question": "Hoe lang duurt een inmeting in Wieringerwaard?",
@@ -1303,7 +1303,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een kleine prijs",
-                "text": "Investeer €50 in een professionele meting en voorkom de hoge kosten en het ongemak van een verkeerde bestelling. Deze investering in zekerheid verdient zichzelf terug."
+                "text": "Investeer €65 in een professionele meting en voorkom de hoge kosten en het ongemak van een verkeerde bestelling. Deze investering in zekerheid verdient zichzelf terug."
             }
         ]
     },
@@ -1342,7 +1342,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor uw inmeetservice?",
-                    "answer": "De kosten bedragen €50, inclusief BTW en een digitaal rapport. Laat u de montage ook door mij doen, dan wordt 50% van dit bedrag verrekend."
+                    "answer": "De kosten bedragen €65, inclusief BTW en een digitaal rapport. Laat u de montage ook door mij doen, dan wordt 50% van dit bedrag verrekend."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en niet alles is recht. Kunt u dat aan?",
@@ -1380,7 +1380,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Kleine investering, groot plezier",
-                "text": "De €50 voor een professionele meting is een kleine prijs om de hoge kosten en het ongemak van een foute bestelling te voorkomen. Kies voor zekerheid en vakmanschap."
+                "text": "De €65 voor een professionele meting is een kleine prijs om de hoge kosten en het ongemak van een foute bestelling te voorkomen. Kies voor zekerheid en vakmanschap."
             }
         ]
     },
@@ -1419,7 +1419,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor een inmeting?",
-                    "answer": "De kosten zijn een vast bedrag van €50, inclusief BTW en een gedetailleerd rapport. Als ik de montage voor u mag doen, krijgt u 50% van dit bedrag als korting."
+                    "answer": "De kosten zijn een vast bedrag van €65, inclusief BTW en een gedetailleerd rapport. Als ik de montage voor u mag doen, krijgt u 50% van dit bedrag als korting."
                 },
                 {
                     "question": "Hoe snel kunt u langskomen?",
@@ -1457,7 +1457,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Voorkom dure vergissingen",
-                "text": "Een verkeerd besteld product is een kostbare zaak. Mijn inmeetservice van €50 biedt u 100% zekerheid en voorkomt onnodige kosten en vertraging."
+                "text": "Een verkeerd besteld product is een kostbare zaak. Mijn inmeetservice van €65 biedt u 100% zekerheid en voorkomt onnodige kosten en vertraging."
             }
         ]
     },
@@ -1496,7 +1496,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten?",
-                    "answer": "De kosten voor de inmeetservice zijn €50, inclusief BTW en een gedetailleerd digitaal rapport. Kiest u ook voor montage door mij, dan wordt de helft van dit bedrag in mindering gebracht."
+                    "answer": "De kosten voor de inmeetservice zijn €65, inclusief BTW en een gedetailleerd digitaal rapport. Kiest u ook voor montage door mij, dan wordt de helft van dit bedrag in mindering gebracht."
                 },
                 {
                     "question": "Voor welke producten kan ik u inschakelen?",
@@ -1534,7 +1534,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een vaste prijs",
-                "text": "Voor €50 krijgt u een compleet en accuraat meetrapport. Een slimme investering die u gemoedsrust geeft en problemen bij uw project voorkomt."
+                "text": "Voor €65 krijgt u een compleet en accuraat meetrapport. Een slimme investering die u gemoedsrust geeft en problemen bij uw project voorkomt."
             }
         ]
     },
@@ -1573,7 +1573,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat kost een inmeting in Callantsoog?",
-                    "answer": "De kosten zijn €50, inclusief BTW en een professioneel meetrapport. Als ik ook de montage verzorg, krijgt u de helft van dit bedrag als korting."
+                    "answer": "De kosten zijn €65, inclusief BTW en een professioneel meetrapport. Als ik ook de montage verzorg, krijgt u de helft van dit bedrag als korting."
                 },
                 {
                     "question": "Meet u ook voor VvE's van appartementencomplexen?",
@@ -1611,7 +1611,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een kleine investering die zich uitbetaalt",
-                "text": "Voorkom de stress en hoge kosten van een verkeerde bestelling. Mijn service van €50 geeft u zekerheid en een vlekkeloos verloop van uw project."
+                "text": "Voorkom de stress en hoge kosten van een verkeerde bestelling. Mijn service van €65 geeft u zekerheid en een vlekkeloos verloop van uw project."
             }
         ]
     },
@@ -1650,7 +1650,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd meetrapport. Kiest u ook voor montage, dan krijgt u 50% korting op dit bedrag."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd meetrapport. Kiest u ook voor montage, dan krijgt u 50% korting op dit bedrag."
                 },
                 {
                     "question": "Meet u ook voor recreatiewoningen op campings?",
@@ -1688,7 +1688,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Kleine kosten, groot gemak",
-                "text": "De investering van €50 in een professionele meting voorkomt de hoge kosten en het ongemak van een product met de verkeerde maat. Kies voor zekerheid en vakmanschap."
+                "text": "De investering van €65 in een professionele meting voorkomt de hoge kosten en het ongemak van een product met de verkeerde maat. Kies voor zekerheid en vakmanschap."
             }
         ]
     },
@@ -1727,7 +1727,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor een inmeting in Bergen aan Zee?",
-                    "answer": "De kosten voor mijn professionele inmeetservice bedragen €50, inclusief BTW en een gedetailleerd rapport. Dit bedrag wordt voor 50% verrekend als ik ook de montage verzorg."
+                    "answer": "De kosten voor mijn professionele inmeetservice bedragen €65, inclusief BTW en een gedetailleerd rapport. Dit bedrag wordt voor 50% verrekend als ik ook de montage verzorg."
                 },
                 {
                     "question": "Hoe gaat u om met grote schuifpuien of glaswanden?",
@@ -1765,7 +1765,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor uw investering",
-                "text": "Bij een grote uitgave voor nieuwe kozijnen of een pui wilt u absolute zekerheid. Mijn inmeetservice van €50 biedt die zekerheid en voorkomt kostbare vergissingen."
+                "text": "Bij een grote uitgave voor nieuwe kozijnen of een pui wilt u absolute zekerheid. Mijn inmeetservice van €65 biedt die zekerheid en voorkomt kostbare vergissingen."
             }
         ]
     },
@@ -1804,7 +1804,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat kost een inmeting in Egmond aan Zee?",
-                    "answer": "De kosten voor de inmeetservice zijn €50, inclusief BTW. Als ik de montage voor u mag verzorgen, wordt de helft van dit bedrag als korting verrekend op de eindfactuur."
+                    "answer": "De kosten voor de inmeetservice zijn €65, inclusief BTW. Als ik de montage voor u mag verzorgen, wordt de helft van dit bedrag als korting verrekend op de eindfactuur."
                 },
                 {
                     "question": "Hoe snel kunt u een afspraak maken?",
@@ -1842,7 +1842,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Investeer in gemoedsrust",
-                "text": "Voorkom de stress en de hoge kosten van een meetfout. Voor €50 krijgt u de zekerheid van een professionele meting en een vlekkeloos project."
+                "text": "Voorkom de stress en de hoge kosten van een meetfout. Voor €65 krijgt u de zekerheid van een professionele meting en een vlekkeloos project."
             }
         ]
     },
@@ -1881,7 +1881,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat kost de inmeetservice voor mijn vakantiehuis?",
-                    "answer": "De kosten zijn een vast bedrag van €50, inclusief BTW en een helder meetrapport. Laat u de montage ook door mij doen, dan krijgt u de helft terug als korting."
+                    "answer": "De kosten zijn een vast bedrag van €65, inclusief BTW en een helder meetrapport. Laat u de montage ook door mij doen, dan krijgt u de helft terug als korting."
                 },
                 {
                     "question": "Meet u ook op de vakantieparken?",
@@ -1919,7 +1919,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Investeer in een zorgeloos project",
-                "text": "De €50 voor mijn service is een kleine investering in de zekerheid van een vlekkeloos project. Voorkom dure fouten en geniet van een perfect eindresultaat."
+                "text": "De €65 voor mijn service is een kleine investering in de zekerheid van een vlekkeloos project. Voorkom dure fouten en geniet van een perfect eindresultaat."
             }
         ]
     },
@@ -1958,7 +1958,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een digitaal rapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een digitaal rapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
                 },
                 {
                     "question": "Mijn huis is niet perfect recht. Is dat een probleem?",
@@ -1996,7 +1996,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn professionele service geeft u absolute zekerheid en wordt voor de helft verrekend bij montage."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn professionele service geeft u absolute zekerheid en wordt voor de helft verrekend bij montage."
             }
         ]
     },
@@ -2035,7 +2035,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor het inmeten van zo'n boerderij?",
-                    "answer": "Mijn tarief is een vast bedrag van €50, ongeacht de complexiteit van de woning. Dit bedrag wordt voor 50% verrekend als ik ook de montage voor u mag doen."
+                    "answer": "Mijn tarief is een vast bedrag van €65, ongeacht de complexiteit van de woning. Dit bedrag wordt voor 50% verrekend als ik ook de montage voor u mag doen."
                 },
                 {
                     "question": "Hoe lang duurt een inmeting in Sint Maarten?",
@@ -2073,7 +2073,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een kleine prijs",
-                "text": "De investering van €50 voorkomt kostbare fouten. Het geeft u gemoedsrust en de zekerheid van een vlekkeloos project, en verdient zichzelf terug bij de montage."
+                "text": "De investering van €65 voorkomt kostbare fouten. Het geeft u gemoedsrust en de zekerheid van een vlekkeloos project, en verdient zichzelf terug bij de montage."
             }
         ]
     },
@@ -2112,7 +2112,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een helder meetrapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een helder meetrapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
                 },
                 {
                     "question": "Meet u ook in de nieuwbouwwijken zoals Landsheer?",
@@ -2150,7 +2150,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering in perfectie",
-                "text": "Voorkom de hoge kosten en het ongemak van een meetfout. De €50 voor mijn service biedt zekerheid en wordt voor de helft verrekend bij de montage."
+                "text": "Voorkom de hoge kosten en het ongemak van een meetfout. De €65 voor mijn service biedt zekerheid en wordt voor de helft verrekend bij de montage."
             }
         ]
     },
@@ -2189,7 +2189,7 @@ module.exports = {
                 },
                 {
                     "question": "Zijn de kosten hoger voor een monumentaal pand?",
-                    "answer": "Nee, mijn tarief is altijd een vast bedrag van €50. Voor deze prijs krijgt u mijn volledige expertise, ongeacht de complexiteit. De helft wordt verrekend bij montage."
+                    "answer": "Nee, mijn tarief is altijd een vast bedrag van €65. Voor deze prijs krijgt u mijn volledige expertise, ongeacht de complexiteit. De helft wordt verrekend bij montage."
                 },
                 {
                     "question": "Hoe lang duurt het inmeten in een historisch pand?",
@@ -2227,7 +2227,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Bescherm uw waardevolle bezit",
-                "text": "Investeer in een vakkundige meting om kostbare fouten bij uw monumentale woning te voorkomen. De kosten van €50 zijn een kleine prijs voor absolute zekerheid."
+                "text": "Investeer in een vakkundige meting om kostbare fouten bij uw monumentale woning te voorkomen. De kosten van €65 zijn een kleine prijs voor absolute zekerheid."
             }
         ]
     },
@@ -2266,7 +2266,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast bedrag van €50 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd digitaal rapport. De helft van dit bedrag krijgt u terug als korting op de montage."
+                    "answer": "Voor een vast bedrag van €65 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd digitaal rapport. De helft van dit bedrag krijgt u terug als korting op de montage."
                 },
                 {
                     "question": "Mijn huis heeft een typische jaren '30 stijl. Is dat een specialiteit?",
@@ -2304,7 +2304,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering in perfectie",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
             }
         ]
     },
@@ -2343,7 +2343,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor uw inmeetservice?",
-                    "answer": "De kosten bedragen €50, inclusief BTW en een gedetailleerd digitaal rapport. Laat u de montage ook door mij uitvoeren, dan wordt 50% van dit bedrag verrekend."
+                    "answer": "De kosten bedragen €65, inclusief BTW en een gedetailleerd digitaal rapport. Laat u de montage ook door mij uitvoeren, dan wordt 50% van dit bedrag verrekend."
                 },
                 {
                     "question": "Mijn woning is na de oorlog gebouwd. Is dat een specialiteit?",
@@ -2381,7 +2381,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Voorkom dure fouten",
-                "text": "De €50 voor mijn service is een kleine investering in 100% zekerheid. Voorkom de hoge kosten en frustratie van een verkeerd besteld product."
+                "text": "De €65 voor mijn service is een kleine investering in 100% zekerheid. Voorkom de hoge kosten en frustratie van een verkeerd besteld product."
             }
         ]
     },
@@ -2420,7 +2420,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat kost de inmeetservice?",
-                    "answer": "De kosten zijn een vast bedrag van €50, inclusief BTW en een gedetailleerd digitaal rapport. De helft van dit bedrag krijgt u als korting op de montage."
+                    "answer": "De kosten zijn een vast bedrag van €65, inclusief BTW en een gedetailleerd digitaal rapport. De helft van dit bedrag krijgt u als korting op de montage."
                 },
                 {
                     "question": "Mijn huis is een van de oudere polderwoningen. Is dat een probleem?",
@@ -2458,7 +2458,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Voorkom kostbare fouten",
-                "text": "Investeer €50 in professionele zekerheid. Het voorkomt de hoge kosten van een verkeerde bestelling en zorgt voor een soepel verloop van uw project."
+                "text": "Investeer €65 in professionele zekerheid. Het voorkomt de hoge kosten van een verkeerde bestelling en zorgt voor een soepel verloop van uw project."
             }
         ]
     },
@@ -2497,7 +2497,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor uw service?",
-                    "answer": "De kosten bedragen €50, inclusief BTW en een gedetailleerd rapport. Als ik de montage voor u mag verzorgen, wordt de helft van dit bedrag verrekend."
+                    "answer": "De kosten bedragen €65, inclusief BTW en een gedetailleerd rapport. Als ik de montage voor u mag verzorgen, wordt de helft van dit bedrag verrekend."
                 },
                 {
                     "question": "Mijn huis staat vol in de wind. Houdt u daar rekening mee?",
@@ -2535,7 +2535,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Kleine investering, grote zekerheid",
-                "text": "Een verkeerde maat leidt tot hoge kosten. Mijn inmeetservice van €50 is een kleine investering die zorgt voor een vlekkeloos project en 100% gemoedsrust."
+                "text": "Een verkeerde maat leidt tot hoge kosten. Mijn inmeetservice van €65 is een kleine investering die zorgt voor een vlekkeloos project en 100% gemoedsrust."
             }
         ]
     },
@@ -2574,7 +2574,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor het inmeten van zo'n boerderij?",
-                    "answer": "Mijn tarief is een vast bedrag van €50, ongeacht de complexiteit. Dit is inclusief rapport en advies. De helft van de kosten wordt verrekend bij montage."
+                    "answer": "Mijn tarief is een vast bedrag van €65, ongeacht de complexiteit. Dit is inclusief rapport en advies. De helft van de kosten wordt verrekend bij montage."
                 },
                 {
                     "question": "Hoe lang duurt een inmeting in Hippolytushoef?",
@@ -2612,7 +2612,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een kleine prijs",
-                "text": "De investering van €50 voorkomt kostbare fouten bij uw waardevolle bezit. Het geeft gemoedsrust en verdient zichzelf terug bij de montage."
+                "text": "De investering van €65 voorkomt kostbare fouten bij uw waardevolle bezit. Het geeft gemoedsrust en verdient zichzelf terug bij de montage."
             }
         ]
     },
@@ -2651,7 +2651,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor een inmeting?",
-                    "answer": "De kosten voor de inmeetservice zijn een vast bedrag van €50, inclusief BTW. Kiest u ervoor dat ik ook de montage doe, dan krijgt u de helft van dit bedrag als korting."
+                    "answer": "De kosten voor de inmeetservice zijn een vast bedrag van €65, inclusief BTW. Kiest u ervoor dat ik ook de montage doe, dan krijgt u de helft van dit bedrag als korting."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en niet alles is recht. Is dat een probleem?",
@@ -2689,7 +2689,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering in kwaliteit",
-                "text": "Voorkom dure vergissingen. Mijn inmeetservice van €50 biedt u 100% zekerheid en de basis voor een vlekkeloos en succesvol project."
+                "text": "Voorkom dure vergissingen. Mijn inmeetservice van €65 biedt u 100% zekerheid en de basis voor een vlekkeloos en succesvol project."
             }
         ]
     },
@@ -2728,7 +2728,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd meetrapport. De helft van dit bedrag krijgt u terug als korting op montagewerk."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd meetrapport. De helft van dit bedrag krijgt u terug als korting op montagewerk."
                 },
                 {
                     "title": "Specialist in stolpboerderijen",
@@ -2766,7 +2766,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering in perfectie",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
             }
         ]
     },
@@ -2805,7 +2805,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor een inmeting?",
-                    "answer": "Mijn tarief is een vast bedrag van €50, ongeacht de complexiteit van de woning. De helft van dit bedrag wordt verrekend als ik ook de montage voor u mag verzorgen."
+                    "answer": "Mijn tarief is een vast bedrag van €65, ongeacht de complexiteit van de woning. De helft van dit bedrag wordt verrekend als ik ook de montage voor u mag verzorgen."
                 },
                 {
                     "question": "Hoe lang duurt een inmeting in Broek op Langedijk?",
@@ -2843,7 +2843,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een kleine prijs",
-                "text": "De investering van €50 voorkomt kostbare fouten. Het geeft u gemoedsrust en de zekerheid van een vlekkeloos project, en verdient zichzelf terug bij de montage."
+                "text": "De investering van €65 voorkomt kostbare fouten. Het geeft u gemoedsrust en de zekerheid van een vlekkeloos project, en verdient zichzelf terug bij de montage."
             }
         ]
     },
@@ -2882,7 +2882,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd rapport. Laat u de montage ook door mij doen, dan wordt de helft verrekend."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd rapport. Laat u de montage ook door mij doen, dan wordt de helft verrekend."
                 },
                 {
                     "question": "Mijn huis heeft een paar scheve muren. Is dat een probleem?",
@@ -2920,7 +2920,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn professionele service geeft u absolute zekerheid en wordt voor de helft verrekend bij montage."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn professionele service geeft u absolute zekerheid en wordt voor de helft verrekend bij montage."
             }
         ]
     },
@@ -2959,7 +2959,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor uw inmeetservice?",
-                    "answer": "De kosten bedragen €50, inclusief BTW en een digitaal rapport. Laat u de montage ook door mij doen, dan wordt 50% van dit bedrag verrekend."
+                    "answer": "De kosten bedragen €65, inclusief BTW en een digitaal rapport. Laat u de montage ook door mij doen, dan wordt 50% van dit bedrag verrekend."
                 },
                 {
                     "question": "Mijn huis is al wat ouder. Is dat een probleem?",
@@ -2997,7 +2997,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Kleine investering, groot plezier",
-                "text": "De €50 voor een professionele meting is een kleine prijs om de hoge kosten en het ongemak van een foute bestelling te voorkomen. Kies voor zekerheid."
+                "text": "De €65 voor een professionele meting is een kleine prijs om de hoge kosten en het ongemak van een foute bestelling te voorkomen. Kies voor zekerheid."
             }
         ]
     },
@@ -3036,7 +3036,7 @@ module.exports = {
                 },
                 {
                     "question": "Zijn de kosten hoger voor een monumentaal pand in het centrum?",
-                    "answer": "Nee, mijn tarief is een vast bedrag van €50, ongeacht de complexiteit. De helft van dit bedrag wordt verrekend als ik ook de montage voor u mag verzorgen."
+                    "answer": "Nee, mijn tarief is een vast bedrag van €65, ongeacht de complexiteit. De helft van dit bedrag wordt verrekend als ik ook de montage voor u mag verzorgen."
                 },
                 {
                     "question": "Hoe lang duurt een inmeting in een oud pand?",
@@ -3074,7 +3074,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een kleine prijs",
-                "text": "De investering van €50 voorkomt kostbare fouten bij uw waardevolle bezit. Het geeft gemoedsrust en de zekerheid van een vlekkeloos project."
+                "text": "De investering van €65 voorkomt kostbare fouten bij uw waardevolle bezit. Het geeft gemoedsrust en de zekerheid van een vlekkeloos project."
             }
         ]
     },
@@ -3113,7 +3113,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor een inmeting in Bergen?",
-                    "answer": "De kosten voor mijn professionele inmeetservice bedragen €50, inclusief BTW en een gedetailleerd rapport. Dit bedrag wordt voor 50% verrekend als ik ook de montage verzorg."
+                    "answer": "De kosten voor mijn professionele inmeetservice bedragen €65, inclusief BTW en een gedetailleerd rapport. Dit bedrag wordt voor 50% verrekend als ik ook de montage verzorg."
                 },
                 {
                     "title": "Specialist in stolpboerderijen",
@@ -3151,7 +3151,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor uw investering",
-                "text": "Bij een grote uitgave voor nieuwe kozijnen of een pui wilt u absolute zekerheid. Mijn inmeetservice van €50 biedt die zekerheid en voorkomt kostbare vergissingen."
+                "text": "Bij een grote uitgave voor nieuwe kozijnen of een pui wilt u absolute zekerheid. Mijn inmeetservice van €65 biedt die zekerheid en voorkomt kostbare vergissingen."
             }
         ]
     },
@@ -3190,7 +3190,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor uw inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd rapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd rapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
                 },
                 {
                     "question": "Mijn huis heeft een uniek ontwerp. Is dat een probleem?",
@@ -3228,7 +3228,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering in perfectie",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
             }
         ]
     },
@@ -3267,7 +3267,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en rapport. De helft van dit bedrag krijgt u terug als korting op eventuele montage door mij."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en rapport. De helft van dit bedrag krijgt u terug als korting op eventuele montage door mij."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning in Zandzoom. Wanneer kunt u meten?",
@@ -3305,7 +3305,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
             }
         ]
     },
@@ -3344,7 +3344,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor het inmeten van een boerderij?",
-                    "answer": "Mijn tarief is een vast bedrag van €50, ongeacht de complexiteit. De helft van dit bedrag wordt verrekend als ik ook de montage voor u mag verzorgen."
+                    "answer": "Mijn tarief is een vast bedrag van €65, ongeacht de complexiteit. De helft van dit bedrag wordt verrekend als ik ook de montage voor u mag verzorgen."
                 },
                 {
                     "question": "Hoe lang duurt een inmeting in Opmeer?",
@@ -3382,7 +3382,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een kleine prijs",
-                "text": "De investering van €50 voorkomt kostbare fouten. Het geeft u gemoedsrust en de zekerheid van een vlekkeloos project, en verdient zichzelf terug bij de montage."
+                "text": "De investering van €65 voorkomt kostbare fouten. Het geeft u gemoedsrust en de zekerheid van een vlekkeloos project, en verdient zichzelf terug bij de montage."
             }
         ]
     },
@@ -3421,7 +3421,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor het inmeten?",
-                    "answer": "Mijn tarief is een vast bedrag van €50, ongeacht de complexiteit van de woning. De helft van dit bedrag wordt verrekend als ik ook de montage voor u doe."
+                    "answer": "Mijn tarief is een vast bedrag van €65, ongeacht de complexiteit van de woning. De helft van dit bedrag wordt verrekend als ik ook de montage voor u doe."
                 },
                 {
                     "question": "Hoe lang duurt een inmeting in Hoogwoud?",
@@ -3459,7 +3459,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een kleine prijs",
-                "text": "Voorkom kostbare fouten met een investering van €50. U krijgt gemoedsrust en de zekerheid van een vlekkeloos project, die zich terugverdient bij de montage."
+                "text": "Voorkom kostbare fouten met een investering van €65. U krijgt gemoedsrust en de zekerheid van een vlekkeloos project, die zich terugverdient bij de montage."
             }
         ]
     },
@@ -3498,7 +3498,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een digitaal rapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een digitaal rapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
                 },
                 {
                     "question": "Mijn huis is niet perfect recht. Is dat een probleem?",
@@ -3536,7 +3536,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn professionele service geeft u absolute zekerheid en wordt voor de helft verrekend bij montage."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn professionele service geeft u absolute zekerheid en wordt voor de helft verrekend bij montage."
             }
         ]
     },
@@ -3575,7 +3575,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd meetrapport. De helft van dit bedrag krijgt u terug als korting op montagewerk."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een gedetailleerd meetrapport. De helft van dit bedrag krijgt u terug als korting op montagewerk."
                 },
                 {
                     "question": "Mijn huis is niet perfect recht. Is dat een probleem?",
@@ -3613,7 +3613,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering in perfectie",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn service biedt 100% zekerheid en wordt voor de helft verrekend als ik de montage voor u mag doen."
             }
         ]
     },
@@ -3652,7 +3652,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor de inmeetservice?",
-                    "answer": "Voor een vast tarief van €50 kom ik bij u langs. Dit is inclusief BTW en een digitaal rapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
+                    "answer": "Voor een vast tarief van €65 kom ik bij u langs. Dit is inclusief BTW en een digitaal rapport. De helft van dit bedrag wordt verrekend als ik ook de montage verzorg."
                 },
                 {
                     "question": "Mijn boerderij is niet recht. Is dat een probleem?",
@@ -3690,7 +3690,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Een slimme investering",
-                "text": "Voorkom de hoge kosten van een meetfout. De €50 voor mijn professionele service geeft u absolute zekerheid en wordt voor de helft verrekend bij montage."
+                "text": "Voorkom de hoge kosten van een meetfout. De €65 voor mijn professionele service geeft u absolute zekerheid en wordt voor de helft verrekend bij montage."
             }
         ]
     },
@@ -3729,7 +3729,7 @@ module.exports = {
                 },
                 {
                     "question": "Wat zijn de kosten voor het inmeten van een boerderij?",
-                    "answer": "Mijn tarief is een vast bedrag van €50, ongeacht de complexiteit. De helft van dit bedrag wordt verrekend als ik ook de montage voor u mag verzorgen."
+                    "answer": "Mijn tarief is een vast bedrag van €65, ongeacht de complexiteit. De helft van dit bedrag wordt verrekend als ik ook de montage voor u mag verzorgen."
                 },
                 {
                     "question": "Hoe lang duurt een inmeting in Stompetoren?",
@@ -3767,7 +3767,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Zekerheid voor een kleine prijs",
-                "text": "De investering van €50 voorkomt kostbare fouten. Het geeft u gemoedsrust en de zekerheid van een vlekkeloos project, en verdient zichzelf terug bij de montage."
+                "text": "De investering van €65 voorkomt kostbare fouten. Het geeft u gemoedsrust en de zekerheid van een vlekkeloos project, en verdient zichzelf terug bij de montage."
             }
         ]
     }

@@ -5,7 +5,7 @@ module.exports = {
     "serviceName": "Gordijnrail laten monteren",
     "category": "Montage & Ophangwerk",
     "cardDescription": "Laat uw gordijnrail strak en waterpas monteren in Den Helder. De perfecte basis voor prachtig hangende gordijnen.",
-    "price": "48",
+    "price": "65",
     "image": {
         "path": "/images/gordijnrail-monteren.jpeg",
         "alt": "Gordijnrails die worden opgehangen aan een plafond in een woonkamer in Den Helder."

@@ -5,7 +5,7 @@ module.exports = {
     "serviceName": "Traphekje laten plaatsen",
     "category": "Deuren, Ramen & Toegang",
     "cardDescription": "Neem geen risico met de veiligheid van uw kind. Ik zorg voor een oersterke en veilige montage van uw traphekje in Den Helder.",
-    "price": "58",
+    "price": "65",
     "image": { "path": "/images/traphekje-plaatsen.jpg", "alt": "Veilig en stevig gemonteerd traphekje bovenaan een trap in Den Helder." },
     "hero": {
         "subtitle": "Voor de veiligheid van uw meest dierbaren",
@@ -52,7 +52,7 @@ module.exports = {
     },
     "why": ["Neem geen enkel risico als het om de veiligheid van uw kind gaat.", "Een professionele montage garandeert dat het hekje de krachten kan weerstaan.", "Bespaar uzelf de stress en onzekerheid van de montage."],
     "faq": [
-        { "question": "Wat kost het om een traphekje te laten plaatsen?", "answer": "De kosten voor het veilig en stevig monteren van een traphekje zijn €58. Dit is inclusief het benodigde, extra stevige montagemateriaal.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een traphekje te laten plaatsen?", "answer": "De kosten voor het veilig en stevig monteren van een traphekje zijn €65. Dit is inclusief het benodigde, extra stevige montagemateriaal.", "icon": "fas fa-question-circle" },
         { "question": "Mijn muren zijn van gipsplaat, is dat wel stevig genoeg?", "answer": "Ja, ook op gipsplaten muren kan een traphekje veilig gemonteerd worden. Ik gebruik hiervoor speciale hollewandpluggen die zorgen voor een zeer sterke verankering.", "icon": "fas fa-question-circle" },
         { "question": "Ik heb een klemhekje, kunt u dat ook installeren?", "answer": "Jazeker. Hoewel klemhekjes geen schroeven vereisen, is het cruciaal dat ze met de juiste spanning en perfect waterpas worden geplaatst om wegglijden te voorkomen. Ik zorg voor een correcte en veilige installatie.", "icon": "fas fa-question-circle" }
     ],

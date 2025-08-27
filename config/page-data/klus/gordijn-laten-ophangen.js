@@ -5,7 +5,7 @@ module.exports = {
     "serviceName": "Gordijn laten ophangen",
     "category": "Montage & Ophangwerk",
     "cardDescription": "Bespaar uzelf de moeite van het inhaken van de gordijnen. Ik hang ze snel en met een perfecte plooi voor u op in Den Helder.",
-    "price": "48",
+    "price": "65",
     "image": { "path": "/images/gordijn-ophangen.jpeg", "alt": "Vakman is gordijnen aan het ophangen aan een rail in een woonkamer in Den Helder." },
     "hero": {
         "subtitle": "De laatste stap naar een sfeervol huis",

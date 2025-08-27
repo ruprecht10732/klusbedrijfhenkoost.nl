@@ -5,7 +5,7 @@ module.exports = {
     "serviceName": "Inmeetservice",
     "category": "Algemeen Kluswerk & Advies",
     "cardDescription": "Voorkom dure meetfouten. Ik meet uw deuren, kozijnen of raamdecoratie professioneel voor u in in Den Helder voor 100% zekerheid.",
-    "price": "50",
+    "price": "65",
     "image": { "path": "/images/inmeetservice.jpg", "alt": "Vakman is kozijnen aan het inmeten met professioneel gereedschap in Den Helder." },
     "hero": {
         "subtitle": "Twee keer meten, één keer bestellen",

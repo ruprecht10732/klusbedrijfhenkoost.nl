@@ -5,7 +5,7 @@ module.exports = {
     "serviceName": "Rolgordijn laten ophangen",
     "category": "Montage & Ophangwerk",
     "cardDescription": "Voorkom een scheef rolgordijn. Ik zorg voor een perfect rechte en stevige montage in Den Helder, in of op uw kozijn.",
-    "price": "48",
+    "price": "65",
     "image": { "path": "/images/rolgordijn-ophangen.jpeg", "alt": "Vakman is een rolgordijn aan het monteren in een woning in Den Helder." },
     "hero": {
         "subtitle": "Voor een strakke en functionale raambekleding",

@@ -21,8 +21,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Geen voorrijkosten binnen Den Helder."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Geen voorrijkosten binnen Den Helder."
                 }
             ]
         },
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Den Helder?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -98,8 +98,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Geen voorrijkosten binnen Julianadorp."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Geen voorrijkosten binnen Julianadorp."
                 }
             ]
         },
@@ -108,7 +108,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Julianadorp?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -175,8 +175,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk in de regio Schagen."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk in de regio Schagen."
                 }
             ]
         },
@@ -185,7 +185,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Schagen?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -252,8 +252,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -262,7 +262,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Huisduinen?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -329,8 +329,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -339,7 +339,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Breezand?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -406,8 +406,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -416,7 +416,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Van Ewijcksluis?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -483,8 +483,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -493,7 +493,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in 't Zand?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -560,8 +560,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -570,7 +570,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -637,8 +637,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -647,7 +647,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -714,8 +714,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -724,7 +724,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -791,8 +791,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -801,7 +801,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -868,8 +868,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -878,7 +878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -945,8 +945,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -955,7 +955,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1022,8 +1022,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -1032,7 +1032,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1099,8 +1099,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -1109,7 +1109,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1176,8 +1176,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1186,7 +1186,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Anna Paulowna?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1253,8 +1253,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1263,7 +1263,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Wieringerwaard?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1330,8 +1330,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1340,7 +1340,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in 't Veld?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1407,8 +1407,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1417,7 +1417,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Oudesluis?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1484,8 +1484,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1494,7 +1494,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Waardland?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1561,8 +1561,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1571,7 +1571,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Callantsoog?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1638,8 +1638,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1648,7 +1648,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Petten?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1715,8 +1715,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1725,7 +1725,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Bergen aan Zee?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1792,8 +1792,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1802,7 +1802,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Egmond aan Zee?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1869,8 +1869,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1879,7 +1879,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Groote Keeten?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -1946,8 +1946,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1956,7 +1956,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Schagerbrug?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2023,8 +2023,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2033,7 +2033,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Sint Maarten?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2100,8 +2100,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2110,7 +2110,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Warmenhuizen?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2177,8 +2177,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2187,7 +2187,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Kolhorn?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2254,8 +2254,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2264,7 +2264,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Middenmeer?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2331,8 +2331,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2341,7 +2341,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Wieringerwerf?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2408,8 +2408,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2418,7 +2418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Slootdorp?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2485,8 +2485,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2495,7 +2495,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Den Oever?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2562,8 +2562,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2572,7 +2572,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Hippolytushoef?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2639,8 +2639,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2649,7 +2649,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Westerland?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2716,8 +2716,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2726,7 +2726,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Heerhugowaard?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2793,8 +2793,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2803,7 +2803,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Broek op Langedijk?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2870,8 +2870,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2880,7 +2880,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Oudkarspel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -2947,8 +2947,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2957,7 +2957,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Winkel?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3024,8 +3024,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk in de regio Alkmaar."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk in de regio Alkmaar."
                 }
             ]
         },
@@ -3034,7 +3034,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Alkmaar?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3101,8 +3101,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3111,7 +3111,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Bergen?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3178,8 +3178,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3188,7 +3188,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Schoorl?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3255,8 +3255,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3265,7 +3265,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Heiloo?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3332,8 +3332,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3342,7 +3342,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Opmeer?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3409,8 +3409,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3419,7 +3419,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Hoogwoud?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3486,8 +3486,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3496,7 +3496,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Hensbroek?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3563,8 +3563,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3573,7 +3573,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Obdam?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3640,8 +3640,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3650,7 +3650,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Oterleek?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",
@@ -3717,8 +3717,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €48 per Paar",
-                    "text": "Voor de vaste prijs van €48 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €65 per Paar",
+                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3727,7 +3727,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gordijnen te laten ophangen in Stompetoren?",
-                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €48. Dit is inclusief BTW."
+                    "answer": "De vaste prijs voor het vakkundig inhaken en ophangen van een paar gordijnen is €65. Dit is inclusief BTW."
                 },
                 {
                     "question": "Hangt u ook zware of gevoerde gordijnen op?",

@@ -21,8 +21,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type Helderse woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal, BTW en geen voorrijkosten in Den Helder."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal, BTW en geen voorrijkosten in Den Helder."
                 }
             ]
         },
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Den Helder?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -98,8 +98,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal, BTW en geen voorrijkosten in Julianadorp."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal, BTW en geen voorrijkosten in Julianadorp."
                 }
             ]
         },
@@ -108,7 +108,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Julianadorp?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond in mijn nieuwbouwhuis?",
@@ -175,8 +175,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type Schagense woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -185,7 +185,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Schagen?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -252,8 +252,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -262,7 +262,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Huisduinen?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -329,8 +329,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -339,7 +339,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Breezand?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -406,8 +406,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -416,7 +416,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Van Ewijcksluis?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -483,8 +483,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -493,7 +493,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in 't Zand?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -560,8 +560,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type Texelse woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -570,7 +570,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren op Texel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -637,8 +637,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -647,7 +647,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren op Texel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond in mijn appartement?",
@@ -714,8 +714,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type Texelse woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -724,7 +724,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren op Texel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -791,8 +791,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -801,7 +801,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren op Texel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een oud (balken)plafond worden bevestigd?",
@@ -868,8 +868,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type Texelse woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -878,7 +878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren op Texel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -945,8 +945,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -955,7 +955,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren op Texel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -1022,8 +1022,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type Texelse woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1032,7 +1032,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren op Texel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -1099,8 +1099,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1109,7 +1109,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren op Texel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een oud (balken)plafond worden bevestigd?",
@@ -1176,8 +1176,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1186,7 +1186,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Anna Paulowna?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -1253,8 +1253,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1263,7 +1263,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Wieringerwaard?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -1330,8 +1330,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1340,7 +1340,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in 't Veld?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -1407,8 +1407,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1417,7 +1417,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Oudesluis?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -1484,8 +1484,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1494,7 +1494,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Waardland?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -1561,8 +1561,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1571,7 +1571,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Callantsoog?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond in mijn vakantiehuis?",
@@ -1638,8 +1638,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1648,7 +1648,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Petten?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -1715,8 +1715,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1725,7 +1725,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Bergen aan Zee?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond in mijn appartement?",
@@ -1792,8 +1792,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1802,7 +1802,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Egmond aan Zee?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -1869,8 +1869,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1879,7 +1879,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Groote Keeten?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond in mijn vakantiehuis?",
@@ -1946,8 +1946,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1956,7 +1956,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Schagerbrug?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2023,8 +2023,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2033,7 +2033,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Sint Maarten?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2100,8 +2100,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2110,7 +2110,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Warmenhuizen?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2177,8 +2177,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2187,7 +2187,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Kolhorn?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een oud (balken)plafond worden bevestigd?",
@@ -2254,8 +2254,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2264,7 +2264,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Middenmeer?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2331,8 +2331,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2341,7 +2341,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Wieringerwerf?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2408,8 +2408,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2418,7 +2418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Slootdorp?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2485,8 +2485,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2495,7 +2495,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Den Oever?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2562,8 +2562,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2572,7 +2572,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Hippolytushoef?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2639,8 +2639,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2649,7 +2649,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Westerland?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2716,8 +2716,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2726,7 +2726,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Heerhugowaard?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond in mijn nieuwbouwhuis?",
@@ -2793,8 +2793,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2803,7 +2803,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Broek op Langedijk?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2870,8 +2870,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2880,7 +2880,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Oudkarspel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -2947,8 +2947,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2957,7 +2957,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Winkel?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3024,8 +3024,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type Alkmaarse woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3034,7 +3034,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Alkmaar?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3101,8 +3101,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3111,7 +3111,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Bergen?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3178,8 +3178,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3188,7 +3188,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Schoorl?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3255,8 +3255,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3265,7 +3265,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Heiloo?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3332,8 +3332,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3342,7 +3342,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Opmeer?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3409,8 +3409,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3419,7 +3419,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Hoogwoud?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3486,8 +3486,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3496,7 +3496,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Hensbroek?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3563,8 +3563,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3573,7 +3573,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Obdam?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3640,8 +3640,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3650,7 +3650,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Oterleek?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",
@@ -3717,8 +3717,8 @@ module.exports =
                     "text": "Of u nu kiest voor montage aan de muur of het plafond, ik gebruik de juiste materialen voor een ijzersterke bevestiging in elk type woning."
                 },
                 {
-                    "title": "Heldere Prijs: €48",
-                    "text": "Voor de vaste prijs van €48 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "title": "Heldere Prijs: €65",
+                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3727,7 +3727,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een gordijnrail te laten monteren in Stompetoren?",
-                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €48. Dit is inclusief standaard montagemateriaal en BTW."
+                    "answer": "De vaste prijs voor de montage van een gordijnrail of -roede tot 4 meter is €65. Dit is inclusief standaard montagemateriaal en BTW."
                 },
                 {
                     "question": "Kan de rail ook aan een gipsplafond worden bevestigd?",

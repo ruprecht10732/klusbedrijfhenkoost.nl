@@ -6,7 +6,7 @@ module.exports = {
     "serviceName": "Lamp laten ophangen",
     "category": "Montage & Ophangwerk",
     "cardDescription": "Veilige en nette montage van uw nieuwe lamp in Den Helder. Direct de juiste sfeer in huis, zonder gedoe.",
-    "price": "54",
+    "price": "65",
     "image": {
         "path": "/images/lamp-ophangen.jpeg",
         "alt": "Klusjesman hangt een lamp op boven een eettafel in Den Helder."

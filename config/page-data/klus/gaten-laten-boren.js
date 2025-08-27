@@ -5,7 +5,7 @@ module.exports = {
     "serviceName": "Gaten laten boren",
     "category": "Algemeen Kluswerk & Advies",
     "cardDescription": "Komt uw boor de muur niet in? Ik boor veilige gaten in elke muur in Den Helder, ook in hard beton. Snel en stofvrij.",
-    "price": "54",
+    "price": "65",
     "image": { "path": "/images/gaten-boren.jpeg", "alt": "Krachtige boorhamer die een gat boort in een betonnen muur in Den Helder." },
     "hero": {
         "subtitle": "Het juiste gat, op de juiste plek, zonder gedoe",

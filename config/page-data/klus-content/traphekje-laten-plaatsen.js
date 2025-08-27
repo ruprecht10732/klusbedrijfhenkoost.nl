@@ -21,7 +21,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Den Helder, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Den Helder?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand in een nieuwbouwhuis?",
@@ -98,8 +98,8 @@ module.exports =
                     "text": "Of u nu een schroefhekje van een A-merk heeft of een klemhekje, ik zorg voor een correcte en veilige installatie."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Julianadorp betaalt u de vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Julianadorp betaalt u de vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -108,7 +108,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost de montage van een traphekje in Julianadorp?",
-                    "answer": "De vaste prijs is €58 per hekje, inclusief montage en het gebruik van extra stevige pluggen en schroeven. Er zijn geen voorrijkosten in Julianadorp."
+                    "answer": "De vaste prijs is €65 per hekje, inclusief montage en het gebruik van extra stevige pluggen en schroeven. Er zijn geen voorrijkosten in Julianadorp."
                 },
                 {
                     "question": "Kan een traphekje veilig gemonteerd worden in mijn vakantiewoning?",
@@ -175,8 +175,8 @@ module.exports =
                     "text": "U kiest het hekje dat u mooi vindt, ik zorg voor de professionele installatie, ongeacht het merk of type."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Schagen betaalt u een vaste prijs van €58, inclusief BTW. Zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Schagen betaalt u een vaste prijs van €65, inclusief BTW. Zonder voorrijkosten."
                 }
             ]
         },
@@ -185,7 +185,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Schagen?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58, inclusief BTW en benodigd bevestigingsmateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65, inclusief BTW en benodigd bevestigingsmateriaal."
                 },
                 {
                     "question": "Onze nieuwbouwwoning in Schagen heeft alleen gipswanden. Kan dat?",
@@ -252,8 +252,8 @@ module.exports =
                     "text": "Of het nu een schroef- of klemhekje is, ik installeer het vakkundig en precies volgens de voorschriften."
                 },
                 {
-                    "title": "Duidelijke Prijs: €58",
-                    "text": "Een vaste prijs van €58 per hekje voor de montage in Huisduinen. Inclusief BTW en extra stevig materiaal. Geen voorrijkosten."
+                    "title": "Duidelijke Prijs: €65",
+                    "text": "Een vaste prijs van €65 per hekje voor de montage in Huisduinen. Inclusief BTW en extra stevig materiaal. Geen voorrijkosten."
                 }
             ]
         },
@@ -262,7 +262,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het monteren van een traphekje in Huisduinen?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de volledige montage en het gebruik van de juiste, veilige bevestigingsmaterialen."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de volledige montage en het gebruik van de juiste, veilige bevestigingsmaterialen."
                 },
                 {
                     "question": "Onze muren in Huisduinen zijn oud en misschien niet zo sterk. Kan dat?",
@@ -329,8 +329,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Breezand betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Breezand betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -339,7 +339,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Breezand?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -406,7 +406,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Van Ewijcksluis, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -416,7 +416,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Van Ewijcksluis?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -483,8 +483,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in 't Zand betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in 't Zand betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -493,7 +493,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in 't Zand?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -561,7 +561,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijsopgave",
-                    "text": "De montage kost €58 per hekje. Voor werk in Den Burg en op Texel ontvangt u vooraf een duidelijke offerte inclusief reistoeslag."
+                    "text": "De montage kost €65 per hekje. Voor werk in Den Burg en op Texel ontvangt u vooraf een duidelijke offerte inclusief reistoeslag."
                 }
             ]
         },
@@ -570,7 +570,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Den Burg?",
-                    "answer": "De basisprijs voor de montage is €58. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
+                    "answer": "De basisprijs voor de montage is €65. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
                 },
                 {
                     "question": "Onze vakantiewoning op Texel heeft gipswanden. Is dat een probleem?",
@@ -638,7 +638,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijsopgave",
-                    "text": "U betaalt €58 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar De Koog."
+                    "text": "U betaalt €65 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar De Koog."
                 }
             ]
         },
@@ -647,7 +647,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in De Koog?",
-                    "answer": "De basisprijs voor de montage is €58. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
+                    "answer": "De basisprijs voor de montage is €65. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
                 },
                 {
                     "question": "Onze muren zijn van gipsplaat. Is dat een probleem in een appartement?",
@@ -715,7 +715,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijsopgave",
-                    "text": "U betaalt €58 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar De Cocksdorp."
+                    "text": "U betaalt €65 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar De Cocksdorp."
                 }
             ]
         },
@@ -724,7 +724,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in De Cocksdorp?",
-                    "answer": "De basisprijs voor de montage is €58. Hier komt een toeslag bij voor reistijd en -kosten. U ontvangt altijd een heldere totaalprijs vooraf."
+                    "answer": "De basisprijs voor de montage is €65. Hier komt een toeslag bij voor reistijd en -kosten. U ontvangt altijd een heldere totaalprijs vooraf."
                 },
                 {
                     "question": "Onze muren zijn van gipsplaat. Is dat een probleem?",
@@ -792,7 +792,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijsopgave",
-                    "text": "U betaalt €58 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar Oosterend."
+                    "text": "U betaalt €65 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar Oosterend."
                 }
             ]
         },
@@ -801,7 +801,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Oosterend?",
-                    "answer": "De basisprijs voor de montage is €58. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
+                    "answer": "De basisprijs voor de montage is €65. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
                 },
                 {
                     "question": "Onze muren zijn van kalk of leem. Kan daar een hekje aan?",
@@ -869,7 +869,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijsopgave",
-                    "text": "U betaalt €58 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar Texel."
+                    "text": "U betaalt €65 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar Texel."
                 }
             ]
         },
@@ -878,7 +878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Den Hoorn?",
-                    "answer": "De basisprijs voor de montage is €58. Hier komt een toeslag bij voor reistijd en -kosten. U ontvangt altijd een heldere totaalprijs vooraf."
+                    "answer": "De basisprijs voor de montage is €65. Hier komt een toeslag bij voor reistijd en -kosten. U ontvangt altijd een heldere totaalprijs vooraf."
                 },
                 {
                     "question": "Onze muren zijn gestuct. Beschadigt de montage het stucwerk niet?",
@@ -946,7 +946,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijsopgave",
-                    "text": "U betaalt €58 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar Oudeschild."
+                    "text": "U betaalt €65 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar Oudeschild."
                 }
             ]
         },
@@ -955,7 +955,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Oudeschild?",
-                    "answer": "De basisprijs voor de montage is €58. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
+                    "answer": "De basisprijs voor de montage is €65. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
                 },
                 {
                     "question": "Onze muren zijn van gipsplaat. Is dat een probleem?",
@@ -1023,7 +1023,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijsopgave",
-                    "text": "U betaalt €58 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar Texel."
+                    "text": "U betaalt €65 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar Texel."
                 }
             ]
         },
@@ -1032,7 +1032,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren bij 't Horntje?",
-                    "answer": "De basisprijs voor de montage is €58. Hier komt een toeslag bij voor reistijd en -kosten. U ontvangt altijd een heldere totaalprijs vooraf."
+                    "answer": "De basisprijs voor de montage is €65. Hier komt een toeslag bij voor reistijd en -kosten. U ontvangt altijd een heldere totaalprijs vooraf."
                 },
                 {
                     "question": "Onze muren zijn gestuct. Beschadigt de montage het stucwerk niet?",
@@ -1100,7 +1100,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijsopgave",
-                    "text": "U betaalt €58 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar De Waal."
+                    "text": "U betaalt €65 per hekje, plus een duidelijke, vooraf afgesproken toeslag voor de reis naar De Waal."
                 }
             ]
         },
@@ -1109,7 +1109,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in De Waal?",
-                    "answer": "De basisprijs voor de montage is €58. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
+                    "answer": "De basisprijs voor de montage is €65. Hier komt een toeslag bij voor reistijd en -kosten naar Texel. U ontvangt altijd een heldere totaalprijs vooraf."
                 },
                 {
                     "question": "Onze muren zijn van kalk of leem. Kan daar een hekje aan?",
@@ -1176,8 +1176,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Anna Paulowna betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Anna Paulowna betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -1186,7 +1186,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Anna Paulowna?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -1253,7 +1253,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Wieringerwaard, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -1263,7 +1263,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Wieringerwaard?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -1330,8 +1330,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in 't Veld betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in 't Veld betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -1340,7 +1340,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in 't Veld?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -1407,7 +1407,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Oudesluis, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -1417,7 +1417,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Oudesluis?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -1484,8 +1484,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Waardland betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Waardland betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -1494,7 +1494,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Waardland?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -1561,8 +1561,8 @@ module.exports =
                     "text": "Biedt uw gasten met kinderen extra veiligheid. Montage kan in overleg op een wisseldag plaatsvinden."
                 },
                 {
-                    "title": "Duidelijke Prijs: €58",
-                    "text": "Een vaste prijs van €58 per hekje voor de montage in Callantsoog, inclusief BTW en zonder voorrijkosten."
+                    "title": "Duidelijke Prijs: €65",
+                    "text": "Een vaste prijs van €65 per hekje voor de montage in Callantsoog, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -1571,7 +1571,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Callantsoog?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58, inclusief BTW en benodigd bevestigingsmateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65, inclusief BTW en benodigd bevestigingsmateriaal."
                 },
                 {
                     "question": "De muren in ons vakantiehuisje zijn van gips. Kan dat wel?",
@@ -1638,7 +1638,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Petten, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -1648,7 +1648,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Petten?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -1715,8 +1715,8 @@ module.exports =
                     "text": "Of u nu een standaard hekje heeft of een speciaal design model, ik zorg voor een perfecte installatie."
                 },
                 {
-                    "title": "Duidelijke Prijs: €58",
-                    "text": "Ook in Bergen aan Zee geldt de vaste prijs van €58 per hekje voor de complete montage, inclusief BTW en zonder voorrijkosten."
+                    "title": "Duidelijke Prijs: €65",
+                    "text": "Ook in Bergen aan Zee geldt de vaste prijs van €65 per hekje voor de complete montage, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -1725,7 +1725,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost de montage van een traphekje in Bergen aan Zee?",
-                    "answer": "De vaste, transparante prijs is €58 per traphekje, inclusief de montage en het gebruik van hoogwaardig bevestigingsmateriaal."
+                    "answer": "De vaste, transparante prijs is €65 per traphekje, inclusief de montage en het gebruik van hoogwaardig bevestigingsmateriaal."
                 },
                 {
                     "question": "Ik heb een speciale, op maat gemaakte trap. Kunt u daar een hekje op monteren?",
@@ -1792,8 +1792,8 @@ module.exports =
                     "text": "Bied uw gasten met kinderen extra veiligheid. Montage kan in overleg op een wisseldag plaatsvinden."
                 },
                 {
-                    "title": "Duidelijke Prijs: €58",
-                    "text": "Een vaste prijs van €58 per hekje voor de montage in Egmond aan Zee, inclusief BTW en zonder voorrijkosten."
+                    "title": "Duidelijke Prijs: €65",
+                    "text": "Een vaste prijs van €65 per hekje voor de montage in Egmond aan Zee, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -1802,7 +1802,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Egmond aan Zee?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58, inclusief BTW en benodigd bevestigingsmateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65, inclusief BTW en benodigd bevestigingsmateriaal."
                 },
                 {
                     "question": "De muren in ons appartement zijn van gips. Kan dat wel?",
@@ -1869,8 +1869,8 @@ module.exports =
                     "text": "Bied uw gasten met kinderen extra veiligheid. Montage kan in overleg op een wisseldag plaatsvinden."
                 },
                 {
-                    "title": "Duidelijke Prijs: €58",
-                    "text": "Een vaste prijs van €58 per hekje voor de montage in Groote Keeten, inclusief BTW en zonder voorrijkosten."
+                    "title": "Duidelijke Prijs: €65",
+                    "text": "Een vaste prijs van €65 per hekje voor de montage in Groote Keeten, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -1879,7 +1879,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Groote Keeten?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58, inclusief BTW en benodigd bevestigingsmateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65, inclusief BTW en benodigd bevestigingsmateriaal."
                 },
                 {
                     "question": "De muren in ons vakantiehuisje zijn van gips. Kan dat wel?",
@@ -1946,7 +1946,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Schagerbrug, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -1956,7 +1956,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Schagerbrug?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -2023,8 +2023,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Sint Maarten betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Sint Maarten betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -2033,7 +2033,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Sint Maarten?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -2100,7 +2100,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Warmenhuizen, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -2110,7 +2110,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Warmenhuizen?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -2177,8 +2177,8 @@ module.exports =
                     "text": "Ook in het mooie Kolhorn zorg ik voor een professionele installatie van uw traphekje."
                 },
                 {
-                    "title": "Heldere Prijsopgave: €58",
-                    "text": "U betaalt €58 per hekje. Een duidelijke, vaste prijs zonder voorrijkosten in Kolhorn."
+                    "title": "Heldere Prijsopgave: €65",
+                    "text": "U betaalt €65 per hekje. Een duidelijke, vaste prijs zonder voorrijkosten in Kolhorn."
                 }
             ]
         },
@@ -2187,7 +2187,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Kolhorn?",
-                    "answer": "De vaste prijs voor de montage is €58. Dit is inclusief BTW en al het benodigde, stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de montage is €65. Dit is inclusief BTW en al het benodigde, stevige montagemateriaal."
                 },
                 {
                     "question": "Onze muren zijn niet helemaal recht. Is dat een probleem?",
@@ -2254,7 +2254,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Middenmeer, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -2264,7 +2264,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Middenmeer?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -2331,8 +2331,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Wieringerwerf betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Wieringerwerf betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -2341,7 +2341,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Wieringerwerf?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -2408,7 +2408,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Slootdorp, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -2418,7 +2418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Slootdorp?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -2485,8 +2485,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Den Oever betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Den Oever betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -2495,7 +2495,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Den Oever?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -2562,7 +2562,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Hippolytushoef, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -2572,7 +2572,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Hippolytushoef?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -2639,8 +2639,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Westerland betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Westerland betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -2649,7 +2649,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Westerland?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -2716,8 +2716,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Heerhugowaard betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Heerhugowaard betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -2726,7 +2726,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Heerhugowaard?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze nieuwbouwwoning in Heerhugowaard heeft alleen gipswanden. Kan dat?",
@@ -2793,7 +2793,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Broek op Langedijk, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -2803,7 +2803,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Broek op Langedijk?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -2870,8 +2870,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Oudkarspel betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Oudkarspel betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -2880,7 +2880,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Oudkarspel?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -2947,7 +2947,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Winkel, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -2957,7 +2957,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Winkel?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -3024,8 +3024,8 @@ module.exports =
                     "text": "U kiest het hekje dat u mooi vindt, ik zorg voor de professionele installatie, ongeacht het merk of type."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Alkmaar betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Alkmaar betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -3034,7 +3034,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Alkmaar?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58, inclusief BTW en benodigd bevestigingsmateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65, inclusief BTW en benodigd bevestigingsmateriaal."
                 },
                 {
                     "question": "Onze nieuwbouwwoning in Alkmaar heeft alleen gipswanden. Kan dat?",
@@ -3101,8 +3101,8 @@ module.exports =
                     "text": "Of u nu een standaard hekje heeft of een speciaal design model, ik zorg voor een perfecte installatie."
                 },
                 {
-                    "title": "Duidelijke Prijs: €58",
-                    "text": "Ook in Bergen geldt de vaste prijs van €58 per hekje voor de complete montage, inclusief BTW en zonder voorrijkosten."
+                    "title": "Duidelijke Prijs: €65",
+                    "text": "Ook in Bergen geldt de vaste prijs van €65 per hekje voor de complete montage, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -3111,7 +3111,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost de montage van een traphekje in Bergen?",
-                    "answer": "De vaste, transparante prijs is €58 per traphekje, inclusief de montage en het gebruik van hoogwaardig bevestigingsmateriaal."
+                    "answer": "De vaste, transparante prijs is €65 per traphekje, inclusief de montage en het gebruik van hoogwaardig bevestigingsmateriaal."
                 },
                 {
                     "question": "Ik heb een speciale, op maat gemaakte trap. Kunt u daar een hekje op monteren?",
@@ -3178,8 +3178,8 @@ module.exports =
                     "text": "Of het nu een houten, metalen, schroef- of klemhekje is, ik zorg voor een perfecte installatie."
                 },
                 {
-                    "title": "Duidelijke Prijs: €58",
-                    "text": "Een vaste prijs van €58 per hekje voor de montage in Schoorl, inclusief BTW en zonder voorrijkosten."
+                    "title": "Duidelijke Prijs: €65",
+                    "text": "Een vaste prijs van €65 per hekje voor de montage in Schoorl, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -3188,7 +3188,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Schoorl?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58, inclusief BTW en benodigd bevestigingsmateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65, inclusief BTW en benodigd bevestigingsmateriaal."
                 },
                 {
                     "question": "De muren in ons huis zijn van gips. Kan dat wel?",
@@ -3255,8 +3255,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Heiloo betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Heiloo betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -3265,7 +3265,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Heiloo?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -3332,7 +3332,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Opmeer, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -3342,7 +3342,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Opmeer?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -3409,8 +3409,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Hoogwoud betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Hoogwoud betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -3419,7 +3419,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Hoogwoud?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -3486,7 +3486,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Hensbroek, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -3496,7 +3496,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Hensbroek?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -3563,8 +3563,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Obdam betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Obdam betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -3573,7 +3573,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Obdam?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
@@ -3640,7 +3640,7 @@ module.exports =
                     "text": "Of u nu een schroefhekje of een klemhekje heeft gekocht, ik zorg voor een correcte en veilige installatie volgens de voorschriften."
                 },
                 {
-                    "title": "Heldere Prijs: €58 per Hekje",
+                    "title": "Heldere Prijs: €65 per Hekje",
                     "text": "Een vaste, duidelijke prijs voor de montage in Oterleek, inclusief stevig montagemateriaal en BTW. Geen voorrijkosten."
                 }
             ]
@@ -3650,7 +3650,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten monteren in Oterleek?",
-                    "answer": "De vaste prijs is €58 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
+                    "answer": "De vaste prijs is €65 per hekje. Dit is inclusief de montage, het gebruik van professioneel gereedschap en extra stevig montagemateriaal."
                 },
                 {
                     "question": "Kan een traphekje wel veilig op mijn gipswand?",
@@ -3717,8 +3717,8 @@ module.exports =
                     "text": "U kiest het hekje dat past bij uw interieur, ik zorg voor de vakkundige en veilige installatie, ongeacht het merk."
                 },
                 {
-                    "title": "Vaste Prijs: €58",
-                    "text": "Voor de montage van een traphekje in Stompetoren betaalt u een vaste prijs van €58, inclusief BTW en zonder voorrijkosten."
+                    "title": "Vaste Prijs: €65",
+                    "text": "Voor de montage van een traphekje in Stompetoren betaalt u een vaste prijs van €65, inclusief BTW en zonder voorrijkosten."
                 }
             ]
         },
@@ -3727,7 +3727,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een traphekje te laten installeren in Stompetoren?",
-                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €58. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
+                    "answer": "De vaste prijs voor de professionele montage van één traphekje is €65. Dit is inclusief BTW en het benodigde, extra stevige montagemateriaal."
                 },
                 {
                     "question": "Onze woning heeft gipswanden. Kan daar een traphekje veilig op?",
