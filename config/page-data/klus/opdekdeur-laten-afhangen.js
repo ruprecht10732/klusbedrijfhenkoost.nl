@@ -4,7 +4,7 @@ module.exports = {
     "canonicalPath": "/klus/opdekdeur-laten-afhangen",
     "serviceName": "Opdekdeur laten afhangen",
     "category": "Deuren, Ramen & Toegang", "cardDescription": "Een nieuwe opdekdeur laten afhangen in Den Helder? Ik zorg voor een snelle en perfect passende montage, zonder kieren of klemmen.",
-    "price": "99",
+    "price": "129",
     "image": { "path": "/images/opdekdeur-afhangen.jpg", "alt": "Vakman is een nieuwe opdekdeur aan het afhangen in een stalen kozijn in Den Helder." },
     "hero": {
         "subtitle": "Een snelle en perfecte montage van uw nieuwe deur",

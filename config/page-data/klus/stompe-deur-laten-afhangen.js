@@ -5,7 +5,7 @@ module.exports = {
     "category": "Deuren, Ramen & Toegang",
 
     "serviceName": "Stompe deur laten afhangen", "cardDescription": "Een stompe deur afhangen is vakwerk. Ik zorg voor een perfect passende deur in Den Helder, inclusief het infrezen van scharnieren en slot.",
-    "price": "135",
+    "price": "159",
     "image": { "path": "/images/stompe-deur-afhangen.jpeg", "alt": "Vakman is scharnieren aan het infrezen in een stompe deur in Den Helder." },
     "hero": {
         "subtitle": "Het klassieke vakmanschap voor een perfecte deur",
