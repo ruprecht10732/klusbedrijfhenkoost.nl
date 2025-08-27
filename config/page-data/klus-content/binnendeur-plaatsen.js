@@ -20,8 +20,8 @@ module.exports = {
                     "text": "Of u nu kiest voor een moderne stompe deur of een standaard opdekdeur, ik heb de expertise en het gereedschap om beide typen perfect te monteren."
                 },
                 {
-                    "title": "Heldere Kosten Vanaf €99",
-                    "text": "Een opdekdeur plaatsen kost €99, een stompe deur €135. U weet vooraf precies waar u aan toe bent, zonder voorrijkosten in Den Helder."
+                    "title": "Heldere Kosten Vanaf €129",
+                    "text": "Een opdekdeur plaatsen kost €129, een stompe deur €159. U weet vooraf precies waar u aan toe bent, zonder voorrijkosten in Den Helder."
                 }
             ]
         },
@@ -30,7 +30,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Den Helder?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Plaatst u zowel opdek- als stompe deuren?",
@@ -67,7 +67,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Duidelijke Prijzen per Deurtype",
-                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €99. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €135. Inclusief montage van uw eigen deurbeslag."
+                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €129. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €159. Inclusief montage van uw eigen deurbeslag."
             },
             {
                 "type": "highlight",
@@ -98,7 +98,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Kosten, Geen Voorrijkosten",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. Duidelijke tarieven en geen voorrijkosten in Julianadorp. Eerlijk en helder."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. Duidelijke tarieven en geen voorrijkosten in Julianadorp. Eerlijk en helder."
                 }
             ]
         },
@@ -107,7 +107,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het plaatsen van een binnendeur in Julianadorp?",
-                    "answer": "Het afhangen van een opdekdeur kost vanaf €99. Voor een stompe deur, die het infrezen van scharnieren vereist, is de prijs €135. Dit is inclusief de montage van uw eigen klink."
+                    "answer": "Het afhangen van een opdekdeur kost vanaf €129. Voor een stompe deur, die het infrezen van scharnieren vereist, is de prijs €159. Dit is inclusief de montage van uw eigen klink."
                 },
                 {
                     "question": "Is een nieuwe deur in een bestaand kozijn mogelijk?",
@@ -175,7 +175,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Tarieven",
-                    "text": "Voor een vast tarief vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke prijsopgave vooraf."
+                    "text": "Voor een vast tarief vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke prijsopgave vooraf."
                 }
             ]
         },
@@ -184,7 +184,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost een binnendeur laten installeren in Schagen?",
-                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €99. Voor een stompe deur, die meer werk vereist, is het tarief €135. Prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €129. Voor een stompe deur, die meer werk vereist, is het tarief €159. Prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Wat is het verschil tussen een opdek- en stompe deur?",
@@ -252,7 +252,7 @@ module.exports = {
                 },
                 {
                     "title": "Vaste, Eerlijke Prijs",
-                    "text": "De montage van een opdekdeur kost €99, een stompe deur €135. Een heldere prijs voor topkwaliteit vakmanschap, zonder verborgen kosten."
+                    "text": "De montage van een opdekdeur kost €129, een stompe deur €159. Een heldere prijs voor topkwaliteit vakmanschap, zonder verborgen kosten."
                 }
             ]
         },
@@ -261,7 +261,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost de installatie van een binnendeur in Huisduinen?",
-                    "answer": "Voor een startprijs van €99 (opdekdeur) of €135 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
+                    "answer": "Voor een startprijs van €129 (opdekdeur) of €159 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
                 },
                 {
                     "question": "Mijn kozijnen zijn niet helemaal recht meer, is dat een probleem?",
@@ -329,7 +329,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage van uw binnendeur betaalt u een vaste prijs: vanaf €99 voor opdek, €135 voor stomp. Geen verrassingen."
+                    "text": "Voor de complete, professionele montage van uw binnendeur betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen."
                 }
             ]
         },
@@ -338,7 +338,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het plaatsen van een binnendeur in Breezand?",
-                    "answer": "De montage van een opdekdeur begint bij €99. Voor een stompe deur, die meer precisiewerk vereist, is het tarief €135. Deze prijs is inclusief de installatie van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur begint bij €129. Voor een stompe deur, die meer precisiewerk vereist, is het tarief €159. Deze prijs is inclusief de installatie van uw deurbeslag."
                 },
                 {
                     "question": "Is het plaatsen van een binnendeur een complexe klus?",
@@ -406,7 +406,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Prijs",
-                    "text": "Vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
+                    "text": "Vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
                 }
             ]
         },
@@ -415,7 +415,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het monteren van een binnendeur in Van Ewijcksluis?",
-                    "answer": "De installatie van een opdekdeur start vanaf €99. Voor een stompe deur is het tarief €135, vanwege het extra werk voor het infrezen van de scharnieren."
+                    "answer": "De installatie van een opdekdeur start vanaf €129. Voor een stompe deur is het tarief €159, vanwege het extra werk voor het infrezen van de scharnieren."
                 },
                 {
                     "question": "Waarom is professionele montage belangrijk?",
@@ -483,7 +483,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke en Eerlijke Prijs",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
                 }
             ]
         },
@@ -492,7 +492,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in 't Zand?",
-                    "answer": "De montage van een opdekdeur begint vanaf €99. Het tarief voor een stompe deur is €135, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
+                    "answer": "De montage van een opdekdeur begint vanaf €129. Het tarief voor een stompe deur is €159, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
                 },
                 {
                     "question": "Waarom is het installeren van een binnendeur specialistisch werk?",
@@ -560,7 +560,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsopgave",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U ontvangt vooraf een duidelijke en eerlijke prijs, zonder verrassingen achteraf."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U ontvangt vooraf een duidelijke en eerlijke prijs, zonder verrassingen achteraf."
                 }
             ]
         },
@@ -569,7 +569,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Den Burg?",
-                    "answer": "De montage van een opdekdeur op Texel start vanaf €99. Voor een stompe deur, die meer vakwerk vereist, is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur op Texel start vanaf €129. Voor een stompe deur, die meer vakwerk vereist, is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Is een binnendeur plaatsen een klus voor een specialist?",
@@ -637,7 +637,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Kosten op Texel",
-                    "text": "U betaalt een vaste prijs: vanaf €99 voor een opdekdeur en €135 voor een stompe deur. Geen verborgen kosten, gewoon eerlijk vakmanschap voor uw woning in De Koog."
+                    "text": "U betaalt een vaste prijs: vanaf €129 voor een opdekdeur en €159 voor een stompe deur. Geen verborgen kosten, gewoon eerlijk vakmanschap voor uw woning in De Koog."
                 }
             ]
         },
@@ -646,7 +646,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het plaatsen van een binnendeur in De Koog?",
-                    "answer": "De prijs voor het vakkundig afhangen van een opdekdeur is vanaf €99. Voor een stompe deur, die meer freeswerk vereist, is het tarief €135. Inclusief montage van uw deurbeslag."
+                    "answer": "De prijs voor het vakkundig afhangen van een opdekdeur is vanaf €129. Voor een stompe deur, die meer freeswerk vereist, is het tarief €159. Inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Is een binnendeur plaatsen moeilijk?",
@@ -714,7 +714,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke Tarieven op Texel",
-                    "text": "Voor een vast tarief vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een heldere offerte vooraf."
+                    "text": "Voor een vast tarief vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een heldere offerte vooraf."
                 }
             ]
         },
@@ -723,7 +723,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost een binnendeur laten installeren in De Cocksdorp?",
-                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €99. Voor een stompe deur, die meer freeswerk vereist, is het tarief €135. Prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €129. Voor een stompe deur, die meer freeswerk vereist, is het tarief €159. Prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Wat is het voordeel van een professionele montage?",
@@ -791,7 +791,7 @@ module.exports = {
                 },
                 {
                     "title": "Eerlijke Prijs voor Kwaliteit",
-                    "text": "De montage kost vanaf €99 (opdek) of €135 (stomp). U investeert in topkwaliteit vakmanschap dat de waarde van uw woning in Oosterend verhoogt."
+                    "text": "De montage kost vanaf €129 (opdek) of €159 (stomp). U investeert in topkwaliteit vakmanschap dat de waarde van uw woning in Oosterend verhoogt."
                 }
             ]
         },
@@ -800,7 +800,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost de installatie van een binnendeur in Oosterend?",
-                    "answer": "Voor een startprijs van €99 (opdekdeur) of €135 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
+                    "answer": "Voor een startprijs van €129 (opdekdeur) of €159 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
                 },
                 {
                     "question": "Is uw montage geschikt voor de oudere huizen in Oosterend?",
@@ -868,7 +868,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling op Texel",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €99 voor opdek, €135 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -877,7 +877,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het plaatsen van een binnendeur in Den Hoorn?",
-                    "answer": "De montage van een opdekdeur begint bij €99. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €135. Dit is inclusief de installatie van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur begint bij €129. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €159. Dit is inclusief de installatie van uw deurbeslag."
                 },
                 {
                     "question": "Is het plaatsen van een binnendeur een complexe klus?",
@@ -945,7 +945,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Prijs op Texel",
-                    "text": "Vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
+                    "text": "Vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
                 }
             ]
         },
@@ -954,7 +954,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het monteren van een binnendeur in Oudeschild?",
-                    "answer": "De installatie van een opdekdeur start vanaf €99. Voor een stompe deur is het tarief €135, vanwege het extra werk voor het infrezen van de scharnieren."
+                    "answer": "De installatie van een opdekdeur start vanaf €129. Voor een stompe deur is het tarief €159, vanwege het extra werk voor het infrezen van de scharnieren."
                 },
                 {
                     "question": "Waarom is professionele montage belangrijk?",
@@ -1022,7 +1022,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke Prijs op Texel",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
                 }
             ]
         },
@@ -1031,7 +1031,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in 't Horntje?",
-                    "answer": "De montage van een opdekdeur begint vanaf €99. Het tarief voor een stompe deur is €135, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
+                    "answer": "De montage van een opdekdeur begint vanaf €129. Het tarief voor een stompe deur is €159, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
                 },
                 {
                     "question": "Waarom is het installeren van een binnendeur specialistisch werk?",
@@ -1099,7 +1099,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsopgave op Texel",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U ontvangt vooraf een duidelijke en eerlijke prijs, zonder verrassingen."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U ontvangt vooraf een duidelijke en eerlijke prijs, zonder verrassingen."
                 }
             ]
         },
@@ -1108,7 +1108,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in De Waal?",
-                    "answer": "De montage van een opdekdeur op Texel start vanaf €99. Voor een stompe deur, die meer vakwerk vereist, is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur op Texel start vanaf €129. Voor een stompe deur, die meer vakwerk vereist, is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Is een binnendeur plaatsen een klus voor een specialist?",
@@ -1176,7 +1176,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Tarieven",
-                    "text": "Voor een vast tarief vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke offerte vooraf."
+                    "text": "Voor een vast tarief vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke offerte vooraf."
                 }
             ]
         },
@@ -1185,7 +1185,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost een binnendeur laten installeren in Anna Paulowna?",
-                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €99. Voor een stompe deur, die meer werk vereist, is het tarief €135. Prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €129. Voor een stompe deur, die meer werk vereist, is het tarief €159. Prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Wat is het verschil tussen een opdek- en stompe deur?",
@@ -1252,8 +1252,8 @@ module.exports = {
                     "text": "Of u nu kiest voor een moderne stompe deur of een standaard opdekdeur, ik heb de expertise en het gereedschap om beide typen perfect te monteren."
                 },
                 {
-                    "title": "Heldere Kosten Vanaf €99",
-                    "text": "Een opdekdeur plaatsen kost €99, een stompe deur €135. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
+                    "title": "Heldere Kosten Vanaf €129",
+                    "text": "Een opdekdeur plaatsen kost €129, een stompe deur €159. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
                 }
             ]
         },
@@ -1262,7 +1262,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Wieringerwaard?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Plaatst u zowel opdek- als stompe deuren?",
@@ -1299,7 +1299,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Duidelijke Prijzen per Deurtype",
-                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €99. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €135. Inclusief montage van uw eigen deurbeslag."
+                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €129. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €159. Inclusief montage van uw eigen deurbeslag."
             },
             {
                 "type": "highlight",
@@ -1330,7 +1330,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Kosten",
-                    "text": "U betaalt een vaste prijs: vanaf €99 voor een opdekdeur en €135 voor een stompe deur. Geen verborgen kosten, gewoon eerlijk vakmanschap."
+                    "text": "U betaalt een vaste prijs: vanaf €129 voor een opdekdeur en €159 voor een stompe deur. Geen verborgen kosten, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -1339,7 +1339,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het plaatsen van een binnendeur in 't Veld?",
-                    "answer": "De prijs voor het vakkundig afhangen van een opdekdeur is vanaf €99. Voor een stompe deur, die meer freeswerk vereist, is het tarief €135. Inclusief montage van uw deurbeslag."
+                    "answer": "De prijs voor het vakkundig afhangen van een opdekdeur is vanaf €129. Voor een stompe deur, die meer freeswerk vereist, is het tarief €159. Inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Is een binnendeur plaatsen moeilijk?",
@@ -1407,7 +1407,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage van uw binnendeur betaalt u een vaste prijs: vanaf €99 voor opdek, €135 voor stomp. Geen verrassingen."
+                    "text": "Voor de complete, professionele montage van uw binnendeur betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen."
                 }
             ]
         },
@@ -1416,7 +1416,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het plaatsen van een binnendeur in Oudesluis?",
-                    "answer": "De montage van een opdekdeur begint bij €99. Voor een stompe deur, die meer precisiewerk vereist, is het tarief €135. Dit is inclusief de installatie van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur begint bij €129. Voor een stompe deur, die meer precisiewerk vereist, is het tarief €159. Dit is inclusief de installatie van uw deurbeslag."
                 },
                 {
                     "question": "Is het plaatsen van een binnendeur een complexe klus?",
@@ -1484,7 +1484,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Prijs",
-                    "text": "Vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
+                    "text": "Vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
                 }
             ]
         },
@@ -1493,7 +1493,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het monteren van een binnendeur in Waardland?",
-                    "answer": "De installatie van een opdekdeur start vanaf €99. Voor een stompe deur is het tarief €135, vanwege het extra werk voor het infrezen van de scharnieren."
+                    "answer": "De installatie van een opdekdeur start vanaf €129. Voor een stompe deur is het tarief €159, vanwege het extra werk voor het infrezen van de scharnieren."
                 },
                 {
                     "question": "Waarom is professionele montage belangrijk?",
@@ -1561,7 +1561,7 @@ module.exports = {
                 },
                 {
                     "title": "Vaste, Eerlijke Prijs",
-                    "text": "De montage van een opdekdeur kost €99, een stompe deur €135. Een heldere prijs voor topkwaliteit vakmanschap, zonder verborgen kosten."
+                    "text": "De montage van een opdekdeur kost €129, een stompe deur €159. Een heldere prijs voor topkwaliteit vakmanschap, zonder verborgen kosten."
                 }
             ]
         },
@@ -1570,7 +1570,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost de installatie van een binnendeur in Callantsoog?",
-                    "answer": "Voor een startprijs van €99 (opdekdeur) of €135 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
+                    "answer": "Voor een startprijs van €129 (opdekdeur) of €159 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
                 },
                 {
                     "question": "Mijn kozijnen zijn niet helemaal recht meer, is dat een probleem?",
@@ -1637,8 +1637,8 @@ module.exports = {
                     "text": "Of u nu kiest voor een moderne stompe deur of een standaard opdekdeur, ik heb de expertise en het gereedschap om beide typen perfect te monteren."
                 },
                 {
-                    "title": "Heldere Kosten Vanaf €99",
-                    "text": "Een opdekdeur plaatsen kost €99, een stompe deur €135. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
+                    "title": "Heldere Kosten Vanaf €129",
+                    "text": "Een opdekdeur plaatsen kost €129, een stompe deur €159. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
                 }
             ]
         },
@@ -1647,7 +1647,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Petten?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Plaatst u zowel opdek- als stompe deuren?",
@@ -1684,7 +1684,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Duidelijke Prijzen per Deurtype",
-                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €99. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €135. Inclusief montage van uw eigen deurbeslag."
+                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €129. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €159. Inclusief montage van uw eigen deurbeslag."
             },
             {
                 "type": "highlight",
@@ -1715,7 +1715,7 @@ module.exports = {
                 },
                 {
                     "title": "Vakmanschap op Niveau",
-                    "text": "De montage kost vanaf €99 (opdek) of €135 (stomp). U investeert in topkwaliteit vakmanschap met oog voor detail, passend bij de standaard van Bergen aan Zee."
+                    "text": "De montage kost vanaf €129 (opdek) of €159 (stomp). U investeert in topkwaliteit vakmanschap met oog voor detail, passend bij de standaard van Bergen aan Zee."
                 }
             ]
         },
@@ -1724,7 +1724,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost de installatie van een binnendeur in Bergen aan Zee?",
-                    "answer": "Voor een startprijs van €99 (opdekdeur) of €135 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen, vaak exclusieve, deurbeslag."
+                    "answer": "Voor een startprijs van €129 (opdekdeur) of €159 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen, vaak exclusieve, deurbeslag."
                 },
                 {
                     "question": "Is uw montage geschikt voor villa's en luxe appartementen?",
@@ -1792,7 +1792,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke Prijs, Geen Verrassingen",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U ontvangt vooraf een heldere prijsopgave, zodat u precies weet waar u aan toe bent."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U ontvangt vooraf een heldere prijsopgave, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -1801,7 +1801,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Egmond aan Zee?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer freeswerk vereist, is het tarief €135. Dit is inclusief de montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer freeswerk vereist, is het tarief €159. Dit is inclusief de montage van uw deurbeslag."
                 },
                 {
                     "question": "Wat is het verschil met het plaatsen van een buitendeur?",
@@ -1869,7 +1869,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke en Eerlijke Prijs",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
                 }
             ]
         },
@@ -1878,7 +1878,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Groote Keeten?",
-                    "answer": "De montage van een opdekdeur begint vanaf €99. Het tarief voor een stompe deur is €135, vanwege het specialistische freeswerk. Prijzen zijn inclusief montage van uw klink."
+                    "answer": "De montage van een opdekdeur begint vanaf €129. Het tarief voor een stompe deur is €159, vanwege het specialistische freeswerk. Prijzen zijn inclusief montage van uw klink."
                 },
                 {
                     "question": "Waarom is het installeren van een binnendeur specialistisch werk?",
@@ -1946,7 +1946,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Tarieven",
-                    "text": "Voor een vast tarief vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke offerte vooraf."
+                    "text": "Voor een vast tarief vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke offerte vooraf."
                 }
             ]
         },
@@ -1955,7 +1955,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost een binnendeur laten installeren in Schagerbrug?",
-                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €99. Voor een stompe deur, die meer werk vereist, is het tarief €135. Prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €129. Voor een stompe deur, die meer werk vereist, is het tarief €159. Prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Wat is het verschil tussen een opdek- en stompe deur?",
@@ -2023,7 +2023,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €99 voor opdek, €135 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -2032,7 +2032,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het plaatsen van een binnendeur in Sint Maarten?",
-                    "answer": "De montage van een opdekdeur begint bij €99. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €135. Dit is inclusief de installatie van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur begint bij €129. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €159. Dit is inclusief de installatie van uw deurbeslag."
                 },
                 {
                     "question": "Is het plaatsen van een binnendeur een complexe klus?",
@@ -2100,7 +2100,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Prijs",
-                    "text": "Vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
+                    "text": "Vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
                 }
             ]
         },
@@ -2109,7 +2109,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het monteren van een binnendeur in Warmenhuizen?",
-                    "answer": "De installatie van een opdekdeur start vanaf €99. Voor een stompe deur is het tarief €135, vanwege het extra werk voor het infrezen van de scharnieren."
+                    "answer": "De installatie van een opdekdeur start vanaf €129. Voor een stompe deur is het tarief €159, vanwege het extra werk voor het infrezen van de scharnieren."
                 },
                 {
                     "question": "Waarom is professionele montage belangrijk?",
@@ -2177,7 +2177,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke Prijs, Geen Verrassingen",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U ontvangt vooraf een heldere prijsopgave, zodat u precies weet waar u aan toe bent."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U ontvangt vooraf een heldere prijsopgave, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -2186,7 +2186,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Kolhorn?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Het tarief voor een stompe deur is €135. Prijzen zijn inclusief montage van uw eigen deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Het tarief voor een stompe deur is €159. Prijzen zijn inclusief montage van uw eigen deurbeslag."
                 },
                 {
                     "question": "Mijn kozijn in mijn oude huis in Kolhorn is scheef. Kan dat?",
@@ -2254,7 +2254,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke en Eerlijke Prijs",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
                 }
             ]
         },
@@ -2263,7 +2263,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Middenmeer?",
-                    "answer": "De montage van een opdekdeur begint vanaf €99. Het tarief voor een stompe deur is €135, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
+                    "answer": "De montage van een opdekdeur begint vanaf €129. Het tarief voor een stompe deur is €159, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
                 },
                 {
                     "question": "Waarom is het installeren van een binnendeur specialistisch werk?",
@@ -2331,7 +2331,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Tarieven",
-                    "text": "Voor een vast tarief vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke offerte vooraf."
+                    "text": "Voor een vast tarief vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke offerte vooraf."
                 }
             ]
         },
@@ -2340,7 +2340,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost een binnendeur laten installeren in Wieringerwerf?",
-                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €99. Voor een stompe deur, die meer werk vereist, is het tarief €135. Prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €129. Voor een stompe deur, die meer werk vereist, is het tarief €159. Prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Wat is het verschil tussen een opdek- en stompe deur?",
@@ -2407,8 +2407,8 @@ module.exports = {
                     "text": "Of u nu kiest voor een moderne stompe deur of een standaard opdekdeur, ik heb de expertise en het gereedschap om beide typen perfect te monteren."
                 },
                 {
-                    "title": "Heldere Kosten Vanaf €99",
-                    "text": "Een opdekdeur plaatsen kost €99, een stompe deur €135. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
+                    "title": "Heldere Kosten Vanaf €129",
+                    "text": "Een opdekdeur plaatsen kost €129, een stompe deur €159. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
                 }
             ]
         },
@@ -2417,7 +2417,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Slootdorp?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Plaatst u zowel opdek- als stompe deuren?",
@@ -2454,7 +2454,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Duidelijke Prijzen per Deurtype",
-                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €99. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €135. Inclusief montage van uw eigen deurbeslag."
+                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €129. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €159. Inclusief montage van uw eigen deurbeslag."
             },
             {
                 "type": "highlight",
@@ -2485,7 +2485,7 @@ module.exports = {
                 },
                 {
                     "title": "Vaste, Eerlijke Prijs",
-                    "text": "De montage van een opdekdeur kost €99, een stompe deur €135. Een heldere prijs voor topkwaliteit vakmanschap, zonder verborgen kosten."
+                    "text": "De montage van een opdekdeur kost €129, een stompe deur €159. Een heldere prijs voor topkwaliteit vakmanschap, zonder verborgen kosten."
                 }
             ]
         },
@@ -2494,7 +2494,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost de installatie van een binnendeur in Den Oever?",
-                    "answer": "Voor een startprijs van €99 (opdekdeur) of €135 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
+                    "answer": "Voor een startprijs van €129 (opdekdeur) of €159 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
                 },
                 {
                     "question": "Mijn kozijnen zijn niet helemaal recht meer, is dat een probleem?",
@@ -2562,7 +2562,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €99 voor opdek, €135 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -2571,7 +2571,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het plaatsen van een binnendeur in Hippolytushoef?",
-                    "answer": "De montage van een opdekdeur begint bij €99. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €135. Dit is inclusief de installatie van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur begint bij €129. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €159. Dit is inclusief de installatie van uw deurbeslag."
                 },
                 {
                     "question": "Is het plaatsen van een binnendeur een complexe klus?",
@@ -2639,7 +2639,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Prijs",
-                    "text": "Vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
+                    "text": "Vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
                 }
             ]
         },
@@ -2648,7 +2648,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het monteren van een binnendeur in Westerland?",
-                    "answer": "De installatie van een opdekdeur start vanaf €99. Voor een stompe deur is het tarief €135, vanwege het extra werk voor het infrezen van de scharnieren."
+                    "answer": "De installatie van een opdekdeur start vanaf €129. Voor een stompe deur is het tarief €159, vanwege het extra werk voor het infrezen van de scharnieren."
                 },
                 {
                     "question": "Waarom is professionele montage belangrijk?",
@@ -2716,7 +2716,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke en Eerlijke Prijs",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
                 }
             ]
         },
@@ -2725,7 +2725,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Heerhugowaard?",
-                    "answer": "De montage van een opdekdeur begint vanaf €99. Het tarief voor een stompe deur is €135, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
+                    "answer": "De montage van een opdekdeur begint vanaf €129. Het tarief voor een stompe deur is €159, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
                 },
                 {
                     "question": "Waarom is het installeren van een binnendeur specialistisch werk?",
@@ -2793,7 +2793,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Tarieven",
-                    "text": "Voor een vast tarief vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke offerte vooraf."
+                    "text": "Voor een vast tarief vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig gemonteerd. U ontvangt een duidelijke offerte vooraf."
                 }
             ]
         },
@@ -2802,7 +2802,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost een binnendeur laten installeren in Broek op Langedijk?",
-                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €99. Voor een stompe deur, die meer werk vereist, is het tarief €135. Prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De kosten voor een professionele montage van een opdekdeur zijn €129. Voor een stompe deur, die meer werk vereist, is het tarief €159. Prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Wat is het verschil tussen een opdek- en stompe deur?",
@@ -2869,8 +2869,8 @@ module.exports = {
                     "text": "Of u nu kiest voor een moderne stompe deur of een standaard opdekdeur, ik heb de expertise en het gereedschap om beide typen perfect te monteren."
                 },
                 {
-                    "title": "Heldere Kosten Vanaf €99",
-                    "text": "Een opdekdeur plaatsen kost €99, een stompe deur €135. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
+                    "title": "Heldere Kosten Vanaf €129",
+                    "text": "Een opdekdeur plaatsen kost €129, een stompe deur €159. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
                 }
             ]
         },
@@ -2879,7 +2879,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Oudkarspel?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Plaatst u zowel opdek- als stompe deuren?",
@@ -2916,7 +2916,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Duidelijke Prijzen per Deurtype",
-                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €99. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €135. Inclusief montage van uw eigen deurbeslag."
+                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €129. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €159. Inclusief montage van uw eigen deurbeslag."
             },
             {
                 "type": "highlight",
@@ -2947,7 +2947,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €99 voor opdek, €135 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -2956,7 +2956,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het plaatsen van een binnendeur in Winkel?",
-                    "answer": "De montage van een opdekdeur begint bij €99. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €135. Dit is inclusief de installatie van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur begint bij €129. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €159. Dit is inclusief de installatie van uw deurbeslag."
                 },
                 {
                     "question": "Is het plaatsen van een binnendeur een complexe klus?",
@@ -3023,8 +3023,8 @@ module.exports = {
                     "text": "Of u nu kiest voor een moderne stompe deur voor een strakke look in een nieuwbouwhuis, of een opdekdeur voor een renovatie, ik monteer beide perfect."
                 },
                 {
-                    "title": "Heldere Kosten Vanaf €99",
-                    "text": "Een opdekdeur plaatsen kost €99, een stompe deur €135. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk in Alkmaar."
+                    "title": "Heldere Kosten Vanaf €129",
+                    "text": "Een opdekdeur plaatsen kost €129, een stompe deur €159. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk in Alkmaar."
                 }
             ]
         },
@@ -3033,7 +3033,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Alkmaar?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Plaatst u zowel opdek- als stompe deuren?",
@@ -3070,7 +3070,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Duidelijke Prijzen per Deurtype",
-                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €99. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €135. Inclusief montage van uw eigen deurbeslag."
+                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €129. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €159. Inclusief montage van uw eigen deurbeslag."
             },
             {
                 "type": "highlight",
@@ -3101,7 +3101,7 @@ module.exports = {
                 },
                 {
                     "title": "Vakmanschap op Niveau",
-                    "text": "De montage kost vanaf €99 (opdek) of €135 (stomp). U investeert in topkwaliteit vakmanschap met oog voor detail, passend bij de standaard van Bergen."
+                    "text": "De montage kost vanaf €129 (opdek) of €159 (stomp). U investeert in topkwaliteit vakmanschap met oog voor detail, passend bij de standaard van Bergen."
                 }
             ]
         },
@@ -3110,7 +3110,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost de installatie van een binnendeur in Bergen?",
-                    "answer": "Voor een startprijs van €99 (opdekdeur) of €135 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
+                    "answer": "Voor een startprijs van €129 (opdekdeur) of €159 (stompe deur) wordt uw binnendeur vakkundig gemonteerd. Dit is inclusief de montage van uw eigen deurbeslag."
                 },
                 {
                     "question": "Is uw montage geschikt voor de karakteristieke villa's in Bergen?",
@@ -3178,7 +3178,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €99 voor opdek, €135 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -3187,7 +3187,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het plaatsen van een binnendeur in Schoorl?",
-                    "answer": "De montage van een opdekdeur begint bij €99. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €135. Dit is inclusief de installatie van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur begint bij €129. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €159. Dit is inclusief de installatie van uw deurbeslag."
                 },
                 {
                     "question": "Is het plaatsen van een binnendeur een complexe klus?",
@@ -3255,7 +3255,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke en Eerlijke Prijs",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
                 }
             ]
         },
@@ -3264,7 +3264,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Heiloo?",
-                    "answer": "De montage van een opdekdeur begint vanaf €99. Het tarief voor een stompe deur is €135, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
+                    "answer": "De montage van een opdekdeur begint vanaf €129. Het tarief voor een stompe deur is €159, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
                 },
                 {
                     "question": "Waarom is het installeren van een binnendeur specialistisch werk?",
@@ -3332,7 +3332,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Prijs",
-                    "text": "Vanaf €99 (opdek) of €135 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
+                    "text": "Vanaf €129 (opdek) of €159 (stomp) wordt uw binnendeur vakkundig geïnstalleerd. U krijgt vooraf een duidelijke prijsopgave, zonder verrassingen."
                 }
             ]
         },
@@ -3341,7 +3341,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het monteren van een binnendeur in Opmeer?",
-                    "answer": "De installatie van een opdekdeur start vanaf €99. Voor een stompe deur is het tarief €135, vanwege het extra werk voor het infrezen van de scharnieren."
+                    "answer": "De installatie van een opdekdeur start vanaf €129. Voor een stompe deur is het tarief €159, vanwege het extra werk voor het infrezen van de scharnieren."
                 },
                 {
                     "question": "Waarom is professionele montage belangrijk?",
@@ -3408,8 +3408,8 @@ module.exports = {
                     "text": "Of u nu kiest voor een moderne stompe deur of een standaard opdekdeur, ik heb de expertise en het gereedschap om beide typen perfect te monteren."
                 },
                 {
-                    "title": "Heldere Kosten Vanaf €99",
-                    "text": "Een opdekdeur plaatsen kost €99, een stompe deur €135. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
+                    "title": "Heldere Kosten Vanaf €129",
+                    "text": "Een opdekdeur plaatsen kost €129, een stompe deur €159. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
                 }
             ]
         },
@@ -3418,7 +3418,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Hoogwoud?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Plaatst u zowel opdek- als stompe deuren?",
@@ -3455,7 +3455,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Duidelijke Prijzen per Deurtype",
-                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €99. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €135. Inclusief montage van uw eigen deurbeslag."
+                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €129. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €159. Inclusief montage van uw eigen deurbeslag."
             },
             {
                 "type": "highlight",
@@ -3486,7 +3486,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €99 voor opdek, €135 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -3495,7 +3495,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het plaatsen van een binnendeur in Hensbroek?",
-                    "answer": "De montage van een opdekdeur begint bij €99. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €135. Dit is inclusief de installatie van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur begint bij €129. Voor een stompe deur, die specialistisch freeswerk vereist, is de prijs €159. Dit is inclusief de installatie van uw deurbeslag."
                 },
                 {
                     "question": "Is het plaatsen van een binnendeur een complexe klus?",
@@ -3563,7 +3563,7 @@ module.exports = {
                 },
                 {
                     "title": "Duidelijke en Eerlijke Prijs",
-                    "text": "Vanaf €99 voor een opdekdeur en €135 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
+                    "text": "Vanaf €129 voor een opdekdeur en €159 voor een stompe deur. U krijgt vooraf een transparante prijsopgave, zonder onverwachte kosten."
                 }
             ]
         },
@@ -3572,7 +3572,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Obdam?",
-                    "answer": "De montage van een opdekdeur begint vanaf €99. Het tarief voor een stompe deur is €135, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
+                    "answer": "De montage van een opdekdeur begint vanaf €129. Het tarief voor een stompe deur is €159, omdat dit meer specialistisch freeswerk vereist. Prijzen zijn inclusief montage van uw klink."
                 },
                 {
                     "question": "Waarom is het installeren van een binnendeur specialistisch werk?",
@@ -3639,8 +3639,8 @@ module.exports = {
                     "text": "Of u nu kiest voor een moderne stompe deur of een standaard opdekdeur, ik heb de expertise en het gereedschap om beide typen perfect te monteren."
                 },
                 {
-                    "title": "Heldere Kosten Vanaf €99",
-                    "text": "Een opdekdeur plaatsen kost €99, een stompe deur €135. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
+                    "title": "Heldere Kosten Vanaf €129",
+                    "text": "Een opdekdeur plaatsen kost €129, een stompe deur €159. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
                 }
             ]
         },
@@ -3649,7 +3649,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Oterleek?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Plaatst u zowel opdek- als stompe deuren?",
@@ -3686,7 +3686,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Duidelijke Prijzen per Deurtype",
-                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €99. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €135. Inclusief montage van uw eigen deurbeslag."
+                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €129. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €159. Inclusief montage van uw eigen deurbeslag."
             },
             {
                 "type": "highlight",
@@ -3716,8 +3716,8 @@ module.exports = {
                     "text": "Of u nu kiest voor een moderne stompe deur of een standaard opdekdeur, ik heb de expertise en het gereedschap om beide typen perfect te monteren."
                 },
                 {
-                    "title": "Heldere Kosten Vanaf €99",
-                    "text": "Een opdekdeur plaatsen kost €99, een stompe deur €135. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
+                    "title": "Heldere Kosten Vanaf €129",
+                    "text": "Een opdekdeur plaatsen kost €129, een stompe deur €159. U weet vooraf precies waar u aan toe bent, met duidelijke tarieven voor vakwerk."
                 }
             ]
         },
@@ -3726,7 +3726,7 @@ module.exports = {
             "questions": [
                 {
                     "question": "Wat kost het om een binnendeur te laten plaatsen in Stompetoren?",
-                    "answer": "De montage van een opdekdeur start vanaf €99. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €135. Beide prijzen zijn inclusief montage van uw deurbeslag."
+                    "answer": "De montage van een opdekdeur start vanaf €129. Voor een stompe deur, die meer vakmanschap vereist (infrezen scharnieren), is het tarief €159. Beide prijzen zijn inclusief montage van uw deurbeslag."
                 },
                 {
                     "question": "Plaatst u zowel opdek- als stompe deuren?",
@@ -3763,7 +3763,7 @@ module.exports = {
             {
                 "type": "highlight",
                 "title": "Duidelijke Prijzen per Deurtype",
-                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €99. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €135. Inclusief montage van uw eigen deurbeslag."
+                "text": "De prijs hangt af van het type. Een opdekdeur afhangen is eenvoudiger en kost €129. Een stompe deur vereist meer vakwerk (infrezen) en kost daarom €159. Inclusief montage van uw eigen deurbeslag."
             },
             {
                 "type": "highlight",

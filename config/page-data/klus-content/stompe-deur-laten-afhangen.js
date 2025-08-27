@@ -21,7 +21,7 @@ module.exports =
                     "text": "Met professionele mallen frees ik de scharnieren vlak in zowel de deur als het kozijn. Dit is de enige juiste manier voor een stompe deur."
                 },
                 {
-                    "title": "Heldere Prijs: €135 per Deur",
+                    "title": "Heldere Prijs: €159 per Deur",
                     "text": "Een vaste prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Den Helder."
                 }
             ]
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Den Helder?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
+                    "answer": "De vaste prijs is €159 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
                 },
                 {
                     "question": "Waarom is een stompe deur afhangen duurder dan een opdekdeur?",
@@ -94,7 +94,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Julianadorp."
                 }
             ]
@@ -104,7 +104,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Julianadorp?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -167,8 +167,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Schagen."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Schagen."
                 }
             ]
         },
@@ -177,7 +177,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Schagen?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -240,7 +240,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €135 per Deur",
+                    "title": "Vaste Prijs: €159 per Deur",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Huisduinen."
                 }
             ]
@@ -250,7 +250,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Huisduinen?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €135. Dit is een all-in tarief."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €159. Dit is een all-in tarief."
                 },
                 {
                     "question": "Mijn huis is oud en de kozijnen zijn scheef. Kan dat?",
@@ -313,7 +313,7 @@ module.exports =
                     "text": "Met professionele mallen frees ik de scharnieren vlak in zowel de deur als het kozijn. Dit is de enige juiste manier voor een stompe deur."
                 },
                 {
-                    "title": "Heldere Prijs: €135 per Deur",
+                    "title": "Heldere Prijs: €159 per Deur",
                     "text": "Een vaste prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Breezand."
                 }
             ]
@@ -323,7 +323,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Breezand?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
+                    "answer": "De vaste prijs is €159 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
                 },
                 {
                     "question": "Waarom is een stompe deur afhangen duurder dan een opdekdeur?",
@@ -386,7 +386,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Van Ewijcksluis."
                 }
             ]
@@ -396,7 +396,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Van Ewijcksluis?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -459,8 +459,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in 't Zand."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in 't Zand."
                 }
             ]
         },
@@ -469,7 +469,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in 't Zand?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -532,7 +532,7 @@ module.exports =
                     "text": "Met professionele mallen frees ik de scharnieren vlak in zowel de deur als het kozijn. Dit is de enige juiste manier voor een duurzaam resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €135 per Deur",
+                    "title": "Heldere Prijs: €159 per Deur",
                     "text": "Een vaste prijs voor het complete afhangen op Texel, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Den Burg."
                 }
             ]
@@ -542,7 +542,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Den Burg?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot op Texel."
+                    "answer": "De vaste prijs is €159 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot op Texel."
                 },
                 {
                     "question": "Waarom is een stompe deur afhangen meer werk?",
@@ -605,7 +605,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in De Koog."
                 }
             ]
@@ -615,7 +615,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in De Koog?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur op Texel, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur op Texel, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een appartement. Zijn de kozijnen dan niet al standaard?",
@@ -678,8 +678,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in De Cocksdorp."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in De Cocksdorp."
                 }
             ]
         },
@@ -688,7 +688,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in De Cocksdorp?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur op Texel."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur op Texel."
                 },
                 {
                     "question": "Mijn vakantiehuis heeft houten wanden. Is dat anders?",
@@ -751,7 +751,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs op Texel: €135",
+                    "title": "Vaste Prijs op Texel: €159",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Oosterend."
                 }
             ]
@@ -761,7 +761,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Oosterend?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €135. Dit is een all-in tarief voor Texel."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €159. Dit is een all-in tarief voor Texel."
                 },
                 {
                     "question": "Mijn huis is oud en de kozijnen zijn scheef. Kan dat?",
@@ -824,8 +824,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Den Hoorn."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Den Hoorn."
                 }
             ]
         },
@@ -834,7 +834,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Den Hoorn?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur op Texel."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur op Texel."
                 },
                 {
                     "question": "Mijn huis is oud en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -897,7 +897,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Oudeschild."
                 }
             ]
@@ -907,7 +907,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Oudeschild?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur op Texel, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur op Texel, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Mijn huis is een oude visserswoning, kunt u daar ook deuren afhangen?",
@@ -970,7 +970,7 @@ module.exports =
                     "text": "Met professionele mallen frees ik de scharnieren vlak in zowel de deur als het kozijn voor een duurzaam en esthetisch resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €135 per Deur",
+                    "title": "Heldere Prijs: €159 per Deur",
                     "text": "Een vaste prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten op Texel."
                 }
             ]
@@ -980,7 +980,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
+                    "answer": "De vaste prijs is €159 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
                 },
                 {
                     "question": "Waarom is een stompe deur afhangen duurder dan een opdekdeur?",
@@ -1043,7 +1043,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs op Texel: €135",
+                    "title": "Vaste Prijs op Texel: €159",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in De Waal."
                 }
             ]
@@ -1053,7 +1053,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in De Waal?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €135. Dit is een all-in tarief voor Texel."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €159. Dit is een all-in tarief voor Texel."
                 },
                 {
                     "question": "Mijn huis is oud en de kozijnen zijn scheef. Kan dat?",
@@ -1116,7 +1116,7 @@ module.exports =
                     "text": "Met professionele mallen frees ik de scharnieren vlak in zowel de deur als het kozijn. Dit is de enige juiste manier voor een stompe deur."
                 },
                 {
-                    "title": "Heldere Prijs: €135 per Deur",
+                    "title": "Heldere Prijs: €159 per Deur",
                     "text": "Een vaste prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Anna Paulowna."
                 }
             ]
@@ -1126,7 +1126,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Anna Paulowna?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
+                    "answer": "De vaste prijs is €159 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
                 },
                 {
                     "question": "Waarom is een stompe deur afhangen duurder dan een opdekdeur?",
@@ -1189,7 +1189,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Wieringerwaard."
                 }
             ]
@@ -1199,7 +1199,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Wieringerwaard?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -1262,8 +1262,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in 't Veld."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in 't Veld."
                 }
             ]
         },
@@ -1272,7 +1272,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in 't Veld?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -1335,7 +1335,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Oudesluis."
                 }
             ]
@@ -1345,7 +1345,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Oudesluis?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -1408,7 +1408,7 @@ module.exports =
                     "text": "Met professionele mallen frees ik de scharnieren vlak in zowel de deur als het kozijn. Dit is de enige juiste manier voor een stompe deur."
                 },
                 {
-                    "title": "Heldere Prijs: €135 per Deur",
+                    "title": "Heldere Prijs: €159 per Deur",
                     "text": "Een vaste prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Waardland."
                 }
             ]
@@ -1418,7 +1418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Waardland?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
+                    "answer": "De vaste prijs is €159 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
                 },
                 {
                     "question": "Waarom is een stompe deur afhangen duurder dan een opdekdeur?",
@@ -1481,8 +1481,8 @@ module.exports =
                     "text": "De scharnieren worden vlak in de deur en het kozijn gefreesd. Dit zorgt voor een solide, duurzame en esthetisch superieure montage."
                 },
                 {
-                    "title": "Vaste Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangen. Geen verrassingen achteraf en geen voorrijkosten in Callantsoog."
+                    "title": "Vaste Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangen. Geen verrassingen achteraf en geen voorrijkosten in Callantsoog."
                 }
             ]
         },
@@ -1491,7 +1491,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Callantsoog?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van een stompe deur is €135, inclusief al het frees- en schaafwerk."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van een stompe deur is €159, inclusief al het frees- en schaafwerk."
                 },
                 {
                     "question": "Ik heb een vakantiewoning, wanneer kunt u langskomen?",
@@ -1554,7 +1554,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €135 per Deur",
+                    "title": "Vaste Prijs: €159 per Deur",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Petten."
                 }
             ]
@@ -1564,7 +1564,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Petten?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €135. Dit is een all-in tarief."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €159. Dit is een all-in tarief."
                 },
                 {
                     "question": "Mijn huis is oud en de kozijnen zijn scheef. Kan dat?",
@@ -1627,8 +1627,8 @@ module.exports =
                     "text": "Scharnieren worden perfect vlak ingefreesd, waardoor de aandacht volledig naar de deur en het design gaat. De techniek is onzichtbaar, het resultaat is perfect."
                 },
                 {
-                    "title": "Vast Tarief: €135",
-                    "text": "Een helder tarief van €135 per deur voor compromisloos vakmanschap. Geen voorrijkosten in Bergen aan Zee."
+                    "title": "Vast Tarief: €159",
+                    "text": "Een helder tarief van €159 per deur voor compromisloos vakmanschap. Geen voorrijkosten in Bergen aan Zee."
                 }
             ]
         },
@@ -1637,7 +1637,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het afhangen van een stompe deur in Bergen aan Zee?",
-                    "answer": "Voor het vakkundig en compleet afhangen van een stompe deur hanteer ik een vaste prijs van €135."
+                    "answer": "Voor het vakkundig en compleet afhangen van een stompe deur hanteer ik een vaste prijs van €159."
                 },
                 {
                     "question": "Ik heb extra hoge of brede deuren. Kunt u die ook afhangen?",
@@ -1700,7 +1700,7 @@ module.exports =
                     "text": "Met professionele mallen frees ik de scharnieren vlak in zowel de deur als het kozijn. Dit is de enige juiste manier voor een stompe deur."
                 },
                 {
-                    "title": "Heldere Prijs: €135 per Deur",
+                    "title": "Heldere Prijs: €159 per Deur",
                     "text": "Een vaste prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Egmond aan Zee."
                 }
             ]
@@ -1710,7 +1710,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Egmond aan Zee?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
+                    "answer": "De vaste prijs is €159 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
                 },
                 {
                     "question": "Waarom is een stompe deur afhangen duurder dan een opdekdeur?",
@@ -1773,8 +1773,8 @@ module.exports =
                     "text": "De scharnieren worden vlak in de deur en het kozijn gefreesd. Dit zorgt voor een solide, duurzame en esthetisch superieure montage."
                 },
                 {
-                    "title": "Vaste Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangen. Geen verrassingen achteraf en geen voorrijkosten in Groote Keeten."
+                    "title": "Vaste Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangen. Geen verrassingen achteraf en geen voorrijkosten in Groote Keeten."
                 }
             ]
         },
@@ -1783,7 +1783,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Groote Keeten?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van een stompe deur is €135, inclusief al het frees- en schaafwerk."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van een stompe deur is €159, inclusief al het frees- en schaafwerk."
                 },
                 {
                     "question": "Ik heb een vakantiewoning, wanneer kunt u langskomen?",
@@ -1846,7 +1846,7 @@ module.exports =
                     "text": "Met professionele mallen frees ik de scharnieren vlak in zowel de deur als het kozijn. Dit is de enige juiste manier voor een stompe deur."
                 },
                 {
-                    "title": "Heldere Prijs: €135 per Deur",
+                    "title": "Heldere Prijs: €159 per Deur",
                     "text": "Een vaste prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Schagerbrug."
                 }
             ]
@@ -1856,7 +1856,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Schagerbrug?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
+                    "answer": "De vaste prijs is €159 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
                 },
                 {
                     "question": "Waarom is een stompe deur afhangen duurder dan een opdekdeur?",
@@ -1919,7 +1919,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Sint Maarten."
                 }
             ]
@@ -1929,7 +1929,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Sint Maarten?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -1992,8 +1992,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Warmenhuizen."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Warmenhuizen."
                 }
             ]
         },
@@ -2002,7 +2002,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Warmenhuizen?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -2065,7 +2065,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Kolhorn."
                 }
             ]
@@ -2075,7 +2075,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Kolhorn?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €135. Dit is een all-in tarief."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €159. Dit is een all-in tarief."
                 },
                 {
                     "question": "Mijn huis is oud en de kozijnen zijn scheef. Kan dat?",
@@ -2138,7 +2138,7 @@ module.exports =
                     "text": "Met professionele mallen frees ik de scharnieren vlak in zowel de deur als het kozijn. Dit is de enige juiste manier voor een stompe deur."
                 },
                 {
-                    "title": "Heldere Prijs: €135 per Deur",
+                    "title": "Heldere Prijs: €159 per Deur",
                     "text": "Een vaste prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Middenmeer."
                 }
             ]
@@ -2148,7 +2148,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Middenmeer?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
+                    "answer": "De vaste prijs is €159 per deur. Dit is een all-in tarief voor het op maat maken, infrezen van drie scharnieren, en het monteren van het slot."
                 },
                 {
                     "question": "Waarom is een stompe deur afhangen duurder dan een opdekdeur?",
@@ -2211,7 +2211,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Wieringerwerf."
                 }
             ]
@@ -2221,7 +2221,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Wieringerwerf?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -2284,8 +2284,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Slootdorp."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Slootdorp."
                 }
             ]
         },
@@ -2294,7 +2294,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Slootdorp?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -2357,7 +2357,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €135 per Deur",
+                    "title": "Vaste Prijs: €159 per Deur",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Den Oever."
                 }
             ]
@@ -2367,7 +2367,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Den Oever?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €135. Dit is een all-in tarief."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur is €159. Dit is een all-in tarief."
                 },
                 {
                     "question": "Mijn huis is een oudere visserswoning, kunt u daar ook deuren afhangen?",
@@ -2430,8 +2430,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Hippolytushoef."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Hippolytushoef."
                 }
             ]
         },
@@ -2440,7 +2440,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Hippolytushoef?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -2503,7 +2503,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Westerland."
                 }
             ]
@@ -2513,7 +2513,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Westerland?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -2576,8 +2576,8 @@ module.exports =
                     "text": "Met professionele mallen frees ik scharnieren en slotgaten. Dit geeft een veel strakker resultaat dan handmatig werk en is essentieel voor een moderne look."
                 },
                 {
-                    "title": "Heldere Prijs: €135",
-                    "text": "Een vaste prijs van €135 per deur voor het complete afhangen. Geen verrassingen en geen voorrijkosten in Heerhugowaard."
+                    "title": "Heldere Prijs: €159",
+                    "text": "Een vaste prijs van €159 per deur voor het complete afhangen. Geen verrassingen en geen voorrijkosten in Heerhugowaard."
                 }
             ]
         },
@@ -2586,7 +2586,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe deur in een nieuwbouwwoning in Heerhugowaard?",
-                    "answer": "De vaste prijs is €135 per deur. Dit is inclusief het passend maken voor het kozijn, het infrezen van scharnieren en het monteren van het slot."
+                    "answer": "De vaste prijs is €159 per deur. Dit is inclusief het passend maken voor het kozijn, het infrezen van scharnieren en het monteren van het slot."
                 },
                 {
                     "question": "De deuren en kozijnen zijn nieuw, moet er dan nog veel geschaafd worden?",
@@ -2649,8 +2649,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Broek op Langedijk."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Broek op Langedijk."
                 }
             ]
         },
@@ -2659,7 +2659,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Broek op Langedijk?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -2722,7 +2722,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Oudkarspel."
                 }
             ]
@@ -2732,7 +2732,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Oudkarspel?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -2795,8 +2795,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Winkel."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Winkel."
                 }
             ]
         },
@@ -2805,7 +2805,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Winkel?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -2868,8 +2868,8 @@ module.exports =
                     "text": "Voor nieuwbouwwoningen zorg ik voor een vlekkeloze, strakke montage die past bij de moderne esthetiek."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
-                    "text": "Een helder tarief van €135 per deur voor het complete afhangen, van schaven tot slotmontage. Geen voorrijkosten in Alkmaar."
+                    "title": "Vaste Prijs: €159",
+                    "text": "Een helder tarief van €159 per deur voor het complete afhangen, van schaven tot slotmontage. Geen voorrijkosten in Alkmaar."
                 }
             ]
         },
@@ -2878,7 +2878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Alkmaar?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van een stompe deur is €135. Dit is een all-in prijs voor het complete werk."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van een stompe deur is €159. Dit is een all-in prijs voor het complete werk."
                 },
                 {
                     "question": "Mijn kozijn in mijn grachtenpand is erg scheef. Krijg je dat ooit goed?",
@@ -2941,8 +2941,8 @@ module.exports =
                     "text": "Scharnieren worden perfect vlak ingefreesd, waardoor de aandacht volledig naar de deur en het design gaat. De techniek is onzichtbaar, het resultaat is perfect."
                 },
                 {
-                    "title": "Vast Tarief: €135",
-                    "text": "Een helder tarief van €135 per deur voor compromisloos vakmanschap. Geen voorrijkosten in Bergen."
+                    "title": "Vast Tarief: €159",
+                    "text": "Een helder tarief van €159 per deur voor compromisloos vakmanschap. Geen voorrijkosten in Bergen."
                 }
             ]
         },
@@ -2951,7 +2951,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het afhangen van een stompe deur in Bergen?",
-                    "answer": "Voor het vakkundig en compleet afhangen van een stompe deur hanteer ik een vaste prijs van €135."
+                    "answer": "Voor het vakkundig en compleet afhangen van een stompe deur hanteer ik een vaste prijs van €159."
                 },
                 {
                     "question": "Ik heb extra hoge of zware deuren. Kunt u die ook afhangen?",
@@ -3014,8 +3014,8 @@ module.exports =
                     "text": "De scharnieren worden vlak in de deur en het kozijn gefreesd. Dit zorgt voor een solide, duurzame en esthetisch superieure montage."
                 },
                 {
-                    "title": "Vaste Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangen. Geen verrassingen achteraf en geen voorrijkosten in Schoorl."
+                    "title": "Vaste Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangen. Geen verrassingen achteraf en geen voorrijkosten in Schoorl."
                 }
             ]
         },
@@ -3024,7 +3024,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Schoorl?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van een stompe deur is €135, inclusief al het frees- en schaafwerk."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van een stompe deur is €159, inclusief al het frees- en schaafwerk."
                 },
                 {
                     "question": "Ik wil graag een deur die goed geluid dempt. Helpt dit?",
@@ -3087,8 +3087,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Heiloo."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Heiloo."
                 }
             ]
         },
@@ -3097,7 +3097,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Heiloo?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -3160,7 +3160,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Opmeer."
                 }
             ]
@@ -3170,7 +3170,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Opmeer?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -3233,8 +3233,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Hoogwoud."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Hoogwoud."
                 }
             ]
         },
@@ -3243,7 +3243,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Hoogwoud?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -3306,7 +3306,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Hensbroek."
                 }
             ]
@@ -3316,7 +3316,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Hensbroek?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -3379,8 +3379,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Obdam."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Obdam."
                 }
             ]
         },
@@ -3389,7 +3389,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Obdam?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",
@@ -3452,7 +3452,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €135",
+                    "title": "Vaste Prijs: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Oterleek."
                 }
             ]
@@ -3462,7 +3462,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het afhangen van een stompe binnendeur in Oterleek?",
-                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €135."
+                    "answer": "De vaste prijs voor het compleet afhangen van een stompe deur, inclusief al het frees- en schaafwerk, is €159."
                 },
                 {
                     "question": "Ik heb een nieuwbouwwoning. Zijn de kozijnen dan niet al standaard?",
@@ -3525,8 +3525,8 @@ module.exports =
                     "text": "Met specialistisch gereedschap frees ik de scharnieren en het slotgat. Dit zorgt voor een strakke afwerking en een solide montage."
                 },
                 {
-                    "title": "Duidelijke Kosten: €135",
-                    "text": "Een vast tarief van €135 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Stompetoren."
+                    "title": "Duidelijke Kosten: €159",
+                    "text": "Een vast tarief van €159 per deur voor het complete afhangproces. Geen verborgen kosten en geen voorrijkosten in Stompetoren."
                 }
             ]
         },
@@ -3535,7 +3535,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een stompe deur te laten afhangen in Stompetoren?",
-                    "answer": "De kosten zijn €135 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
+                    "answer": "De kosten zijn €159 per deur. Dit is een vaste prijs voor het compleet op maat maken en monteren van de deur in een bestaand kozijn."
                 },
                 {
                     "question": "Mijn huis is al wat ouder en de kozijnen zijn niet perfect. Is dat een probleem?",

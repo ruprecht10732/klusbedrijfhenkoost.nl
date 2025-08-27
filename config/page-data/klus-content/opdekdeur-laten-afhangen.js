@@ -21,8 +21,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Geen voorrijkosten binnen Den Helder."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Geen voorrijkosten binnen Den Helder."
                 }
             ]
         },
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Den Helder?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -98,8 +98,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Geen voorrijkosten in Julianadorp, dus u weet precies waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Geen voorrijkosten in Julianadorp, dus u weet precies waar u aan toe bent."
                 }
             ]
         },
@@ -108,7 +108,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Julianadorp?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -175,8 +175,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -185,7 +185,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Schagen?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -252,8 +252,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -262,7 +262,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Huisduinen?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -329,8 +329,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -339,7 +339,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Breezand?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -406,8 +406,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -416,7 +416,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Van Ewijcksluis?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -483,8 +483,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -493,7 +493,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in 't Zand?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -560,8 +560,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -570,7 +570,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -637,8 +637,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -647,7 +647,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -714,8 +714,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -724,7 +724,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -791,8 +791,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -801,7 +801,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -868,8 +868,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -878,7 +878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -945,8 +945,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -955,7 +955,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1022,8 +1022,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -1032,7 +1032,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1099,8 +1099,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -1109,7 +1109,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen op Texel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1176,8 +1176,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1186,7 +1186,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Anna Paulowna?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1253,8 +1253,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -1263,7 +1263,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Wieringerwaard?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1330,8 +1330,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1340,7 +1340,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in 't Veld?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1407,8 +1407,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -1417,7 +1417,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Oudesluis?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1484,8 +1484,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1494,7 +1494,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Waardland?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1561,8 +1561,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -1571,7 +1571,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Callantsoog?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1638,8 +1638,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1648,7 +1648,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Petten?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1715,8 +1715,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -1725,7 +1725,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Bergen aan Zee?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1792,8 +1792,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1802,7 +1802,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Egmond aan Zee?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1869,8 +1869,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -1879,7 +1879,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Groote Keeten?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -1946,8 +1946,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1956,7 +1956,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Schagerbrug?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2023,8 +2023,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -2033,7 +2033,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Sint Maarten?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2100,8 +2100,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2110,7 +2110,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Warmenhuizen?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2177,8 +2177,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -2187,7 +2187,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Kolhorn?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2254,8 +2254,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2264,7 +2264,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Middenmeer?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2331,8 +2331,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -2341,7 +2341,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Wieringerwerf?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2408,8 +2408,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2418,7 +2418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Slootdorp?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2485,8 +2485,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -2495,7 +2495,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Den Oever?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2562,8 +2562,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2572,7 +2572,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Hippolytushoef?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2639,8 +2639,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -2649,7 +2649,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Westerland?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2716,8 +2716,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2726,7 +2726,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Heerhugowaard?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2793,8 +2793,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -2803,7 +2803,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Broek op Langedijk?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2870,8 +2870,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2880,7 +2880,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Oudkarspel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -2947,8 +2947,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -2957,7 +2957,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Winkel?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3024,8 +3024,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3034,7 +3034,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Alkmaar?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3101,8 +3101,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -3111,7 +3111,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Bergen?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3178,8 +3178,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3188,7 +3188,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Schoorl?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3255,8 +3255,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -3265,7 +3265,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Heiloo?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3332,8 +3332,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3342,7 +3342,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Opmeer?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3409,8 +3409,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -3419,7 +3419,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Hoogwoud?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3486,8 +3486,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3496,7 +3496,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Hensbroek?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3563,8 +3563,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -3573,7 +3573,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Obdam?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3640,8 +3640,8 @@ module.exports =
                     "text": "De montage van uw nieuwe deurklink en het slotplaatje is bij de prijs inbegrepen. Direct een compleet resultaat."
                 },
                 {
-                    "title": "Heldere Prijs: €99 per Deur",
-                    "text": "Een heldere, vaste prijs van €99 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €129 per Deur",
+                    "text": "Een heldere, vaste prijs van €129 per deur, inclusief BTW en montage. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3650,7 +3650,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Oterleek?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
@@ -3717,8 +3717,8 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €99",
-                    "text": "Voor €99 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
+                    "title": "Vaste Prijs: €129",
+                    "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
         },
@@ -3727,7 +3727,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een opdekdeur te laten afhangen in Stompetoren?",
-                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €99. Dit is inclusief montage van de scharnieren en het deurbeslag."
+                    "answer": "De vaste prijs voor het vakkundig afhangen van één opdekdeur is €129. Dit is inclusief montage van de scharnieren en het deurbeslag."
                 },
                 {
                     "question": "Wat zijn paumelle scharnieren precies?",
