@@ -20,10 +20,6 @@ router.get('/deuren-en-puien-op-maat', (req, res) => {
     req.params.page = 'deurenEnPuienOpMaat';
     serviceController.getServicePage(req, res);
 });
-router.get('/maatwerk-timmerwerk-den-helder', (req, res) => {
-    req.params.page = 'maatwerkTimmerwerkDenHelder';
-    serviceController.getServicePage(req, res);
-});
 router.get('/onderhoud-en-reparatie-houtwerk', (req, res) => {
     req.params.page = 'onderhoudEnReparatieHoutwerk';
     serviceController.getServicePage(req, res);

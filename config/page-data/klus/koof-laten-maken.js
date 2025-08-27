@@ -60,7 +60,7 @@ module.exports = {
         { "type": "p", "text": "Een koof is de ideale combinatie van functie en design. Het lost een praktisch probleem op (het wegwerken van lelijke elementen) en voegt tegelijkertijd een architectonisch detail toe aan uw interieur. Ik zorg voor een solide constructie die perfect haaks en recht is, zodat de stucadoor of schilder een perfecte basis heeft voor de eindafwerking." },
         {
             "type": "p",
-            "text": "Een koof is een perfect voorbeeld van <a href='/maatwerk-timmerwerk-den-helder' class='text-[#F87516] hover:underline'>maatwerk timmerwerk</a> om uw woning te verbeteren."
+            "text": "Een koof is een perfect voorbeeld van <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage</a> om uw woning te verbeteren."
         }
     ],
     "processStepsKleineKlussen": {

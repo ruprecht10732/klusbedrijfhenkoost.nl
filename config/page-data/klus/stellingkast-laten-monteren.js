@@ -61,7 +61,7 @@ module.exports = {
         { "type": "p", "text": "Metalen stellingkasten lijken eenvoudig, maar de klik- of schroefsystemen kunnen lastig zijn. Een verkeerde montage leidt tot een instabiele kast die een veiligheidsrisico vormt. Ik zorg voor een snelle en correcte assemblage, waarbij alle onderdelen op de juiste manier worden bevestigd. Zo creëert u een veilige en duurzame opslagplek in uw garage of berging." },
         {
             "type": "p",
-            "text": "Deze service is een vorm van <a href='/maatwerk-timmerwerk-den-helder' class='text-[#F87516] hover:underline'>maatwerk timmerwerk</a>, gericht op het creëren van functionele oplossingen."
+            "text": "Deze service is een vorm van <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage</a>, gericht op het creëren van functionele oplossingen."
         }
     ],
     "processStepsKleineKlussen": {

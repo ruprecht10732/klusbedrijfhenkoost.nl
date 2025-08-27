@@ -97,10 +97,6 @@ const importantPageKeywords = {
     'klussen': '/diensten',
     'onderhoud': '/diensten',
     'reparatie': '/diensten',
-    'maatwerk': '/maatwerk-timmerwerk-den-helder',
-    'op maat': '/maatwerk-timmerwerk-den-helder',
-    'maatwerk timmerwerk': '/maatwerk-timmerwerk-den-helder',
-    'custom made': '/maatwerk-timmerwerk-den-helder',
 
     // Location Keywords
     'werkgebied': '/werkgebied',
@@ -258,8 +254,7 @@ const importantPageKeywords = {
     'boekenkast': '/klus/stellingkast-laten-monteren',
     'kledingkast': '/klus/stellingkast-laten-monteren',
     'wandmeubel': '/interieur-montage-en-afwerking',
-    'op maat gemaakt': '/maatwerk-timmerwerk-den-helder',
-    'maatkasten': '/maatwerk-timmerwerk-den-helder', 'wandbekleding': '/klus/wandpaneel-laten-plaatsen',
+    'wandbekleding': '/klus/wandpaneel-laten-plaatsen',
     'wandpaneel': '/klus/wandpaneel-laten-plaatsen',
     'lambrisering': '/klus/wandpaneel-laten-plaatsen', 'plafond': '/interieur-montage-en-afwerking',
     'balken': '/interieur-montage-en-afwerking',

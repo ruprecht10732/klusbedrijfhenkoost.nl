@@ -61,7 +61,7 @@ module.exports = {
         { "type": "p", "text": "De installatie van een dakraam is meer dan een gat in het dak zagen. Het vereist kennis van dakconstructies en een uiterst nauwkeurige werkwijze om lekkages nu en in de toekomst te voorkomen. Als ervaren dakraam specialist werk ik volgens de voorschriften van de fabrikant (zoals VELUX of FAKRO) en gebruik ik de juiste materialen om een naadloze en waterdichte aansluiting op uw dak te garanderen. De binnenzijde wordt netjes afgetimmerd, klaar voor de eindafwerking." },
         {
             "type": "p",
-            "text": "Een dakraam plaatsen is een waardevolle toevoeging en een vorm van <a href='/maatwerk-timmerwerk-den-helder' class='text-[#F87516] hover:underline'>maatwerk timmerwerk</a>."
+            "text": "Een dakraam plaatsen is een waardevolle toevoeging en een vorm van <a href='/interieur-montage-en-afwerking' class='text-[#F87516] hover:underline'>interieurmontage</a>."
         }
     ],
     "processStepsKleineKlussen": {

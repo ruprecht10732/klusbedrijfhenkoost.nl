@@ -8,7 +8,6 @@ const baseUrl = 'https://klusbedrijfhenkoost.nl';
 const oldUrls = {
     '/houten-kozijnen-plaatsen-renoveren': '/houten-kozijnen-plaatsen-renoveren',
     '/deuren-en-puien-op-maat': '/deuren-en-puien-op-maat',
-    '/maatwerk-timmerwerk-den-helder': '/maatwerk-timmerwerk-den-helder',
     '/onderhoud-en-reparatie-houtwerk': '/onderhoud-en-reparatie-houtwerk',
     '/interieur-montage-en-afwerking': '/interieur-montage-en-afwerking',
     '/tuin-houtwerk-op-maat': '/tuin-houtwerk-op-maat',

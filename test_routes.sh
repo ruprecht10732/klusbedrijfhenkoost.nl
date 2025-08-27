@@ -24,7 +24,6 @@ ROUTES=(
   "/tuin-houtwerk-op-maat"
   "/interieur-montage-en-afwerking"
   "/deuren-en-puien-op-maat"
-  "/maatwerk-timmerwerk-den-helder"
   "/onderhoud-en-reparatie-houtwerk"
   "/diensten/kunststof-kozijnen-den-helder"
   "/woningaanpassingen-den-helder"

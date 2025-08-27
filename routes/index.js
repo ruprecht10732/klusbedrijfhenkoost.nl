@@ -8,7 +8,6 @@ const formRoutes = require('./forms');
 const redirects = {
     '/diensten/kozijnen-ramen-deuren': '/houten-kozijnen-plaatsen-renoveren',
     '/diensten/deuren-puien': '/deuren-en-puien-op-maat',
-    '/diensten/maatwerk-timmerwerk': '/maatwerk-timmerwerk-den-helder',
     '/diensten/onderhoud-reparatie': '/onderhoud-en-reparatie-houtwerk',
     '/diensten/interieur-montage': '/interieur-montage-en-afwerking',
     '/diensten/tuin-buiten-houtwerk': '/tuin-houtwerk-op-maat',

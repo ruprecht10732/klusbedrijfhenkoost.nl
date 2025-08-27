@@ -11,7 +11,6 @@ const getHomePage = (req, res) => {
         'tuinHoutwerkOpMaat',
         'interieurMontageEnAfwerking',
         'deurenEnPuienOpMaat',
-        'maatwerkTimmerwerkDenHelder',
         'onderhoudEnReparatieHoutwerk',
         'kunststofKozijnenDenHelder',
         'woningaanpassingenDenHelder'
@@ -90,7 +89,6 @@ const getDienstenPage = (req, res) => {
         'houtenKozijnenPlaatsenRenoveren',
         'kunststofKozijnenDenHelder',
         'deurenEnPuienOpMaat',
-        'maatwerkTimmerwerkDenHelder',
         'onderhoudEnReparatieHoutwerk',
         'tuinHoutwerkOpMaat',
         'interieurMontageEnAfwerking',
@@ -451,7 +449,6 @@ const getLocationHubPage = (req, res) => {
         'tuinHoutwerkOpMaat',
         'interieurMontageEnAfwerking',
         'deurenEnPuienOpMaat',
-        'maatwerkTimmerwerkDenHelder',
         'onderhoudEnReparatieHoutwerk'
     ];
 
@@ -530,7 +527,6 @@ const getHtmlSitemapPage = (req, res) => {
         'tuinHoutwerkOpMaat',
         'interieurMontageEnAfwerking',
         'deurenEnPuienOpMaat',
-        'maatwerkTimmerwerkDenHelder',
         'onderhoudEnReparatieHoutwerk'
     ].map(serviceKey => {
         const service = pageDataConfig[serviceKey];
