@@ -98,7 +98,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Geen voorrijkosten in Julianadorp, dus u weet precies waar u aan toe bent."
                 }
             ]
@@ -252,7 +252,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -406,7 +406,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -637,7 +637,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -791,7 +791,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -945,7 +945,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -1022,7 +1022,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -1099,7 +1099,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -1253,7 +1253,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -1407,7 +1407,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -1561,7 +1561,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -1715,7 +1715,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -1869,7 +1869,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -2023,7 +2023,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -2177,7 +2177,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -2331,7 +2331,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -2485,7 +2485,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -2639,7 +2639,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -2793,7 +2793,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -2947,7 +2947,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -3101,7 +3101,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -3255,7 +3255,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -3409,7 +3409,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]
@@ -3563,7 +3563,7 @@ module.exports =
                     "text": "De montage van uw deurklink en het sluitwerk is inbegrepen in de prijs. U kunt uw nieuwe deur direct gebruiken."
                 },
                 {
-                    "title": "Vaste Prijs: €129",
+                    "title": "Prijs vanaf: €129",
                     "text": "Voor €129 hang ik uw opdekdeur perfect af. Een duidelijke prijs, zodat u precies weet waar u aan toe bent."
                 }
             ]

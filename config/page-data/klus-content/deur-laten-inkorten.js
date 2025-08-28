@@ -98,7 +98,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Julianadorp."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen voorrijkosten in Julianadorp, dus geen verrassingen."
                 }
             ]
@@ -252,7 +252,7 @@ module.exports =
                     "text": "Zowel uw binnendeuren als buitendeuren die klemmen na het leggen van een nieuwe vloer of drempel, kan ik perfect op maat maken."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Geen onduidelijkheid over de kosten. Voor de vaste prijs van €70 per deur is uw probleem opgelost. Inclusief BTW en montage."
                 }
             ]
@@ -406,7 +406,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Van Ewijcksluis."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -637,7 +637,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in De Koog."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Een duidelijke prijs voor vakwerk op Texel."
                 }
             ]
@@ -791,7 +791,7 @@ module.exports =
                     "text": "Zowel uw binnendeuren als buitendeuren die klemmen na het leggen van een nieuwe vloer of drempel, kan ik perfect op maat maken."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Geen onduidelijkheid over de kosten. Voor de vaste prijs van €70 per deur is uw probleem opgelost. Inclusief BTW en montage."
                 }
             ]
@@ -945,7 +945,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Oudeschild."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Een duidelijke prijs voor vakwerk op Texel."
                 }
             ]
@@ -1022,7 +1022,7 @@ module.exports =
                     "text": "Zowel uw binnendeuren als buitendeuren die klemmen na het leggen van een nieuwe vloer of drempel, kan ik perfect op maat maken."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Geen onduidelijkheid over de kosten. Voor de vaste prijs van €70 per deur is uw probleem opgelost. Inclusief BTW en montage."
                 }
             ]
@@ -1176,7 +1176,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Anna Paulowna."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -1330,7 +1330,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in 't Veld."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -1484,7 +1484,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Waardland."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -1561,7 +1561,7 @@ module.exports =
                     "text": "Zowel uw binnendeuren als buitendeuren die klemmen na het leggen van een nieuwe vloer of drempel, kan ik perfect op maat maken."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Geen onduidelijkheid over de kosten. Voor de vaste prijs van €70 per deur is uw probleem opgelost. Inclusief BTW en montage."
                 }
             ]
@@ -1715,7 +1715,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Bergen aan Zee."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -1869,7 +1869,7 @@ module.exports =
                     "text": "Zowel uw binnendeuren als buitendeuren die klemmen na het leggen van een nieuwe vloer of drempel, kan ik perfect op maat maken."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Geen onduidelijkheid over de kosten. Voor de vaste prijs van €70 per deur is uw probleem opgelost. Inclusief BTW en montage."
                 }
             ]
@@ -2023,7 +2023,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Sint Maarten."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -2177,7 +2177,7 @@ module.exports =
                     "text": "Zowel uw binnendeuren als buitendeuren die klemmen na het leggen van een nieuwe vloer of drempel, kan ik perfect op maat maken."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Geen onduidelijkheid over de kosten. Voor de vaste prijs van €70 per deur is uw probleem opgelost. Inclusief BTW en montage."
                 }
             ]
@@ -2331,7 +2331,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Wieringerwerf."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -2485,7 +2485,7 @@ module.exports =
                     "text": "Zowel uw binnendeuren als buitendeuren die klemmen na het leggen van een nieuwe vloer of drempel, kan ik perfect op maat maken."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Geen onduidelijkheid over de kosten. Voor de vaste prijs van €70 per deur is uw probleem opgelost. Inclusief BTW en montage."
                 }
             ]
@@ -2639,7 +2639,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Westerland."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -2793,7 +2793,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Broek op Langedijk."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -2947,7 +2947,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Winkel."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -3101,7 +3101,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke paneeldeur heeft, ik zorg voor een vakkundige inkorting die past bij de stijl van uw woning in Bergen."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -3255,7 +3255,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Heiloo."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -3409,7 +3409,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Hoogwoud."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -3563,7 +3563,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Obdam."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]
@@ -3640,7 +3640,7 @@ module.exports =
                     "text": "Of u nu een moderne opdekdeur of een klassieke stompe deur heeft, ik zorg voor een vakkundige inkorting. Geschikt voor alle woningen in Oterleek."
                 },
                 {
-                    "title": "Vaste Prijs: €70",
+                    "title": "Prijs vanaf: €70",
                     "text": "Voor de vaste, heldere prijs van €70 per deur los ik uw probleem op. Geen verborgen kosten, geen verrassingen."
                 }
             ]

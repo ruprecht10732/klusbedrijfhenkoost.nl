@@ -94,7 +94,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Julianadorp."
                 }
             ]
@@ -240,7 +240,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €159 per Deur",
+                    "title": "Prijs vanaf: €159 per Deur",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Huisduinen."
                 }
             ]
@@ -386,7 +386,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Van Ewijcksluis."
                 }
             ]
@@ -605,7 +605,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in De Koog."
                 }
             ]
@@ -897,7 +897,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Oudeschild."
                 }
             ]
@@ -1189,7 +1189,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Wieringerwaard."
                 }
             ]
@@ -1335,7 +1335,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Oudesluis."
                 }
             ]
@@ -1554,7 +1554,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €159 per Deur",
+                    "title": "Prijs vanaf: €159 per Deur",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Petten."
                 }
             ]
@@ -1919,7 +1919,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Sint Maarten."
                 }
             ]
@@ -2065,7 +2065,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Kolhorn."
                 }
             ]
@@ -2211,7 +2211,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Wieringerwerf."
                 }
             ]
@@ -2357,7 +2357,7 @@ module.exports =
                     "text": "De scharnieren worden met professionele mallen vlak in de deur en het kozijn gefreesd, voor een strakke en solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €159 per Deur",
+                    "title": "Prijs vanaf: €159 per Deur",
                     "text": "Een duidelijke prijs voor het complete afhangen, inclusief schaven, frezen en montage van het slot. Geen voorrijkosten in Den Oever."
                 }
             ]
@@ -2503,7 +2503,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Westerland."
                 }
             ]
@@ -2722,7 +2722,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Oudkarspel."
                 }
             ]
@@ -2868,7 +2868,7 @@ module.exports =
                     "text": "Voor nieuwbouwwoningen zorg ik voor een vlekkeloze, strakke montage die past bij de moderne esthetiek."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder tarief van €159 per deur voor het complete afhangen, van schaven tot slotmontage. Geen voorrijkosten in Alkmaar."
                 }
             ]
@@ -3160,7 +3160,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Opmeer."
                 }
             ]
@@ -3306,7 +3306,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Hensbroek."
                 }
             ]
@@ -3452,7 +3452,7 @@ module.exports =
                     "text": "De scharnieren worden met een mal strak ingefreesd, zodat ze niet uitsteken. Dit is essentieel voor de levensduur en uitstraling."
                 },
                 {
-                    "title": "Vaste Prijs: €159",
+                    "title": "Prijs vanaf: €159",
                     "text": "Een helder all-in tarief per deur voor het complete afhangen. Inclusief schaven, frezen en montage, zonder voorrijkosten in Oterleek."
                 }
             ]

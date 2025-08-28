@@ -52,7 +52,7 @@ module.exports = {
     },
     "why": ["Geniet direct van uw nieuwe raamdecoratie zonder montage-stress.", "Een perfect recht rolgordijn rolt soepeler en gaat langer mee.", "Voorkom lelijke boorgaten op de verkeerde plek in uw kozijn of muur."],
     "faq": [
-        { "question": "Wat kost het om een rolgordijn te laten ophangen?", "answer": "De kosten voor het monteren van een rolgordijn zijn €48 per stuk. Dit is een vaste prijs voor een vakkundige en waterpasse montage.", "icon": "fas fa-question-circle" },
+        { "question": "Wat kost het om een rolgordijn te laten ophangen?", "answer": "De kosten voor het monteren van een rolgordijn zijn €65 per stuk. Dit is een vaste prijs voor een vakkundige en waterpasse montage.", "icon": "fas fa-question-circle" },
         { "question": "Wat is beter: 'in de dag' of 'op de dag' montage?", "answer": "'In de dag' (in het kozijn) geeft een strakkere look. 'Op de dag' (op de muur/kozijn) zorgt voor betere verduistering. Ik kan u ter plekke adviseren wat de beste keuze is voor uw situatie.", "icon": "fas fa-question-circle" },
         { "question": "Kunnen jullie ook een VELUX rolgordijn monteren?", "answer": "Jazeker, ik heb ervaring met het monteren van alle merken rolgordijnen, inclusief de specifieke systemen van VELUX voor dakramen.", "icon": "fas fa-question-circle" },
         { "question": "Kunt u het rolgordijn ook voor mij inkorten?", "answer": "Het inkorten van een rolgordijn is specialistisch werk dat ik niet standaard aanbied. Het is aan te raden het rolgordijn op de juiste maat te kopen.", "icon": "fas fa-question-circle" }

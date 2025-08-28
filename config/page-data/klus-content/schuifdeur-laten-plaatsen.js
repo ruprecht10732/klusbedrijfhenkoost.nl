@@ -98,7 +98,7 @@ module.exports =
                     "text": "Of u nu een opbouwsysteem wenst of een minimalistische pocketdeur die in de muur verdwijnt, ik heb de expertise voor een feilloze installatie."
                 },
                 {
-                    "title": "Vaste Prijs: Vanaf €189",
+                    "title": "Prijs vanaf: Vanaf €189",
                     "text": "Een transparante vanaf-prijs voor de montage per deur, inclusief BTW. Geen voorrijkosten binnen Julianadorp en omstreken."
                 }
             ]

@@ -329,7 +329,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage van uw binnendeur betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen."
+                    "text": "Voor de complete, professionele montage van uw binnendeur betaalt u een prijs vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen."
                 }
             ]
         },
@@ -637,7 +637,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Kosten op Texel",
-                    "text": "U betaalt een vaste prijs: vanaf €129 voor een opdekdeur en €159 voor een stompe deur. Geen verborgen kosten, gewoon eerlijk vakmanschap voor uw woning in De Koog."
+                    "text": "U betaalt een prijs vanaf €129 voor een opdekdeur en €159 voor een stompe deur. Geen verborgen kosten, gewoon eerlijk vakmanschap voor uw woning in De Koog."
                 }
             ]
         },
@@ -868,7 +868,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling op Texel",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een prijs vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -1330,7 +1330,7 @@ module.exports = {
                 },
                 {
                     "title": "Transparante Kosten",
-                    "text": "U betaalt een vaste prijs: vanaf €129 voor een opdekdeur en €159 voor een stompe deur. Geen verborgen kosten, gewoon eerlijk vakmanschap."
+                    "text": "U betaalt een prijs vanaf €129 voor een opdekdeur en €159 voor een stompe deur. Geen verborgen kosten, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -1407,7 +1407,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage van uw binnendeur betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen."
+                    "text": "Voor de complete, professionele montage van uw binnendeur betaalt u een prijs vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen."
                 }
             ]
         },
@@ -2023,7 +2023,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een prijs vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -2562,7 +2562,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een prijs vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -2947,7 +2947,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een prijs vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -3178,7 +3178,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een prijs vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },
@@ -3486,7 +3486,7 @@ module.exports = {
                 },
                 {
                     "title": "Heldere Prijsstelling",
-                    "text": "Voor de complete, professionele montage betaalt u een vaste prijs: vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
+                    "text": "Voor de complete, professionele montage betaalt u een prijs vanaf €129 voor opdek, €159 voor stomp. Geen verrassingen, gewoon eerlijk vakmanschap."
                 }
             ]
         },

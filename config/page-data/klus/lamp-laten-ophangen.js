@@ -69,7 +69,7 @@ module.exports = {
         "Weet zeker dat uw dure nieuwe lamp stevig hangt en perfect werkt."
     ],
     "faq": [
-        { "question": "Wat zijn de kosten om een lamp op te hangen?", "answer": "De vaste prijs voor het laten ophangen van één lamp is €54. Dit is inclusief de montage en het veilig aansluiten op een bestaand lichtpunt.", "icon": "fas fa-question-circle" },
+        { "question": "Wat zijn de kosten om een lamp op te hangen?", "answer": "De vaste prijs voor het laten ophangen van één lamp is €65. Dit is inclusief de montage en het veilig aansluiten op een bestaand lichtpunt.", "icon": "fas fa-question-circle" },
         { "question": "Kunt u ook helpen met het aansluiten van een dimmer?", "answer": "Jazeker. Het installeren en aansluiten van een dimmer is mogelijk tegen een kleine meerprijs. Geef dit alstublieft aan bij het boeken, zodat ik de juiste materialen kan meenemen.", "icon": "fas fa-question-circle" },
         { "question": "Hoe hang je een zware lamp op?", "answer": "Voor zware lampen, zeker aan een gipsplaat plafond, gebruik ik speciale, extra sterke pluggen. Ik beoordeel ter plekke de situatie om een absoluut veilige montage te garanderen.", "icon": "fas fa-question-circle" },
         { "question": "Wat als er nog geen lichtpunt is?", "answer": "Deze service gaat uit van een bestaand lichtpunt. Het creëren van een nieuw lichtpunt is een grotere klus. Neem daarvoor contact op voor een aparte offerte.", "icon": "fas fa-question-circle" }
