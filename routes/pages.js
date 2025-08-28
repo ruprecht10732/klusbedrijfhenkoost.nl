@@ -33,10 +33,4 @@ router.get('/klusbedrijf-henk-oost-vakwerk', (req, res) => {
     });
 });
 
-router.get('/montage-service-den-helder', (req, res) => {
-    res.sendFile('montage-service-den-helder.html', {
-        root: path.join(__dirname, '../public')
-    });
-});
-
 module.exports = router;
