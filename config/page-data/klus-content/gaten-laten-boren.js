@@ -22,7 +22,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Geen voorrijkosten binnen Den Helder."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Geen voorrijkosten binnen Den Helder."
                 }
             ]
         },
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Den Helder?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de harde betonnen muren van mijn flat boren?",
@@ -99,7 +99,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Geen voorrijkosten binnen Julianadorp."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Geen voorrijkosten binnen Julianadorp."
                 }
             ]
         },
@@ -108,7 +108,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Julianadorp?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn nieuwbouwhuis boren?",
@@ -176,7 +176,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk in de regio Schagen."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk in de regio Schagen."
                 }
             ]
         },
@@ -185,7 +185,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Schagen?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de harde muren van mijn oude huis boren?",
@@ -253,7 +253,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -262,7 +262,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Huisduinen?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de harde buitenmuren boren?",
@@ -330,7 +330,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -339,7 +339,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Breezand?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -407,7 +407,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -416,7 +416,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Van Ewijcksluis?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -484,7 +484,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -493,7 +493,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in 't Zand?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -561,7 +561,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -570,7 +570,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren op Texel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de harde muren van mijn huis in Den Burg boren?",
@@ -638,7 +638,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -647,7 +647,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren op Texel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn appartement boren?",
@@ -715,7 +715,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -724,7 +724,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren op Texel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in harde buitenmuren boren?",
@@ -792,7 +792,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -801,7 +801,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren op Texel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de muren van mijn oude stolpboerderij boren?",
@@ -869,7 +869,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -878,7 +878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren op Texel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de muren van mijn oude huisje boren?",
@@ -946,7 +946,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -955,7 +955,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren op Texel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de harde muren van mijn huis in Oudeschild boren?",
@@ -1023,7 +1023,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -1032,7 +1032,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren op Texel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de harde muren van mijn huis in 't Horntje boren?",
@@ -1100,7 +1100,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -1109,7 +1109,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren op Texel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de muren van mijn oude stolpboerderij boren?",
@@ -1177,7 +1177,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1186,7 +1186,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Anna Paulowna?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -1254,7 +1254,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1263,7 +1263,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Wieringerwaard?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -1331,7 +1331,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1340,7 +1340,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in 't Veld?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -1408,7 +1408,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1417,7 +1417,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Oudesluis?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -1485,7 +1485,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1494,7 +1494,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Waardland?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -1562,7 +1562,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1571,7 +1571,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Callantsoog?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn vakantiehuis boren?",
@@ -1639,7 +1639,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1648,7 +1648,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Petten?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -1716,7 +1716,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1725,7 +1725,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Bergen aan Zee?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn appartement boren?",
@@ -1793,7 +1793,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1802,7 +1802,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Egmond aan Zee?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn appartement boren?",
@@ -1870,7 +1870,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1879,7 +1879,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Groote Keeten?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn vakantiehuis boren?",
@@ -1947,7 +1947,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1956,7 +1956,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Schagerbrug?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2024,7 +2024,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2033,7 +2033,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Sint Maarten?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2101,7 +2101,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2110,7 +2110,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Warmenhuizen?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2178,7 +2178,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2187,7 +2187,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Kolhorn?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de muren van mijn oude huisje boren?",
@@ -2255,7 +2255,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2264,7 +2264,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Middenmeer?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2332,7 +2332,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2341,7 +2341,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Wieringerwerf?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2409,7 +2409,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2418,7 +2418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Slootdorp?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2486,7 +2486,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2495,7 +2495,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Den Oever?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2563,7 +2563,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2572,7 +2572,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Hippolytushoef?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2640,7 +2640,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2649,7 +2649,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Westerland?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2717,7 +2717,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2726,7 +2726,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Heerhugowaard?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn nieuwbouwhuis boren?",
@@ -2794,7 +2794,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2803,7 +2803,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Broek op Langedijk?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2871,7 +2871,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2880,7 +2880,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Oudkarspel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -2948,7 +2948,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2957,7 +2957,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Winkel?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -3025,7 +3025,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk in de regio Alkmaar."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk in de regio Alkmaar."
                 }
             ]
         },
@@ -3034,7 +3034,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Alkmaar?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de harde muren van mijn oude huis in het centrum boren?",
@@ -3102,7 +3102,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3111,7 +3111,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Bergen?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de muren van mijn villa boren?",
@@ -3179,7 +3179,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3188,7 +3188,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Schoorl?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -3256,7 +3256,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3265,7 +3265,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Heiloo?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -3333,7 +3333,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3342,7 +3342,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Opmeer?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -3410,7 +3410,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3419,7 +3419,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Hoogwoud?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -3487,7 +3487,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3496,7 +3496,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Hensbroek?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -3564,7 +3564,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3573,7 +3573,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Obdam?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",
@@ -3641,7 +3641,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Voor de heldere prijs van €65 boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
+                    "text": "Voor de heldere prijs van €58boor ik tot 10 gaten, inclusief pluggen en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3650,7 +3650,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om gaten te laten boren in Oterleek?",
-                    "answer": "De vaste prijs is €65 voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
+                    "answer": "De vaste prijs is €58voor maximaal 10 gaten. Dit is inclusief het gebruik van professioneel gereedschap en standaard pluggen."
                 },
                 {
                     "question": "Kun je ook in de betonnen muren van mijn huis boren?",

@@ -21,7 +21,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW. Geen voorrijkosten in Den Helder."
                 }
             ]
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Den Helder?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond in een flat?",
@@ -98,7 +98,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW. Geen voorrijkosten in Julianadorp."
                 }
             ]
@@ -108,7 +108,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Julianadorp?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond in een nieuwbouwhuis?",
@@ -175,7 +175,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW. Een eerlijke prijs voor vakwerk."
                 }
             ]
@@ -185,7 +185,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Schagen?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond in een ouder huis?",
@@ -252,7 +252,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -262,7 +262,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Huisduinen?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -329,7 +329,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -339,7 +339,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Breezand?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -406,7 +406,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -416,7 +416,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Van Ewijcksluis?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -483,7 +483,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -493,7 +493,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in 't Zand?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -560,7 +560,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -570,7 +570,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen op Texel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -637,7 +637,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -647,7 +647,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen op Texel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond in een appartement?",
@@ -714,7 +714,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -724,7 +724,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen op Texel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -791,7 +791,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -801,7 +801,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen op Texel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -868,7 +868,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -878,7 +878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen op Texel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -945,7 +945,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -955,7 +955,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen op Texel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1022,7 +1022,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1032,7 +1032,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen op Texel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1099,7 +1099,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1109,7 +1109,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen op Texel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1176,7 +1176,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1186,7 +1186,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Anna Paulowna?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1253,7 +1253,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1263,7 +1263,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Wieringerwaard?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1330,7 +1330,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1340,7 +1340,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in 't Veld?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1407,7 +1407,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1417,7 +1417,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Oudesluis?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1484,7 +1484,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1494,7 +1494,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Waardland?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1561,7 +1561,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1571,7 +1571,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Callantsoog?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1638,7 +1638,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1648,7 +1648,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Petten?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1715,7 +1715,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1725,7 +1725,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Bergen aan Zee?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1792,7 +1792,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1802,7 +1802,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Egmond aan Zee?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1869,7 +1869,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1879,7 +1879,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Groote Keeten?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -1946,7 +1946,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -1956,7 +1956,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Schagerbrug?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2023,7 +2023,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2033,7 +2033,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Sint Maarten?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2100,7 +2100,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2110,7 +2110,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Warmenhuizen?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2177,7 +2177,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2187,7 +2187,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Kolhorn?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn oude balkenplafond?",
@@ -2254,7 +2254,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2264,7 +2264,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Middenmeer?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2331,7 +2331,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2341,7 +2341,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Wieringerwerf?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2408,7 +2408,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2418,7 +2418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Slootdorp?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2485,7 +2485,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2495,7 +2495,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Den Oever?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2562,7 +2562,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2572,7 +2572,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Hippolytushoef?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2639,7 +2639,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2649,7 +2649,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Westerland?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2716,7 +2716,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2726,7 +2726,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Heerhugowaard?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond in een nieuwbouwhuis?",
@@ -2793,7 +2793,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2803,7 +2803,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Broek op Langedijk?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2870,7 +2870,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2880,7 +2880,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Oudkarspel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -2947,7 +2947,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -2957,7 +2957,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Winkel?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -3024,7 +3024,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -3034,7 +3034,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Alkmaar?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond in een ouder pand?",
@@ -3101,7 +3101,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -3111,7 +3111,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Bergen?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware designlamp aan mijn plafond?",
@@ -3178,7 +3178,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -3188,7 +3188,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Schoorl?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -3255,7 +3255,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -3265,7 +3265,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Heiloo?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -3332,7 +3332,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -3342,7 +3342,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Opmeer?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -3409,7 +3409,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -3419,7 +3419,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Hoogwoud?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -3486,7 +3486,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -3496,7 +3496,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Hensbroek?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -3563,7 +3563,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -3573,7 +3573,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Obdam?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",
@@ -3640,7 +3640,7 @@ module.exports =
                     "text": "Van een zware hanglamp boven de eettafel tot een simpele plafondlamp of moderne spotjes, ik monteer het allemaal professioneel."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Lamp",
+                    "title": "Heldere Prijs: €58per Lamp",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW."
                 }
             ]
@@ -3650,7 +3650,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een lamp te laten ophangen in Oterleek?",
-                    "answer": "De vaste prijs is €65 per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
+                    "answer": "De vaste prijs is €58per lamp, inclusief montage en aansluiting op een bestaand lichtpunt. Dit is exclusief de lamp zelf."
                 },
                 {
                     "question": "Kan een zware lamp aan mijn plafond?",

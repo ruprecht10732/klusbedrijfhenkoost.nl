@@ -22,7 +22,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijk Uurtarief: €65",
-                    "text": "Een helder tarief van €65 per uur, inclusief BTW. Geen voorrijkosten in Den Helder, u betaalt alleen voor de gewerkte tijd."
+                    "text": "Een helder tarief van €58per uur, inclusief BTW. Geen voorrijkosten in Den Helder, u betaalt alleen voor de gewerkte tijd."
                 }
             ]
         },
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Den Helder?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Het eerste uur wordt volledig berekend, daarna per halfuur. Binnen Den Helder worden geen voorrijkosten gerekend."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Het eerste uur wordt volledig berekend, daarna per halfuur. Binnen Den Helder worden geen voorrijkosten gerekend."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren in Den Helder?",
@@ -99,7 +99,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Julianadorp reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Julianadorp reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -108,7 +108,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Julianadorp?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Julianadorp worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Julianadorp worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in Julianadorp?",
@@ -176,7 +176,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een transparant tarief van €65 per uur (incl. BTW). U betaalt voor de gewerkte tijd, met een minimum van één uur."
+                    "text": "Een transparant tarief van €58per uur (incl. BTW). U betaalt voor de gewerkte tijd, met een minimum van één uur."
                 }
             ]
         },
@@ -185,7 +185,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Schagen?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig gerekend, daarna per 30 minuten. Voor Schagen reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig gerekend, daarna per 30 minuten. Voor Schagen reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Welke timmerklussen voert u uit in Schagen?",
@@ -253,7 +253,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijk Tarief: €65/uur",
-                    "text": "U betaalt €65 per uur (incl. BTW). Voor Huisduinen reken ik geen voorrijkosten. Duidelijk en eerlijk."
+                    "text": "U betaalt €58per uur (incl. BTW). Voor Huisduinen reken ik geen voorrijkosten. Duidelijk en eerlijk."
                 }
             ]
         },
@@ -262,7 +262,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Huisduinen?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur wordt per halfuur gefactureerd. Binnen Huisduinen reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur wordt per halfuur gefactureerd. Binnen Huisduinen reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voert u ook buitenklussen uit in Huisduinen?",
@@ -330,7 +330,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een duidelijk tarief van €65 per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
+                    "text": "Een duidelijk tarief van €58per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
                 }
             ]
         },
@@ -339,7 +339,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Breezand?",
-                    "answer": "Het uurtarief bedraagt €65 inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Breezand reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief bedraagt €58inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Breezand reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -407,7 +407,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Van Ewijcksluis reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Van Ewijcksluis reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -416,7 +416,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Van Ewijcksluis?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Van Ewijcksluis worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Van Ewijcksluis worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in Van Ewijcksluis?",
@@ -483,8 +483,8 @@ module.exports =
                     "text": "Als timmerman uit de regio ben ik snel ter plaatse in 't Zand, wat zorgt voor een vlotte service."
                 },
                 {
-                    "title": "Helder Tarief: €65 per Uur",
-                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €65 (incl. BTW), zonder voorrijkosten in 't Zand."
+                    "title": "Helder Tarief: €58per Uur",
+                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €58(incl. BTW), zonder voorrijkosten in 't Zand."
                 }
             ]
         },
@@ -493,7 +493,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in 't Zand?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor 't Zand reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor 't Zand reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Wat voor klussen doet u zoal?",
@@ -561,7 +561,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijk Uurtarief: €65",
-                    "text": "Een helder tarief van €65 per uur, inclusief BTW. U betaalt voor de gewerkte tijd, plus een transparante toeslag voor de overtocht."
+                    "text": "Een helder tarief van €58per uur, inclusief BTW. U betaalt voor de gewerkte tijd, plus een transparante toeslag voor de overtocht."
                 }
             ]
         },
@@ -570,7 +570,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Den Burg?",
-                    "answer": "Het basistarief is €65 per uur, inclusief BTW. Voor werkzaamheden op Texel wordt vooraf een duidelijke toeslag voor reistijd en -kosten afgesproken."
+                    "answer": "Het basistarief is €58per uur, inclusief BTW. Voor werkzaamheden op Texel wordt vooraf een duidelijke toeslag voor reistijd en -kosten afgesproken."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren in Den Burg?",
@@ -638,7 +638,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief",
-                    "text": "U betaalt €65 per uur (incl. BTW), plus een heldere, vooraf besproken toeslag voor de reistijd naar Texel."
+                    "text": "U betaalt €58per uur (incl. BTW), plus een heldere, vooraf besproken toeslag voor de reistijd naar Texel."
                 }
             ]
         },
@@ -715,7 +715,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Kostenafspraak",
-                    "text": "U betaalt het vaste uurtarief van €65 (incl. BTW) en een vooraf afgesproken, eerlijke toeslag voor de reis naar De Cocksdorp."
+                    "text": "U betaalt het vaste uurtarief van €58(incl. BTW) en een vooraf afgesproken, eerlijke toeslag voor de reis naar De Cocksdorp."
                 }
             ]
         },
@@ -792,7 +792,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Kostenafspraak",
-                    "text": "U betaalt het vaste uurtarief van €65 (incl. BTW) en een vooraf afgesproken, eerlijke toeslag voor de reis naar Oosterend."
+                    "text": "U betaalt het vaste uurtarief van €58(incl. BTW) en een vooraf afgesproken, eerlijke toeslag voor de reis naar Oosterend."
                 }
             ]
         },
@@ -869,7 +869,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief",
-                    "text": "U betaalt €65 per uur (incl. BTW), plus een heldere, vooraf besproken toeslag voor de reistijd naar Texel."
+                    "text": "U betaalt €58per uur (incl. BTW), plus een heldere, vooraf besproken toeslag voor de reistijd naar Texel."
                 }
             ]
         },
@@ -946,7 +946,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Kostenafspraak",
-                    "text": "U betaalt het vaste uurtarief van €65 (incl. BTW) en een vooraf afgesproken, eerlijke toeslag voor de reis naar Oudeschild."
+                    "text": "U betaalt het vaste uurtarief van €58(incl. BTW) en een vooraf afgesproken, eerlijke toeslag voor de reis naar Oudeschild."
                 }
             ]
         },
@@ -1023,7 +1023,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief",
-                    "text": "U betaalt €65 per uur (incl. BTW), plus een heldere, vooraf besproken toeslag voor de reistijd naar Texel."
+                    "text": "U betaalt €58per uur (incl. BTW), plus een heldere, vooraf besproken toeslag voor de reistijd naar Texel."
                 }
             ]
         },
@@ -1100,7 +1100,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Kostenafspraak",
-                    "text": "U betaalt het vaste uurtarief van €65 (incl. BTW) en een vooraf afgesproken, eerlijke toeslag voor de reis naar De Waal."
+                    "text": "U betaalt het vaste uurtarief van €58(incl. BTW) en een vooraf afgesproken, eerlijke toeslag voor de reis naar De Waal."
                 }
             ]
         },
@@ -1177,7 +1177,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een duidelijk tarief van €65 per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
+                    "text": "Een duidelijk tarief van €58per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
                 }
             ]
         },
@@ -1186,7 +1186,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Anna Paulowna?",
-                    "answer": "Het uurtarief bedraagt €65 inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Anna Paulowna reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief bedraagt €58inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Anna Paulowna reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1253,8 +1253,8 @@ module.exports =
                     "text": "Als timmerman uit de regio ben ik snel ter plaatse in Wieringerwaard, wat zorgt voor een vlotte service."
                 },
                 {
-                    "title": "Helder Tarief: €65 per Uur",
-                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €65 (incl. BTW), zonder voorrijkosten in Wieringerwaard."
+                    "title": "Helder Tarief: €58per Uur",
+                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €58(incl. BTW), zonder voorrijkosten in Wieringerwaard."
                 }
             ]
         },
@@ -1263,7 +1263,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Wieringerwaard?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Wieringerwaard reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Wieringerwaard reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Wat voor klussen doet u zoal?",
@@ -1331,7 +1331,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In 't Veld reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In 't Veld reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -1340,7 +1340,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in 't Veld?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor 't Veld worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor 't Veld worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in 't Veld?",
@@ -1407,8 +1407,8 @@ module.exports =
                     "text": "Als timmerman uit de regio ben ik snel ter plaatse in Oudesluis, wat zorgt voor een vlotte service."
                 },
                 {
-                    "title": "Helder Tarief: €65 per Uur",
-                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €65 (incl. BTW), zonder voorrijkosten in Oudesluis."
+                    "title": "Helder Tarief: €58per Uur",
+                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €58(incl. BTW), zonder voorrijkosten in Oudesluis."
                 }
             ]
         },
@@ -1417,7 +1417,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Oudesluis?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Oudesluis reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Oudesluis reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Wat voor klussen doet u zoal?",
@@ -1485,7 +1485,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Waardland reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Waardland reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -1494,7 +1494,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Waardland?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Waardland worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Waardland worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in Waardland?",
@@ -1562,7 +1562,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Callantsoog reken ik geen voorrijkosten."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Callantsoog reken ik geen voorrijkosten."
                 }
             ]
         },
@@ -1571,7 +1571,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Callantsoog?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Het eerste uur is volledig, daarna per halfuur. Er zijn geen voorrijkosten voor Callantsoog."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Het eerste uur is volledig, daarna per halfuur. Er zijn geen voorrijkosten voor Callantsoog."
                 },
                 {
                     "question": "Voert u ook kleine buitenklussen uit?",
@@ -1639,7 +1639,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een duidelijk tarief van €65 per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
+                    "text": "Een duidelijk tarief van €58per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
                 }
             ]
         },
@@ -1648,7 +1648,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Petten?",
-                    "answer": "Het uurtarief bedraagt €65 inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Petten reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief bedraagt €58inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Petten reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1716,7 +1716,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief",
-                    "text": "U betaalt €65 per uur (incl. BTW). Voor Bergen aan Zee reken ik geen voorrijkosten. Duidelijk en zonder verrassingen."
+                    "text": "U betaalt €58per uur (incl. BTW). Voor Bergen aan Zee reken ik geen voorrijkosten. Duidelijk en zonder verrassingen."
                 }
             ]
         },
@@ -1725,7 +1725,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Bergen aan Zee?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Er zijn geen voorrijkosten voor Bergen aan Zee."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Er zijn geen voorrijkosten voor Bergen aan Zee."
                 },
                 {
                     "question": "Werkt u ook netjes in een kwetsbaar interieur?",
@@ -1793,7 +1793,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Egmond aan Zee reken ik geen voorrijkosten."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Egmond aan Zee reken ik geen voorrijkosten."
                 }
             ]
         },
@@ -1802,7 +1802,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Egmond aan Zee?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Het eerste uur is volledig, daarna per halfuur. Er zijn geen voorrijkosten voor Egmond aan Zee."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Het eerste uur is volledig, daarna per halfuur. Er zijn geen voorrijkosten voor Egmond aan Zee."
                 },
                 {
                     "question": "Voert u ook kleine buitenklussen uit?",
@@ -1870,7 +1870,7 @@ module.exports =
                 },
                 {
                     "title": "Helder Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Groote Keeten reken ik geen voorrijkosten."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Groote Keeten reken ik geen voorrijkosten."
                 }
             ]
         },
@@ -1879,7 +1879,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Groote Keeten?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Het eerste uur is volledig, daarna per halfuur. Er zijn geen voorrijkosten voor Groote Keeten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Het eerste uur is volledig, daarna per halfuur. Er zijn geen voorrijkosten voor Groote Keeten."
                 },
                 {
                     "question": "Voert u ook kleine buitenklussen uit?",
@@ -1947,7 +1947,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een duidelijk tarief van €65 per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
+                    "text": "Een duidelijk tarief van €58per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
                 }
             ]
         },
@@ -1956,7 +1956,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Schagerbrug?",
-                    "answer": "Het uurtarief bedraagt €65 inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Schagerbrug reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief bedraagt €58inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Schagerbrug reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2024,7 +2024,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Sint Maarten reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Sint Maarten reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -2033,7 +2033,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Sint Maarten?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Sint Maarten worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Sint Maarten worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in Sint Maarten?",
@@ -2101,7 +2101,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een duidelijk tarief van €65 per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
+                    "text": "Een duidelijk tarief van €58per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
                 }
             ]
         },
@@ -2110,7 +2110,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Warmenhuizen?",
-                    "answer": "Het uurtarief bedraagt €65 inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Warmenhuizen reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief bedraagt €58inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Warmenhuizen reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2178,7 +2178,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Kosten",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). Geen voorrijkosten in Kolhorn, wel zo duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). Geen voorrijkosten in Kolhorn, wel zo duidelijk."
                 }
             ]
         },
@@ -2254,8 +2254,8 @@ module.exports =
                     "text": "Als timmerman uit de regio ben ik snel ter plaatse in Middenmeer, wat zorgt voor een vlotte service."
                 },
                 {
-                    "title": "Helder Tarief: €65 per Uur",
-                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €65 (incl. BTW), zonder voorrijkosten in Middenmeer."
+                    "title": "Helder Tarief: €58per Uur",
+                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €58(incl. BTW), zonder voorrijkosten in Middenmeer."
                 }
             ]
         },
@@ -2264,7 +2264,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Middenmeer?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Middenmeer reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Middenmeer reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Wat voor klussen doet u zoal?",
@@ -2332,7 +2332,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een duidelijk tarief van €65 per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
+                    "text": "Een duidelijk tarief van €58per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
                 }
             ]
         },
@@ -2341,7 +2341,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Wieringerwerf?",
-                    "answer": "Het uurtarief bedraagt €65 inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Wieringerwerf reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief bedraagt €58inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Wieringerwerf reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2409,7 +2409,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Slootdorp reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Slootdorp reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -2418,7 +2418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Slootdorp?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Slootdorp worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Slootdorp worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in Slootdorp?",
@@ -2485,8 +2485,8 @@ module.exports =
                     "text": "Als timmerman uit de regio ben ik snel ter plaatse in Den Oever, wat zorgt voor een vlotte service."
                 },
                 {
-                    "title": "Helder Tarief: €65 per Uur",
-                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €65 (incl. BTW), zonder voorrijkosten in Den Oever."
+                    "title": "Helder Tarief: €58per Uur",
+                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €58(incl. BTW), zonder voorrijkosten in Den Oever."
                 }
             ]
         },
@@ -2495,7 +2495,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Den Oever?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Den Oever reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Den Oever reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Wat voor klussen doet u zoal?",
@@ -2563,7 +2563,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een duidelijk tarief van €65 per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
+                    "text": "Een duidelijk tarief van €58per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
                 }
             ]
         },
@@ -2572,7 +2572,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Hippolytushoef?",
-                    "answer": "Het uurtarief bedraagt €65 inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Hippolytushoef reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief bedraagt €58inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Hippolytushoef reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2640,7 +2640,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Westerland reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Westerland reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -2649,7 +2649,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Westerland?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Westerland worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Westerland worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in Westerland?",
@@ -2717,7 +2717,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een transparant tarief van €65 per uur (incl. BTW). U betaalt voor de gewerkte tijd, met een minimum van één uur."
+                    "text": "Een transparant tarief van €58per uur (incl. BTW). U betaalt voor de gewerkte tijd, met een minimum van één uur."
                 }
             ]
         },
@@ -2726,7 +2726,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Heerhugowaard?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig gerekend, daarna per 30 minuten. Voor Heerhugowaard reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig gerekend, daarna per 30 minuten. Voor Heerhugowaard reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Welke timmerklussen voert u uit in Heerhugowaard?",
@@ -2793,8 +2793,8 @@ module.exports =
                     "text": "Als timmerman uit de regio ben ik snel ter plaatse in Broek op Langedijk, wat zorgt voor een vlotte service."
                 },
                 {
-                    "title": "Helder Tarief: €65 per Uur",
-                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €65 (incl. BTW), zonder voorrijkosten in Broek op Langedijk."
+                    "title": "Helder Tarief: €58per Uur",
+                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €58(incl. BTW), zonder voorrijkosten in Broek op Langedijk."
                 }
             ]
         },
@@ -2803,7 +2803,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Broek op Langedijk?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Broek op Langedijk reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Broek op Langedijk reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Wat voor klussen doet u zoal?",
@@ -2871,7 +2871,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Oudkarspel reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Oudkarspel reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -2880,7 +2880,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Oudkarspel?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Oudkarspel worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Oudkarspel worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in Oudkarspel?",
@@ -2947,8 +2947,8 @@ module.exports =
                     "text": "Als timmerman uit de regio ben ik snel ter plaatse in Winkel, wat zorgt voor een vlotte service."
                 },
                 {
-                    "title": "Helder Tarief: €65 per Uur",
-                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €65 (incl. BTW), zonder voorrijkosten in Winkel."
+                    "title": "Helder Tarief: €58per Uur",
+                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €58(incl. BTW), zonder voorrijkosten in Winkel."
                 }
             ]
         },
@@ -2957,7 +2957,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Winkel?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Winkel reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Winkel reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Wat voor klussen doet u zoal?",
@@ -3025,7 +3025,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een transparant tarief van €65 per uur (incl. BTW). U betaalt voor de gewerkte tijd, met een minimum van één uur."
+                    "text": "Een transparant tarief van €58per uur (incl. BTW). U betaalt voor de gewerkte tijd, met een minimum van één uur."
                 }
             ]
         },
@@ -3034,7 +3034,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Alkmaar?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig gerekend, daarna per 30 minuten. Voor Alkmaar reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig gerekend, daarna per 30 minuten. Voor Alkmaar reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Welke timmerklussen voert u uit in Alkmaar?",
@@ -3102,7 +3102,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief",
-                    "text": "U betaalt €65 per uur (incl. BTW). Voor Bergen reken ik geen voorrijkosten. Duidelijk en zonder verrassingen."
+                    "text": "U betaalt €58per uur (incl. BTW). Voor Bergen reken ik geen voorrijkosten. Duidelijk en zonder verrassingen."
                 }
             ]
         },
@@ -3111,7 +3111,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Bergen?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Er zijn geen voorrijkosten voor Bergen."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Er zijn geen voorrijkosten voor Bergen."
                 },
                 {
                     "question": "Werkt u ook netjes in een kwetsbaar interieur?",
@@ -3179,7 +3179,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijk Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Schoorl reken ik geen voorrijkosten."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Schoorl reken ik geen voorrijkosten."
                 }
             ]
         },
@@ -3188,7 +3188,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Schoorl?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Het eerste uur is volledig, daarna per halfuur. Er zijn geen voorrijkosten voor Schoorl."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Het eerste uur is volledig, daarna per halfuur. Er zijn geen voorrijkosten voor Schoorl."
                 },
                 {
                     "question": "Voert u ook kleine buitenklussen uit, zoals aan een schutting?",
@@ -3256,7 +3256,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een duidelijk tarief van €65 per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
+                    "text": "Een duidelijk tarief van €58per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
                 }
             ]
         },
@@ -3265,7 +3265,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Heiloo?",
-                    "answer": "Het uurtarief bedraagt €65 inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Heiloo reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief bedraagt €58inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Heiloo reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3332,8 +3332,8 @@ module.exports =
                     "text": "Als timmerman uit de regio ben ik snel ter plaatse in Opmeer, wat zorgt voor een vlotte service."
                 },
                 {
-                    "title": "Helder Tarief: €65 per Uur",
-                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €65 (incl. BTW), zonder voorrijkosten in Opmeer."
+                    "title": "Helder Tarief: €58per Uur",
+                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €58(incl. BTW), zonder voorrijkosten in Opmeer."
                 }
             ]
         },
@@ -3342,7 +3342,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Opmeer?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Opmeer reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Opmeer reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Wat voor klussen doet u zoal?",
@@ -3410,7 +3410,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Hoogwoud reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Hoogwoud reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -3419,7 +3419,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Hoogwoud?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Hoogwoud worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Hoogwoud worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in Hoogwoud?",
@@ -3487,7 +3487,7 @@ module.exports =
                 },
                 {
                     "title": "Eerlijk Uurtarief: €65",
-                    "text": "Een duidelijk tarief van €65 per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
+                    "text": "Een duidelijk tarief van €58per uur, inclusief BTW. U betaalt alleen voor de daadwerkelijk gewerkte tijd (minimaal 1 uur)."
                 }
             ]
         },
@@ -3496,7 +3496,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Hensbroek?",
-                    "answer": "Het uurtarief bedraagt €65 inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Hensbroek reken ik geen voorrijkosten."
+                    "answer": "Het uurtarief bedraagt €58inclusief BTW. Na het eerste uur wordt per halfuur afgerekend. Voor Hensbroek reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3563,8 +3563,8 @@ module.exports =
                     "text": "Als timmerman uit de regio ben ik snel ter plaatse in Obdam, wat zorgt voor een vlotte service."
                 },
                 {
-                    "title": "Helder Tarief: €65 per Uur",
-                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €65 (incl. BTW), zonder voorrijkosten in Obdam."
+                    "title": "Helder Tarief: €58per Uur",
+                    "text": "Geen ingewikkelde offertes voor een kleine klus. Gewoon een vast uurtarief van €58(incl. BTW), zonder voorrijkosten in Obdam."
                 }
             ]
         },
@@ -3573,7 +3573,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Obdam?",
-                    "answer": "Het tarief is €65 per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Obdam reken ik geen voorrijkosten."
+                    "answer": "Het tarief is €58per uur, inclusief BTW. Na het eerste uur betaalt u per halfuur. Voor Obdam reken ik geen voorrijkosten."
                 },
                 {
                     "question": "Wat voor klussen doet u zoal?",
@@ -3641,7 +3641,7 @@ module.exports =
                 },
                 {
                     "title": "Transparant Tarief: €65/uur",
-                    "text": "U betaalt een vast uurtarief van €65 (incl. BTW). In Oterleek reken ik geen voorrijkosten. Eerlijk en duidelijk."
+                    "text": "U betaalt een vast uurtarief van €58(incl. BTW). In Oterleek reken ik geen voorrijkosten. Eerlijk en duidelijk."
                 }
             ]
         },
@@ -3650,7 +3650,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een timmerman per uur in Oterleek?",
-                    "answer": "Het tarief bedraagt €65 per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Oterleek worden geen voorrijkosten berekend."
+                    "answer": "Het tarief bedraagt €58per uur, inclusief BTW. Na het eerste uur wordt er per halfuur afgerekend. Voor Oterleek worden geen voorrijkosten berekend."
                 },
                 {
                     "question": "Welke klussen voert u uit in Oterleek?",

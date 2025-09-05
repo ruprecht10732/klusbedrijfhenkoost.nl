@@ -21,8 +21,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Geen voorrijkosten binnen Den Helder."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Geen voorrijkosten binnen Den Helder."
                 }
             ]
         },
@@ -98,8 +98,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Geen voorrijkosten binnen Julianadorp."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Geen voorrijkosten binnen Julianadorp."
                 }
             ]
         },
@@ -175,8 +175,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk in de regio Schagen."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk in de regio Schagen."
                 }
             ]
         },
@@ -252,8 +252,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -329,8 +329,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -406,8 +406,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -483,8 +483,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -560,8 +560,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -637,8 +637,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -714,8 +714,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -791,8 +791,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -868,8 +868,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -945,8 +945,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -1022,8 +1022,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -1099,8 +1099,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk op Texel."
                 }
             ]
         },
@@ -1176,8 +1176,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1253,8 +1253,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1330,8 +1330,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1407,8 +1407,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1484,8 +1484,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1561,8 +1561,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1638,8 +1638,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1715,8 +1715,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1792,8 +1792,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1869,8 +1869,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1946,8 +1946,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2023,8 +2023,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2100,8 +2100,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2177,8 +2177,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2254,8 +2254,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2331,8 +2331,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2408,8 +2408,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2485,8 +2485,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2562,8 +2562,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2639,8 +2639,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2716,8 +2716,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2793,8 +2793,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2870,8 +2870,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2947,8 +2947,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3024,8 +3024,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk in de regio Alkmaar."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk in de regio Alkmaar."
                 }
             ]
         },
@@ -3101,8 +3101,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3178,8 +3178,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3255,8 +3255,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3332,8 +3332,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3409,8 +3409,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3486,8 +3486,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3563,8 +3563,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3640,8 +3640,8 @@ module.exports =
                     "text": "Voorkom urenlang priegelen en een stijve nek. Ik hang uw gordijnen snel en efficiënt op, zodat u direct kunt genieten."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Paar",
-                    "text": "Voor de vaste prijs van €65 per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
+                    "title": "Heldere Prijs: €58per Paar",
+                    "text": "Voor de vaste prijs van €58per paar worden uw gordijnen vakkundig opgehangen. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },

@@ -22,7 +22,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal, BTW en geen voorrijkosten in Den Helder."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal, BTW en geen voorrijkosten in Den Helder."
                 }
             ]
         },
@@ -99,7 +99,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal, BTW en geen voorrijkosten in Julianadorp."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal, BTW en geen voorrijkosten in Julianadorp."
                 }
             ]
         },
@@ -176,7 +176,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -253,7 +253,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -330,7 +330,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -407,7 +407,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -484,7 +484,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -561,7 +561,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -638,7 +638,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -715,7 +715,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -792,7 +792,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -869,7 +869,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -946,7 +946,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1023,7 +1023,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1100,7 +1100,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1177,7 +1177,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1254,7 +1254,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1331,7 +1331,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1408,7 +1408,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1485,7 +1485,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1562,7 +1562,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1639,7 +1639,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1716,7 +1716,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1793,7 +1793,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1870,7 +1870,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -1947,7 +1947,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2024,7 +2024,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2101,7 +2101,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2178,7 +2178,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2255,7 +2255,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2332,7 +2332,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2409,7 +2409,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2486,7 +2486,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2563,7 +2563,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2640,7 +2640,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2717,7 +2717,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2794,7 +2794,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2871,7 +2871,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -2948,7 +2948,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3025,7 +3025,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3102,7 +3102,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3179,7 +3179,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3256,7 +3256,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3333,7 +3333,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3410,7 +3410,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3487,7 +3487,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3564,7 +3564,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },
@@ -3641,7 +3641,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Voor de vaste prijs van €65 per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
+                    "text": "Voor de vaste prijs van €58per rail (tot 4m) is de klus geklaard. Inclusief montagemateriaal en BTW."
                 }
             ]
         },

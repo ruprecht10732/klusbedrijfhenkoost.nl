@@ -21,7 +21,7 @@ module.exports =
                     "text": "Of het nu gaat om een betonnen muur in een flat of een houten kozijn, ik gebruik de juiste materialen voor een rotsvaste bevestiging."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Rolgordijn",
+                    "title": "Heldere Prijs: €58per Rolgordijn",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW. Geen voorrijkosten in Den Helder."
                 }
             ]
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn te laten ophangen in Den Helder?",
-                    "answer": "De vaste prijs voor montage is €65 per rolgordijn, inclusief BTW en standaard montagemateriaal. Geen verrassingen achteraf."
+                    "answer": "De vaste prijs voor montage is €58per rolgordijn, inclusief BTW en standaard montagemateriaal. Geen verrassingen achteraf."
                 },
                 {
                     "question": "Monteert u 'in de dag' of 'op de dag'?",
@@ -94,7 +94,7 @@ module.exports =
                     "text": "Van Leen Bakker en IKEA tot aan gespecialiseerde merken, ik monteer elk type rolgordijn vakkundig."
                 },
                 {
-                    "title": "Vaste Prijs: €65 per Stuk",
+                    "title": "Vaste Prijs: €58per Stuk",
                     "text": "Een heldere all-in prijs per rolgordijn. Inclusief montagemateriaal en BTW, zonder voorrijkosten in Julianadorp."
                 }
             ]
@@ -104,7 +104,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het ophangen van een rolgordijn in Julianadorp?",
-                    "answer": "Ik hanteer een vaste prijs van €65 per rolgordijn. Dit is voor de complete montage op een standaard locatie."
+                    "answer": "Ik hanteer een vaste prijs van €58per rolgordijn. Dit is voor de complete montage op een standaard locatie."
                 },
                 {
                     "question": "Is montage op een kunststof kozijn mogelijk?",
@@ -168,7 +168,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Kosten: €65",
-                    "text": "U betaalt een vaste prijs van €65 per rolgordijn. Geen verborgen kosten en geen voorrijkosten binnen Schagen."
+                    "text": "U betaalt een vaste prijs van €58per rolgordijn. Geen verborgen kosten en geen voorrijkosten binnen Schagen."
                 }
             ]
         },
@@ -177,7 +177,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost de montage van een rolgordijn in Schagen?",
-                    "answer": "De montage kost €65 per stuk, inclusief BTW. Dit is voor een vakkundige installatie op een standaard muur of kozijn."
+                    "answer": "De montage kost €58per stuk, inclusief BTW. Dit is voor een vakkundige installatie op een standaard muur of kozijn."
                 },
                 {
                     "question": "Mijn muren zijn van gips. Is dat een probleem?",
@@ -241,7 +241,7 @@ module.exports =
                 },
                 {
                     "title": "Transparante Prijs: €65",
-                    "text": "Voor de montage betaalt u een vaste prijs van €65 per stuk. Geen voorrijkosten voor Huisduinen."
+                    "text": "Voor de montage betaalt u een vaste prijs van €58per stuk. Geen voorrijkosten voor Huisduinen."
                 }
             ]
         },
@@ -250,7 +250,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat rekent u voor het ophangen van een rolgordijn in Huisduinen?",
-                    "answer": "De prijs is vast: €65 per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
+                    "answer": "De prijs is vast: €58per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
                 },
                 {
                     "question": "Is montage op een gestucte muur mogelijk zonder barsten?",
@@ -313,8 +313,8 @@ module.exports =
                     "text": "Ongeacht de ondergrond (hout, steen, gips), ik gebruik de juiste bevestigingsmaterialen voor een duurzame montage."
                 },
                 {
-                    "title": "Vaste Kosten: €65 per Gordijn",
-                    "text": "U weet vooraf precies waar u aan toe bent. De prijs is €65 per stuk, all-in en zonder voorrijkosten in Breezand."
+                    "title": "Vaste Kosten: €58per Gordijn",
+                    "text": "U weet vooraf precies waar u aan toe bent. De prijs is €58per stuk, all-in en zonder voorrijkosten in Breezand."
                 }
             ]
         },
@@ -323,7 +323,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat is de prijs voor het ophangen van een rolgordijn in Breezand?",
-                    "answer": "De vaste montageprijs is €65 per rolgordijn. Dit tarief is inclusief BTW en het benodigde standaard montagemateriaal."
+                    "answer": "De vaste montageprijs is €58per rolgordijn. Dit tarief is inclusief BTW en het benodigde standaard montagemateriaal."
                 },
                 {
                     "question": "Hoe bepaalt u of het 'in de dag' of 'op de dag' moet?",
@@ -387,7 +387,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Een heldere prijs van €65 per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Van Ewijcksluis."
+                    "text": "Een heldere prijs van €58per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Van Ewijcksluis."
                 }
             ]
         },
@@ -396,7 +396,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen in Van Ewijcksluis?",
-                    "answer": "De kosten zijn €65 per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
+                    "answer": "De kosten zijn €58per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
                 },
                 {
                     "question": "Monteert u ook op kunststof kozijnen?",
@@ -460,7 +460,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Prijs: €65",
-                    "text": "Een vaste all-in prijs van €65 per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in 't Zand."
+                    "text": "Een vaste all-in prijs van €58per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in 't Zand."
                 }
             ]
         },
@@ -469,7 +469,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor de montage van een rolgordijn in 't Zand?",
-                    "answer": "Ik hanteer een helder tarief van €65 per rolgordijn voor de complete montage."
+                    "answer": "Ik hanteer een helder tarief van €58per rolgordijn voor de complete montage."
                 },
                 {
                     "question": "Is het beter om 'in de dag' of 'op de dag' te monteren?",
@@ -533,7 +533,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs op Texel: €65",
-                    "text": "Een heldere prijs van €65 per rolgordijn, inclusief BTW en klein materiaal. Geen voorrijkosten in Den Burg en omstreken."
+                    "text": "Een heldere prijs van €58per rolgordijn, inclusief BTW en klein materiaal. Geen voorrijkosten in Den Burg en omstreken."
                 }
             ]
         },
@@ -542,7 +542,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn te laten ophangen in Den Burg?",
-                    "answer": "De vaste prijs voor montage op Texel is €65 per rolgordijn. Dit is een all-in tarief voor een professionele installatie."
+                    "answer": "De vaste prijs voor montage op Texel is €58per rolgordijn. Dit is een all-in tarief voor een professionele installatie."
                 },
                 {
                     "question": "Monteert u 'in de dag' of 'op de dag'?",
@@ -605,7 +605,7 @@ module.exports =
                     "text": "Ik ken de verschillende soorten bouw in De Koog en gebruik altijd de juiste bevestigingsmaterialen voor een solide resultaat."
                 },
                 {
-                    "title": "Vaste Prijs: €65 per Stuk",
+                    "title": "Vaste Prijs: €58per Stuk",
                     "text": "Een transparante all-in prijs per rolgordijn. Inclusief BTW en montagemateriaal, en geen voorrijkosten in De Koog."
                 }
             ]
@@ -615,7 +615,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het ophangen van een rolgordijn in De Koog?",
-                    "answer": "Ik hanteer een vaste prijs van €65 per rolgordijn voor de complete montage. Dit geldt voor heel Texel."
+                    "answer": "Ik hanteer een vaste prijs van €58per rolgordijn voor de complete montage. Dit geldt voor heel Texel."
                 },
                 {
                     "question": "Is montage op een muur van een appartementencomplex mogelijk?",
@@ -679,7 +679,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Kosten: €65",
-                    "text": "U betaalt een vaste prijs van €65 per rolgordijn. Geen verborgen kosten en geen voorrijkosten binnen De Cocksdorp."
+                    "text": "U betaalt een vaste prijs van €58per rolgordijn. Geen verborgen kosten en geen voorrijkosten binnen De Cocksdorp."
                 }
             ]
         },
@@ -688,7 +688,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost de montage van een rolgordijn in De Cocksdorp?",
-                    "answer": "De montage kost €65 per stuk, inclusief BTW. Dit is voor een vakkundige installatie op een standaard muur of kozijn."
+                    "answer": "De montage kost €58per stuk, inclusief BTW. Dit is voor een vakkundige installatie op een standaard muur of kozijn."
                 },
                 {
                     "question": "Mijn muren zijn van gips. Is dat een probleem?",
@@ -752,7 +752,7 @@ module.exports =
                 },
                 {
                     "title": "Transparante Prijs: €65",
-                    "text": "Voor de montage betaalt u een vaste prijs van €65 per stuk. Geen voorrijkosten voor Oosterend en de rest van Texel."
+                    "text": "Voor de montage betaalt u een vaste prijs van €58per stuk. Geen voorrijkosten voor Oosterend en de rest van Texel."
                 }
             ]
         },
@@ -761,7 +761,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat rekent u voor het ophangen van een rolgordijn in Oosterend?",
-                    "answer": "De prijs is vast: €65 per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
+                    "answer": "De prijs is vast: €58per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
                 },
                 {
                     "question": "Is montage op een oude, gestucte muur mogelijk?",
@@ -825,7 +825,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Een heldere prijs van €65 per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Den Hoorn."
+                    "text": "Een heldere prijs van €58per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Den Hoorn."
                 }
             ]
         },
@@ -834,7 +834,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen in Den Hoorn?",
-                    "answer": "De kosten zijn €65 per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
+                    "answer": "De kosten zijn €58per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
                 },
                 {
                     "question": "Monteert u ook op kunststof kozijnen?",
@@ -898,7 +898,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Prijs: €65",
-                    "text": "Een vaste all-in prijs van €65 per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Oudeschild."
+                    "text": "Een vaste all-in prijs van €58per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Oudeschild."
                 }
             ]
         },
@@ -907,7 +907,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor de montage van een rolgordijn in Oudeschild?",
-                    "answer": "Ik hanteer een helder tarief van €65 per rolgordijn voor de complete montage."
+                    "answer": "Ik hanteer een helder tarief van €58per rolgordijn voor de complete montage."
                 },
                 {
                     "question": "Is het beter om 'in de dag' of 'op de dag' te monteren?",
@@ -971,7 +971,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Een vaste prijs van €65 per rolgordijn. Dit tarief is all-in, zonder voorrijkosten voor afspraken bij 't Horntje."
+                    "text": "Een vaste prijs van €58per rolgordijn. Dit tarief is all-in, zonder voorrijkosten voor afspraken bij 't Horntje."
                 }
             ]
         },
@@ -980,7 +980,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen?",
-                    "answer": "De vaste prijs voor de montage is €65 per stuk. Dit is inclusief BTW en standaard montagemateriaal."
+                    "answer": "De vaste prijs voor de montage is €58per stuk. Dit is inclusief BTW en standaard montagemateriaal."
                 },
                 {
                     "question": "Kunt u ook een rolgordijn op een dakraam monteren?",
@@ -1043,7 +1043,7 @@ module.exports =
                     "text": "Of het nu een monumentale boerderij of een nieuwbouwhuis is, ik werk netjes en zorg voor een solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €65 per Stuk",
+                    "title": "Vaste Prijs: €58per Stuk",
                     "text": "Een heldere all-in prijs per rolgordijn. Inclusief montagemateriaal en BTW, zonder voorrijkosten in De Waal."
                 }
             ]
@@ -1053,7 +1053,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het ophangen van een rolgordijn in De Waal?",
-                    "answer": "Ik hanteer een vaste prijs van €65 per rolgordijn. Dit is voor de complete montage op heel Texel."
+                    "answer": "Ik hanteer een vaste prijs van €58per rolgordijn. Dit is voor de complete montage op heel Texel."
                 },
                 {
                     "question": "Is montage op een oude muur veilig?",
@@ -1116,8 +1116,8 @@ module.exports =
                     "text": "Ongeacht de ondergrond (hout, steen, gips), ik gebruik de juiste bevestigingsmaterialen voor een duurzame montage."
                 },
                 {
-                    "title": "Vaste Kosten: €65 per Gordijn",
-                    "text": "U weet vooraf precies waar u aan toe bent. De prijs is €65 per stuk, all-in en zonder voorrijkosten in Anna Paulowna."
+                    "title": "Vaste Kosten: €58per Gordijn",
+                    "text": "U weet vooraf precies waar u aan toe bent. De prijs is €58per stuk, all-in en zonder voorrijkosten in Anna Paulowna."
                 }
             ]
         },
@@ -1126,7 +1126,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat is de prijs voor het ophangen van een rolgordijn in Anna Paulowna?",
-                    "answer": "De vaste montageprijs is €65 per rolgordijn. Dit tarief is inclusief BTW en het benodigde standaard montagemateriaal."
+                    "answer": "De vaste montageprijs is €58per rolgordijn. Dit tarief is inclusief BTW en het benodigde standaard montagemateriaal."
                 },
                 {
                     "question": "Hoe bepaalt u of het 'in de dag' of 'op de dag' moet?",
@@ -1190,7 +1190,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Een heldere prijs van €65 per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Wieringerwaard."
+                    "text": "Een heldere prijs van €58per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Wieringerwaard."
                 }
             ]
         },
@@ -1199,7 +1199,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen in Wieringerwaard?",
-                    "answer": "De kosten zijn €65 per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
+                    "answer": "De kosten zijn €58per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
                 },
                 {
                     "question": "Monteert u ook op kunststof kozijnen?",
@@ -1263,7 +1263,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Prijs: €65",
-                    "text": "Een vaste all-in prijs van €65 per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in 't Veld."
+                    "text": "Een vaste all-in prijs van €58per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in 't Veld."
                 }
             ]
         },
@@ -1272,7 +1272,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor de montage van een rolgordijn in 't Veld?",
-                    "answer": "Ik hanteer een helder tarief van €65 per rolgordijn voor de complete montage."
+                    "answer": "Ik hanteer een helder tarief van €58per rolgordijn voor de complete montage."
                 },
                 {
                     "question": "Is het beter om 'in de dag' of 'op de dag' te monteren?",
@@ -1336,7 +1336,7 @@ module.exports =
                 },
                 {
                     "title": "Transparante Prijs: €65",
-                    "text": "Voor de montage betaalt u een vaste prijs van €65 per stuk. Geen voorrijkosten voor Oudesluis."
+                    "text": "Voor de montage betaalt u een vaste prijs van €58per stuk. Geen voorrijkosten voor Oudesluis."
                 }
             ]
         },
@@ -1345,7 +1345,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat rekent u voor het ophangen van een rolgordijn in Oudesluis?",
-                    "answer": "De prijs is vast: €65 per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
+                    "answer": "De prijs is vast: €58per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
                 },
                 {
                     "question": "Is montage op een oude, gestucte muur mogelijk?",
@@ -1408,7 +1408,7 @@ module.exports =
                     "text": "Van Leen Bakker en IKEA tot aan gespecialiseerde merken, ik monteer elk type rolgordijn vakkundig."
                 },
                 {
-                    "title": "Vaste Prijs: €65 per Stuk",
+                    "title": "Vaste Prijs: €58per Stuk",
                     "text": "Een heldere all-in prijs per rolgordijn. Inclusief montagemateriaal en BTW, zonder voorrijkosten in Waardland."
                 }
             ]
@@ -1418,7 +1418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het ophangen van een rolgordijn in Waardland?",
-                    "answer": "Ik hanteer een vaste prijs van €65 per rolgordijn. Dit is voor de complete montage op een standaard locatie."
+                    "answer": "Ik hanteer een vaste prijs van €58per rolgordijn. Dit is voor de complete montage op een standaard locatie."
                 },
                 {
                     "question": "Is montage op een kunststof kozijn mogelijk?",
@@ -1482,7 +1482,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Een vaste prijs van €65 per rolgordijn, inclusief BTW en montagemateriaal. Geen voorrijkosten in Callantsoog."
+                    "text": "Een vaste prijs van €58per rolgordijn, inclusief BTW en montagemateriaal. Geen voorrijkosten in Callantsoog."
                 }
             ]
         },
@@ -1491,7 +1491,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn te laten monteren in Callantsoog?",
-                    "answer": "De vaste prijs is €65 per rolgordijn. Dit is een all-in tarief voor een professionele en duurzame montage."
+                    "answer": "De vaste prijs is €58per rolgordijn. Dit is een all-in tarief voor een professionele en duurzame montage."
                 },
                 {
                     "question": "Kunt u ook in een vakantiepark in Callantsoog monteren?",
@@ -1555,7 +1555,7 @@ module.exports =
                 },
                 {
                     "title": "Transparante Prijs: €65",
-                    "text": "Voor de montage betaalt u een vaste prijs van €65 per stuk. Geen voorrijkosten voor Petten."
+                    "text": "Voor de montage betaalt u een vaste prijs van €58per stuk. Geen voorrijkosten voor Petten."
                 }
             ]
         },
@@ -1564,7 +1564,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat rekent u voor het ophangen van een rolgordijn in Petten?",
-                    "answer": "De prijs is vast: €65 per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
+                    "answer": "De prijs is vast: €58per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
                 },
                 {
                     "question": "Is montage op een gestucte muur mogelijk zonder barsten?",
@@ -1628,7 +1628,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijk Tarief: €65",
-                    "text": "Ook in Bergen aan Zee hanteer ik een helder tarief van €65 per rolgordijn, zonder voorrijkosten."
+                    "text": "Ook in Bergen aan Zee hanteer ik een helder tarief van €58per rolgordijn, zonder voorrijkosten."
                 }
             ]
         },
@@ -1637,7 +1637,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost de montage van een rolgordijn in Bergen aan Zee?",
-                    "answer": "De montagekosten bedragen €65 per stuk. Dit is een vast tarief voor een vakkundige en zorgvuldige installatie."
+                    "answer": "De montagekosten bedragen €58per stuk. Dit is een vast tarief voor een vakkundige en zorgvuldige installatie."
                 },
                 {
                     "question": "Monteert u ook design- of maatwerk rolgordijnen?",
@@ -1700,7 +1700,7 @@ module.exports =
                     "text": "Of het nu gaat om een betonnen muur in een appartement of een houten kozijn, ik gebruik de juiste materialen voor een rotsvaste bevestiging."
                 },
                 {
-                    "title": "Heldere Prijs: €65 per Rolgordijn",
+                    "title": "Heldere Prijs: €58per Rolgordijn",
                     "text": "Een vaste, duidelijke prijs voor de montage, inclusief klein materiaal en BTW. Geen voorrijkosten in Egmond aan Zee."
                 }
             ]
@@ -1710,7 +1710,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn te laten ophangen in Egmond aan Zee?",
-                    "answer": "De vaste prijs voor montage is €65 per rolgordijn, inclusief BTW en standaard montagemateriaal. Geen verrassingen achteraf."
+                    "answer": "De vaste prijs voor montage is €58per rolgordijn, inclusief BTW en standaard montagemateriaal. Geen verrassingen achteraf."
                 },
                 {
                     "question": "Monteert u 'in de dag' of 'op de dag'?",
@@ -1774,7 +1774,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Een heldere all-in prijs van €65 per rolgordijn, inclusief BTW en montagemateriaal, en geen voorrijkosten in Groote Keeten."
+                    "text": "Een heldere all-in prijs van €58per rolgordijn, inclusief BTW en montagemateriaal, en geen voorrijkosten in Groote Keeten."
                 }
             ]
         },
@@ -1783,7 +1783,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het ophangen van een rolgordijn in Groote Keeten?",
-                    "answer": "De vaste prijs is €65 per rolgordijn. Dit is voor de complete, professionele montage."
+                    "answer": "De vaste prijs is €58per rolgordijn. Dit is voor de complete, professionele montage."
                 },
                 {
                     "question": "Kunt u op korte termijn langskomen, bijvoorbeeld tijdens een weekendje weg?",
@@ -1847,7 +1847,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Een heldere prijs van €65 per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Schagerbrug."
+                    "text": "Een heldere prijs van €58per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Schagerbrug."
                 }
             ]
         },
@@ -1856,7 +1856,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen in Schagerbrug?",
-                    "answer": "De kosten zijn €65 per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
+                    "answer": "De kosten zijn €58per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
                 },
                 {
                     "question": "Monteert u ook op kunststof kozijnen?",
@@ -1920,7 +1920,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Prijs: €65",
-                    "text": "Een vaste all-in prijs van €65 per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Sint Maarten."
+                    "text": "Een vaste all-in prijs van €58per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Sint Maarten."
                 }
             ]
         },
@@ -1929,7 +1929,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor de montage van een rolgordijn in Sint Maarten?",
-                    "answer": "Ik hanteer een helder tarief van €65 per rolgordijn voor de complete montage."
+                    "answer": "Ik hanteer een helder tarief van €58per rolgordijn voor de complete montage."
                 },
                 {
                     "question": "Is het beter om 'in de dag' of 'op de dag' te monteren?",
@@ -1993,7 +1993,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Kosten: €65",
-                    "text": "U betaalt een vaste prijs van €65 per rolgordijn. Geen verborgen kosten en geen voorrijkosten binnen Warmenhuizen."
+                    "text": "U betaalt een vaste prijs van €58per rolgordijn. Geen verborgen kosten en geen voorrijkosten binnen Warmenhuizen."
                 }
             ]
         },
@@ -2002,7 +2002,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost de montage van een rolgordijn in Warmenhuizen?",
-                    "answer": "De montage kost €65 per stuk, inclusief BTW. Dit is voor een vakkundige installatie op een standaard muur of kozijn."
+                    "answer": "De montage kost €58per stuk, inclusief BTW. Dit is voor een vakkundige installatie op een standaard muur of kozijn."
                 },
                 {
                     "question": "Mijn muren zijn van gips. Is dat een probleem?",
@@ -2065,7 +2065,7 @@ module.exports =
                     "text": "Of het nu een monumentaal pand of een nieuwbouwhuis is, ik werk netjes en zorg voor een solide montage."
                 },
                 {
-                    "title": "Vaste Prijs: €65 per Stuk",
+                    "title": "Vaste Prijs: €58per Stuk",
                     "text": "Een heldere all-in prijs per rolgordijn. Inclusief montagemateriaal en BTW, zonder voorrijkosten in Kolhorn."
                 }
             ]
@@ -2075,7 +2075,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het ophangen van een rolgordijn in Kolhorn?",
-                    "answer": "Ik hanteer een vaste prijs van €65 per rolgordijn. Dit is voor de complete montage."
+                    "answer": "Ik hanteer een vaste prijs van €58per rolgordijn. Dit is voor de complete montage."
                 },
                 {
                     "question": "Is montage op een oude muur veilig?",
@@ -2138,8 +2138,8 @@ module.exports =
                     "text": "Ongeacht de ondergrond (hout, steen, gips), ik gebruik de juiste bevestigingsmaterialen voor een duurzame montage."
                 },
                 {
-                    "title": "Vaste Kosten: €65 per Gordijn",
-                    "text": "U weet vooraf precies waar u aan toe bent. De prijs is €65 per stuk, all-in en zonder voorrijkosten in Middenmeer."
+                    "title": "Vaste Kosten: €58per Gordijn",
+                    "text": "U weet vooraf precies waar u aan toe bent. De prijs is €58per stuk, all-in en zonder voorrijkosten in Middenmeer."
                 }
             ]
         },
@@ -2148,7 +2148,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat is de prijs voor het ophangen van een rolgordijn in Middenmeer?",
-                    "answer": "De vaste montageprijs is €65 per rolgordijn. Dit tarief is inclusief BTW en het benodigde standaard montagemateriaal."
+                    "answer": "De vaste montageprijs is €58per rolgordijn. Dit tarief is inclusief BTW en het benodigde standaard montagemateriaal."
                 },
                 {
                     "question": "Hoe bepaalt u of het 'in de dag' of 'op de dag' moet?",
@@ -2212,7 +2212,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Een heldere prijs van €65 per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Wieringerwerf."
+                    "text": "Een heldere prijs van €58per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Wieringerwerf."
                 }
             ]
         },
@@ -2221,7 +2221,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen in Wieringerwerf?",
-                    "answer": "De kosten zijn €65 per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
+                    "answer": "De kosten zijn €58per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
                 },
                 {
                     "question": "Monteert u ook op kunststof kozijnen?",
@@ -2285,7 +2285,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Prijs: €65",
-                    "text": "Een vaste all-in prijs van €65 per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Slootdorp."
+                    "text": "Een vaste all-in prijs van €58per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Slootdorp."
                 }
             ]
         },
@@ -2294,7 +2294,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor de montage van een rolgordijn in Slootdorp?",
-                    "answer": "Ik hanteer een helder tarief van €65 per rolgordijn voor de complete montage."
+                    "answer": "Ik hanteer een helder tarief van €58per rolgordijn voor de complete montage."
                 },
                 {
                     "question": "Is het beter om 'in de dag' of 'op de dag' te monteren?",
@@ -2358,7 +2358,7 @@ module.exports =
                 },
                 {
                     "title": "Transparante Prijs: €65",
-                    "text": "Voor de montage betaalt u een vaste prijs van €65 per stuk. Geen voorrijkosten voor Den Oever."
+                    "text": "Voor de montage betaalt u een vaste prijs van €58per stuk. Geen voorrijkosten voor Den Oever."
                 }
             ]
         },
@@ -2367,7 +2367,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat rekent u voor het ophangen van een rolgordijn in Den Oever?",
-                    "answer": "De prijs is vast: €65 per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
+                    "answer": "De prijs is vast: €58per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
                 },
                 {
                     "question": "Is montage op een gestucte muur mogelijk zonder barsten?",
@@ -2430,7 +2430,7 @@ module.exports =
                     "text": "Van Leen Bakker en IKEA tot aan gespecialiseerde merken, ik monteer elk type rolgordijn vakkundig."
                 },
                 {
-                    "title": "Vaste Prijs: €65 per Stuk",
+                    "title": "Vaste Prijs: €58per Stuk",
                     "text": "Een heldere all-in prijs per rolgordijn. Inclusief montagemateriaal en BTW, zonder voorrijkosten in Hippolytushoef."
                 }
             ]
@@ -2440,7 +2440,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het ophangen van een rolgordijn in Hippolytushoef?",
-                    "answer": "Ik hanteer een vaste prijs van €65 per rolgordijn. Dit is voor de complete montage op een standaard locatie."
+                    "answer": "Ik hanteer een vaste prijs van €58per rolgordijn. Dit is voor de complete montage op een standaard locatie."
                 },
                 {
                     "question": "Is montage op een kunststof kozijn mogelijk?",
@@ -2504,7 +2504,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Een heldere prijs van €65 per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Westerland."
+                    "text": "Een heldere prijs van €58per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Westerland."
                 }
             ]
         },
@@ -2513,7 +2513,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen in Westerland?",
-                    "answer": "De kosten zijn €65 per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
+                    "answer": "De kosten zijn €58per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
                 },
                 {
                     "question": "Monteert u ook op kunststof kozijnen?",
@@ -2577,7 +2577,7 @@ module.exports =
                 },
                 {
                     "title": "Heldere Prijs: €65",
-                    "text": "Een vaste prijs van €65 per rolgordijn. Geen verrassingen en geen voorrijkosten in Heerhugowaard."
+                    "text": "Een vaste prijs van €58per rolgordijn. Geen verrassingen en geen voorrijkosten in Heerhugowaard."
                 }
             ]
         },
@@ -2586,7 +2586,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het monteren van een rolgordijn in Heerhugowaard?",
-                    "answer": "De montage kost €65 per stuk. Dit is een all-in prijs voor een professionele installatie, inclusief BTW."
+                    "answer": "De montage kost €58per stuk. Dit is een all-in prijs voor een professionele installatie, inclusief BTW."
                 },
                 {
                     "question": "Kunt u boren in de betonnen muren van mijn nieuwbouwhuis?",
@@ -2650,7 +2650,7 @@ module.exports =
                 },
                 {
                     "title": "Transparante Prijs: €65",
-                    "text": "Voor de montage betaalt u een vaste prijs van €65 per stuk. Geen voorrijkosten voor Broek op Langedijk."
+                    "text": "Voor de montage betaalt u een vaste prijs van €58per stuk. Geen voorrijkosten voor Broek op Langedijk."
                 }
             ]
         },
@@ -2659,7 +2659,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat rekent u voor het ophangen van een rolgordijn in Broek op Langedijk?",
-                    "answer": "De prijs is vast: €65 per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
+                    "answer": "De prijs is vast: €58per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
                 },
                 {
                     "question": "Is montage op een gestucte muur mogelijk zonder barsten?",
@@ -2722,7 +2722,7 @@ module.exports =
                     "text": "Van Leen Bakker en IKEA tot aan gespecialiseerde merken, ik monteer elk type rolgordijn vakkundig."
                 },
                 {
-                    "title": "Vaste Prijs: €65 per Stuk",
+                    "title": "Vaste Prijs: €58per Stuk",
                     "text": "Een heldere all-in prijs per rolgordijn. Inclusief montagemateriaal en BTW, zonder voorrijkosten in Oudkarspel."
                 }
             ]
@@ -2732,7 +2732,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor het ophangen van een rolgordijn in Oudkarspel?",
-                    "answer": "Ik hanteer een vaste prijs van €65 per rolgordijn. Dit is voor de complete montage op een standaard locatie."
+                    "answer": "Ik hanteer een vaste prijs van €58per rolgordijn. Dit is voor de complete montage op een standaard locatie."
                 },
                 {
                     "question": "Is montage op een kunststof kozijn mogelijk?",
@@ -2796,7 +2796,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Prijs: €65",
-                    "text": "Een vaste all-in prijs van €65 per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Winkel."
+                    "text": "Een vaste all-in prijs van €58per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Winkel."
                 }
             ]
         },
@@ -2805,7 +2805,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor de montage van een rolgordijn in Winkel?",
-                    "answer": "Ik hanteer een helder tarief van €65 per rolgordijn voor de complete montage."
+                    "answer": "Ik hanteer een helder tarief van €58per rolgordijn voor de complete montage."
                 },
                 {
                     "question": "Is het beter om 'in de dag' of 'op de dag' te monteren?",
@@ -2868,8 +2868,8 @@ module.exports =
                     "text": "Ik heb ervaring met de uitdagingen van oude grachtenpanden en de betonnen muren van nieuwbouwwoningen in Alkmaar."
                 },
                 {
-                    "title": "Vaste Prijs: €65 per Stuk",
-                    "text": "Een heldere prijs van €65 per rolgordijn. Geen verrassingen en geen voorrijkosten in de regio Alkmaar."
+                    "title": "Vaste Prijs: €58per Stuk",
+                    "text": "Een heldere prijs van €58per rolgordijn. Geen verrassingen en geen voorrijkosten in de regio Alkmaar."
                 }
             ]
         },
@@ -2878,7 +2878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen in Alkmaar?",
-                    "answer": "De vaste prijs voor de montage is €65 per rolgordijn, inclusief BTW en standaard materiaal."
+                    "answer": "De vaste prijs voor de montage is €58per rolgordijn, inclusief BTW en standaard materiaal."
                 },
                 {
                     "question": "Mijn huis in de binnenstad heeft scheve muren. Is montage mogelijk?",
@@ -2942,7 +2942,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijk Tarief: €65",
-                    "text": "Ook in Bergen hanteer ik een helder tarief van €65 per rolgordijn, zonder voorrijkosten."
+                    "text": "Ook in Bergen hanteer ik een helder tarief van €58per rolgordijn, zonder voorrijkosten."
                 }
             ]
         },
@@ -2951,7 +2951,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost de montage van een rolgordijn in Bergen?",
-                    "answer": "De montagekosten bedragen €65 per stuk. Dit is een vast tarief voor een vakkundige en zorgvuldige installatie."
+                    "answer": "De montagekosten bedragen €58per stuk. Dit is een vast tarief voor een vakkundige en zorgvuldige installatie."
                 },
                 {
                     "question": "Monteert u ook design- of maatwerk rolgordijnen?",
@@ -3015,7 +3015,7 @@ module.exports =
                 },
                 {
                     "title": "Transparante Prijs: €65",
-                    "text": "Voor de montage betaalt u een vaste prijs van €65 per stuk. Geen voorrijkosten voor Schoorl."
+                    "text": "Voor de montage betaalt u een vaste prijs van €58per stuk. Geen voorrijkosten voor Schoorl."
                 }
             ]
         },
@@ -3024,7 +3024,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat rekent u voor het ophangen van een rolgordijn in Schoorl?",
-                    "answer": "De prijs is vast: €65 per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
+                    "answer": "De prijs is vast: €58per rolgordijn. Dit is een all-in tarief voor de montage, inclusief BTW en klein materiaal."
                 },
                 {
                     "question": "Is montage op een gestucte muur mogelijk zonder barsten?",
@@ -3088,7 +3088,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Prijs: €65",
-                    "text": "Een vaste all-in prijs van €65 per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Heiloo."
+                    "text": "Een vaste all-in prijs van €58per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Heiloo."
                 }
             ]
         },
@@ -3097,7 +3097,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor de montage van een rolgordijn in Heiloo?",
-                    "answer": "Ik hanteer een helder tarief van €65 per rolgordijn voor de complete montage."
+                    "answer": "Ik hanteer een helder tarief van €58per rolgordijn voor de complete montage."
                 },
                 {
                     "question": "Is het beter om 'in de dag' of 'op de dag' te monteren?",
@@ -3161,7 +3161,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Een heldere prijs van €65 per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Opmeer."
+                    "text": "Een heldere prijs van €58per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Opmeer."
                 }
             ]
         },
@@ -3170,7 +3170,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen in Opmeer?",
-                    "answer": "De kosten zijn €65 per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
+                    "answer": "De kosten zijn €58per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
                 },
                 {
                     "question": "Monteert u ook op kunststof kozijnen?",
@@ -3234,7 +3234,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Prijs: €65",
-                    "text": "Een vaste all-in prijs van €65 per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Hoogwoud."
+                    "text": "Een vaste all-in prijs van €58per rolgordijn. Inclusief BTW en klein materiaal, en geen voorrijkosten in Hoogwoud."
                 }
             ]
         },
@@ -3243,7 +3243,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat zijn de kosten voor de montage van een rolgordijn in Hoogwoud?",
-                    "answer": "Ik hanteer een helder tarief van €65 per rolgordijn voor de complete montage."
+                    "answer": "Ik hanteer een helder tarief van €58per rolgordijn voor de complete montage."
                 },
                 {
                     "question": "Is het beter om 'in de dag' of 'op de dag' te monteren?",
@@ -3307,7 +3307,7 @@ module.exports =
                 },
                 {
                     "title": "Duidelijke Kosten: €65",
-                    "text": "U betaalt een vaste prijs van €65 per rolgordijn. Geen verborgen kosten en geen voorrijkosten binnen Hensbroek."
+                    "text": "U betaalt een vaste prijs van €58per rolgordijn. Geen verborgen kosten en geen voorrijkosten binnen Hensbroek."
                 }
             ]
         },
@@ -3316,7 +3316,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost de montage van een rolgordijn in Hensbroek?",
-                    "answer": "De montage kost €65 per stuk, inclusief BTW. Dit is voor een vakkundige installatie op een standaard muur of kozijn."
+                    "answer": "De montage kost €58per stuk, inclusief BTW. Dit is voor een vakkundige installatie op een standaard muur of kozijn."
                 },
                 {
                     "question": "Mijn muren zijn van gips. Is dat een probleem?",
@@ -3379,8 +3379,8 @@ module.exports =
                     "text": "Ongeacht de ondergrond (hout, steen, gips), ik gebruik de juiste bevestigingsmaterialen voor een duurzame montage."
                 },
                 {
-                    "title": "Vaste Kosten: €65 per Gordijn",
-                    "text": "U weet vooraf precies waar u aan toe bent. De prijs is €65 per stuk, all-in en zonder voorrijkosten in Obdam."
+                    "title": "Vaste Kosten: €58per Gordijn",
+                    "text": "U weet vooraf precies waar u aan toe bent. De prijs is €58per stuk, all-in en zonder voorrijkosten in Obdam."
                 }
             ]
         },
@@ -3389,7 +3389,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat is de prijs voor het ophangen van een rolgordijn in Obdam?",
-                    "answer": "De vaste montageprijs is €65 per rolgordijn. Dit tarief is inclusief BTW en het benodigde standaard montagemateriaal."
+                    "answer": "De vaste montageprijs is €58per rolgordijn. Dit tarief is inclusief BTW en het benodigde standaard montagemateriaal."
                 },
                 {
                     "question": "Hoe bepaalt u of het 'in de dag' of 'op de dag' moet?",
@@ -3453,7 +3453,7 @@ module.exports =
                 },
                 {
                     "title": "Vaste Prijs: €65",
-                    "text": "Een heldere prijs van €65 per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Oterleek."
+                    "text": "Een heldere prijs van €58per rolgordijn. Dit is een all-in tarief zonder voorrijkosten in Oterleek."
                 }
             ]
         },
@@ -3462,7 +3462,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost het om een rolgordijn op te hangen in Oterleek?",
-                    "answer": "De kosten zijn €65 per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
+                    "answer": "De kosten zijn €58per rolgordijn. Dit is een vaste prijs voor de complete, vakkundige montage, inclusief BTW."
                 },
                 {
                     "question": "Monteert u ook op kunststof kozijnen?",

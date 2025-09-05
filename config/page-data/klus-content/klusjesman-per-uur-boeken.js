@@ -21,8 +21,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Geen voorrijkosten binnen Den Helder."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Geen voorrijkosten binnen Den Helder."
                 }
             ]
         },
@@ -31,7 +31,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Den Helder?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -98,8 +98,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Geen voorrijkosten binnen Julianadorp."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Geen voorrijkosten binnen Julianadorp."
                 }
             ]
         },
@@ -108,7 +108,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Julianadorp?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -175,8 +175,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -185,7 +185,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Schagen?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -252,8 +252,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -262,7 +262,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Huisduinen?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -329,8 +329,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -339,7 +339,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Breezand?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -406,8 +406,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -416,7 +416,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Van Ewijcksluis?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -483,8 +483,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -493,7 +493,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in 't Zand?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -560,8 +560,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
                 }
             ]
         },
@@ -570,7 +570,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur op Texel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -637,8 +637,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
                 }
             ]
         },
@@ -647,7 +647,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur op Texel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -714,8 +714,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
                 }
             ]
         },
@@ -724,7 +724,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur op Texel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -791,8 +791,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
                 }
             ]
         },
@@ -801,7 +801,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur op Texel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -868,8 +868,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
                 }
             ]
         },
@@ -878,7 +878,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur op Texel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -945,8 +945,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
                 }
             ]
         },
@@ -955,7 +955,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur op Texel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1022,8 +1022,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
                 }
             ]
         },
@@ -1032,7 +1032,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur op Texel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1099,8 +1099,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Vraag naar de voorwaarden voor Texel."
                 }
             ]
         },
@@ -1109,7 +1109,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur op Texel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1176,8 +1176,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1186,7 +1186,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Anna Paulowna?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1253,8 +1253,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1263,7 +1263,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Wieringerwaard?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1330,8 +1330,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1340,7 +1340,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in 't Veld?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1407,8 +1407,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1417,7 +1417,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Oudesluis?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1484,8 +1484,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1494,7 +1494,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Waardland?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1561,8 +1561,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1571,7 +1571,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Callantsoog?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1638,8 +1638,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1648,7 +1648,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Petten?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1715,8 +1715,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1725,7 +1725,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Bergen aan Zee?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1792,8 +1792,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1802,7 +1802,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Egmond aan Zee?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1869,8 +1869,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1879,7 +1879,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Groote Keeten?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -1946,8 +1946,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -1956,7 +1956,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Schagerbrug?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2023,8 +2023,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2033,7 +2033,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Sint Maarten?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2100,8 +2100,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2110,7 +2110,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Warmenhuizen?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2177,8 +2177,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2187,7 +2187,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Kolhorn?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2254,8 +2254,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2264,7 +2264,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Middenmeer?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2331,8 +2331,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2341,7 +2341,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Wieringerwerf?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2408,8 +2408,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2418,7 +2418,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Slootdorp?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2485,8 +2485,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2495,7 +2495,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Den Oever?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2562,8 +2562,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2572,7 +2572,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Hippolytushoef?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2639,8 +2639,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2649,7 +2649,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Westerland?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2716,8 +2716,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2726,7 +2726,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Heerhugowaard?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2793,8 +2793,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2803,7 +2803,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Broek op Langedijk?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2870,8 +2870,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2880,7 +2880,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Oudkarspel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -2947,8 +2947,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -2957,7 +2957,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Winkel?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3024,8 +3024,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3034,7 +3034,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Alkmaar?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3101,8 +3101,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3111,7 +3111,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Bergen?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3178,8 +3178,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3188,7 +3188,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Schoorl?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3255,8 +3255,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3265,7 +3265,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Heiloo?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3332,8 +3332,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3342,7 +3342,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Opmeer?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3409,8 +3409,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3419,7 +3419,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Hoogwoud?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3486,8 +3486,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3496,7 +3496,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Hensbroek?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3563,8 +3563,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3573,7 +3573,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Obdam?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
@@ -3640,8 +3640,8 @@ module.exports =
                     "text": "Ik beschik over het juiste gereedschap voor elke klus, van een boorhamer voor beton tot precisiegereedschap voor montagewerk."
                 },
                 {
-                    "title": "Duidelijk Tarief: €65 p/u",
-                    "text": "Een helder uurtarief van €65 inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
+                    "title": "Duidelijk Tarief: €58p/u",
+                    "text": "Een helder uurtarief van €58inclusief BTW, afgerekend per kwartier. Een eerlijke prijs voor vakwerk."
                 }
             ]
         },
@@ -3650,7 +3650,7 @@ module.exports =
             "questions": [
                 {
                     "question": "Wat kost een klusjesman per uur in Oterleek?",
-                    "answer": "Het uurtarief is €65 inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
+                    "answer": "Het uurtarief is €58inclusief BTW. Het eerste uur wordt volledig berekend, daarna wordt er per kwartier afgerekend. Materiaalkosten zijn exclusief."
                 },
                 {
                     "question": "Voor welke klussen kan ik u inhuren?",
