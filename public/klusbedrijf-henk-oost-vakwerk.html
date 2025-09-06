@@ -11,7 +11,7 @@
     <link rel="manifest" href="/images/site.webmanifest">
     <link rel="shortcut icon" href="/images/favicon.ico">
     <meta name="description"
-        content="Uw vertrouwde timmerman in Den Helder en de Kop van Noord-Holland. Klusbedrijf Henk Oost is specialist in houten kozijnen, deuren, kleine klussen en timmerwerk op maat. ✓ 25+ jaar ervaring ✓ 10 jaar garantie ✓ Lokale vakman.">
+    content="Uw vertrouwde timmerman in Den Helder en de Kop van Noord-Holland. Klusbedrijf Henk Oost is specialist in houten kozijnen, deuren en maatwerk timmerwerk op maat. ✓ 25+ jaar ervaring ✓ 10 jaar garantie ✓ Lokale vakman.">
     <link rel="canonical" href="https://klusbedrijfhenkoost.nl/klusbedrijf-henk-oost-vakwerk">
 
     <!-- JSON-LD Schema -->
@@ -20,7 +20,7 @@
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
         "name": "Klusbedrijf Henk Oost",
-        "description": "Uw lokale timmerman in Den Helder voor houten kozijnen, deuren, kleine klussen en renovaties. 25+ jaar ervaring en 10 jaar garantie.",
+    "description": "Specialist in houten kozijnen (inspectie, herstel & vervanging) en degelijk timmerwerk in Den Helder. Gratis inspectie + duidelijke prijsopgave. 25+ jaar ervaring en 10 jaar garantie.",
         "url": "https://klusbedrijfhenkoost.nl/klusbedrijf-henk-oost-vakwerk",
         "telephone": "+31619330634",
         "address": { "@type": "PostalAddress", "streetAddress": "Soembastraat 46", "postalCode": "1782SP", "addressLocality": "Den Helder", "addressCountry": "NL" },
@@ -33,7 +33,7 @@
                 { "@type": "Offer", "name": "Houten Kozijnen Plaatsen & Repareren", "description": "Vakkundige plaatsing en reparatie van houten kozijnen, bestand tegen het Helderse klimaat." },
                 { "@type": "Offer", "name": "Interieur Timmerwerk", "description": "Maatwerk interieur timmerwerk, inclusief deuren, kasten en afwerking." },
                 { "@type": "Offer", "name": "Tuin Houtwerk & Overkappingen", "description": "Duurzaam tuin-houtwerk zoals schuttingen en overkappingen op maat." },
-                { "@type": "Offer", "name": "Kleine Klussen & Reparaties", "description": "Vakkundige hulp bij alle kleine klussen zoals deurbeslag vervangen, meubelmontage, ophangwerk, en algemene reparaties." }
+                
             ]
         }
     }
@@ -70,8 +70,35 @@
             color: #1e293b;
         }
 
+        /* Enhanced highlighted selection animation */
+        @keyframes kozijnenHighlightPulse {
+            0% { box-shadow: 0 0 0 0 rgba(248,117,23,0.55); transform: scale(1.00); }
+            35% { box-shadow: 0 0 0 10px rgba(248,117,23,0); transform: scale(1.03); }
+            65% { box-shadow: 0 0 0 0 rgba(248,117,23,0.4); transform: scale(1.02); }
+            100% { box-shadow: 0 0 0 0 rgba(248,117,23,0); transform: scale(1.00); }
+        }
+        .kozijnen-auto-highlight {
+            animation: kozijnenHighlightPulse 1.4s ease-in-out 2;
+            position: relative;
+        }
+        .kozijnen-auto-progress-wrapper { position: relative; }
+        .kozijnen-auto-progress {
+            position: absolute;
+            left: 4px; right: 4px; bottom: 4px;
+            height: 5px;
+            border-radius: 3px;
+            background: linear-gradient(90deg,#fed7aa,#fb923c,#f97316);
+            background-size: 200% 100%;
+            animation: kozijnenProgressBar linear forwards;
+            box-shadow: 0 0 0 1px rgba(248,117,23,0.25),0 2px 4px rgba(0,0,0,0.15);
+        }
+        @keyframes kozijnenProgressBar {
+            from { width: 0%; background-position: 0 0; }
+            to { width: 100%; background-position: 100% 0; }
+        }
+
         .hero-bg {
-            background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.9)), url('/images/houten-kozijnen-ramen-en-deuren-plaatsen.jpeg');
+            background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.9)), url('/images/kozijnen-ramen-service-card.png');
             background-size: cover;
             background-position: center;
         }
@@ -201,8 +228,11 @@
                             <i class="fas fa-clock mr-1"></i> Vandaag aangevraagd = deze week reactie
                         </div>
                         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
-                            Vakmanschap voor<br><span class="text-brand-orange-400">uw droomhuis</span>
+                            Uw Specialist in<br><span class="text-brand-orange-400">Houten Kozijnen in Den Helder</span>
                         </h1>
+                        <p class="mt-3 text-base sm:text-lg text-slate-200 max-w-xl mx-auto lg:mx-0">
+                            Voor reparatie, plaatsing en vakkundig herstel van houtrot.
+                        </p>
                         <p class="mt-4 text-lg sm:text-xl font-light">
                             <span class="text-brand-orange-400 font-semibold">25+ jaar ervaring</span> •
                             <span class="text-white font-semibold">10 jaar garantie</span> •
@@ -231,7 +261,7 @@
                         <div
                             class="bg-white bg-opacity-95 backdrop-blur-sm rounded-xl shadow-2xl p-6 border-t-4 border-brand-orange-500">
                             <div class="text-center mb-6">
-                                <h2 class="text-xl font-bold text-slate-800">Gratis offerte in 60 seconden</h2>
+                                <h2 class="text-xl font-bold text-slate-800">Gratis Inspectie & Prijsopgave</h2>
                                 <p class="text-slate-600 mt-1 text-sm">Kies uw klus + contactgegevens = klaar!</p>
                                 <div
                                     class="mt-3 bg-green-100 text-green-700 py-1 px-3 rounded-lg inline-block text-sm font-medium">
@@ -269,11 +299,6 @@
                                             data-service="Deuren">
                                             <i class="fas fa-door-open text-brand-orange-500 text-lg mb-1"></i>
                                             <p class="font-medium text-xs text-slate-800">Deuren</p>
-                                        </div>
-                                        <div class="hero-service-option border-2 border-slate-200 rounded-lg p-3 text-center cursor-pointer transition-all hover:border-brand-orange-300"
-                                            data-service="Kleine Klussen">
-                                            <i class="fas fa-tools text-brand-orange-500 text-lg mb-1"></i>
-                                            <p class="font-medium text-xs text-slate-800">Kleine Klussen</p>
                                         </div>
                                         <div class="hero-service-option border-2 border-slate-200 rounded-lg p-3 text-center cursor-pointer transition-all hover:border-brand-orange-300"
                                             data-service="Timmerwerk">
@@ -366,7 +391,7 @@
                                         </button>
                                         <button type="button" onclick="heroSubmitForm()" id="hero-submit-btn"
                                             class="flex-2 bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-4 rounded-lg transition-colors text-sm urgency-pulse">
-                                            <i class="fas fa-rocket mr-1"></i> Offerte Aanvragen
+                                            <i class="fas fa-clipboard-check mr-1"></i> Inspectie & Prijsopgave Aanvragen
                                         </button>
                                     </div>
                                 </div>
@@ -414,9 +439,41 @@
     </header>
 
     <main>
-        <!-- Urgency Banner -->
-        <div
-            class="bg-gradient-to-r from-green-600 via-green-500 to-green-600 text-white py-3 text-center relative z-20 shadow-lg">
+        <!-- Moved Up: Specialist in houten kozijnen Section (formerly in Detailed Services) -->
+        <section class="py-16 bg-slate-100 border-b border-slate-200">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <img src="/images/woningkozijn.jpeg" alt="Voorbeeld van duurzaam geplaatst houten kozijn"
+                        class="rounded-lg shadow-lg w-full h-auto object-cover">
+                    <div>
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-brand-orange-500">Kozijnen & houtrot</h3>
+                        <h2 class="mt-2 text-3xl font-extrabold text-brand-dark">Specialist in houten kozijnen</h2>
+                        <p class="mt-4 text-lg text-slate-600">Houten kozijnen die bestand zijn tegen het Helderse klimaat. Vakkundig geplaatst voor perfecte isolatie en een authentieke uitstraling die de waarde van uw woning verhoogt.</p>
+                        <div class="mt-8 space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
+                                        class="fa-solid fa-hammer text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Houtrot Reparatie</h4>
+                                    <p class="text-slate-600">Wacht niet te lang. Ik repareer houtrot duurzaam en voorkom dure vervanging van uw kozijnen.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
+                                        class="fa-solid fa-wind text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Tochtvrij & Isolerend</h4>
+                                    <p class="text-slate-600">Perfect afgestelde kozijnen en deuren voor maximaal comfort en een lagere energierekening.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Urgency Banner (now follows kozijnen section) -->
+        <div class="bg-gradient-to-r from-green-600 via-green-500 to-green-600 text-white py-3 text-center relative z-20 shadow-lg">
             <div class="max-w-4xl mx-auto px-4">
                 <div class="flex items-center justify-center space-x-2">
                     <i class="fas fa-bolt text-yellow-300 animate-pulse"></i>
@@ -436,7 +493,7 @@
                     style="cursor: pointer;">
                     <div
                         class="absolute top-0 right-0 bg-brand-orange-500 text-white px-3 py-1 rounded-bl-lg text-sm font-bold">
-                        <i class="fas fa-file-invoice mr-1"></i> Offerte
+                        <i class="fas fa-search-location mr-1"></i> Gratis Inspectie
                     </div>
                     <img src="/images/kozijnen-ramen-service-card.png"
                         alt="Warme en comfortabele woning met moderne houten kozijnen"
@@ -446,7 +503,7 @@
                         <p class="text-sm text-brand-orange-600 mt-1">Kozijnen herstellen of vervangen</p>
                         <button
                             class="mt-3 bg-brand-orange-100 hover:bg-brand-orange-200 text-brand-orange-700 py-1 px-4 rounded-full text-sm transition-colors">
-                            <i class="fas fa-calculator mr-1"></i> Bereken prijs
+                            <i class="fas fa-search-location mr-1"></i> Plan Inspectie
                         </button>
                     </div>
                 </div>
@@ -454,7 +511,7 @@
                     style="cursor: pointer;">
                     <div
                         class="absolute top-0 right-0 bg-brand-orange-500 text-white px-3 py-1 rounded-bl-lg text-sm font-bold">
-                        <i class="fas fa-file-invoice mr-1"></i> Offerte
+                        <i class="fas fa-search-location mr-1"></i> Gratis Inspectie
                     </div>
                     <img src="/images/interior-timmerwerk-service-card.png"
                         alt="Stijlvol interieur op maat gemaakt door vakman"
@@ -464,7 +521,7 @@
                         <p class="text-sm text-brand-orange-600 mt-1">Interieur op maat gemaakt</p>
                         <button
                             class="mt-3 bg-brand-orange-100 hover:bg-brand-orange-200 text-brand-orange-700 py-1 px-4 rounded-full text-sm transition-colors">
-                            <i class="fas fa-calculator mr-1"></i> Bereken prijs
+                            <i class="fas fa-search-location mr-1"></i> Plan Inspectie
                         </button>
                     </div>
                 </div>
@@ -472,7 +529,7 @@
                     style="cursor: pointer;">
                     <div
                         class="absolute top-0 right-0 bg-brand-orange-500 text-white px-3 py-1 rounded-bl-lg text-sm font-bold">
-                        <i class="fas fa-file-invoice mr-1"></i> Offerte
+                        <i class="fas fa-search-location mr-1"></i> Gratis Inspectie
                     </div>
                     <img src="/images/tuin-houtwerk-service-card.png" alt="Prachtige tuin met schutting en overkapping"
                         class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
@@ -481,24 +538,7 @@
                         <p class="text-sm text-brand-orange-600 mt-1">Overkappingen & schuttingen</p>
                         <button
                             class="mt-3 bg-brand-orange-100 hover:bg-brand-orange-200 text-brand-orange-700 py-1 px-4 rounded-full text-sm transition-colors">
-                            <i class="fas fa-calculator mr-1"></i> Bereken prijs
-                        </button>
-                    </div>
-                </div>
-                <div class="bg-white rounded-lg shadow-xl overflow-hidden text-center group hover:shadow-2xl transition-all duration-300 relative"
-                    style="cursor: pointer;">
-                    <div
-                        class="absolute top-0 right-0 bg-brand-orange-500 text-white px-3 py-1 rounded-bl-lg text-sm font-bold">
-                        <i class="fas fa-file-invoice mr-1"></i> Offerte
-                    </div>
-                    <img src="/images/small-job-services-card.png" alt="Vakkundige kleine klussen en reparaties in huis"
-                        class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
-                    <div class="py-4 px-2">
-                        <p class="font-bold text-slate-800 text-lg">Kleine klussen & reparaties?</p>
-                        <p class="text-sm text-brand-orange-600 mt-1">Van deurbeslag tot meubelmontage</p>
-                        <button
-                            class="mt-3 bg-brand-orange-100 hover:bg-brand-orange-200 text-brand-orange-700 py-1 px-4 rounded-full text-sm transition-colors">
-                            <i class="fas fa-calculator mr-1"></i> Bereken prijs
+                            <i class="fas fa-search-location mr-1"></i> Plan Inspectie
                         </button>
                     </div>
                 </div>
@@ -586,111 +626,42 @@
         <section class="py-16 sm:py-24 bg-slate-100">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
                 <div class="text-center">
-                    <h2 class="text-3xl font-extrabold text-brand-dark">Oplossingen voor uw woning</h2>
+                    <h2 class="text-3xl font-extrabold text-brand-dark">Uw Persoonlijke Timmer-Specialist</h2>
                     <p class="mt-4 text-lg text-slate-600 max-w-3xl mx-auto">Geen grote aannemer, maar een vakman die
                         persoonlijk voor u werkt - van eerste gesprek tot laatste handeling.</p>
                 </div>
                 <div class="grid md:grid-cols-2 gap-12 items-center">
-                    <img src="/images/houten-kozijnen-landing.png" alt="Henk Oost bezig met houten kozijn renovatie"
-                        class="rounded-lg shadow-lg w-full h-auto object-cover">
-                    <div>
-                        <h3 class="text-sm font-bold uppercase tracking-wider text-brand-orange-500">Kozijnen & houtrot
-                        </h3>
-                        <h2 class="mt-2 text-3xl font-extrabold text-brand-dark">Specialist in houten kozijnen</h2>
-                        <p class="mt-4 text-lg text-slate-600">Houten kozijnen die bestand zijn tegen het Helderse
-                            klimaat. Vakkundig geplaatst voor perfecte isolatie en een authentieke uitstraling die de
-                            waarde van uw woning verhoogt.</p>
-                        <div class="mt-8 space-y-6">
-                            <div class="flex items-start space-x-4">
-                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
-                                        class="fa-solid fa-hammer text-brand-orange-500 text-xl"></i></div>
-                                <div>
-                                    <h4 class="font-bold text-lg">Houtrot Reparatie</h4>
-                                    <p class="text-slate-600">Wacht niet te lang. Ik repareer houtrot duurzaam en
-                                        voorkom dure vervanging van uw kozijnen.</p>
-                                </div>
-                            </div>
-                            <div class="flex items-start space-x-4">
-                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
-                                        class="fa-solid fa-wind text-brand-orange-500 text-xl"></i></div>
-                                <div>
-                                    <h4 class="font-bold text-lg">Tochtvrij & Isolerend</h4>
-                                    <p class="text-slate-600">Perfect afgestelde kozijnen en deuren voor maximaal
-                                        comfort en een lagere energierekening.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="grid md:grid-cols-2 gap-12 items-center">
                     <div class="md:order-last">
-                        <img src="/images/maatwerk-timmerwerk-image.png"
-                            alt="Maatwerk interieur timmerwerk door vakman Henk Oost"
+                        <img src="/images/achterkankozijnen.jpeg"
+                            alt="Vakmanschap aan houten kozijnen en interieurafwerking door Henk Oost"
                             class="rounded-lg shadow-lg w-full h-auto object-cover">
                     </div>
                     <div class="md:order-first">
                         <h3 class="text-sm font-bold uppercase tracking-wider text-brand-orange-500">Interieur
                             timmerwerk</h3>
-                        <h2 class="mt-2 text-3xl font-extrabold text-brand-dark">De perfecte finishing touch</h2>
-                        <p class="mt-4 text-lg text-slate-600">De perfecte afwerking voor uw interieur. Ik zorg voor een
-                            naadloze montage van deuren, kasten, plinten en meer voor een strak en verzorgd
-                            eindresultaat in uw woning.</p>
+                        <h2 class="mt-2 text-3xl font-extrabold text-brand-dark">Vakmanschap in Elk Detail</h2>
+                        <p class="mt-4 text-lg text-slate-600">De perfecte afwerking, binnen en buiten. Dezelfde precisie die essentieel is voor perfect sluitende kozijnen, pas ik toe op al het timmerwerk in uw woning – van naadloos afgewerkte deuren tot maatwerk kasten en plinten.</p>
                         <div class="mt-8 space-y-6">
                             <div class="flex items-start space-x-4">
                                 <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
                                         class="fa-solid fa-door-open text-brand-orange-500 text-xl"></i></div>
                                 <div>
-                                    <h4 class="font-bold text-lg">Deuren & Schuifpuien</h4>
-                                    <p class="text-slate-600">Een nieuwe voordeur of stijlvolle schuifpui verhoogt de
-                                        uitstraling. Ik zorg voor een tochtvrije installatie op maat.</p>
+                                    <h4 class="font-bold text-lg">Perfect Afgewerkte Deuren</h4>
+                                    <p class="text-slate-600">Een binnendeur die perfect sluit of een stijlvolle schuifpui. Ik zorg voor een naadloze en tochtvrije installatie.</p>
                                 </div>
                             </div>
                             <div class="flex items-start space-x-4">
                                 <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
                                         class="fa-solid fa-ruler-combined text-brand-orange-500 text-xl"></i></div>
                                 <div>
-                                    <h4 class="font-bold text-lg">Maatwerk Oplossingen</h4>
-                                    <p class="text-slate-600">Van een traprenovatie tot een op maat gemaakte kast, ik
-                                        lever vakmanschap voor elke situatie.</p>
+                                    <h4 class="font-bold text-lg">Meer dan Alleen Kozijnen</h4>
+                                    <p class="text-slate-600">Mijn vakmanschap strekt zich uit van traprenovaties tot op maat gemaakte kasten, altijd met oog voor detail.</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="grid md:grid-cols-2 gap-12 items-center">
-                    <img src="/images/reperatie-en-onderhoud-image.png"
-                        alt="Professionele reparatie en onderhoud van woning"
-                        class="rounded-lg shadow-lg w-full h-auto object-cover">
-                    <div>
-                        <h3 class="text-sm font-bold uppercase tracking-wider text-brand-orange-500">Kleine klussen &
-                            reparaties</h3>
-                        <h2 class="mt-2 text-3xl font-extrabold text-brand-dark">Geen klus te klein</h2>
-                        <p class="mt-4 text-lg text-slate-600">Voor alle kleine klussen in en rond uw woning. Van
-                            deurbeslag vervangen tot meubels monteren, van lekkende kranen tot schilderwerk - u hoeft
-                            maar één vakman te bellen. Snelle service en vakkundige afwerking.</p>
-                        <div class="mt-8 space-y-6">
-                            <div class="flex items-start space-x-4">
-                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
-                                        class="fa-solid fa-tools text-brand-orange-500 text-xl"></i></div>
-                                <div>
-                                    <h4 class="font-bold text-lg">Deuren & Ramen Service</h4>
-                                    <p class="text-slate-600">Klemmende deuren, sloten vervangen, deurbeslag monteren,
-                                        ramen afhangen en repareren, tochtstrips plaatsen.</p>
-                                </div>
-                            </div>
-                            <div class="flex items-start space-x-4">
-                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i
-                                        class="fa-solid fa-screwdriver-wrench text-brand-orange-500 text-xl"></i></div>
-                                <div>
-                                    <h4 class="font-bold text-lg">Montage & Ophangwerk</h4>
-                                    <p class="text-slate-600">Lampen ophangen, gordijnrails monteren, meubels in elkaar
-                                        zetten, plankjes ophangen, TV-beugels en meer.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
@@ -706,8 +677,7 @@
                     <div class="p-6 bg-white rounded-lg shadow-sm">
                         <div class="text-brand-orange-500 font-extrabold text-5xl mb-4">1.</div>
                         <h3 class="text-xl font-bold text-brand-dark mb-2">Persoonlijk gesprek</h3>
-                        <p class="text-slate-600">Binnen 5 werkdagen kom ik langs voor een gratis inspectie en bespreken
-                            we uw wensen. U krijgt direct een prijsindicatie.</p>
+                        <p class="text-slate-600">Ik neem snel contact op voor een gratis inspectie, vaak al deze week mogelijk. We bespreken uw wensen en u krijgt direct een prijsindicatie.</p>
                     </div>
                     <div class="p-6 bg-white rounded-lg shadow-sm">
                         <div class="text-brand-orange-500 font-extrabold text-5xl mb-4">2.</div>
@@ -776,10 +746,8 @@
         <section id="contact" class="py-16 sm:py-24 bg-slate-100">
             <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-12">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-brand-dark">Krijg deze week nog
-                        een offerte</h2>
-                    <p class="mt-4 text-lg text-slate-600">Bij tijdige aanvraag: <span class="font-semibold">inspectie
-                            binnen 5 werkdagen</span> en prijs direct na bezichtiging.</p>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-brand-dark">Plan Vandaag Nog Uw Inspectie</h2>
+            <p class="mt-4 text-lg text-slate-600">Na uw aanvraag neem ik snel contact op om de inspectie in te plannen. Vaak kan dit al deze week.</p>
                     <div class="mt-4 bg-brand-orange-100 text-brand-orange-700 py-2 px-4 rounded-lg inline-block">
                         <i class="fa-solid fa-bolt mr-2"></i> Directe reactie, ook in weekenden
                     </div>
@@ -813,14 +781,14 @@
                             class="block text-sm font-semibold text-brand-dark-700 mb-2">Beschrijving van het project
                             *</label>
                         <textarea id="description" name="message" rows="4"
-                            placeholder="Beschrijf hier uw wensen voor kozijnen, deuren, kleine klussen of ander timmerwerk. Vermeld ook uw woonplaats en wanneer u het werk uitgevoerd wilt hebben. Ik neem direct contact op."
+                            placeholder="Vertel kort over uw kozijnen. Gaat het om houtrot, een klemmend raam, of iets anders? Vermeld ook uw woonplaats."
                             required
                             class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500"></textarea>
                     </div>
                     <input type="hidden" name="source" value="klusbedrijf-henk-oost-vakwerk">
                     <button type="submit"
                         class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold text-lg py-4 px-8 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl">
-                        <i class="fas fa-paper-plane mr-2"></i> Vraag Nu Gratis Offerte Aan
+                        <i class="fas fa-clipboard-check mr-2"></i> Vraag Gratis Inspectie & Prijsopgave Aan
                     </button>
                     <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-2 text-center text-xs text-slate-600">
                         <div class="flex flex-col items-center p-2 rounded-lg bg-slate-50">
@@ -870,7 +838,7 @@
                         </a>
                         <a href="#contact" class="flex items-center space-x-3 group">
                             <i class="fa-solid fa-envelope text-brand-orange-400 text-xl"></i>
-                            <span class="group-hover:text-white transition-colors">Vraag een offerte aan</span>
+                            <span class="group-hover:text-white transition-colors">Plan een inspectie</span>
                         </a>
                     </div>
                     <!-- Column 3: Werkgebied -->
@@ -903,15 +871,16 @@
         <button onclick="scrollToContact()"
             class="bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold py-4 px-6 rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 flex items-center space-x-3 group urgency-pulse">
             <i class="fas fa-rocket text-xl group-hover:rotate-12 transition-transform duration-300"></i>
-            <span class="hidden sm:inline">Vandaag nog offerte</span>
-            <span class="sm:hidden">Direct offerte</span>
+            <span class="hidden sm:inline">Plan vandaag inspectie</span>
+            <span class="sm:hidden">Direct inspectie</span>
         </button>
     </div>
 
     <!-- Multi-Step Form Modal (unchanged logic, only minor text tweaks if needed) -->
     <div id="multi-step-modal"
         class="fixed inset-0 bg-brand-dark-900 bg-opacity-80 z-50 hidden items-center justify-center p-4"
-        onclick="closeModal(event)">
+        role="dialog" aria-modal="true" aria-labelledby="multi-step-modal-title" aria-describedby="multi-step-modal-desc"
+        onclick="closeModal(event)" onkeydown="handleModalKey(event)">
         <div id="multi-step-container"
             class="bg-white rounded-xl shadow-2xl w-full max-w-lg mx-auto overflow-hidden transform transition-all">
             <input type="hidden" id="service-clicked-input" name="service_clicked">
@@ -963,8 +932,8 @@
                     terug</button>
             </div>
             <div id="form-step-4" class="form-step p-6 sm:p-8 hidden">
-                <h2 class="text-2xl sm:text-3xl font-bold text-center text-brand-dark-800">Offerte bijna klaar! ✅</h2>
-                <p class="text-center text-slate-600 mt-2">Vul uw gegevens in en ontvang een vrijblijvende offerte.</p>
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-brand-dark-800">Inspectie & Prijsopgave ✅</h2>
+                <p class="text-center text-slate-600 mt-2">Vul uw gegevens in voor een gratis inspectie met duidelijke prijsopgave.</p>
                 <div class="space-y-4 mt-8">
                     <input type="text" id="name-input" placeholder="Uw naam *" class="form-input-style">
                     <input type="tel" id="phone-input" placeholder="Telefoonnummer *" class="form-input-style">
@@ -972,7 +941,7 @@
                 </div>
                 <button onclick="submitForm()" id="submit-btn"
                     class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg mt-6 transition-colors">Vrijblijvende
-                    Offerte Aanvragen</button>
+                    Inspectie & Prijsopgave Aanvragen</button>
                 <button onclick="goToStep(3)"
                     class="w-full text-center mt-4 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga
                     terug</button>
@@ -1170,6 +1139,7 @@
         document.addEventListener('DOMContentLoaded', function () {
             // Handle hero service selection in step 1
             const heroServiceOptions = document.querySelectorAll('.hero-service-option');
+            const heroSelectedServiceInput = document.getElementById('hero-selected-service');
 
             heroServiceOptions.forEach(option => {
                 option.addEventListener('click', function () {
@@ -1183,7 +1153,7 @@
 
                     // Set the selected service value
                     heroSelectedService = this.getAttribute('data-service');
-                    document.getElementById('hero-selected-service').value = heroSelectedService;
+                    if (heroSelectedServiceInput) heroSelectedServiceInput.value = heroSelectedService;
 
                     // Auto-advance to next step after a short delay
                     setTimeout(() => {
@@ -1191,6 +1161,25 @@
                     }, 600);
                 });
             });
+
+            // Ad landing optimization: skip Step 1 entirely if ?ad=kozijnen
+            (function(){
+                const params = new URLSearchParams(window.location.search);
+                const adParam = params.get('ad');
+                if (adParam && adParam.toLowerCase() === 'kozijnen') {
+                    // Preselect service implicitly
+                    heroSelectedService = 'Kozijnen & Ramen';
+                    if (heroSelectedServiceInput) heroSelectedServiceInput.value = heroSelectedService;
+                    // Hide step 1, show step 2 immediately
+                    const step1 = document.getElementById('hero-step-1');
+                    const step2 = document.getElementById('hero-step-2');
+                    if (step1 && step2) {
+                        step1.classList.add('hidden');
+                        step2.classList.remove('hidden');
+                        heroCurrentStep = 2;
+                    }
+                }
+            })();
 
             // Handle original service selection (for other forms on page)
             const serviceOptions = document.querySelectorAll('.service-option');
@@ -1428,7 +1417,25 @@
                 console.error('Form submission error:', error);
                 alert('Er is iets misgegaan bij het verzenden. Probeer het later opnieuw of bel direct.');
                 submitBtn.disabled = false;
-                submitBtn.innerHTML = 'Vrijblijvende Offerte Aanvragen';
+                submitBtn.innerHTML = 'Inspectie & Prijsopgave Aanvragen';
+            }
+        }
+
+        // Accessibility: handle ESC close and focus trap inside modal
+        function handleModalKey(e) {
+            const modal = document.getElementById('multi-step-modal');
+            if (!modal || modal.style.display === 'none' || modal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            } else if (e.key === 'Tab') {
+                const focusableSelectors = 'button, [href], input, textarea, select, [tabindex]:not([tabindex="-1"])';
+                const focusable = Array.from(modal.querySelectorAll(focusableSelectors)).filter(el => !el.disabled && el.offsetParent !== null);
+                if (focusable.length === 0) return;
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+                if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+                else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
             }
         }
     </script>
