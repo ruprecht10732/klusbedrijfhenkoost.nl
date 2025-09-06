@@ -33,4 +33,11 @@ router.get('/klusbedrijf-henk-oost-vakwerk', (req, res) => {
     });
 });
 
+// New specialized landing page for houtrot / kozijnen reparatie ads
+router.get('/klusbedrijf-henk-oost-houtrot-kozijnen', (req, res) => {
+    res.sendFile('klusbedrijf-henk-oost-houtrot-kozijnen.html', {
+        root: path.join(__dirname, '../public')
+    });
+});
+
 module.exports = router;
