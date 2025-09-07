@@ -1123,14 +1123,10 @@
                 .then(response => response.json())
                 .then(data => {
                     if (data.success) {
-                        // Show success step
-                        heroGoToStep('success');
-
-                        // Hide trust indicators on success
-                        document.getElementById('hero-trust-indicators').style.display = 'none';
-
-                        // Track conversion with enhanced data
-                        pushFormSubmission('hero_multistep', heroSelectedService, formData.description);
+                            // Push lightweight GTM event only (actual Ads conversion fires on /thank-you)
+                            try { pushFormSubmission('hero_multistep', heroSelectedService, formData.description); } catch(e) { console.warn('Form submission tracking failed', e); }
+                            const redirect = data.redirectUrl || '/thank-you';
+                            window.location.href = redirect;
                     } else {
                         throw new Error(data.message || 'Submission failed');
                     }
@@ -1258,17 +1254,11 @@
 
             function handleFormSubmission(e, form) {
                 e.preventDefault();
-
-                const formContainer = form.parentElement;
-                const successMessage = document.createElement('div');
-                successMessage.className = 'bg-green-100 border-l-4 border-green-500 text-green-700 p-6 rounded-lg text-center';
-                successMessage.innerHTML = `
-                    <div class="flex items-center justify-center mb-4">
-                        <i class="fas fa-check-circle text-green-500 text-4xl"></i>
-                    </div>
-                    <h3 class="font-bold text-xl mb-2">Bedankt voor uw aanvraag!</h3>
-                    <p class="text-lg">Henk neemt zo spoedig mogelijk contact met u op.</p>
-                `;
+                    const submitBtn = form.querySelector('button[type="submit"]');
+                    if (submitBtn) {
+                        submitBtn.disabled = true;
+                        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-1"></i> Verzenden...';
+                    }
 
                 const formData = new URLSearchParams();
                 const nameField = form.querySelector('input[name="name"]');
@@ -1285,26 +1275,22 @@
 
                 fetch(form.getAttribute('action'), {
                     method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/x-www-form-urlencoded'
-                    },
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/json' },
                     body: formData
                 })
-                    .then(response => {
-                        formContainer.innerHTML = '';
-                        formContainer.appendChild(successMessage);
-
-                        // Track conversion with form data
+                .then(r => r.json().catch(() => ({})))
+                .then(data => {
+                    try {
                         const selectedService = form.querySelector('input[name="selected-service"]');
                         pushFormSubmission('main_contact_form', selectedService?.value || 'general', messageField.value);
-
-                        successMessage.scrollIntoView({ behavior: 'smooth' });
-                    })
-                    .catch(error => {
-                        console.error('Form submission error:', error);
-                        formContainer.innerHTML = '';
-                        formContainer.appendChild(successMessage);
-                    });
+                    } catch(err) { console.warn('Tracking push failed', err); }
+                    const redirect = (data && data.redirectUrl) || '/thank-you';
+                    window.location.href = redirect;
+                })
+                .catch(error => {
+                    console.error('Form submission error:', error);
+                    window.location.href = '/thank-you';
+                });
             }
         });
 
