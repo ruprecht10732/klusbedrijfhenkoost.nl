@@ -40,4 +40,11 @@ router.get('/klusbedrijf-henk-oost-houtrot-kozijnen', (req, res) => {
     });
 });
 
+// New standalone landing page for gratis inspectie
+router.get('/gratis-inspectie', (req, res) => {
+    res.sendFile('gratis-inspectie.html', {
+        root: path.join(__dirname, '../public')
+    });
+});
+
 module.exports = router;

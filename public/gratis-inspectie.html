@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klusbedrijf Henk Oost | Uw Timmerman in Den Helder & Kop van Noord-Holland</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="manifest" href="/images/site.webmanifest">
+    <link rel="shortcut icon" href="/images/favicon.ico">
+    <meta name="description"
+    content="Uw vertrouwde timmerman in Den Helder en de Kop van Noord-Holland. Klusbedrijf Henk Oost is specialist in houten kozijnen, deuren en maatwerk timmerwerk op maat. ✓ 25+ jaar ervaring ✓ 10 jaar garantie ✓ Lokale vakman.">
+    <link rel="canonical" href="https://klusbedrijfhenkoost.nl/klusbedrijf-henk-oost-vakwerk">
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Klusbedrijf Henk Oost",
+    "description": "Specialist in houten kozijnen (inspectie, herstel & vervanging) en degelijk timmerwerk in Den Helder. Gratis inspectie + duidelijke prijsopgave. 25+ jaar ervaring en 10 jaar garantie.",
+        "url": "https://klusbedrijfhenkoost.nl/klusbedrijf-henk-oost-vakwerk",
+        "telephone": "+31619330634",
+        "address": { "@type": "PostalAddress", "streetAddress": "Soembastraat 46", "postalCode": "1782SP", "addressLocality": "Den Helder", "addressCountry": "NL" },
+        "geo": { "@type": "GeoCoordinates", "latitude": "52.9544", "longitude": "4.7638" },
+        "openingHours": "Mo-Fr 08:00-18:00, Sa 08:00-17:00",
+        "serviceArea": { "@type": "GeoCircle", "geoMidpoint": { "@type": "GeoCoordinates", "latitude": "52.9544", "longitude": "4.7638" }, "geoRadius": "35000" },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog", "name": "Timmerwerk Diensten",
+            "itemListElement": [
+                { "@type": "Offer", "name": "Houten Kozijnen Plaatsen & Repareren", "description": "Vakkundige plaatsing en reparatie van houten kozijnen, bestand tegen het Helderse klimaat." },
+                { "@type": "Offer", "name": "Interieur Timmerwerk", "description": "Maatwerk interieur timmerwerk, inclusief deuren, kasten en afwerking." },
+                { "@type": "Offer", "name": "Tuin Houtwerk & Overkappingen", "description": "Duurzaam tuin-houtwerk zoals schuttingen en overkappingen op maat." },
+                
+            ]
+        }
+    }
+    </script>
+
+    <!-- Fonts and Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-orange': { 50: '#fff7ed', 100: '#ffedd5', 200: '#fed7aa', 300: '#fdba74', 400: '#fb923c', 500: '#F87517', 600: '#ea580c', 700: '#c2410c', 800: '#9a3412', 900: '#7c2d12' },
+                        'brand-dark': { 50: '#f8fafc', 100: '#f1f5f9', 200: '#e2e8f0', 300: '#cbd5e1', 400: '#94a3b8', 500: '#64748b', 600: '#475569', 700: '#334155', 800: '#1e293b', 900: '#0f172a' }
+                    },
+                    fontFamily: {
+                        'sans': ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+
+        /* Enhanced highlighted selection animation */
+        @keyframes kozijnenHighlightPulse {
+            0% { box-shadow: 0 0 0 0 rgba(248,117,23,0.55); transform: scale(1.00); }
+            35% { box-shadow: 0 0 0 10px rgba(248,117,23,0); transform: scale(1.03); }
+            65% { box-shadow: 0 0 0 0 rgba(248,117,23,0.4); transform: scale(1.02); }
+            100% { box-shadow: 0 0 0 0 rgba(248,117,23,0); transform: scale(1.00); }
+        }
+        .kozijnen-auto-highlight {
+            animation: kozijnenHighlightPulse 1.4s ease-in-out 2;
+            position: relative;
+        }
+        .kozijnen-auto-progress-wrapper { position: relative; }
+        .kozijnen-auto-progress {
+            position: absolute;
+            left: 4px; right: 4px; bottom: 4px;
+            height: 5px;
+            border-radius: 3px;
+            background: linear-gradient(90deg,#fed7aa,#fb923c,#f97316);
+            background-size: 200% 100%;
+            animation: kozijnenProgressBar linear forwards;
+            box-shadow: 0 0 0 1px rgba(248,117,23,0.25),0 2px 4px rgba(0,0,0,0.15);
+        }
+        @keyframes kozijnenProgressBar {
+            from { width: 0%; background-position: 0 0; }
+            to { width: 100%; background-position: 100% 0; }
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.9)), url('/images/kozijnen-ramen-service-card.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Floating CTA styles */
+        .shadow-3xl {
+            box-shadow: 0 35px 60px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        #floating-cta button {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        #floating-cta button:hover {
+            transform: translateY(-2px) scale(1.05);
+        }
+
+        /* Quick Service Selection Styles */
+        .service-option {
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .service-option:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(248, 117, 23, 0.15);
+        }
+
+        .service-option.selected {
+            background-color: #fff7ed;
+            border-color: #F87517;
+            color: #ea580c;
+        }
+
+        .urgency-pulse {
+            animation: urgency-pulse 2s infinite;
+        }
+
+        @keyframes urgency-pulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(248, 117, 23, 0.4);
+            }
+
+            50% {
+                box-shadow: 0 0 0 8px rgba(248, 117, 23, 0);
+            }
+        }
+    </style>
+
+    <!-- Cookie Consent -->
+    <script type="text/javascript" charset="UTF-8">
+        function initCookieConsent() { cookieconsent.run({ "notice_banner_type": "simple", "consent_type": "express", "palette": "light", "language": "nl", "page_load_consent_levels": ["strictly-necessary"], "notice_banner_reject_button_hide": false, "preferences_center_close_button_hide": false, "page_refresh_confirmation_buttons": false, "website_name": "https://klusbedrijfhenkoost.nl" }); }
+    </script>
+    <script type="text/javascript" src="https://www.termsfeed.com/public/cookie-consent/4.2.0/cookie-consent.js"
+        charset="UTF-8" async onload="initCookieConsent()"></script>
+
+    <!-- Google Tag Manager -->
+    <script>
+        // Initialize dataLayer before GTM
+        window.dataLayer = window.dataLayer || [];
+
+        // GTM initialization
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-KNJ5Q9VD');
+
+        // Helper functions for conversion tracking (to be called from GTM)
+        function pushFormSubmission(formType, serviceType, location) {
+            window.dataLayer.push({
+                'event': 'form_submission',
+                'form_type': formType || 'contact_form',
+                'service_type': serviceType || 'general',
+                'customer_location': location || 'unknown',
+                'conversion_value': 50, // Estimate lead value in EUR
+                'currency': 'EUR'
+            });
+        }
+
+        function pushPhoneClick(location) {
+            window.dataLayer.push({
+                'event': 'phone_click',
+                'click_location': location || 'unknown',
+                'conversion_value': 25, // Phone click value
+                'currency': 'EUR'
+            });
+        }
+    </script>
+
+</head>
+
+<body class="bg-slate-50">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KNJ5Q9VD" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+
+    <!-- Header & Hero Section -->
+    <header class="hero-bg text-white min-h-screen flex items-center">
+        <div class="w-full px-4 sm:px-6 lg:px-8 py-6">
+            <div class="max-w-6xl mx-auto">
+                <!-- Header Bar -->
+                <div class="flex justify-between items-center mb-8">
+                    <div class="bg-white p-2 rounded-lg shadow-sm">
+                        <img src="/images/logo.png" alt="Klusbedrijf Henk Oost Logo" class="h-10">
+                    </div>
+                    <a href="tel:+31619330634" onclick="pushPhoneClick('hero_header');"
+                        class="font-semibold text-sm sm:text-base flex items-center space-x-2 bg-brand-orange-500 hover:bg-brand-orange-600 px-4 py-2 rounded-lg transition-colors urgency-pulse">
+                        <span class="hidden md:inline">🔥 Bel nu direct:</span>
+                        <span class="md:hidden">📞</span>
+                        <span class="font-bold">+31619330634</span>
+                        <i class="fa-solid fa-phone-volume text-white text-xl ml-1 animate-bounce"></i>
+                    </a>
+                </div>
+
+                <!-- Hero Content -->
+                <div class="grid lg:grid-cols-2 gap-8 items-start">
+                    <!-- Left Column: Hero Text -->
+                    <div class="text-center lg:text-left order-2 lg:order-1">
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                            Plan Uw Gratis<br><span class="text-brand-orange-400">Houtrot Inspectie in Den Helder</span>
+                        </h1>
+                        <p class="mt-4 text-base sm:text-lg text-slate-200 max-w-xl mx-auto lg:mx-0">
+                            Ontvang eerlijk advies van een specialist. Voorkom dure vervanging en verdere schade.
+                        </p>
+                        <p class="mt-6 text-lg sm:text-xl font-medium text-brand-orange-200">
+                            25+ jaar ervaring • 10 jaar garantie • 5/5 op Google • Eén vaste vakman
+                        </p>
+
+                        <!-- Social Proof in Hero -->
+                        <div class="mt-6 flex items-center justify-center lg:justify-start gap-6">
+                            <div class="flex flex-col items-center lg:items-start">
+                                <div class="flex text-yellow-400 text-xl">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                                <p class="text-sm font-semibold text-white mt-1">5/5 op Google</p>
+                            </div>
+                            <div class="text-center lg:text-left">
+                                <p class="text-white font-semibold text-lg">350+ Tevreden Klanten</p>
+                                <p class="text-brand-orange-300 text-sm">Kop van Noord-Holland</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Optimized Hero Form -->
+                    <div class="order-1 lg:order-2 w-full max-w-lg mx-auto lg:mx-0 lg:ml-auto transform lg:-translate-y-8">
+                        <div class="bg-white bg-opacity-95 backdrop-blur-sm rounded-xl shadow-2xl p-6 border-t-4 border-brand-orange-500">
+                            <div class="text-center mb-4">
+                                <a href="tel:+31619330634" onclick="pushPhoneClick('hero_form_top');" class="inline-flex items-center justify-center mb-3 text-brand-orange-600 font-semibold text-sm hover:text-brand-orange-700">
+                                    <i class="fa-solid fa-phone-volume mr-2"></i> Bel direct: <span class="ml-1 font-bold">+31 6 19 33 06 34</span>
+                                </a>
+                                <h2 class="text-xl font-bold text-slate-800">Ja, ik wil een gratis inspectie</h2>
+                                <p class="text-slate-600 mt-1 text-sm">3 snelle stappen • binnen 24 uur reactie</p>
+                                <div class="mt-3 bg-green-100 text-green-700 py-1 px-3 rounded-lg inline-block text-sm font-medium">
+                                    <i class="fas fa-shield-alt mr-1"></i> 100% vrijblijvend
+                                </div>
+                            </div>
+
+                            <!-- Multi-Step Hero Form -->
+                            <div id="hero-multistep-form">
+                                <!-- Step 1: Service Selection -->
+                                <div id="hero-step-1" class="hero-form-step">
+                                    <div class="text-center mb-4">
+                                        <div class="flex justify-center items-center space-x-2 mb-2">
+                                            <div
+                                                class="w-6 h-6 bg-brand-orange-500 text-white rounded-full flex items-center justify-center text-xs font-bold">
+                                                1</div>
+                                            <div
+                                                class="w-6 h-6 bg-slate-300 text-slate-600 rounded-full flex items-center justify-center text-xs">
+                                                2</div>
+                                            <div
+                                                class="w-6 h-6 bg-slate-300 text-slate-600 rounded-full flex items-center justify-center text-xs">
+                                                3</div>
+                                        </div>
+                                        <h3 class="text-lg font-bold text-slate-800">Waar kan ik u mee helpen?</h3>
+                                        <p class="text-slate-600 text-sm">Kies het type klus</p>
+                                    </div>
+
+                                    <div class="grid grid-cols-2 gap-2 mb-6">
+                                        <div class="hero-service-option border-2 border-slate-200 rounded-lg p-3 text-center cursor-pointer transition-all hover:border-brand-orange-300"
+                                            data-service="Kozijnen & Ramen">
+                                            <i class="fas fa-window-maximize text-brand-orange-500 text-lg mb-1"></i>
+                                            <p class="font-medium text-xs text-slate-800">Kozijnen & Ramen</p>
+                                        </div>
+                                        <div class="hero-service-option border-2 border-slate-200 rounded-lg p-3 text-center cursor-pointer transition-all hover:border-brand-orange-300"
+                                            data-service="Deuren">
+                                            <i class="fas fa-door-open text-brand-orange-500 text-lg mb-1"></i>
+                                            <p class="font-medium text-xs text-slate-800">Deuren</p>
+                                        </div>
+                                        <div class="hero-service-option border-2 border-slate-200 rounded-lg p-3 text-center cursor-pointer transition-all hover:border-brand-orange-300"
+                                            data-service="Timmerwerk">
+                                            <i class="fas fa-hammer text-brand-orange-500 text-lg mb-1"></i>
+                                            <p class="font-medium text-xs text-slate-800">Timmerwerk</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Step 2: Contact Information -->
+                                <div id="hero-step-2" class="hero-form-step hidden">
+                                    <div class="text-center mb-4">
+                                        <div class="flex justify-center items-center space-x-2 mb-2">
+                                            <div
+                                                class="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs">
+                                                ✓</div>
+                                            <div
+                                                class="w-6 h-6 bg-brand-orange-500 text-white rounded-full flex items-center justify-center text-xs font-bold">
+                                                2</div>
+                                            <div
+                                                class="w-6 h-6 bg-slate-300 text-slate-600 rounded-full flex items-center justify-center text-xs">
+                                                3</div>
+                                        </div>
+                                        <h3 class="text-lg font-bold text-slate-800">Uw contactgegevens</h3>
+                                        <p class="text-slate-600 text-sm">Zodat Henk u kan bereiken</p>
+                                    </div>
+
+                                    <div class="space-y-4">
+                                        <div>
+                                            <input type="text" id="hero-name" name="name" required autocomplete="name"
+                                                class="w-full px-3 py-2.5 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 placeholder-slate-400 text-slate-800 bg-white text-sm"
+                                                placeholder="Uw naam *">
+                                        </div>
+                                        <div>
+                                            <input type="tel" id="hero-phone" name="phone" required autocomplete="tel" inputmode="tel"
+                                                class="w-full px-3 py-2.5 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 placeholder-slate-400 text-slate-800 bg-white text-sm"
+                                                placeholder="Telefoonnummer *">
+                                        </div>
+                                        <div>
+                                            <input type="email" id="hero-email" name="email" required autocomplete="email"
+                                                class="w-full px-3 py-2.5 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 placeholder-slate-400 text-slate-800 bg-white text-sm"
+                                                placeholder="E-mailadres *">
+                                        </div>
+                                    </div>
+
+                                    <div class="flex space-x-3 mt-6">
+                                        <button type="button" onclick="heroGoToStep(1)"
+                                            class="flex-1 bg-slate-200 hover:bg-slate-300 text-slate-700 font-medium py-2.5 px-4 rounded-lg transition-colors text-sm">
+                                            ← Terug
+                                        </button>
+                                        <button type="button" onclick="heroNextStep(3)"
+                                            class="flex-2 bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold py-2.5 px-4 rounded-lg transition-colors text-sm">
+                                            Volgende →
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Step 3: Optional Description -->
+                                <div id="hero-step-3" class="hero-form-step hidden">
+                                    <div class="text-center mb-4">
+                                        <div class="flex justify-center items-center space-x-2 mb-2">
+                                            <div
+                                                class="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs">
+                                                ✓</div>
+                                            <div
+                                                class="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs">
+                                                ✓</div>
+                                            <div
+                                                class="w-6 h-6 bg-brand-orange-500 text-white rounded-full flex items-center justify-center text-xs font-bold">
+                                                3</div>
+                                        </div>
+                                        <h3 class="text-lg font-bold text-slate-800">Korte omschrijving</h3>
+                                        <p class="text-slate-600 text-sm"><span
+                                                class="text-green-600 font-medium">Optioneel:</span> Dit helpt Henk u
+                                            beter te helpen</p>
+                                    </div>
+
+                                    <div class="space-y-4">
+                                        <div>
+                                            <textarea id="hero-description" name="description" rows="3" autocomplete="off"
+                                                class="w-full px-3 py-2.5 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500 placeholder-slate-400 text-slate-800 bg-white text-sm resize-none"
+                                                placeholder="Bijv. 'Nieuwe voordeur plaatsen' of 'Raam repareren' (optioneel)"></textarea>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex space-x-3 mt-6">
+                                        <button type="button" onclick="heroGoToStep(2)"
+                                            class="flex-1 bg-slate-200 hover:bg-slate-300 text-slate-700 font-medium py-2.5 px-4 rounded-lg transition-colors text-sm">
+                                            ← Terug
+                                        </button>
+                                        <button type="button" onclick="heroSubmitForm()" id="hero-submit-btn"
+                                            class="flex-2 bg-green-500 hover:bg-green-600 text-white font-bold py-2.5 px-4 rounded-lg transition-colors text-sm urgency-pulse">
+                                            <i class="fas fa-clipboard-check mr-1"></i> Inspectie & Prijsopgave Aanvragen
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Success Step -->
+                                <div id="hero-step-success" class="hero-form-step hidden text-center">
+                                    <div class="mb-4">
+                                        <i class="fas fa-check-circle text-green-500 text-4xl animate-pulse"></i>
+                                    </div>
+                                    <h3 class="text-lg font-bold text-slate-800 mb-2">Gelukt! Uw aanvraag is ontvangen
+                                    </h3>
+                                    <p class="text-slate-600 text-sm mb-4">Henk belt u zo snel mogelijk terug.</p>
+                                    <div class="bg-brand-orange-100 p-3 rounded-lg">
+                                        <p class="text-brand-orange-700 text-sm font-medium">📞 Meestal binnen 4 uur op
+                                            werkdagen</p>
+                                    </div>
+                                </div>
+
+                                <!-- Trust Indicators -->
+                                <div class="grid grid-cols-3 gap-1 text-center text-xs text-slate-600 mt-4"
+                                    id="hero-trust-indicators">
+                                    <div class="flex flex-col items-center p-1">
+                                        <i class="fas fa-user-check text-brand-orange-500 mb-1 text-sm"></i>
+                                        <p>Persoonlijk</p>
+                                    </div>
+                                    <div class="flex flex-col items-center p-1">
+                                        <i class="fas fa-clock text-brand-orange-500 mb-1 text-sm"></i>
+                                        <p>Snel contact</p>
+                                    </div>
+                                    <div class="flex flex-col items-center p-1">
+                                        <i class="fas fa-thumbs-up text-brand-orange-500 mb-1 text-sm"></i>
+                                        <p>Vrijblijvend</p>
+                                    </div>
+                                </div>
+
+                                <!-- Hidden form data -->
+                                <input type="hidden" id="hero-selected-service" name="service">
+                                <input type="hidden" name="source" value="hero-multistep-form">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. VISUAL PROOF SECTION -->
+        <section id="visual-proof" class="py-16 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-10 items-center">
+                    <div>
+                        <h2 class="text-3xl font-extrabold text-brand-dark mb-4">Zie Hoe Wij Kozijnen Weer Als Nieuw Maken</h2>
+                        <p class="text-lg text-slate-600 mb-6">Echt resultaat overtuigt. Deze reparatie voorkomt volledige vervanging en verlengt de levensduur van het kozijn.</p>
+                        <ul class="space-y-3 text-slate-700 text-sm">
+                            <li class="flex items-start"><i class="fas fa-check text-green-600 mt-1 mr-2"></i><span>Rot & zacht hout volledig verwijderd tot gezond kernhout.</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-600 mt-1 mr-2"></i><span>Duurzame vervangstukken & 2‑component reparatie toegepast.</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-600 mt-1 mr-2"></i><span>Strak afgewerkt, opnieuw beschermd en klaar voor jaren gebruik.</span></li>
+                        </ul>
+                    </div>
+                    <div class="relative">
+                        <figure class="rounded-xl overflow-hidden shadow-lg border border-slate-200">
+                            <img src="/images/kozijnen_voor_na.jpeg" alt="Voor en na houtrot reparatie van een houten kozijn" class="w-full h-auto object-cover" loading="lazy" decoding="async">
+                            <figcaption class="text-xs text-slate-500 bg-white/80 backdrop-blur-sm px-3 py-2 flex justify-between">
+                                <span>Links: vóór reparatie</span><span>Rechts: na herstel</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. PROBLEM & SOLUTION SECTION -->
+        <section id="houtrot-oplossing" class="py-16 bg-slate-100 border-t border-slate-200">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <img src="/images/woningkozijn.jpeg" alt="Herstel van houtrot aan houten kozijn" class="rounded-lg shadow-lg w-full h-auto object-cover" loading="lazy" decoding="async">
+                    <div>
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-brand-orange-500">Houtrot herstel</h3>
+                        <h2 class="mt-2 text-3xl font-extrabold text-brand-dark">De Permanente Oplossing voor Houtrot</h2>
+                        <p class="mt-4 text-lg text-slate-600">Houtrot wordt alleen echt opgelost als aangetast hout volledig verdwijnt en duurzaam wordt terug opgebouwd. Ik kijk verder dan het zichtbare plekje zodat het probleem niet terugkomt.</p>
+                        <div class="mt-8 space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i class="fa-solid fa-hammer text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Houtrot Reparatie</h4>
+                                    <p class="text-slate-600">Rotte delen worden exact uitgefreesd en vervangen door duurzaam, vormvast hout of een professionele 2‑component vulling. Geen lapwerk: structureel herstel.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i class="fa-solid fa-wind text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Tochtvrij & Isolerend</h4>
+                                    <p class="text-slate-600">Slecht sluitende delen worden gesteld, kieren gedicht en hang‑ en sluitwerk gecontroleerd voor comfort én energiebesparing.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4">
+                                <div class="bg-brand-orange-100 p-3 rounded-full flex-shrink-0"><i class="fa-solid fa-piggy-bank text-brand-orange-500 text-xl"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Kostenbesparing</h4>
+                                    <p class="text-slate-600">Gericht herstel is vaak 40–70% voordeliger dan volledige vervanging en verlengt de levensduur jaren.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- USP bar removed per blueprint -->
+
+        <!-- Urgency banner removed per blueprint (kept urgency via copy in hero & form) -->
+
+        <!-- Service cards removed per blueprint focus -->
+
+
+        <!-- Promise section removed for focus on core conversion narrative -->
+
+        <!-- Detailed services removed to keep message tightly on houtrot conversie -->
+
+        <!-- 3. SOCIAL PROOF (moved later in flow) -->
+        <section class="py-16 bg-slate-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-brand-dark">Wat Tevreden Klanten Zeggen Over Onze Reparaties</h2>
+                    <div class="mt-4 flex items-center justify-center">
+                        <span class="text-lg font-semibold text-gray-700 mr-3">Google Beoordelingen</span>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Reuse existing review cards -->
+                    <div class="bg-white p-8 rounded-lg border-l-4 border-brand-orange-500 shadow">
+                        <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-slate-600 mb-4 italic">"Een echte vakman. Hij levert prachtig werk. Van alle markten thuis. Hij had overal een oplossing voor."</p>
+                        <p class="font-bold text-slate-800">- Linda Bellinga</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg border-l-4 border-brand-orange-500 shadow">
+                        <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-slate-600 mb-4 italic">"Vakwerk! Zeer net uitgevoerde klus, netjes gewerkt volgens afspraak en keurig binnen de beoogde termijn zoals vooraf aangegeven. Een aanrader!"</p>
+                        <p class="font-bold text-slate-800">- Marco Pas</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg border-l-4 border-brand-orange-500 shadow">
+                        <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-slate-600 mb-4 italic">"Klusbedrijf Henk Oost heeft geholpen met onze verbouwing en heeft de klus afgeleverd zoals afgesproken! 👌😀"</p>
+                        <p class="font-bold text-slate-800">- Ragnarok10737</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg border-l-4 border-brand-orange-500 shadow">
+                        <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="text-slate-600 mb-4 italic">"Zeer vakkundig, denkt met je mee en aan klantvriendelijkheid al helemaal geen gebrek!"</p>
+                        <p class="font-bold text-slate-800">- Yoeri Wentel</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PROCESS SECTION (updated copy) -->
+        <section id="werkwijze" class="py-16 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-dark">Uw Houtrot Probleem in 3 Simpele Stappen Opgelost</h2>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="p-6 bg-white rounded-lg shadow-sm border border-slate-100">
+                        <div class="text-brand-orange-500 font-extrabold text-5xl mb-4">1.</div>
+                        <h3 class="text-xl font-bold text-brand-dark mb-2">Gratis Inspectie</h3>
+                        <p class="text-slate-600">U plant een afspraak. Ik kom persoonlijk langs om de schade op te nemen en geef u direct een eerlijk advies en een vaste prijs.</p>
+                    </div>
+                    <div class="p-6 bg-white rounded-lg shadow-sm border border-slate-100">
+                        <div class="text-brand-orange-500 font-extrabold text-5xl mb-4">2.</div>
+                        <h3 class="text-xl font-bold text-brand-dark mb-2">Vakkundig Herstel</h3>
+                        <p class="text-slate-600">Ik voer de reparatie uit met A‑merk materialen, precies zoals afgesproken – zonder onderaannemers.</p>
+                    </div>
+                    <div class="p-6 bg-white rounded-lg shadow-sm border border-slate-100">
+                        <div class="text-brand-orange-500 font-extrabold text-5xl mb-4">3.</div>
+                        <h3 class="text-xl font-bold text-brand-dark mb-2">Garantie & Nazorg</h3>
+                        <p class="text-slate-600">U bent verzekerd van een perfect resultaat met 10 jaar garantie. Heeft u vragen? Ik kom persoonlijk terug.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- (Original reviews section removed; content moved above) -->
+
+        <!-- 5. FINAL CTA CONTACT SECTION -->
+        <section id="contact" class="py-16 sm:py-24 bg-slate-100 border-t border-slate-200">
+            <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-brand-dark">Klaar om uw Houtrot Probleem Definitief op te Lossen?</h2>
+            <p class="mt-4 text-lg text-slate-600">Vul het formulier in en ik neem persoonlijk contact op voor uw gratis inspectie. Vaak kan ik deze week nog langskomen.</p>
+                    <div class="mt-4 bg-brand-orange-100 text-brand-orange-700 py-2 px-4 rounded-lg inline-block">
+                        <i class="fa-solid fa-bolt mr-2"></i> Directe reactie, ook in weekenden
+                    </div>
+                </div>
+                <form id="contact-form" action="/contact" method="POST" enctype="application/x-www-form-urlencoded" autocomplete="on"
+                    class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-brand-orange-500">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="name" class="block text-sm font-semibold text-brand-dark-700 mb-2">Uw naam
+                                *</label>
+                            <input type="text" id="name" name="name" required autocomplete="name"
+                                class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500"
+                                placeholder="Bijv. Jan Janssen">
+                        </div>
+                        <div>
+                            <label for="phone"
+                                class="block text-sm font-semibold text-brand-dark-700 mb-2">Telefoonnummer *</label>
+                            <input type="tel" id="phone" name="phone" required autocomplete="tel" inputmode="tel"
+                                class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500"
+                                placeholder="+31619330634">
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block text-sm font-semibold text-brand-dark-700 mb-2">E-mailadres
+                            *</label>
+                        <input type="email" id="email" name="email" placeholder="uw.email@voorbeeld.nl" required autocomplete="email"
+                            class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500">
+                    </div>
+                    <div class="mb-8">
+                        <label for="description"
+                            class="block text-sm font-semibold text-brand-dark-700 mb-2">Beschrijving van het project
+                            *</label>
+                        <textarea id="description" name="message" rows="4" autocomplete="off"
+                            placeholder="Vertel kort over de situatie. Waar ziet u houtrot? Zit er nog vocht? En in welke plaats woont u?"
+                            required
+                            class="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-orange-500 focus:border-brand-orange-500"></textarea>
+                    </div>
+                    <input type="hidden" name="source" value="klusbedrijf-henk-oost-vakwerk">
+                    <button type="submit"
+                        class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold text-lg py-4 px-8 rounded-lg transition-all duration-200 shadow-lg hover:shadow-xl">
+                        <i class="fas fa-clipboard-check mr-2"></i> Vraag Uw Gratis Houtrot Inspectie Aan
+                    </button>
+                    <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-2 text-center text-xs text-slate-600">
+                        <div class="flex flex-col items-center p-2 rounded-lg bg-slate-50">
+                            <i class="fas fa-lock text-brand-orange-500 mb-1"></i>
+                            <p>Uw gegevens zijn veilig</p>
+                        </div>
+                        <div class="flex flex-col items-center p-2 rounded-lg bg-slate-50">
+                            <i class="fas fa-ban text-brand-orange-500 mb-1"></i>
+                            <p>Geen spam of telemarketing</p>
+                        </div>
+                        <div class="flex flex-col items-center p-2 rounded-lg bg-slate-50">
+                            <i class="fas fa-thumbs-up text-brand-orange-500 mb-1"></i>
+                            <p>Reactie binnen 24 uur</p>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-brand-dark-800 text-slate-300 pt-16 pb-8">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Column 1: About -->
+                    <div class="space-y-4">
+                        <div class="bg-white p-2 rounded-lg shadow-sm inline-block">
+                            <img src="/images/logo.png" alt="Klusbedrijf Henk Oost Logo" class="h-10">
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Klusbedrijf Henk Oost</h3>
+                        <p class="text-slate-400">Uw lokale timmerman in de Kop van Noord-Holland. Vakmanschap,
+                            kwaliteit en 10 jaar garantie.</p>
+                        <p><span class="font-semibold text-white">KVK:</span> 37129852<br>
+                            <span class="font-semibold text-white">Adres:</span> Soembastraat 46, 1782SP Den Helder
+                        </p>
+                    </div>
+                    <!-- Column 2: Contact -->
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-bold text-white">Direct contact</h3>
+                        <a href="tel:+31619330634" onclick="pushPhoneClick('footer');"
+                            class="flex items-center space-x-3 group">
+                            <i class="fa-solid fa-phone text-brand-orange-400 text-xl"></i>
+                            <span class="group-hover:text-white transition-colors">+31619330634</span>
+                        </a>
+                        <a href="https://wa.me/31619330634" target="_blank" class="flex items-center space-x-3 group">
+                            <i class="fa-brands fa-whatsapp text-brand-orange-400 text-2xl"></i>
+                            <span class="group-hover:text-white transition-colors">Stuur een bericht via WhatsApp</span>
+                        </a>
+                        <a href="#contact" class="flex items-center space-x-3 group">
+                            <i class="fa-solid fa-envelope text-brand-orange-400 text-xl"></i>
+                            <span class="group-hover:text-white transition-colors">Plan een inspectie</span>
+                        </a>
+                    </div>
+                    <!-- Column 3: Werkgebied -->
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-bold text-white">Mijn werkgebied</h3>
+                        <p class="text-slate-400">Actief in de hele Kop van Noord-Holland, o.a.:</p>
+                        <ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-sm text-slate-400">
+                            <li>✓ Den Helder</li>
+                            <li>✓ Julianadorp</li>
+                            <li>✓ Schagen</li>
+                            <li>✓ Alkmaar</li>
+                            <li>✓ Hollands Kroon</li>
+                            <li>✓ En omgeving</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="border-t border-slate-700 mt-12 pt-6 text-center text-slate-400 text-sm">
+                    <p>© 2024 Klusbedrijf Henk Oost. Alle rechten voorbehouden. | Website door <a
+                            href="https://madebyrobin.nl" target="_blank" rel="noopener"
+                            class="hover:text-white underline">MadebyRobin.nl</a></p>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Floating CTA Button -->
+    <div id="floating-cta"
+        class="fixed bottom-6 right-6 z-40 transition-all duration-300 transform translate-y-0 opacity-100">
+        <button onclick="scrollToContact()"
+            class="bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold py-4 px-6 rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 flex items-center space-x-3 group urgency-pulse">
+            <i class="fas fa-rocket text-xl group-hover:rotate-12 transition-transform duration-300"></i>
+            <span class="hidden sm:inline">Plan vandaag inspectie</span>
+            <span class="sm:hidden">Direct inspectie</span>
+        </button>
+    </div>
+
+    <!-- Multi-Step Form Modal (unchanged logic, only minor text tweaks if needed) -->
+    <div id="multi-step-modal"
+        class="fixed inset-0 bg-brand-dark-900 bg-opacity-80 z-50 hidden items-center justify-center p-4"
+        role="dialog" aria-modal="true" aria-labelledby="multi-step-modal-title" aria-describedby="multi-step-modal-desc"
+        onclick="closeModal(event)" onkeydown="handleModalKey(event)">
+        <div id="multi-step-container"
+            class="bg-white rounded-xl shadow-2xl w-full max-w-lg mx-auto overflow-hidden transform transition-all">
+            <input type="hidden" id="service-clicked-input" name="service_clicked">
+            <div id="form-step-1" class="form-step p-6 sm:p-8">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-brand-dark-800">Wat voor soort klus is het?
+                </h2>
+                <p class="text-center text-slate-600 mt-2">Maak een keuze</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+                    <button class="step-choice-btn" data-value="Reparatie / Onderhoud"><i
+                            class="fas fa-wrench text-3xl text-brand-orange-500 mb-3"></i><span
+                            class="font-semibold">Reparatie / Onderhoud</span></button>
+                    <button class="step-choice-btn" data-value="Nieuwe Plaatsing / Renovatie"><i
+                            class="fas fa-drafting-compass text-3xl text-brand-orange-500 mb-3"></i><span
+                            class="font-semibold">Nieuwe Plaatsing / Renovatie</span></button>
+                </div>
+            </div>
+            <div id="form-step-2" class="form-step p-6 sm:p-8 hidden">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-brand-dark-800">Wanneer wilt u starten?</h2>
+                <p class="text-center text-slate-600 mt-2">Maak een keuze</p>
+                <div class="space-y-4 mt-8">
+                    <button class="step-choice-btn w-full" data-value="Zo snel mogelijk"><i
+                            class="fas fa-calendar-check text-3xl text-brand-orange-500 mb-3"></i><span
+                            class="font-semibold">Zo snel mogelijk</span></button>
+                    <button class="step-choice-btn w-full" data-value="Binnen 1-3 maanden"><i
+                            class="fas fa-calendar-alt text-3xl text-brand-orange-500 mb-3"></i><span
+                            class="font-semibold">Binnen 1-3 maanden</span></button>
+                    <button class="step-choice-btn w-full" data-value="Nader te bepalen"><i
+                            class="fas fa-question-circle text-3xl text-brand-orange-500 mb-3"></i><span
+                            class="font-semibold">Nader te bepalen</span></button>
+                </div>
+                <button onclick="goToStep(1)"
+                    class="w-full text-center mt-6 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga
+                    terug</button>
+            </div>
+            <div id="form-step-3" class="form-step p-6 sm:p-8 hidden">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-brand-dark-800">Adres & Klusdetails</h2>
+                <p class="text-center text-slate-600 mt-2">Waar moet het werk gebeuren?</p>
+                <div class="space-y-4 mt-8">
+                    <input type="text" id="street-input" placeholder="Straat + huisnummer *" class="form-input-style" autocomplete="address-line1">
+                    <input type="text" id="city-input" placeholder="Plaatsnaam *" class="form-input-style" autocomplete="address-level2">
+                    <textarea id="description-input" placeholder="Korte omschrijving (optioneel)" rows="3"
+                        class="form-input-style" autocomplete="off"></textarea>
+                </div>
+                <button onclick="nextStep(4)"
+                    class="w-full bg-brand-orange-500 hover:bg-brand-orange-600 text-white font-bold py-3 px-6 rounded-lg mt-6 transition-colors">Ga
+                    verder</button>
+                <button onclick="goToStep(2)"
+                    class="w-full text-center mt-4 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga
+                    terug</button>
+            </div>
+            <div id="form-step-4" class="form-step p-6 sm:p-8 hidden">
+                <h2 class="text-2xl sm:text-3xl font-bold text-center text-brand-dark-800">Inspectie & Prijsopgave ✅</h2>
+                <p class="text-center text-slate-600 mt-2">Vul uw gegevens in voor een gratis inspectie met duidelijke prijsopgave.</p>
+                <div class="space-y-4 mt-8">
+                    <input type="text" id="name-input" placeholder="Uw naam *" class="form-input-style" autocomplete="name">
+                    <input type="tel" id="phone-input" placeholder="Telefoonnummer *" class="form-input-style" autocomplete="tel" inputmode="tel">
+                    <input type="email" id="email-input" placeholder="E-mailadres *" class="form-input-style" autocomplete="email">
+                </div>
+                <button onclick="submitForm()" id="submit-btn"
+                    class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg mt-6 transition-colors">Vrijblijvende
+                    Inspectie & Prijsopgave Aanvragen</button>
+                <button onclick="goToStep(3)"
+                    class="w-full text-center mt-4 text-slate-600 hover:text-brand-dark-800 font-semibold py-2">← Ga
+                    terug</button>
+            </div>
+            <div id="form-success" class="p-8 text-center hidden">
+                <i class="fas fa-check-circle text-green-500 text-6xl animate-pulse"></i>
+                <h2 class="text-2xl font-bold text-brand-dark-800 mt-6">Bedankt!</h2>
+                <p class="text-slate-600 mt-2 text-lg">Uw aanvraag is verzonden. Henk neemt zo spoedig mogelijk contact
+                    met u op.</p>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .step-choice-btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 0.75rem;
+            background-color: #f8fafc;
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .step-choice-btn:hover {
+            border-color: #F87517;
+            background-color: #fff7ed;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .form-input-style {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 2px solid #cbd5e1;
+            border-radius: 0.5rem;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .form-input-style:focus {
+            outline: none;
+            border-color: #F87517;
+            box-shadow: 0 0 0 3px rgba(248, 117, 23, 0.3);
+        }
+
+        .form-input-style.border-red-500 {
+            border-color: #ef4444;
+        }
+
+        /* Multi-step form transitions */
+        .hero-form-step {
+            transition: all 0.3s ease-in-out;
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .hero-form-step.hidden {
+            opacity: 0;
+            transform: translateX(20px);
+            pointer-events: none;
+        }
+
+        .hero-service-option {
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+        }
+
+        .hero-service-option:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .hero-service-option.border-brand-orange-500 {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(248, 117, 23, 0.2);
+        }
+
+        /* Step indicators */
+        .hero-form-step .w-6.h-6 {
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+
+    <!-- Multi-Step Form & Service Selection Scripts -->
+    <script>
+        // Multi-step form state
+        let heroCurrentStep = 1;
+        let heroSelectedService = '';
+        let heroFormData = {};
+
+        // Multi-step form navigation functions
+        function heroGoToStep(step) {
+            // Hide current step
+            document.querySelectorAll('.hero-form-step').forEach(stepEl => {
+                stepEl.classList.add('hidden');
+            });
+
+            // Show target step
+            const targetStep = document.getElementById(`hero-step-${step}`);
+            if (targetStep) {
+                targetStep.classList.remove('hidden');
+            }
+
+            heroCurrentStep = step;
+        }
+
+        function heroNextStep(step) {
+            // Validate current step before advancing
+            if (!heroValidateCurrentStep()) {
+                return;
+            }
+
+            heroGoToStep(step);
+        }
+
+        function heroValidateCurrentStep() {
+            if (heroCurrentStep === 1) {
+                if (!heroSelectedService) {
+                    alert('Selecteer eerst een service type.');
+                    return false;
+                }
+            } else if (heroCurrentStep === 2) {
+                const name = document.getElementById('hero-name').value.trim();
+                const phone = document.getElementById('hero-phone').value.trim();
+                const email = document.getElementById('hero-email').value.trim();
+
+                if (!name || !phone || !email) {
+                    alert('Vul alle verplichte velden in.');
+                    return false;
+                }
+
+                // Basic email validation
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email)) {
+                    alert('Vul een geldig e-mailadres in.');
+                    return false;
+                }
+            }
+
+            return true;
+        }
+
+        function heroSubmitForm() {
+            // Collect all form data
+            const formData = {
+                service: heroSelectedService,
+                name: document.getElementById('hero-name').value.trim(),
+                phone: document.getElementById('hero-phone').value.trim(),
+                email: document.getElementById('hero-email').value.trim(),
+                description: document.getElementById('hero-description').value.trim() || '',
+                source: 'hero-multistep-form'
+            };
+
+            // Show loading state
+            const submitBtn = document.getElementById('hero-submit-btn');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-1"></i> Wordt verzonden...';
+
+            // Submit to backend
+            fetch('/api/quick-quote', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(formData)
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                            // Push lightweight GTM event only (actual Ads conversion fires on /thank-you)
+                            try { pushFormSubmission('hero_multistep', heroSelectedService, formData.description); } catch(e) { console.warn('Form submission tracking failed', e); }
+                            const redirect = data.redirectUrl || '/thank-you';
+                            window.location.href = redirect;
+                    } else {
+                        throw new Error(data.message || 'Submission failed');
+                    }
+                })
+                .catch(error => {
+                    console.error('Hero form submission error:', error);
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalText;
+                    alert('Er ging iets mis. Probeer het opnieuw of bel direct: +31619330634');
+                });
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            // Handle hero service selection in step 1
+            const heroServiceOptions = document.querySelectorAll('.hero-service-option');
+            const heroSelectedServiceInput = document.getElementById('hero-selected-service');
+
+            heroServiceOptions.forEach(option => {
+                option.addEventListener('click', function () {
+                    // Remove active class from all options
+                    heroServiceOptions.forEach(opt => {
+                        opt.classList.remove('border-brand-orange-500', 'bg-brand-orange-50');
+                    });
+
+                    // Add active class to clicked option
+                    this.classList.add('border-brand-orange-500', 'bg-brand-orange-50');
+
+                    // Set the selected service value
+                    heroSelectedService = this.getAttribute('data-service');
+                    if (heroSelectedServiceInput) heroSelectedServiceInput.value = heroSelectedService;
+
+                    // Auto-advance to next step after a short delay
+                    setTimeout(() => {
+                        heroNextStep(2);
+                    }, 600);
+                });
+            });
+
+            // Ad landing optimization: skip Step 1 if URL contains ?ad=kozijnen OR ?ad-kozijnen
+            (function(){
+                const search = window.location.search;
+                const params = new URLSearchParams(search);
+                const hasLegacyFlag = params.has('ad-kozijnen'); // supports ?ad-kozijnen
+                const adParam = params.get('ad'); // supports ?ad=kozijnen
+                if (hasLegacyFlag || (adParam && adParam.toLowerCase() === 'kozijnen')) {
+                    heroSelectedService = 'Kozijnen & Ramen';
+                    if (heroSelectedServiceInput) heroSelectedServiceInput.value = heroSelectedService;
+
+                    // Visually mark option (in case user clicks Terug naar stap 1)
+                    const preselectOption = document.querySelector('.hero-service-option[data-service="Kozijnen & Ramen"]');
+                    if (preselectOption) {
+                        preselectOption.classList.add('border-brand-orange-500','bg-brand-orange-50');
+                    }
+
+                    const step1 = document.getElementById('hero-step-1');
+                    const step2 = document.getElementById('hero-step-2');
+                    if (step1 && step2) {
+                        step1.classList.add('hidden');
+                        step2.classList.remove('hidden');
+                        heroCurrentStep = 2;
+                    }
+                }
+            })();
+
+            // Handle original service selection (for other forms on page)
+            const serviceOptions = document.querySelectorAll('.service-option');
+            const selectedServiceInput = document.getElementById('selected-service');
+
+            if (selectedServiceInput) {
+                serviceOptions.forEach(option => {
+                    option.addEventListener('click', function () {
+                        // Remove selection from all options
+                        serviceOptions.forEach(opt => opt.classList.remove('selected'));
+                        // Add selection to clicked option
+                        this.classList.add('selected');
+                        // Set hidden input value
+                        selectedServiceInput.value = this.dataset.service;
+                    });
+                });
+            }
+
+            // Handle main contact form
+            const contactForm = document.getElementById('contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function (e) {
+                    handleFormSubmission(e, contactForm);
+                });
+            }
+
+            // Handle hero contact form (fallback for old form)
+            const heroContactForm = document.getElementById('hero-contact-form');
+            if (heroContactForm) {
+                heroContactForm.addEventListener('submit', function (e) {
+                    handleFormSubmission(e, heroContactForm);
+                });
+            }
+
+            // Floating CTA behavior
+            const floatingCta = document.getElementById('floating-cta');
+            const heroSection = document.querySelector('header');
+
+            function handleScroll() {
+                if (!floatingCta || !heroSection) return;
+
+                const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+                const scrollPosition = window.pageYOffset;
+
+                // Show floating CTA when user scrolls past the hero section
+                if (scrollPosition > heroBottom) {
+                    floatingCta.style.transform = 'translateY(0)';
+                    floatingCta.style.opacity = '1';
+                } else {
+                    floatingCta.style.transform = 'translateY(100px)';
+                    floatingCta.style.opacity = '0';
+                }
+            }
+
+            // Add scroll event listener with throttling for performance
+            let ticking = false;
+            window.addEventListener('scroll', function () {
+                if (!ticking) {
+                    requestAnimationFrame(function () {
+                        handleScroll();
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            });
+
+            // Initial check
+            handleScroll();
+
+            function handleFormSubmission(e, form) {
+                e.preventDefault();
+                    const submitBtn = form.querySelector('button[type="submit"]');
+                    if (submitBtn) {
+                        submitBtn.disabled = true;
+                        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-1"></i> Verzenden...';
+                    }
+
+                const formData = new URLSearchParams();
+                const nameField = form.querySelector('input[name="name"]');
+                const emailField = form.querySelector('input[name="email"]');
+                const phoneField = form.querySelector('input[name="phone"]');
+                const messageField = form.querySelector('textarea[name="message"]');
+                const sourceField = form.querySelector('input[name="source"]');
+
+                formData.append('name', nameField.value);
+                formData.append('email', emailField.value);
+                formData.append('phone', phoneField.value);
+                formData.append('message', messageField.value);
+                formData.append('source', sourceField.value);
+
+                fetch(form.getAttribute('action'), {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/json' },
+                    body: formData
+                })
+                .then(r => r.json().catch(() => ({})))
+                .then(data => {
+                    try {
+                        const selectedService = form.querySelector('input[name="selected-service"]');
+                        pushFormSubmission('main_contact_form', selectedService?.value || 'general', messageField.value);
+                    } catch(err) { console.warn('Tracking push failed', err); }
+                    const redirect = (data && data.redirectUrl) || '/thank-you';
+                    window.location.href = redirect;
+                })
+                .catch(error => {
+                    console.error('Form submission error:', error);
+                    window.location.href = '/thank-you';
+                });
+            }
+        });
+
+        // Scroll to contact function for floating CTA
+        function scrollToContact() {
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+
+                // Add a small bounce effect to the form after scrolling
+                setTimeout(() => {
+                    const contactForm = contactSection.querySelector('form');
+                    if (contactForm) {
+                        contactForm.style.transform = 'scale(1.02)';
+                        setTimeout(() => {
+                            contactForm.style.transform = 'scale(1)';
+                        }, 200);
+                    }
+                }, 500);
+            }
+        }
+    </script>
+
+    <!-- Multi-Step Form Logic -->
+    <script>
+        const multiStepModal = document.getElementById('multi-step-modal');
+        const multiStepContainer = document.getElementById('multi-step-container');
+        const steps = document.querySelectorAll('.form-step');
+        const serviceCards = document.querySelectorAll('.grid.grid-cols-1.sm\\:grid-cols-2.lg\\:grid-cols-4.gap-6 > div');
+        let currentStep = 1;
+        const formData = { service_clicked: '', job_type: '', timeline: '', street: '', city: '', description: '', name: '', phone: '', email: '' };
+
+        serviceCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const serviceName = card.querySelector('p').textContent;
+                formData.service_clicked = serviceName;
+                document.getElementById('service-clicked-input').value = serviceName;
+                multiStepModal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+                goToStep(1);
+            });
+        });
+
+        document.querySelectorAll('.step-choice-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                const value = button.dataset.value;
+                if (currentStep === 1) { formData.job_type = value; nextStep(2); } else if (currentStep === 2) { formData.timeline = value; nextStep(3); }
+            });
+        });
+
+        function goToStep(stepNumber) {
+            currentStep = stepNumber;
+            steps.forEach(step => step.classList.add('hidden'));
+            document.getElementById(`form-step-${stepNumber}`).classList.remove('hidden');
+        }
+
+        function nextStep(stepNumber) {
+            if (currentStep === 3) {
+                const streetInput = document.getElementById('street-input');
+                const cityInput = document.getElementById('city-input');
+                let isValid = true;
+                if (!streetInput.value.trim()) { streetInput.classList.add('border-red-500'); isValid = false; } else { streetInput.classList.remove('border-red-500'); }
+                if (!cityInput.value.trim()) { cityInput.classList.add('border-red-500'); isValid = false; } else { cityInput.classList.remove('border-red-500'); }
+                if (!isValid) return;
+                formData.street = streetInput.value;
+                formData.city = cityInput.value;
+                formData.description = document.getElementById('description-input').value;
+            }
+            goToStep(stepNumber);
+        }
+
+        function closeModal(event) { if (event.target === multiStepModal) { multiStepModal.style.display = 'none'; document.body.style.overflow = 'auto'; } }
+
+        function validateContactForm() {
+            const nameInput = document.getElementById('name-input');
+            const phoneInput = document.getElementById('phone-input');
+            const emailInput = document.getElementById('email-input');
+            let isValid = true;
+            [nameInput, phoneInput, emailInput].forEach(input => {
+                if (!input.value.trim()) { input.classList.add('border-red-500'); isValid = false; } else { input.classList.remove('border-red-500'); }
+            });
+            if (emailInput.value.trim() && !/\S+@\S+\.\S+/.test(emailInput.value)) { emailInput.classList.add('border-red-500'); isValid = false; }
+            return isValid;
+        }
+
+        async function submitForm() {
+            if (!validateContactForm()) return;
+            formData.name = document.getElementById('name-input').value;
+            formData.phone = document.getElementById('phone-input').value;
+            formData.email = document.getElementById('email-input').value;
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = 'Bezig met verzenden...';
+            try {
+                const response = await fetch('/api/multi-step-quote', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(formData) });
+                if (!response.ok) { throw new Error('Server response was not ok.'); }
+                steps.forEach(step => step.classList.add('hidden'));
+                document.getElementById('form-success').classList.remove('hidden');
+
+                // Track the conversion with enhanced data
+                pushFormSubmission('multistep_modal', formData.job_type, formData.description);
+
+                // Track the event in Google Analytics
+                if (typeof gtag === 'function') {
+                    gtag('event', 'form_submission', {
+                        'event_category': 'Forms',
+                        'event_label': 'Multi-Step Quote Form',
+                        'value': 1
+                    });
+                }
+
+                setTimeout(() => { multiStepModal.style.display = 'none'; document.body.style.overflow = 'auto'; }, 4000);
+            } catch (error) {
+                console.error('Form submission error:', error);
+                alert('Er is iets misgegaan bij het verzenden. Probeer het later opnieuw of bel direct.');
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = 'Inspectie & Prijsopgave Aanvragen';
+            }
+        }
+
+        // Accessibility: handle ESC close and focus trap inside modal
+        function handleModalKey(e) {
+            const modal = document.getElementById('multi-step-modal');
+            if (!modal || modal.style.display === 'none' || modal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            } else if (e.key === 'Tab') {
+                const focusableSelectors = 'button, [href], input, textarea, select, [tabindex]:not([tabindex="-1"])';
+                const focusable = Array.from(modal.querySelectorAll(focusableSelectors)).filter(el => !el.disabled && el.offsetParent !== null);
+                if (focusable.length === 0) return;
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+                if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+                else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+            }
+        }
+    </script>
+
+    <!-- Enhancement: smooth scroll + prefill for Plan Inspectie buttons -->
+    <script>
+        (function() {
+            const buttons = document.querySelectorAll('.plan-inspectie-btn');
+            if (!buttons.length) return;
+            const contactSection = document.querySelector('#contact');
+            const nameInput = document.querySelector('#contact-form #name');
+            buttons.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const service = btn.getAttribute('data-service') || '';
+                    if (contactSection) {
+                        contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                    setTimeout(() => {
+                        if (nameInput) nameInput.focus({ preventScroll: true });
+                        // Prefill intentionally removed per request—no automatic text insertion.
+                        try {
+                            if (window.dataLayer) window.dataLayer.push({ 'event': 'cta_plan_inspectie_click', 'service': service });
+                        } catch(err) { console.warn('Tracking push mislukt', err); }
+                    }, 300);
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>
