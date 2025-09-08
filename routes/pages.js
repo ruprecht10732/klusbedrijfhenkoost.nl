@@ -47,4 +47,11 @@ router.get('/gratis-inspectie', (req, res) => {
     });
 });
 
+// Werkwijze reparatie page (sitelink / funnel support)
+router.get('/werkwijze-reparatie', (req, res) => {
+    res.sendFile('werkwijze-reparatie.html', {
+        root: path.join(__dirname, '../public')
+    });
+});
+
 module.exports = router;
