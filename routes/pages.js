@@ -54,4 +54,11 @@ router.get('/werkwijze-reparatie', (req, res) => {
     });
 });
 
+// New standalone landing page for deur related campaign
+router.get('/klusbedrijf-henk-oost-deur', (req, res) => {
+    res.sendFile('klusbedrijf-henk-oost-deur.html', {
+        root: path.join(__dirname, '../public')
+    });
+});
+
 module.exports = router;
