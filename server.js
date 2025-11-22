@@ -12,7 +12,7 @@ const mainRouter = require('./routes');
 
 const app = express();
 app.use(compression());
-const PORT = process.env.PORT || 3001;
+const PORT = process.env.PORT || 3000;
 const isProduction = process.env.NODE_ENV === "production";
 
 // Ensure logs directory exists
